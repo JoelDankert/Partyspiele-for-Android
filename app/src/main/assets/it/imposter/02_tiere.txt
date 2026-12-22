@@ -1,0 +1,185 @@
+# tiere|Animali|🦁|0
+Pinguino|Ghiaccio
+Giraffa|Savana
+Elefante|Circo
+Leone|Re
+Tigre|Strisce
+Zebra|Africa
+Scimmia|Giungla
+Bradipo|Ramo
+Koala|Assonnato
+Canguro|Marsupio
+Squalo|Pinna
+Delfino|Intelligente
+Balena|Oceano
+Polpo|Inchiostro
+Medusa|Spiaggia
+Tartaruga|Corazza
+Coccodrillo|Fiume
+Serpente|Veleno
+Rana|Stagno
+Gufo|Notte
+Pappagallo|Colorato
+Aquila|Stemma
+Fenicottero|Rosa
+Pavone|Piume
+Gallina|Pollaio
+Mucca|Pascolo
+Maiale|Fango
+Cavallo|Sella
+Pecora|Lana
+Cane|Passeggiata
+Gatto|Appartamento
+Criceto|Gabbia
+Coniglio|Carota
+Topo|Formaggio
+Pipistrello|Grotta
+Riccio|Aculei
+Volpe|Furbo
+Lupo|Branco
+Orso|Letargo
+Scoiattolo|Noci
+Ape|Ronzare
+Ragno|Tela
+Farfalla|Bruco
+Coccinella|Fortuna
+Formica|Laborioso
+Dinosauro|Estinto
+Panda|Bambù
+Lama|Sputare
+Cammello|Deserto
+Orso polare|Banchisa
+Rinoceronte|Pelle
+Ippopotamo|Fauci
+Gorilla|Forza
+Scimpanzé|Parente
+Orango|Foresta
+Ghepardo|Velocità
+Iena|Ridere
+Suricato|Guardia
+Struzzo|Correre
+Procione|Spazzatura
+Puzzola|Distanza
+Lontra|Nuotare
+Castoro|Legno
+Foca|Costa
+Tasso|Tana
+Cinghiale|Bosco
+Capriolo|Radura
+Cervo|Corna
+Alce|Scandinavia
+Lepre|Fuga
+Porcellino d'India|Squittire
+Ratto|Fogna
+Talpa|Montagnola
+Asino|Testardo
+Capra|Belare
+Anatra|Pane
+Oca|Arrosto
+Cigno|Elegante
+Cicogna|Camino
+Piccione|Centro
+Gabbiano|Furto
+Corvo|Inquietante
+Picchio|Bussare
+Colibrì|Minuscolo
+Tacchino|America
+Pesce rosso|Smemorato
+Pesce pagliaccio|Corallo
+Salmone|Affumicare
+Cavalluccio marino|Distintivo
+Granchio|Laterale
+Lumaca|Lento
+Lombrico|Terra
+Zanzara|Estate
+Vespa|Terrazza
+Camaleonte|Colore
+Scorpione|Zodiaco
+Bombo|Peloso
+Calabrone|Minaccioso
+Libellula|Stagno
+Cavalletta|Piaga
+Mosca|Fastidioso
+Pulce|Saltare
+Zecca|Vaccino
+Scarafaggio|Schifo
+Millepiedi|Zampe
+Tarma|Armadio
+Lucciola|Brillare
+Onisco|Umido
+Cimice dei letti|Hotel
+Pidocchio|Asilo
+Mantide religiosa|Accoppiamento
+Scarabeo stercorario|Palla
+Astice|Lusso
+Gambero|Indietro
+Conchiglia|Perla
+Stella marina|Braccia
+Riccio di mare|Appuntito
+Anguilla|Viscido
+Trota|Ruscello
+Carpa|Capodanno
+Piranha|Mordace
+Pesce palla|Gonfiare
+Razza|Piatto
+Tonno|Banco
+Aringa|Nord
+Pesce spada|Lama
+Orca|Bianconero
+Tricheco|Zanne
+Lamantino|Placido
+Iguana|Cresta
+Geco|Pareti
+Lucertola|Coda
+Rospo|Verruche
+Salamandra pezzata|Pioggia
+Girino|Metamorfosi
+Cobra|Incantatore
+Anaconda|Stritolare
+Drago di Komodo|Preistorico
+Avvoltoio|Carogna
+Falco|Picchiata
+Pellicano|Becco
+Passero|Sfacciato
+Merlo|Canto
+Cinciarella|Mangiatoia
+Pettirosso|Inverno
+Gazza|Luccichio
+Cuculo|Orologio
+Pappagallino ondulato|Voliera
+Tucano|Foresta
+Rondine|Sud
+Pulcino|Morbido
+Leopardo|Macchie
+Pantera nera|Silenzioso
+Puma|Montagne
+Lince|Orecchie
+Armadillo|Appallottolarsi
+Formichiere|Lingua
+Ornitorinco|Strano
+Wombat|Australia
+Diavolo della Tasmania|Selvaggio
+Martora|Cavi
+Furetto|Guinzaglio
+Cincillà|Pelliccia
+Marmotta|Quotidiano
+Stambecco|Roccia
+Antilope|Preda
+Gnu|Mandria
+Bisonte|Prateria
+Alpaca|Acconciatura
+Pony|Compleanno
+Babbuino|Sedere
+Mammut|Glaciazione
+Coyote|Ululare
+Renna|Slitta
+Istrice|Pungere
+Ghiro|Meteo
+Bassotto|Corto
+Carlino|Russare
+Barboncino|Ricci
+Husky|Freddo
+Dalmata|Macchie
+Pastore tedesco|Polizia
+Golden retriever|Famiglia
+Carpa koi|Giappone

@@ -86,7 +86,7 @@ fun WerWuerdeGame(onExit: () -> Unit) {
 
     Box(Modifier.fillMaxSize()) {
         Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-            TopBar("Wer würde eher", onExit) { settings = true }
+            TopBar(tr(R.string.g_wwe), onExit) { settings = true }
             Box(Modifier.weight(1f).fillMaxWidth().padding(horizontal = 20.dp, vertical = 8.dp)) {
                 QuestionCard(
                     history[pos],
@@ -137,17 +137,17 @@ fun WerWuerdeGame(onExit: () -> Unit) {
                         .background(MaterialTheme.colorScheme.surfaceContainerHigh)
                         .graphicsLayer { alpha = if (pos > 0) 1f else 0.35f },
                     contentAlignment = Alignment.Center,
-                ) { Icon(AppIcons.Back, "Vorherige Frage", tint = MaterialTheme.colorScheme.onSurface) }
+                ) { Icon(AppIcons.Back, tr(R.string.prev_question), tint = MaterialTheme.colorScheme.onSurface) }
                 if (Prefs.wweCount.value) SoftButton("3 · 2 · 1", Modifier.weight(1f)) { counting = true }
-                BigButton("Nächste", acc, Modifier.weight(1f), sound = false) { next() }
+                BigButton(tr(R.string.next), acc, Modifier.weight(1f), sound = false) { next() }
             }
         }
-        if (counting) CountOverlay("Zeigt!") { counting = false }
+        if (counting) CountOverlay(tr(R.string.point)) { counting = false }
     }
     if (settings) {
-        SettingsSheet("Wer würde eher", { settings = false }) {
-            if (Words.wweSpicy.isNotEmpty()) SwitchRow("18+ Fragen", Prefs.wweSpicy.value) { Prefs.wweSpicy.set(it) }
-            SwitchRow("3-2-1-Countdown", Prefs.wweCount.value) { Prefs.wweCount.set(it) }
+        SettingsSheet(tr(R.string.g_wwe), { settings = false }) {
+            if (Words.wweSpicy.isNotEmpty()) SwitchRow(tr(R.string.spicy_questions), Prefs.wweSpicy.value) { Prefs.wweSpicy.set(it) }
+            SwitchRow(tr(R.string.countdown321), Prefs.wweCount.value) { Prefs.wweCount.set(it) }
         }
     }
 }
@@ -156,7 +156,7 @@ fun WerWuerdeGame(onExit: () -> Unit) {
 private fun QuestionCard(q: String, acc: Accent, modifier: Modifier) {
     Box(modifier.playCard(acc.fill, Ink).padding(28.dp)) {
         Text(
-            "Wer würde eher …",
+            tr(R.string.wwe_lead),
             color = Ink.copy(alpha = 0.8f),
             style = MaterialTheme.typography.titleMedium,
             fontWeight = FontWeight.SemiBold,

@@ -1,0 +1,190 @@
+# berufe|Professioni|👷|0
+Pompiere|Scala
+Poliziotto|Pattuglia
+Medico|Camice
+Infermiere|Turno
+Insegnante|Lavagna
+Cuoco|Grembiule
+Panettiere|Farina
+Parrucchiere|Phon
+Pilota|Cabina
+Assistente di volo|Uniforme
+Astronauta|Gravità
+Detective|Lente
+Postino|Bicicletta
+Spazzacamino|Fuliggine
+DJ|Nottata
+Contadino|Campo
+Arbitro|Fischietto
+Veterinario|Siringa
+Dentista|Trapano
+Avvocato|Tribunale
+Giudice|Martelletto
+Meccanico|Officina
+Elettricista|Cavo
+Idraulico|Tubo
+Giardiniere|Siepe
+Cameriere|Mancia
+Barman|Shaker
+Tassista|Sedile
+Autista di autobus|Fermata
+Macchinista|Segnale
+Cassiere|Scanner
+Modello|Passerella
+Attore|Palcoscenico
+Cantante|Microfono
+Influencer|Collaborazione
+Giornalista|Intervista
+Fotografo|Flash
+Architetto|Progetto
+Programmatore|Tastiera
+Banchiere|Cravatta
+Macellaio|Bancone
+Soldato|Caserma
+Becchino|Bara
+Soccorritore|Lampeggiante
+Ostetrica|Nascita
+Psicologo|Divano
+Tatuatore|Ago
+Personal trainer|Motivazione
+Mago|Cilindro
+Bagnino|Fischietto
+Chirurgo|Guanti
+Farmacista|Cassetto
+Fisioterapista|Stretching
+Ottico|Lettere
+Educatore|Lavoretti
+Professore universitario|Lezione
+Bidello|Chiavi
+Segretaria|Telefono
+Addetto alle pulizie|Secchio
+Netturbino|Arancione
+Imbianchino|Bianco
+Conciatetti|Altezza
+Muratore|Cazzuola
+Falegname|Trucioli
+Saldatore|Scintille
+Sarto|Metro
+Calzolaio|Suola
+Orafo|Anello
+Orologiaio|Precisione
+Piastrellista|Fughe
+Fiorista|Mazzo
+Guardia forestale|Altana
+Cacciatore|Alba
+Pescatore|Peschereccio
+Viticoltore|Pendio
+Apicoltore|Velo
+Birraio|Caldaia
+Pasticcere|Decorazione
+Fattorino delle pizze|Suonare
+Corriere|Fretta
+Camionista|Autogrill
+Capitano|Comando
+Marinaio|Nodi
+Istruttore di guida|Passeggero
+Controllore di volo|Radar
+Politico|Promessa
+Cancelliere federale|Berlino
+Interprete|Cuffie
+Scrittore|Carta
+Comico|Pubblico
+Regista|Istruzioni
+Presentatore|Cartoncini
+Buttafuori|Selezione
+Croupier|Fiches
+Agente immobiliare|Visita
+Commercialista|Ricevute
+Agente segreto|Copertura
+Preside|Autorità
+Insegnante tirocinante|Esame
+Bibliotecario|Quiete
+Scienziato|Laboratorio
+Chimico|Provetta
+Fisico|Formule
+Matematico|Dimostrazione
+Biologo|Microscopio
+Archeologo|Pennello
+Storico|Passato
+Meteorologo|Previsione
+Ingegnere|Tecnica
+Dermatologo|Crema
+Pediatra|Febbre
+Oculista|Gocce
+Ortopedico|Schiena
+Radiologo|Raggi
+Badante|Premura
+Logopedista|Pronuncia
+Estetista|Maschera
+Massaggiatore|Olio
+Insegnante di yoga|Respirazione
+Calciatore professionista|Cartellino
+Pilota da corsa|Rischio
+Guardia del corpo|Occhiali
+Commissario|Omicidio
+Medico legale|Cadavere
+Pubblico ministero|Accusa
+Notaio|Sigillo
+Guardia carceraria|Chiave
+Doganiere|Confine
+Sindaco|Nastro
+Diplomatico|Trattativa
+Parroco|Predica
+Suora|Abito
+Papa|Balcone
+Portavoce|Dichiarazione
+Consulente aziendale|Slide
+Contabile|Numeri
+Assicuratore|Porta
+Venditore di auto|Prova
+Agente di borsa|Quotazioni
+Startupper|Rischio
+Responsabile del personale|Candidatura
+Stagista|Caffè
+Studente lavoratore|Part-time
+Operatore di call center|Cuffie
+Grafico|Logo
+YouTuber|Clic
+Streamer|Chat
+Conduttore del telegiornale|Serietà
+Doppiatore|Voce
+Cameraman|Treppiede
+Stuntman|Pericolo
+Truccatore|Pennello
+Musicista|Tour
+Rapper|Rime
+Direttore d'orchestra|Bacchetta
+Ballerina classica|Disciplina
+Clown|Naso
+Scultore|Pietra
+Wedding planner|Perfezione
+Indovina|Sfera
+Guida turistica|Gruppo
+Receptionist|Chiave
+Cameriera ai piani|Lenzuola
+Lavapiatti|Carriera
+Sommelier|Degustazione
+Gelataio|Cono
+Barista|Schiuma
+Critico gastronomico|Recensione
+Tranviere|Rotaie
+Controllore|Multa
+Rider in bicicletta|Fretta
+Capotreno|Fischietto
+Operaio edile|Casco
+Gruista|Panoramica
+Minatore|Oscurità
+Boscaiolo|Ascia
+Fabbro|Incudine
+Vetraio|Cocci
+Servizio apertura porte|Strozzinaggio
+Lavavetri|Aloni
+Disinfestatore|Parassiti
+Guardiano dello zoo|Cibo
+Addestratore di cani|Bocconcino
+Babysitter|Sera
+Maggiordomo|Vassoio
+Tagesmutter|Bimbi
+Assistente sociale|Sostegno
+Cooperante|Estero
+Pastore|Gregge

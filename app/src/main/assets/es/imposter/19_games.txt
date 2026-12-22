@@ -1,0 +1,129 @@
+# games|Juegos|🎮|0
+Minecraft|Bloques
+Fortnite|Bailes
+GTA|Criminal
+FIFA|Amigos
+Call of Duty|Guerra
+Counter-Strike|Bomba
+League of Legends|Tóxico
+World of Warcraft|Fantasía
+Valorant|Apuntar
+Overwatch|Héroes
+Among Us|Traición
+Fall Guys|Tropezar
+Rocket League|Coches
+Mario Kart|Plátano
+Super Mario|Fontanero
+Super Smash Bros.|Pelea
+Zelda|Espada
+Animal Crossing|Isla
+Pokémon GO|Paseo
+Tetris|Fila
+Pac-Man|Fantasmas
+Space Invaders|Alienígenas
+Pong|Antiquísimo
+Donkey Kong|Barriles
+Sonic|Rápido
+Snake|Nokia
+Moorhuhn|Oficina
+Los Sims|Rutina
+Wii Sports|Movimiento
+Just Dance|Sudar
+Guitar Hero|Botones
+Assassin's Creed|Trepar
+Resident Evil|Zombis
+The Last of Us|Hongos
+Red Dead Redemption|Caballo
+The Witcher|Monstruo
+Skyrim|Dragones
+Elden Ring|Difícil
+Cyberpunk 2077|Futuro
+God of War|Mitología
+Tomb Raider|Arqueología
+Battlefield|Tanque
+Halo|Espacio
+Age of Empires|Estrategia
+Anno 1800|Construir
+Farming Simulator|Tractor
+Euro Truck Simulator|Autopista
+Need for Speed|Tuning
+Gran Turismo|Circuito
+Stardew Valley|Granja
+Portal|Enigma
+Roblox|Niños
+Clash of Clans|Aldea
+Clash Royale|Cartas
+Brawl Stars|Móvil
+Candy Crush|Dulce
+Angry Birds|Tirachinas
+Subway Surfers|Correr
+Temple Run|Huida
+Fruit Ninja|Cortar
+Flappy Bird|Tuberías
+Doodle Jump|Brincar
+Quizduell|Saber
+Wordle|Letras
+Buscaminas|Cuidado
+Solitario|Solo
+Geoguessr|Mapa
+Monopoly|Alquiler
+Parchís|Comer
+Catan|Recursos
+Carcassonne|Losetas
+Risk|Conquista
+Cluedo|Asesinato
+Scrabble|Palabras
+Tabú|Explicar
+Activity|Mímica
+Uno|Colores
+Skat|Bar
+Mau-Mau|Siete
+Schafkopf|Baviera
+Rummy|Abuela
+Doppelkopf|Compañero
+Schwimmen|Treintaiuno
+Wizard|Predicción
+Phase 10|Orden
+Skip-Bo|Pila
+Ligretto|Prisa
+Halli Galli|Timbre
+Dobble|Símbolos
+Exploding Kittens|Gatos
+Memory|Parejas
+Yahtzee|Bloc
+Jenga|Torre
+Twister|Contorsión
+Mikado|Calma
+Conecta 4|Vertical
+Hundir la flota|Coordenadas
+Tres en raya|Cruz
+Juego del molino|Fichas
+Damas|Diagonal
+Backgammon|Dados
+Dominó|Caer
+Rummikub|Números
+Laberinto|Pasillos
+Scotland Yard|Londres
+Game of Life|Carrera
+Tutti frutti|Stop
+Código secreto|Agentes
+Dixit|Imaginación
+Azul|Patrón
+¡Aventureros al tren!|Trayecto
+Qwirkle|Formas
+Los hombres lobo de Castronegro|Votación
+Exit: El juego|Contrarreloj
+Blackjack|Casino
+Ruleta|Bola
+Bingo|Jubilados
+Lotería|Suerte
+El ahorcado|Adivinar
+Piedra, papel o tijera|Decisión
+Girar la botella|Círculo
+Verdad o reto|Valentía
+En mi maleta llevo…|Memorizar
+Golpear la olla|Cumpleaños
+Las sillas musicales|Asientos
+El escondite|Contar
+Escape Room|Candado
+Pinball|Bola

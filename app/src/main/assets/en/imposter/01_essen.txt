@@ -1,0 +1,199 @@
+# essen|Food & Drinks|🍕|0
+Pizza|Oven
+Döner|Nighttime
+Currywurst|Snack bar
+Sushi|Rice
+Spaghetti|Tomato
+Fries|Salt
+Burger|Bun
+Lasagna|Layers
+Schnitzel|Lemon
+Raclette|New Year's
+Fondue|Skewer
+Pretzel|Bakery
+Croissant|Breakfast
+Pancakes|Sunday
+Waffles|Heart
+Popcorn|Salty
+Spätzle|Swabia
+Potato salad|Barbecue
+Tiramisu|Dessert
+Nutella|Jar
+Avocado|Toast
+Ramen|Bowl
+Tacos|Spicy
+Coffee|Bean
+Beer|Crate
+Wine|Cork
+Aperol Spritz|Summer
+Mulled wine|Mug
+Spezi|Orange
+Energy Drink|Can
+Smoothie|Blender
+Ice cream|Scoop
+Gummy bears|Bag
+Chips|Couch
+Chocolate|Bar
+Muesli|Milk
+Scrambled eggs|Pan
+Honey|Sticky
+Banana|Peel
+Watermelon|Seeds
+Strawberry|Cream
+Lemon|Sour
+Garlic|Vampire
+Mustard|Sausage
+Goulash|Hungary
+Maultaschen|Broth
+Gingerbread|Advent
+Kaiserschmarrn|Alps
+Bratwurst|Charcoal
+Coconut|Palm
+Cheesecake|Quark
+Apple strudel|Cinnamon
+Black Forest cake|Schnapps
+Jelly donut|Filling
+Donut|Hole
+Muffin|Liner
+Brownie|Tray
+Rice pudding|Childhood
+Semolina pudding|Spoon
+Tomato soup|Can
+Pumpkin soup|Fall
+Lentil stew|Plate
+Falafel|Vegetarian
+Hummus|Dip
+Bruschetta|Appetizer
+Risotto|Stirring
+Gnocchi|Potato
+Ravioli|Camping
+Leberkäse|Butcher
+Weißwurst|Morning
+Meatball patty|Cafeteria
+Chicken nuggets|Sauce
+Fish sticks|Freezer
+Beef roulades|Grandparents
+Sauerkraut|Barrel
+Red cabbage|Feast
+Asparagus|Season
+Broccoli|Green
+Carrot|Nibbling
+Cucumber|Salad
+Onion|Tears
+Corn|Cob
+Pineapple|Argument
+Mango|Tropical
+Ketchup|Bottle
+Mayonnaise|Greasy
+Peanut butter|America
+Jam|Preserving
+Mozzarella|Ball
+Yogurt|Cup
+Hot chocolate|Winter
+Iced tea|Peach
+Bubble Tea|Trend
+Mojito|Mint
+Sparkling wine|Toasting
+Carbonara|Bacon
+Mac and Cheese|America
+Pad Thai|Wok
+Curry|Spice
+Spring roll|Crispy
+Burrito|Wrapped
+Nachos|Movies
+Quesadilla|Mexico
+Paella|Spain
+Tapas|Sharing
+Gyros|Greece
+Tzatziki|Breath
+Lahmacun|Rolled
+Börek|Pastry
+Baklava|Pistachios
+Steak|Bloody
+Spare ribs|Fingers
+Chili con Carne|Beans
+Hot dog|Sweden
+Club sandwich|Triangular
+Bagel|Hole
+Toast Hawaii|Gratinated
+Flammkuchen|Thin
+Onion tart|Fall
+Potato pancakes|Applesauce
+Fried potatoes|Pan
+Dumplings|Round
+Königsberger Klopse|Capers
+Roast pork|Crust
+Pork knuckle|Oktoberfest
+Mettbrötchen|Raw
+Liverwurst|Spread
+Salami|Slices
+Fried egg|Yolk
+Omelet|Folded
+Porridge|Oats
+Cornflakes|Bowl
+Salmon|Smoking
+Shrimp|Ocean
+Tuna|Can
+Tofu|Vegan
+Feta|Brine
+Camembert|Stinking
+Parmesan|Grating
+Butter|Spreading
+Rice|Side
+Mushrooms|Foraging
+Bell pepper|Colorful
+Tomato|Red
+Spinach|Popeye
+Cauliflower|White
+Eggplant|Emoji
+Zucchini|Garden
+Pumpkin|Carving
+Radishes|Spicy
+Olives|Mediterranean
+Brussels sprouts|Bitter
+Sweet potato|Orange
+Apple|Tree
+Pear|Fruit
+Cherry|Pit
+Grapes|Vine
+Peach|Fuzzy
+Kiwi|Hairy
+Raspberry|Bush
+Pomegranate|Splashing
+Dates|Desert
+Walnut|Cracking
+Licorice|Taste
+Cotton candy|Fair
+Lollipop|Stick
+Chewing gum|Bubble
+Marshmallow|Campfire
+Spaghetti ice cream|Parlor
+Chocolate marshmallow|Foam
+Spekulatius|December
+Stollen|Powder
+Vanillekipferl|Crescent
+Bienenstich|Almonds
+Donauwelle|Cherries
+Rote Grütze|Berries
+Panna Cotta|Italy
+Crème brûlée|Flame
+Macarons|Paris
+Cinnamon roll|Yeast
+Jello|Wobbling
+Cola|Caffeine
+Apfelschorle|Thirst
+Lemonade|Fizz
+Orange juice|Squeezing
+Matcha|Powder
+Cappuccino|Foam
+Espresso|Small
+Peppermint tea|Cold
+Radler|Mixture
+Wheat beer|Bavaria
+Gin and tonic|Juniper
+Tequila|Salt
+Vodka|Russia
+Jägermeister|Herbs
+Whiskey|Scotland
+Piña Colada|Caribbean
+Cuba Libre|Lime

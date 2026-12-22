@@ -117,7 +117,7 @@ fun ImposterGame(onExit: () -> Unit) {
     }
 
     Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-        TopBar("Imposter", onBack = { if (phase == IP.Setup) onExit() else phase = IP.Setup }, onSettings = { settings = true })
+        TopBar(tr(R.string.g_imposter), onBack = { if (phase == IP.Setup) onExit() else phase = IP.Setup }, onSettings = { settings = true })
         // Snapshot the round with the phase so outgoing content never shows the next round's secrets.
         AnimatedContent(phase to round, Modifier.weight(1f), transitionSpec = { phaseSwap() }, label = "imp") { (p, r) ->
             when {
@@ -133,14 +133,14 @@ fun ImposterGame(onExit: () -> Unit) {
         }
     }
     if (settings) {
-        SettingsSheet("Imposter", { settings = false }) {
-            SwitchRow("Hinweiswort für Imposter", Prefs.impHint.value) { Prefs.impHint.set(it) }
-            SwitchRow("Kategorie anzeigen", Prefs.impShowCat.value) { Prefs.impShowCat.set(it) }
-            SwitchRow("Überraschungsrunden", Prefs.impTroll.value) { Prefs.impTroll.set(it) }
+        SettingsSheet(tr(R.string.g_imposter), { settings = false }) {
+            SwitchRow(tr(R.string.imp_hint_setting), Prefs.impHint.value) { Prefs.impHint.set(it) }
+            SwitchRow(tr(R.string.imp_show_cat), Prefs.impShowCat.value) { Prefs.impShowCat.set(it) }
+            SwitchRow(tr(R.string.imp_surprise), Prefs.impTroll.value) { Prefs.impTroll.set(it) }
             if (Prefs.impTroll.value) {
-                StepperRow("Alle sind Imposter", Prefs.trollAll.value, 0, 30, 1, { "$it %" }, compact = true) { Prefs.trollAll.set(it) }
-                StepperRow("Kein Imposter", Prefs.trollNone.value, 0, 30, 1, { "$it %" }, compact = true) { Prefs.trollNone.set(it) }
-                StepperRow("Ein Imposter mehr", Prefs.trollExtra.value, 0, 30, 1, { "$it %" }, compact = true) { Prefs.trollExtra.set(it) }
+                StepperRow(tr(R.string.imp_all), Prefs.trollAll.value, 0, 30, 1, { "$it %" }, compact = true) { Prefs.trollAll.set(it) }
+                StepperRow(tr(R.string.imp_none), Prefs.trollNone.value, 0, 30, 1, { "$it %" }, compact = true) { Prefs.trollNone.set(it) }
+                StepperRow(tr(R.string.imp_extra), Prefs.trollExtra.value, 0, 30, 1, { "$it %" }, compact = true) { Prefs.trollExtra.set(it) }
             }
         }
     }
@@ -156,17 +156,17 @@ private fun ImpSetup(acc: Accent, onStart: () -> Unit) {
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp)) {
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState())) {
             Panel {
-                StepperRow("Spieler", Prefs.impPlayers.value, 3, 20) {
+                StepperRow(tr(R.string.players), Prefs.impPlayers.value, 3, 20) {
                     Prefs.impPlayers.set(it)
                     if (Prefs.impCount.value > maxImposters(it)) Prefs.impCount.set(maxImposters(it))
                 }
-                StepperRow("Imposter", Prefs.impCount.value, 1, maxImposters(Prefs.impPlayers.value)) { Prefs.impCount.set(it) }
+                StepperRow(tr(R.string.imposters), Prefs.impCount.value, 1, maxImposters(Prefs.impPlayers.value)) { Prefs.impCount.set(it) }
             }
             Spacer(Modifier.height(24.dp))
             CategoryChips(cats.map { it.id to it.name }, sel, acc) { Prefs.impCats.set(it) }
             Spacer(Modifier.height(16.dp))
         }
-        BigButton(if (active.isEmpty()) "Kategorie wählen" else "Starten", acc, enabled = active.isNotEmpty(), onClick = onStart)
+        BigButton(if (active.isEmpty()) tr(R.string.pick_category) else tr(R.string.start), acc, enabled = active.isNotEmpty(), onClick = onStart)
         Spacer(Modifier.height(12.dp))
     }
 }
@@ -178,13 +178,13 @@ fun CategoryChips(items: List<Pair<String, String>>, sel: Set<String>, acc: Acce
     val all = items.all { it.first in sel }
     Row(verticalAlignment = Alignment.CenterVertically) {
         Text(
-            "Kategorien",
+            tr(R.string.categories),
             style = MaterialTheme.typography.titleMedium,
             fontWeight = FontWeight.Bold,
             modifier = Modifier.weight(1f),
         )
         Text(
-            if (all) "Keine" else "Alle",
+            if (all) tr(R.string.none) else tr(R.string.all),
             color = acc.text,
             fontWeight = FontWeight.Bold,
             modifier = Modifier.bouncy {
@@ -240,7 +240,7 @@ private fun ImpReveal(r: ImpRound, idx: Int, acc: Accent, onNext: (Int) -> Unit)
         var held by remember { mutableStateOf(false) }
         val imp = i in r.imposters
         Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-            Text("Spieler ${i + 1}", style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Black)
+            Text(tr(R.string.player_n, i + 1), style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Black)
             Spacer(Modifier.height(10.dp))
             Dots(r.players, i, acc)
             Spacer(Modifier.height(20.dp))
@@ -271,7 +271,7 @@ private fun ImpReveal(r: ImpRound, idx: Int, acc: Accent, onNext: (Int) -> Unit)
                             ArtImage(acc.art, Ink, acc.fill, 150.dp)
                             Spacer(Modifier.height(24.dp))
                             Text(
-                                if (seen) "Nochmal ansehen" else "Gedrückt halten",
+                                if (seen) tr(R.string.look_again) else tr(R.string.hold),
                                 color = Ink,
                                 style = MaterialTheme.typography.headlineSmall,
                                 fontWeight = FontWeight.Bold,
@@ -291,14 +291,14 @@ private fun ImpReveal(r: ImpRound, idx: Int, acc: Accent, onNext: (Int) -> Unit)
                         CardIndex(i + 1, acc, Modifier.align(Alignment.BottomEnd).graphicsLayer { rotationZ = 180f })
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
                             if (imp) {
-                                Text("Du bist", style = MaterialTheme.typography.titleLarge)
-                                Text("IMPOSTER", fontSize = 60.sp, fontWeight = FontWeight.Black, color = acc.text)
+                                Text(tr(R.string.you_are), style = MaterialTheme.typography.titleLarge)
+                                FitText(tr(R.string.imposter_caps), Modifier.fillMaxWidth(), maxSize = 60.sp, color = acc.text)
                                 Spacer(Modifier.height(24.dp))
                                 if (r.showHint) {
-                                    Text("Hinweis", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                    Text(tr(R.string.hint), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                     FitText(r.hint, Modifier.fillMaxWidth(), maxSize = 30.sp, weight = FontWeight.Bold)
                                 } else {
-                                    Text("Kein Hinweis", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                    Text(tr(R.string.no_hint), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 }
                             } else {
                                 if (Prefs.impShowCat.value) {
@@ -313,7 +313,7 @@ private fun ImpReveal(r: ImpRound, idx: Int, acc: Accent, onNext: (Int) -> Unit)
             )
             Spacer(Modifier.height(20.dp))
             BigButton(
-                if (i < r.players - 1) "Weiter zu Spieler ${i + 2}" else "Alle bereit",
+                if (i < r.players - 1) tr(R.string.to_player, i + 2) else tr(R.string.all_ready),
                 acc,
                 enabled = seen && !held,
             ) { onNext(i) }
@@ -330,21 +330,22 @@ private fun ImpPlay(r: ImpRound, acc: Accent, onReveal: () -> Unit) {
     }
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Spacer(Modifier.weight(1f))
-        Text("Spieler", style = MaterialTheme.typography.headlineSmall)
+        Text(tr(R.string.player), style = MaterialTheme.typography.headlineSmall)
         Text(
             "${r.starter + 1}",
             style = MaterialTheme.typography.displayLarge.copy(color = acc.text, fontSize = 190.sp, lineHeight = 190.sp, fontWeight = FontWeight.Black),
             modifier = Modifier.popIn(),
         )
-        Text("beginnt", style = MaterialTheme.typography.headlineSmall)
+        Text(tr(R.string.begins), style = MaterialTheme.typography.headlineSmall)
         Spacer(Modifier.weight(1f))
-        BigButton("Imposter aufdecken", acc, sound = false, onClick = onReveal)
+        BigButton(tr(R.string.reveal), acc, sound = false, onClick = onReveal)
         Spacer(Modifier.height(12.dp))
     }
 }
 
 @Composable
 private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: () -> Unit) {
+    val names = r.imposters.sorted().map { tr(R.string.player_n, it + 1) }.joinToString(" & ")
     LaunchedEffect(Unit) {
         Sfx.play(Sfx.S.DRAMA)
         delay(Sfx.DRAMA_HIT_MS.toLong())
@@ -354,7 +355,7 @@ private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: ()
         Spacer(Modifier.weight(1f))
         if (r.troll != TROLL_NONE) {
             Text(
-                "ÜBERRASCHUNG",
+                tr(R.string.surprise),
                 color = Ink,
                 fontWeight = FontWeight.Black,
                 modifier = Modifier.popIn(Sfx.DRAMA_HIT_MS).clip(RoundedCornerShape(6.dp)).background(acc.fill)
@@ -364,19 +365,19 @@ private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: ()
         }
         Text(
             when {
-                r.troll == TROLL_ALL -> "Alle waren"
-                r.imposters.isEmpty() -> "Es gab"
-                r.imposters.size > 1 -> "Die Imposter waren"
-                else -> "Der Imposter war"
+                r.troll == TROLL_ALL -> tr(R.string.res_all)
+                r.imposters.isEmpty() -> tr(R.string.res_none)
+                r.imposters.size > 1 -> tr(R.string.res_many)
+                else -> tr(R.string.res_one)
             },
             style = MaterialTheme.typography.titleLarge,
         )
         Spacer(Modifier.height(6.dp))
         Text(
             when {
-                r.troll == TROLL_ALL -> "Imposter!"
-                r.imposters.isEmpty() -> "keinen Imposter!"
-                else -> r.imposters.sorted().joinToString(" & ") { "Spieler ${it + 1}" }
+                r.troll == TROLL_ALL -> tr(R.string.res_all2)
+                r.imposters.isEmpty() -> tr(R.string.res_none2)
+                else -> names
             },
             style = MaterialTheme.typography.displayMedium.copy(color = acc.text, fontWeight = FontWeight.Black),
             textAlign = TextAlign.Center,
@@ -384,15 +385,15 @@ private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: ()
         )
         Spacer(Modifier.height(32.dp))
         Text(
-            "Das Wort",
+            tr(R.string.the_word),
             style = MaterialTheme.typography.labelLarge,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         FitText(r.word, Modifier.fillMaxWidth(), maxSize = 34.sp, weight = FontWeight.Bold)
         Spacer(Modifier.weight(1f))
-        BigButton("Neue Runde", acc, onClick = onAgain)
+        BigButton(tr(R.string.new_round), acc, onClick = onAgain)
         Spacer(Modifier.height(10.dp))
-        SoftButton("Zur Auswahl", onClick = onSetup)
+        SoftButton(tr(R.string.to_setup), onClick = onSetup)
         Spacer(Modifier.height(12.dp))
     }
 }

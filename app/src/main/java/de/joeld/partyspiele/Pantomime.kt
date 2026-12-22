@@ -84,7 +84,7 @@ fun PantomimeGame(onExit: () -> Unit) {
     AnimatedContent(phase, Modifier.fillMaxSize(), transitionSpec = { phaseSwap() }, label = "pan") { p ->
         when (p) {
             PP.Choose -> Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-                TopBar("Pantomime", onExit) { settings = true }
+                TopBar(tr(R.string.g_pantomime), onExit) { settings = true }
                 PanChoose(
                     options,
                     acc,
@@ -94,10 +94,10 @@ fun PantomimeGame(onExit: () -> Unit) {
                 )
             }
             PP.Show -> Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-                TopBar("Pantomime", { phase = PP.Choose })
+                TopBar(tr(R.string.g_pantomime), { phase = PP.Choose })
                 Column(Modifier.weight(1f).padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(
-                        "Dein Begriff",
+                        tr(R.string.your_term),
                         style = MaterialTheme.typography.titleMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
@@ -106,7 +106,7 @@ fun PantomimeGame(onExit: () -> Unit) {
                         FitText(chosen, Modifier.fillMaxSize(), maxSize = 84.sp, minSize = 22.sp, color = Ink)
                     }
                     Spacer(Modifier.height(20.dp))
-                    BigButton("Weiter zum Timer", acc) { phase = PP.Timer }
+                    BigButton(tr(R.string.to_timer), acc) { phase = PP.Timer }
                     Spacer(Modifier.height(12.dp))
                 }
             }
@@ -116,16 +116,16 @@ fun PantomimeGame(onExit: () -> Unit) {
                 phase = PP.Done
             }
             PP.Done -> Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-                TopBar("Pantomime", onExit) { settings = true }
+                TopBar(tr(R.string.g_pantomime), onExit) { settings = true }
                 PanDone(Modifier.weight(1f), guessed, usedMs, chosen, acc) { reset() }
             }
         }
     }
     if (settings) {
-        SettingsSheet("Pantomime", { settings = false }) {
-            StepperRow("Zeit", Prefs.panTime.value, 15, 180, 15, { "$it s" }) { Prefs.panTime.set(it) }
-            if (Words.pantomimeSpicy.isNotEmpty()) SwitchRow("18+ Begriffe", Prefs.panSpicy.value) { Prefs.panSpicy.set(it) }
-            StepperRow("Begriffe zur Auswahl", Prefs.panWords.value, 1, 5) { Prefs.panWords.set(it) }
+        SettingsSheet(tr(R.string.g_pantomime), { settings = false }) {
+            StepperRow(tr(R.string.time), Prefs.panTime.value, 15, 180, 15, { "$it s" }) { Prefs.panTime.set(it) }
+            if (Words.pantomimeSpicy.isNotEmpty()) SwitchRow(tr(R.string.spicy_terms), Prefs.panSpicy.value) { Prefs.panSpicy.set(it) }
+            StepperRow(tr(R.string.term_count), Prefs.panWords.value, 1, 5) { Prefs.panWords.set(it) }
         }
     }
 }
@@ -140,7 +140,7 @@ private fun PanChoose(
 ) {
     Column(modifier.fillMaxWidth().padding(horizontal = 20.dp)) {
         Text(
-            if (options.size == 1) "Dein Begriff" else "Wähle einen Begriff",
+            if (options.size == 1) tr(R.string.your_term) else tr(R.string.pick_term),
             style = MaterialTheme.typography.headlineSmall,
             fontWeight = FontWeight.Bold,
             modifier = Modifier.padding(bottom = 14.dp),
@@ -161,7 +161,7 @@ private fun PanChoose(
             }
             Spacer(Modifier.height(12.dp))
         }
-        SoftButton("Neue Begriffe", icon = AppIcons.Refresh, onClick = onReroll)
+        SoftButton(tr(R.string.new_terms), icon = AppIcons.Refresh, onClick = onReroll)
         Spacer(Modifier.height(12.dp))
     }
 }
@@ -260,17 +260,17 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
                 Box(
                     Modifier.size(150.dp).clip(CircleShape).background(Ink),
                     contentAlignment = Alignment.Center,
-                ) { Icon(AppIcons.Play, "Start", tint = acc.fill, modifier = Modifier.size(84.dp)) }
+                ) { Icon(AppIcons.Play, tr(R.string.start), tint = acc.fill, modifier = Modifier.size(84.dp)) }
                 Spacer(Modifier.height(24.dp))
                 Text(
-                    "Tippe irgendwo, um den Timer zu starten",
+                    tr(R.string.tap_to_start),
                     color = Ink,
                     style = MaterialTheme.typography.headlineSmall,
                     fontWeight = FontWeight.Black,
                     textAlign = TextAlign.Center,
                 )
                 Spacer(Modifier.height(8.dp))
-                Text("$secs Sekunden", color = Ink.copy(alpha = 0.8f), style = MaterialTheme.typography.titleMedium)
+                Text(tr(R.string.n_seconds, secs), color = Ink.copy(alpha = 0.8f), style = MaterialTheme.typography.titleMedium)
             }
         } else {
             // Same ink everywhere; the outline in the timer colour carries it over the empty part.
@@ -291,7 +291,7 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
                 },
             )
             OutlinedText(
-                "Tippen = erraten",
+                tr(R.string.tap_guessed),
                 acc.fill,
                 10.dp,
                 MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
@@ -317,26 +317,26 @@ private fun PanDone(modifier: Modifier, guessed: Boolean, usedMs: Long, word: St
     Column(modifier.fillMaxWidth().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Spacer(Modifier.weight(1f))
         Text(
-            if (guessed) "Erraten!" else "Zeit um!",
+            if (guessed) tr(R.string.guessed) else tr(R.string.time_up),
             style = MaterialTheme.typography.displayLarge.copy(color = acc.text, fontSize = 76.sp, lineHeight = 80.sp, fontWeight = FontWeight.Black),
             modifier = Modifier.popIn(),
         )
         if (guessed) {
             Text(
-                "in ${(usedMs + 500) / 1000} Sekunden",
+                tr(R.string.in_seconds, ((usedMs + 500) / 1000).toInt()),
                 style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
         Spacer(Modifier.height(28.dp))
         Text(
-            "Begriff",
+            tr(R.string.term),
             style = MaterialTheme.typography.labelLarge,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         FitText(word, Modifier.fillMaxWidth(), maxSize = 32.sp, weight = FontWeight.Bold)
         Spacer(Modifier.weight(1f))
-        BigButton("Nächste Runde", acc, onClick = onNext)
+        BigButton(tr(R.string.next_round), acc, onClick = onNext)
         Spacer(Modifier.height(12.dp))
     }
 }

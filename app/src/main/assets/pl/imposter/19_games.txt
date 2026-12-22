@@ -1,0 +1,128 @@
+# games|Gry i zabawy|🎮|0
+Minecraft|Bloki
+Fortnite|Tańce
+GTA|Kryminalny
+FIFA|Znajomi
+Call of Duty|Wojna
+Counter-Strike|Bomba
+League of Legends|Toksyczny
+World of Warcraft|Fantasy
+Valorant|Celowanie
+Overwatch|Bohaterowie
+Among Us|Zdrada
+Fall Guys|Potykanie się
+Rocket League|Auta
+Mario Kart|Banan
+Super Mario|Hydraulik
+Super Smash Bros.|Bijatyka
+Zelda|Miecz
+Animal Crossing|Wyspa
+Pokémon GO|Spacer
+Tetris|Rząd
+Pac-Man|Duchy
+Space Invaders|Kosmici
+Pong|Prastary
+Donkey Kong|Beczki
+Sonic|Szybki
+Snake|Nokia
+Moorhuhn|Biuro
+The Sims|Codzienność
+Wii Sports|Ruch
+Just Dance|Pocenie się
+Guitar Hero|Przyciski
+Assassin's Creed|Wspinaczka
+Resident Evil|Zombie
+The Last of Us|Grzyby
+Red Dead Redemption|Koń
+Wiedźmin|Potwór
+Skyrim|Smoki
+Elden Ring|Trudny
+Cyberpunk 2077|Przyszłość
+God of War|Mitologia
+Tomb Raider|Archeologia
+Battlefield|Czołg
+Halo|Kosmos
+Age of Empires|Strategia
+Anno 1800|Budowanie
+Farming Simulator|Traktor
+Euro Truck Simulator|Autostrada
+Need for Speed|Tuning
+Gran Turismo|Tor wyścigowy
+Stardew Valley|Farma
+Portal|Zagadka
+Roblox|Dzieci
+Clash of Clans|Wioska
+Clash Royale|Karty
+Brawl Stars|Telefon
+Candy Crush|Słodki
+Angry Birds|Proca
+Subway Surfers|Bieg
+Temple Run|Ucieczka
+Fruit Ninja|Krojenie
+Flappy Bird|Rury
+Doodle Jump|Skakanie
+Quizwanie|Wiedza
+Wordle|Litery
+Saper|Ostrożność
+Pasjans|Samotnie
+Geoguessr|Mapa
+Monopoly|Czynsz
+Chińczyk|Zbijanie
+Catan|Surowce
+Carcassonne|Kafelki
+Ryzyko|Podbój
+Cluedo|Morderstwo
+Scrabble|Słowa
+Tabu|Wyjaśnianie
+Activity|Pantomima
+Uno|Kolory
+Skat|Knajpa
+Makao|Siódemka
+Schafkopf|Bawaria
+Remik|Babcia
+Doppelkopf|Partner
+Wizard|Przewidywanie
+Phase 10|Kolejność
+Skip-Bo|Stos
+Ligretto|Pośpiech
+Halli Galli|Dzwonek
+Dobble|Symbole
+Eksplodujące kotki|Koty
+Memory|Pary
+Kości|Notes
+Jenga|Wieża
+Twister|Wyginanie się
+Bierki|Spokój
+Czwórki|Pionowo
+Statki|Współrzędne
+Kółko i krzyżyk|Iks
+Młynek|Kamienie
+Warcaby|Po skosie
+Backgammon|Kostka
+Domino|Przewracanie
+Rummikub|Liczby
+Labirynt|Korytarze
+Scotland Yard|Londyn
+Gra w życie|Kariera
+Państwa-miasta|Stop
+Tajniacy|Agenci
+Dixit|Fantazja
+Azul|Wzór
+Wsiąść do Pociągu|Trasa
+Qwirkle|Kształty
+Wilkołaki z Mrocznej Wioski|Głosowanie
+EXIT: Gra tajemnic|Presja czasu
+Blackjack|Kasyno
+Ruletka|Kulka
+Bingo|Seniorzy
+Lotto|Szczęście
+Wisielec|Zgadywanie
+Papier, kamień, nożyce|Decyzja
+Gra w butelkę|Krąg
+Prawda czy wyzwanie|Próba odwagi
+Pakuję walizkę|Zapamiętywanie
+Stukanie w garnek|Urodziny dziecka
+Gorące krzesła|Siedzenie
+Zabawa w chowanego|Liczenie
+Escape Room|Kłódka
+Pinball|Kulka

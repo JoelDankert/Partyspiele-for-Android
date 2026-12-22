@@ -1,0 +1,213 @@
+# sport|Sports & Hobbies|⚽|0
+Soccer|Grass
+Basketball|Hoop
+Tennis|Racket
+Ping-pong|Basement
+Volleyball|Bumping
+Handball|Resin
+Ice hockey|Skates
+Golf|Caddy
+Boxing|Gloves
+Swimming|Laps
+Skiing|Slope
+Snowboarding|Halfpipe
+Surfing|Wave
+Climbing|Carabiner
+Jogging|Endurance
+Yoga|Mat
+Horseback riding|Tournament
+Cycling|Helmet
+Skateboarding|Ramp
+Darts|Aiming
+Pool|Chalk
+Chess|Strategy
+Fishing|Patience
+Dancing|Rhythm
+Gaming|Console
+Guitar|Strings
+Piano|Keys
+Karaoke|Off-key
+Painting|Brush
+Knitting|Grandma
+Hiking|Summit
+Jigsaw puzzles|Pieces
+Reading|Pages
+Formula 1|Pit stop
+Marathon|Kilometers
+Skydiving|Airplane
+Bungee jumping|Courage
+Kayaking|Paddle
+Scuba diving|Tank
+Karate|Belt
+Beer pong|Cup
+Poker|Bluff
+Badminton|Gym
+High jump|Bar
+Baseball|America
+Football|Padding
+Rugby|Mud
+Field hockey|Curved
+Squash|Walls
+Padel|Trend
+Mini golf|Course
+Bowling|Ball
+Archery|Calm
+Fencing|Mask
+Wrestling|Floor
+Judo|Falling
+Kickboxing|Foot
+Gymnastics|Apparatus
+Trampolining|Somersault
+Long jump|Sand
+Pole vault|Bending
+Javelin throw|Run-up
+Shot put|Heavy
+Sprint|Blocks
+Relay race|Handoff
+Triathlon|Triple
+Weightlifting|Chalk
+Strength training|Mirror
+Pilates|Core
+Ballet|Tiptoe
+Cheerleading|Pyramid
+Water polo|Cap
+Platform diving|Posture
+Rowing|Rhythm
+Sailing|Wind
+Stand-up paddleboarding|Balance
+Sledding|Hill
+Figure skating|Spin
+Curling|Sweeping
+Biathlon|Pulse
+Ski jumping|Flight
+Motocross|Dirt
+Go-karting|Curve
+Bouldering|Chalk
+Geocaching|Hiding place
+Paintball|Color
+Laser tag|Dark
+Foosball|Pub
+Drums|Noise
+Photography|Subject
+Cooking|Recipe
+Crochet|Stitch
+Gardening|Soil
+Magic|Trick
+Cross-country skiing|Trail
+Ice skating|Slick
+Inline skating|Asphalt
+Longboarding|Wheels
+Windsurfing|Sail
+Kitesurfing|Wind
+Wakeboarding|Rope
+Waterskiing|Boat
+Snorkeling|Reef
+Rafting|Whitewater
+Synchronized swimming|Nose clip
+Paragliding|Thermals
+Gliding|Silent
+Mountain biking|Terrain
+BMX|Tricks
+Spinning|Sweat
+CrossFit|Community
+Zumba|Latin
+Aerobics|Eighties
+Jump rope|Rhythm
+Push-ups|Arms
+Pull-ups|Bar
+Plank|Shaking
+Bench press|Chest
+Hula-Hoop|Hips
+Meditation|Silence
+Nordic walking|Poles
+Going for a walk|Pandemic
+Hurdles|Jumping
+Discus throw|Disk
+Hammer throw|Cage
+Decathlon|Versatile
+Taekwondo|Korea
+Kung fu|Monks
+MMA|Octagon
+Pro wrestling|Show
+Sumo|Japan
+Arm wrestling|Table
+Tug-of-war|Team
+Sack race|Birthday
+Dodgeball|Gym class
+Brennball|Gym class
+Lacrosse|Net
+Cricket|England
+Polo|Horses
+Quidditch|Broom
+Frisbee|Park
+Boule|France
+Ninepin bowling|Club
+Kubb|Wood
+Spikeball|Meadow
+Flunkyball|Festival
+Juggling|Balls
+Diabolo|String
+Unicycling|Balance
+Slacklining|Trees
+Parkour|Obstacle
+Breakdance|Head
+Hip-Hop|Street
+Salsa|Cuba
+Waltz|Wedding
+Tango|Passion
+Discofox|Schlager
+Pole dancing|Bar
+Bullfighting|Red
+Horse racing|Betting
+Bobsledding|Ice track
+Snowball fight|Winter
+Kite flying|Fall
+Esports|Tournament
+Monopoly|Rent
+UNO|Colors
+Mensch ärgere dich nicht|Kicking out
+Scrabble|Letters
+Catan|Resources
+Skat|Trick
+Mau-Mau|Seven
+Yahtzee|Dice
+Activity|Pantomime
+Werewolf|Village
+Stadt, Land, Fluss|Pen
+Truth or dare|Bottle
+Dungeons & Dragons|Fantasy
+Sudoku|Nine
+Crossword puzzle|Newspaper
+Air hockey|Arcade
+Pinball|Machine
+Model trains|Miniature
+Stamp collecting|Album
+Pokémon cards|Trading
+Origami|Paper
+Pottery|Clay
+Sewing|Thread
+Embroidery|Pattern
+Crafting|Glue
+Drawing|Pencil
+Journaling|Secret
+Baking|Dough
+Grilling|Coal
+Listening to podcasts|Voices
+Watching TV shows|Couch
+Shopping|Bags
+Traveling|Suitcase
+Camping|Tent
+Singing|Shower
+Violin|Bow
+Recorder|Elementary school
+Saxophone|Jazz
+Trumpet|Blowing
+Ukulele|Hawaii
+DJing|Fader
+Acting|Role
+Birdwatching|Binoculars
+Stargazing|Night
+Mushroom picking|Basket
+Hunting|Lookout
+Clay pigeon shooting|Rifle
+Car tuning|Parking lot

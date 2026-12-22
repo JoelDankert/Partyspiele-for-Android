@@ -1,0 +1,213 @@
+# sport|Sport e hobby|⚽|0
+Calcio|Erba
+Basket|Canestro
+Tennis|Racchetta
+Ping pong|Cantina
+Pallavolo|Bagher
+Pallamano|Resina
+Hockey su ghiaccio|Lame
+Golf|Caddie
+Boxe|Guantoni
+Nuoto|Corsie
+Sci|Pista
+Snowboard|Halfpipe
+Surf|Onda
+Arrampicata|Moschettone
+Jogging|Resistenza
+Yoga|Tappetino
+Equitazione|Torneo
+Ciclismo|Casco
+Skateboard|Rampa
+Freccette|Mirare
+Biliardo|Gesso
+Scacchi|Strategia
+Pesca|Pazienza
+Ballare|Ritmo
+Videogiocare|Console
+Chitarra|Corde
+Pianoforte|Tasti
+Karaoke|Stonato
+Dipingere|Pennello
+Lavorare a maglia|Nonna
+Escursionismo|Vetta
+Fare puzzle|Pezzi
+Leggere|Pagine
+Formula 1|Box
+Maratona|Chilometri
+Paracadutismo|Aereo
+Bungee jumping|Coraggio
+Kayak|Pagaia
+Immersioni|Bombola
+Karate|Cintura
+Beer pong|Bicchiere
+Poker|Bluff
+Badminton|Palazzetto
+Salto in alto|Asticella
+Baseball|America
+Football americano|Imbottitura
+Rugby|Fango
+Hockey|Curvo
+Squash|Pareti
+Padel|Moda
+Minigolf|Pista
+Bowling|Palla
+Tiro con l'arco|Calma
+Scherma|Maschera
+Lotta|Terra
+Judo|Cadere
+Kickboxing|Calcio
+Ginnastica artistica|Attrezzi
+Trampolino elastico|Capriola
+Salto in lungo|Sabbia
+Salto con l'asta|Piegare
+Lancio del giavellotto|Rincorsa
+Lancio del peso|Pesante
+Sprint|Blocchi
+Staffetta|Passaggio
+Triathlon|Triplo
+Sollevamento pesi|Magnesio
+Allenamento con i pesi|Specchio
+Pilates|Addome
+Danza classica|Punte
+Cheerleading|Piramide
+Pallanuoto|Calottina
+Tuffi|Postura
+Canottaggio|Cadenza
+Vela|Vento
+Stand up paddle|Equilibrio
+Slittino|Pendio
+Pattinaggio artistico|Piroetta
+Curling|Strofinare
+Biathlon|Battito
+Salto con gli sci|Volo
+Motocross|Sporco
+Go-kart|Curva
+Bouldering|Gesso
+Geocaching|Nascondiglio
+Paintball|Colore
+Laser tag|Buio
+Biliardino|Pub
+Batteria|Rumore
+Fotografare|Soggetto
+Cucinare|Ricetta
+Uncinetto|Maglia
+Giardinaggio|Terra
+Magia|Trucco
+Sci di fondo|Tracciato
+Pattinaggio su ghiaccio|Scivoloso
+Pattinaggio in linea|Asfalto
+Longboard|Rotelle
+Windsurf|Vela
+Kitesurf|Aquilone
+Wakeboard|Corda
+Sci nautico|Barca
+Snorkeling|Barriera
+Rafting|Rapide
+Nuoto sincronizzato|Tappanaso
+Parapendio|Termica
+Volo a vela|Silenzioso
+Mountain bike|Sterrato
+BMX|Acrobazie
+Spinning|Sudore
+Crossfit|Comunità
+Zumba|Latino
+Aerobica|Ottanta
+Salto della corda|Ritmo
+Flessioni|Braccia
+Trazioni|Sbarra
+Plank|Tremare
+Panca piana|Petto
+Hula hoop|Fianchi
+Meditazione|Silenzio
+Nordic walking|Bastoncini
+Passeggiare|Pandemia
+Corsa a ostacoli|Saltare
+Lancio del disco|Piatto
+Lancio del martello|Gabbia
+Decathlon|Versatile
+Taekwondo|Corea
+Kung fu|Monaci
+MMA|Ottagono
+Wrestling|Show
+Sumo|Giappone
+Braccio di ferro|Tavolo
+Tiro alla fune|Squadra
+Corsa nei sacchi|Compleanno
+Palla avvelenata|Scuola
+Brennball|Scuola
+Lacrosse|Rete
+Cricket|Inghilterra
+Polo|Cavalli
+Quidditch|Scopa
+Frisbee|Parco
+Bocce|Francia
+Birilli|Circolo
+Kubb|Legno
+Spikeball|Prato
+Flunkyball|Festival
+Giocoleria|Palline
+Diabolo|Cordicella
+Monociclo|Equilibrio
+Slackline|Alberi
+Parkour|Ostacolo
+Breakdance|Testa
+Hip hop|Strada
+Salsa|Cuba
+Valzer|Matrimonio
+Tango|Passione
+Discofox|Schlager
+Pole dance|Palo
+Corrida|Rosso
+Corse di cavalli|Scommesse
+Bob|Ghiaccio
+Battaglia di palle di neve|Inverno
+Far volare l'aquilone|Autunno
+E-sport|Torneo
+Monopoly|Affitto
+UNO|Colori
+Non t'arrabbiare|Eliminare
+Scrabble|Lettere
+I coloni di Catan|Risorse
+Skat|Presa
+Mau-Mau|Sette
+Yahtzee|Dadi
+Activity|Mimo
+Lupus in tabula|Villaggio
+Nomi, cose, città|Penna
+Obbligo o verità|Bottiglia
+Dungeons & Dragons|Fantasia
+Sudoku|Nove
+Cruciverba|Giornale
+Air hockey|Arcade
+Flipper|Macchinetta
+Modellismo ferroviario|Miniatura
+Filatelia|Album
+Carte Pokémon|Scambiare
+Origami|Foglio
+Ceramica|Argilla
+Cucire|Filo
+Ricamare|Motivo
+Fai da te|Colla
+Disegnare|Matita
+Scrivere un diario|Segreto
+Fare dolci|Impasto
+Grigliare|Carbone
+Ascoltare podcast|Voci
+Guardare serie|Divano
+Shopping|Sacchetti
+Viaggiare|Valigia
+Campeggio|Tenda
+Cantare|Doccia
+Violino|Archetto
+Flauto dolce|Elementari
+Sassofono|Jazz
+Tromba|Soffiare
+Ukulele|Hawaii
+Mixare|Cursori
+Recitare a teatro|Ruolo
+Birdwatching|Binocolo
+Guardare le stelle|Notte
+Cercare funghi|Cestino
+Caccia|Altana
+Tiro al piattello|Fucile
+Tuning auto|Parcheggio

@@ -1,0 +1,226 @@
+# dinge|Przedmioty|🧸|0
+Parasol|Kałuża
+Szczoteczka do zębów|Łazienka
+Nożyczki|Prace plastyczne
+Klucz|Drzwi
+Okulary|Nos
+Pilot|Kanapa
+Lustro|Poranna rutyna
+Poduszka|Poszewka
+Budzik|Drzemka
+Komórka|Bateria
+Słuchawki|Bluetooth
+Laptop|Ekran
+Plecak|Wycieczka
+Zapalniczka|Świeca
+Latarka|Ciemno
+Miotła|Czarownica
+Odkurzacz|Hałas
+Patelnia|Kuchenka
+Lodówka|Magnes
+Pralka|Skarpetki
+Toster|Okruszki
+Mikrofalówka|Podgrzewanie
+Okulary przeciwsłoneczne|Urlop
+Zegarek|Nadgarstek
+Portfel|Monety
+Szminka|Torebka
+Balon|Impreza
+Pluszak|Łóżko
+Kostka do gry|Planszówka
+Karty do gry|Tasowanie
+Rower|Dzwonek
+Śrubokręt|Skrzynka z narzędziami
+Taśma klejąca|Rolka
+Długopis|Pstrykanie
+Gumka do mazania|Błąd
+Linijka|Matma
+Kalendarz|Terminy
+Kosz na śmieci|Pokrywa
+Żel pod prysznic|Zapach
+Żelazko|Zagniecenia
+Klamerka do bielizny|Sznurek
+Termos|Gorący
+Konewka|Balkon
+Hamak|Ogród
+Otwieracz do butelek|Pęk kluczy
+Powerbank|W drodze
+Ładowarka|Gniazdko
+Kubek|Ucho
+Widelec|Sztućce
+Garnek|Para
+Deska do krojenia|Cebula
+Korkociąg|Kręcenie
+Czajnik elektryczny|Kamień
+Ekspres do kawy|Biuro
+Mikser|Głośny
+Piekarnik|Nagrzewanie
+Zmywarka|Wkładanie
+Gąbka|Wchłanianie
+Pudełko śniadaniowe|Przerwa
+Bidon|Sport
+Świeca|Nastrój
+Kołdra|Przytulny
+Materac|Twardość
+Dywan|Plamy
+Zasłona|Światło
+Kanapa|Goście
+Ramka na zdjęcia|Ściana
+Wazon|Kruchy
+Roślina doniczkowa|Zapominanie
+Lampki dekoracyjne|Przytulnie
+Termofor|Brzuch
+Ręcznik|Leżak
+Nić dentystyczna|Szczelina
+Maszynka do golenia|Ostrze
+Szczotka do włosów|Kołtun
+Suszarka do włosów|Hałas
+Lakier do paznokci|Schnięcie
+Perfumy|Nuta
+Papier toaletowy|Zapas
+Plaster|Ała
+Chusteczka|Płacz
+Młotek|Kciuk
+Wiertarka|Sąsiedzi
+Piła|Zęby
+Wkrętarka|Meble
+Gwóźdź|Obraz
+Drabina|Przesąd
+Taczka|Pchanie
+Kosiarka|Sobota
+Czapka|Zimno
+Pasek|Spodnie
+Walizka|Kółka
+Kalkulator|Liczby
+Koperta|Ślina
+Zszywacz|Papier
+Aparat|Chwila
+Talerz|Porcelana
+Nóż|Ostry
+Łyżka|Zupa
+Słomka|Zakaz
+Kieliszek do wina|Nóżka
+Kufel|Bawaria
+Trzepaczka|Mieszanie
+Wałek do ciasta|Kuchnia
+Otwieracz do puszek|Blacha
+Wyciskarka do czosnku|Miażdżenie
+Tarka do sera|Opuszek palca
+Waga kuchenna|Gram
+Solniczka|Szczypta
+Blacha do pieczenia|Ciasteczka
+Folia aluminiowa|Błyszczący
+Pojemnik na żywność|Resztki
+Airfryer|Trend
+Gofrownica|Ciasto
+Szczypce do grilla|Lato
+Obieraczka|Ziemniaki
+Łapka do garnków|Szydełko
+Kosz na pranie|Sterta
+Wieszak|Drążek
+Szafa|Mole
+Biurko|Chaos
+Krzesło|Oparcie
+Worek sako|Wygodny
+Regał na książki|Szwecja
+Lampa|Włącznik
+Żarówka|Pomysł
+Telewizor|Wieczór
+Ogrzewanie|Opłaty
+Wentylator|Upał
+Czujnik dymu|Pikanie
+Listwa zasilająca|Przedłużenie
+Dzwonek do drzwi|Goście
+Wycieraczka|Witamy
+Skrzynka na listy|Szpara
+Wanna|Piana
+Szczotka do toalety|Nielubiany
+Umywalka|Odpływ
+Mydło|Śliski
+Szampon|Łupież
+Dezodorant|Pacha
+Krem z filtrem|Faktor
+Patyczki higieniczne|Ucho
+Pęseta|Brwi
+Lokówka|Gorąco
+Tusz do rzęs|Wodoodporny
+Pilnik do paznokci|Szorstki
+Termometr|Chory
+Tampon|Co miesiąc
+Tabletka|Połykanie
+Kule ortopedyczne|Gips
+Wózek inwalidzki|Rampa
+Aparat na zęby|Nastolatek
+Soczewki kontaktowe|Płyn
+Dowód osobisty|Zdjęcie
+Paszport|Granica
+Karta kredytowa|Plastik
+Świnka skarbonka|Rozbijanie
+Obrączka|Złoto
+Naszyjnik|Zawieszka
+Rękawiczki|Śnieg
+Szalik|Stadion
+Sneakersy|Kolekcjoner
+Japonki|Plaża
+Szpilki|Pęcherze
+Kalosze|Błoto
+Krawat|Biuro
+Bikini|Opalanie
+Dresy|Lenistwo
+Dżinsy|Niebieski
+Bluza z kapturem|Ciepło
+Stanik|Zapięcie
+Nerka|Lata dziewięćdziesiąte
+Torba płócienna|Zakupy
+Śpiwór|Biwak
+Dmuchany materac|Pompowanie
+Karimata|Festiwal
+Scyzoryk|Szwajcaria
+Lornetka|Dal
+Kompas|Północ
+Mapa|Składanie
+Globus|Kręcenie
+Zapałki|Tarcie
+Grill|Dym
+Leżak|Rezerwowanie
+Krasnal ogrodowy|Drobnomieszczański
+Łopata|Kopanie
+Siekiera|Horror
+Miarka składana|Rozkładanie
+Poziomica|Prosto
+Śruba|Gwint
+Klej błyskawiczny|Palce
+Gaśnica|Nagły wypadek
+Trójkąt ostrzegawczy|Awaria
+Skrobaczka do szyb|Poranek
+Fotelik dziecięcy|Tylne siedzenie
+Opona|Bieżnik
+Kierownica|Klakson
+Hulajnoga elektryczna|Chodnik
+Wózek dziecięcy|Pchanie
+Smoczek|Niemowlę
+Dron|Śmigło
+Drukarka|Tusz
+Myszka komputerowa|Klikanie
+Pendrive|Pamięć
+Smartwatch|Kroki
+Konsola do gier|Pad
+Płyta winylowa|Nostalgia
+Głośnik|Bas
+Mikrofon|Scena
+Zakreślacz|Neon
+Pióro wieczne|Atrament
+Notes|Myśli
+Spinacz|Wyginanie
+Dziurkacz|Konfetti
+Karteczka samoprzylepna|Żółty
+Temperówka|Drewno
+Cyrkiel|Koło
+Lupa|Detektyw
+Kostka Rubika|Kolory
+Lego|Boso
+Lalka|Upiorny
+Kula śnieżna|Potrząsanie
+Zimne ognie|Iskry
+Popielniczka|Palacz
+Gwizdek|Przeraźliwy

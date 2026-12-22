@@ -1,0 +1,226 @@
+# filme|Filmes e séries|🎬|0
+Harry Potter|Varinha
+O Senhor dos Anéis|Viagem
+Star Wars|Galáxia
+Titanic|Navio
+O Rei Leão|África
+Procurando Nemo|Oceano
+Frozen: Uma Aventura Congelante|Neve
+Shrek|Pântano
+Toy Story|Brinquedos
+Piratas do Caribe|Rum
+Jurassic Park: Parque dos Dinossauros|Ilha
+Avatar|Azul
+Barbie|Rosa
+Oppenheimer|Bomba
+Velozes e Furiosos|Família
+James Bond|Martini
+Matrix|Pílula
+A Origem|Sonho
+Interestelar|Espaço
+O Poderoso Chefão|Máfia
+Pulp Fiction: Tempo de Violência|Maleta
+Batman|Capa
+Homem-Aranha|Teia
+Os Vingadores|Equipe
+Minions|Amarelo
+Fack ju Göhte|Escola
+Keinohrhasen|Romance
+Der Schuh des Manitu|Faroeste
+Round 6|Coreia
+Stranger Things|Anos oitenta
+La Casa de Papel|Máscaras
+Dark|Viagem no tempo
+Breaking Bad|Trailer
+Game of Thrones|Dragões
+The Walking Dead|Zumbis
+Friends|Cafeteria
+How I Met Your Mother|Bar
+Os Simpsons|Amarelo
+Bob Esponja|Mar
+Bridgerton|Baile
+Wandinha|Internato
+Tatort|Domingo
+Germany's Next Topmodel|Passarela
+Love Island|Mansão
+Dschungelcamp|Trash
+Der Bachelor|Rosas
+Babylon Berlin|Anos vinte
+O Barco: Inferno no Mar|Guerra
+Mamma Mia!|ABBA
+Esqueceram de Mim|Ladrões
+O Hobbit|Anões
+Jogos Vorazes|Arena
+Crepúsculo|Pálido
+Forrest Gump: O Contador de Histórias|Banco
+De Volta para o Futuro|Carro
+O Exterminador do Futuro|Máquina
+Rocky: Um Lutador|Escadaria
+Indiana Jones|Chapéu
+E.T. o Extraterrestre|Bicicleta
+Tubarão|Praia
+King Kong|Arranha-céu
+Godzilla|Tóquio
+Os Caça-Fantasmas|Gosma
+MIB: Homens de Preto|Óculos escuros
+Homem de Ferro|Armadura
+Superman|Kryptonita
+Coringa|Maquiagem
+Deadpool|Piadas
+Pantera Negra|África
+Gladiador|Roma
+Uma Linda Mulher|Compras
+Dirty Dancing: Ritmo Quente|Melancia
+Grease: Nos Tempos da Brilhantina|Jaqueta de couro
+La La Land: Cantando Estações|Jazz
+Se Beber, Não Case!|Despedida de solteiro
+Intocáveis|Cadeira de rodas
+Ratatouille|Cozinha
+Carros|Corrida
+Up: Altas Aventuras|Balões
+A Era do Gelo|Mamute
+Madagascar|Zoológico
+Como Treinar o Seu Dragão|Vikings
+Mogli: O Menino Lobo|Urso
+A Bela e a Fera|Rosa
+A Pequena Sereia|Voz
+Moana: Um Mar de Aventuras|Polinésia
+It: A Coisa|Esgoto
+Pânico|Telefone
+Jogos Mortais|Armadilhas
+Big Bang: A Teoria|Física
+Two and a Half Men|Malibu
+Grey's Anatomy|Hospital
+Peaky Blinders|Boina
+Sherlock|Londres
+Uma Família da Pesada|Cachorro
+South Park|Capuz
+Pokémon|Capturar
+Die Sendung mit der Maus|Laranja
+Wer wird Millionär?|Coringa
+Der Tatortreiniger|Faxina
+Os Incríveis|Superpoderes
+Monstros S.A.|Portas
+Divertida Mente|Emoções
+Zootopia: Essa Cidade é o Bicho|Polícia
+Enrolados|Torre
+Aladdin|Desejo
+Mulan|Exército
+Branca de Neve e os Sete Anões|Maçã
+Cinderela|Sapato
+A Bela Adormecida|Sono
+Peter Pan|Voar
+Pinóquio|Madeira
+Bambi|Floresta
+Dumbo|Circo
+A Dama e o Vagabundo|Espaguete
+101 Dálmatas|Pintas
+Os Smurfs|Cogumelos
+Wall-E|Lixo
+Viva: A Vida é uma Festa|Esqueleto
+Encanto|Colômbia
+Kung Fu Panda|Sopa de macarrão
+Meu Malvado Favorito|Vilão
+As Aventuras de Paddington|Geleia
+A Fantástica Fábrica de Chocolate|Bilhete
+Três Avelãs para Cinderela|Inverno
+Tom e Jerry|Perseguição
+Scooby-Doo|Fantasmas
+Phineas e Ferb|Férias de verão
+A Abelha Maia|Campina
+Vicky, o Viking|Nariz
+Píppi Meialonga|Cavalo
+Heidi|Alpes
+Bibi Blocksberg|Vassoura
+Die wilden Kerle|Futebol
+Die Wilden Hühner|Turma
+Das Sandmännchen|Noite
+Vila Sésamo|Fantoches
+Löwenzahn|Trailer
+Wetten, dass..?|Sofá
+Let's Dance|Pista
+Deutschland sucht den Superstar|Seleção
+The Voice of Germany|Cadeira
+The Masked Singer|Enigma
+Schlag den Raab|Resistência
+Das perfekte Dinner|Anfitrião
+Die Höhle der Löwen|Investimento
+Bares für Rares|Comerciante
+Shopping Queen|Orçamento
+Bauer sucht Frau|Fazenda
+Frauentausch|Casa
+Berlin – Tag & Nacht|República
+Gute Zeiten, schlechte Zeiten|Fim de tarde
+Promi Big Brother|Câmeras
+Alarm für Cobra 11|Rodovia
+Der letzte Bulle|Coma
+Stromberg|Escritório
+Pastewka|Vizinha
+jerks.|Vergonha alheia
+Türkisch für Anfänger|Família
+Como Vender Drogas Online (Rápido)|Quarto
+Nada de Novo no Front|Trincheira
+Adeus, Lenin!|Muro
+A Onda|Experimento
+Perfume: A História de um Assassino|Cheiro
+Ele Está de Volta|Sátira
+Honig im Kopf|Avô
+(T)Raumschiff Surprise|Espaço
+Willkommen bei den Hartmanns|Hóspede
+Emily in Paris|Marketing
+The Witcher|Monstros
+Vikings|Machado
+Prison Break|Tatuagem
+Lost|Queda
+Dexter|Sangue
+Better Call Saul|Advogado
+House of Cards|Política
+The Last of Us|Fungo
+Die Discounter|Caixa
+Gossip Girl|Fofocas
+Sex and the City|Amigas
+Gilmore Girls: Tal Mãe, Tal Filha|Cidadezinha
+The Vampire Diaries|Irmãos
+Riverdale|Milkshake
+Pretty Little Liars|Mensagens
+Elite|Uniforme
+Sex Education|Terapia
+Euphoria|Purpurina
+Black Mirror|Tecnologia
+Família Moderna|Parentes
+Brooklyn Nine-Nine|Delegacia
+Scrubs|Jaleco
+House|Bengala
+Malcolm in the Middle|Caos
+S.O.S. Malibu|Maiô
+Rick and Morty|Portal
+Naruto|Ninja
+One Piece|Tesouro
+Dragon Ball|Esferas
+Death Note|Caderno
+American Pie: A Primeira Vez é Inesquecível|Torta
+O Diabo Veste Prada|Moda
+Simplesmente Amor|Natal
+O Grinch|Verde
+O Diário de Bridget Jones|Caderno
+Onze Homens e um Segredo|Cassino
+Missão: Impossível|Autodestruição
+Top Gun: Ases Indomáveis|Piloto
+O Lobo de Wall Street|Ações
+Clube da Luta|Sabonete
+Django Livre|Recompensa
+Kill Bill|Espada
+O Silêncio dos Inocentes|Entrevista
+O Iluminado|Hotel
+O Exorcista|Padre
+Ilha do Medo|Hospício
+Perdido em Marte|Batatas
+Duna|Areia
+Planeta dos Macacos|Revolta
+Transformers|Transformação
+Jumanji|Dados
+Uma Noite no Museu|Exposição
+Mudança de Hábito|Convento
+High School Musical|Basquete
+Mr. Bean|Ursinho
+Entre Facas e Segredos|Herança

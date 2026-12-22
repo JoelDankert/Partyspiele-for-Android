@@ -1,0 +1,131 @@
+# getraenke|Boissons|🍹|0
+Eau du robinet|Gratuit
+Eau pétillante|Bulles
+Eau plate|Ennuyeux
+Apfelschorle|Randonnée
+Jus de pomme|Enfants
+Jus d'orange|Petit-déjeuner
+Jus multivitaminé|Coloré
+Jus de tomate|Avion
+Jus de cerise|Taches
+Jus de raisin|Cène
+Jus de cassis|Baies
+KiBa|Bicolore
+Jus de carotte|Orange
+Jus d'ananas|Tropical
+Limonade|Été
+Cola|Caféine
+Coca light|Régime
+Sprite|Transparent
+Mezzo Mix|Mélange
+Almdudler|Autriche
+Club-Mate|Hacker
+Bionade|Sureau
+Ginger Ale|Gingembre
+Tonic Water|Amer
+Bitter Lemon|Agrumes
+Café glacé|Vanille
+Espresso|Petit
+Cappuccino|Mousse
+Latte macchiato|Couches
+Flat White|Hipster
+Americano|Dilué
+Café filtre|Verseuse
+Café noisette|Tache
+Iced Latte|Glaçons
+Café turc|Marc
+Pumpkin Spice Latte|Automne
+Café instantané|Poudre
+Lait d'avoine|Végan
+Lait de vache|Ferme
+Lait de soja|Alternative
+Lait à la banane|Jaune
+Lait à la fraise|Rose
+Babeurre|Acidulé
+Chocolat chaud|Chantilly
+Milk-shake|Diner
+Petit-lait|Protéine
+Ayran|Kebab
+Lassi à la mangue|Inde
+Thé noir|Angleterre
+Thé vert|Asie
+Thé à la menthe|Feuilles
+Camomille|Malade
+Infusion aux fruits|Rouge
+Chai Latte|Épices
+Matcha|Poudre
+Thé au gingembre|Piquant
+Rooibos|Afrique du Sud
+Kombucha|Fermenté
+Shake protéiné|Muscles
+Eau de coco|Isotonique
+Boisson isotonique|Sportif
+Sirop de sureau|Fleurs
+Pils|Pression
+Bière de blé|Levure
+Panaché|Vélo
+Bière sans alcool|Conducteur
+Kölsch|Cathédrale
+Altbier|Düsseldorf
+Helles|Munich
+Guinness|Irlande
+Bière artisanale|Cher
+Chope d'un litre|Lourd
+Vin rouge|Dîner
+Vin blanc|Poisson
+Rosé|Terrasse
+Spritz au vin blanc|Palatinat
+Prosecco|Italie
+Champagne|Luxe
+Vin bourru|Tarte à l'oignon
+Sangria|Seau
+Vin de pomme|Francfort
+Cidre|Pommes
+Hydromel|Vikings
+Feuerzangenbowle|Pain de sucre
+Lait de poule|Marché de Noël
+Punch à la fraise|Fruits
+Punch pour enfants|Sans alcool
+Hugo|Sureau
+Lillet Wild Berry|Copines
+Gin tonic|Concombre
+Cuba Libre|Citron vert
+Whisky|Fumé
+Vodka|Russie
+Rhum|Pirates
+Tequila|Sel
+Sambuca|Enflammer
+Ouzo|Grec
+Grappa|Digestion
+Absinthe|Vert
+Baileys|Crémeux
+Liqueur aux œufs|Mamie
+Malibu|Coco
+Limoncello|Jaune
+Pfeffi|Dentifrice
+Berliner Luft|Menthe
+Klopfer|Petit
+Ramazzotti|Plantes
+Eau-de-vie de fruits|Refuge
+Korn|Allemagne du Nord
+Mexikaner|Tomate
+Vodka-Red Bull|Éveillé
+Jägerbomb|Plonger
+Piña Colada|Ananas
+Caipirinha|Brésil
+Sex on the Beach|Pêche
+Tequila Sunrise|Dégradé
+Long Island Iced Tea|Fort
+Margarita|Sel
+Cosmopolitan|Canneberge
+Bloody Mary|Céleri
+Moscow Mule|Cuivre
+Martini|Olive
+Negroni|Orange
+Whiskey Sour|Blanc d'œuf
+Espresso Martini|Réveil
+White Russian|Crème
+Mai Tai|Ombrelle
+Mimosa|Brunch
+Granita|Piscine
+Briquette de jus|Paille

@@ -1,0 +1,355 @@
+# essen|Jedzenie i picie|🍔
+Pizza
+Kebab
+Currywurst
+Frytki
+Burger
+Hot dog
+Sznycel
+Spaghetti bolognese
+Lasagne
+Sushi
+Tacos
+Burrito
+Käsespätzle
+Maultaschen
+Sałatka ziemniaczana
+Kiełbasa z grilla
+Precel
+Leberkäse
+Biała kiełbasa bawarska
+Kiszona kapusta
+Rolady
+Gulasz
+Omlet cesarski
+Strudel jabłkowy
+Tort szwarcwaldzki
+Sernik
+Pączek
+Croissant
+Naleśniki
+Gofry
+Nutella
+Musli
+Jajecznica
+Jajko sadzone
+Tost hawajski
+Raclette
+Fondue
+Awokado
+Banan
+Arbuz
+Truskawka
+Ananas
+Cytryna
+Żelki misie
+Popcorn
+Chipsy
+Czekolada
+Lody na patyku
+Wata cukrowa
+Kawa
+Cappuccino
+Herbata
+Kakao
+Sok jabłkowy z wodą gazowaną
+Spezi
+Cola
+Piwo
+Białe wino
+Wino musujące
+Aperol Spritz
+Grzane wino
+Mojito
+Jägermeister
+Smoothie
+Napój energetyczny
+Ramen
+Falafel
+Pad Thai
+Klopsiki królewieckie
+Kotlet mielony
+Szparagi
+Jarmuż
+Placki ziemniaczane
+Smażone ziemniaki
+Purée ziemniaczane
+Knedle
+Zupa z soczewicy
+Rosół
+Paluszki rybne
+Bułka z rybą
+Stek
+Żeberka
+Nuggetsy z kurczaka
+Mac and Cheese
+Risotto
+Gnocchi
+Pesto
+Carbonara
+Tiramisu
+Paella
+Gyros
+Hummus
+Sajgonka
+Curry
+Sałatka Cezar
+Pieczony camembert
+Bułka z surowym mięsem mielonym
+Pierniki
+Strucla bożonarodzeniowa
+Spekulatius
+Donut
+Brownie
+Muffin
+Ryż na mleku
+Galaretka
+Lukrecja
+Lody spaghetti
+Prażone migdały
+Kokos
+Czosnek
+Cebula
+Ketchup
+Sok pomarańczowy
+Czerwone wino
+Tequila
+Gin Tonic
+Radler
+Tarte flambée
+Quiche
+Placek cebulowy
+Calzone
+Ravioli
+Tortellini
+Cannelloni
+Sałatka makaronowa
+Zapiekanka makaronowa
+Spaghetti aglio e olio
+Bruschetta
+Focaccia
+Ciabatta
+Mozzarella
+Parmezan
+Feta
+Camembert
+Salami
+Szynka
+Pasztetowa
+Wiedeńskie kiełbaski
+Boczek
+Pieczeń wieprzowa
+Golonka
+Sauerbraten
+Cordon bleu
+Pieczeń rzymska
+Chili con carne
+Nachos
+Guacamole
+Quesadilla
+Fajitas
+Enchiladas
+Lahmacun
+Dürüm
+Köfte
+Schawarma
+Baklawa
+Tzatziki
+Musaka
+Kuskus
+Bulgur
+Szakszuka
+Samosa
+Naan
+Chicken Tikka Masala
+Bibimbap
+Kimchi
+Gyoza
+Zupa miso
+Edamame
+Bubble Tea
+Poke Bowl
+Letnie roladki
+Pho
+Smażony makaron
+Kaczka po pekińsku
+Ciasteczko z wróżbą
+Wasabi
+Sos sojowy
+Tofu
+Ryż
+Zapiekanka ziemniaczana
+Pieczony ziemniak
+Krokiety
+Schupfnudeln
+Gołąbki
+Brukselka
+Czerwona kapusta
+Szpinak
+Brokuł
+Kalafior
+Marchewka
+Ogórek
+Pomidor
+Papryka
+Bakłażan
+Cukinia
+Dynia
+Zupa dyniowa
+Zupa pomidorowa
+Grochówka
+Kukurydza
+Rzodkiewka
+Burak
+Pieczarki
+Kurki
+Sałata
+Oliwki
+Ogórki konserwowe
+Imbir
+Pieprz
+Sól
+Cynamon
+Wanilia
+Bazylia
+Pietruszka
+Musztarda
+Majonez
+Mleko sojowe
+Mleko owsiane
+Masło
+Twaróg
+Jogurt
+Serek kanapkowy
+Miód
+Dżem
+Masło orzechowe
+Syrop klonowy
+Płatki owsiane
+Płatki kukurydziane
+Owsianka
+Kasza manna
+Bułka
+Ciemny chleb
+Chleb chrupki
+Chleb tostowy
+Bagietka
+Paluch preclowy
+Bajgiel
+Kanapka
+Wrap
+Sałatka jajeczna
+Omlet
+Gotowane jajko
+Tosty francuskie
+Śledź matias
+Wędzony łosoś
+Krewetki
+Małże
+Kawior
+Homar
+Ryba w cieście
+Szaszłyk
+Ser do grillowania
+Masło ziołowe
+Skrzydełka z kurczaka
+Corn Dog
+Krążki cebulowe
+Frytki z batatów
+Jabłko
+Gruszka
+Brzoskwinia
+Wiśnia
+Śliwka
+Winogrona
+Malina
+Borówka
+Jeżyna
+Mango
+Kiwi
+Papaya
+Granat
+Smoczy owoc
+Marakuja
+Limonka
+Grejpfrut
+Mandarynka
+Daktyl
+Figa
+Rabarbar
+Orzech włoski
+Orzeszki ziemne
+Pistacja
+Orzechy nerkowca
+Słone paluszki
+Mieszanka studencka
+Trufla
+Praliny
+Marcepan
+Pianka marshmallow
+Lizak
+Cukierek
+Karmel
+Nugat
+Pianka w czekoladzie
+Fondue czekoladowe
+Cynamonowe gwiazdki
+Waniliowe rogaliki
+Cynamonka
+Franzbrötchen
+Bienenstich
+Ciasto z kruszonką
+Babka marmurkowa
+Szarlotka
+Donauwelle
+Tort Sachera
+Ptyś
+Makaroniki
+Ciasteczka z czekoladą
+Babeczka z kremem
+Naleśnik francuski
+Churros
+Germknödel
+Kluska na parze
+Kisiel z czerwonych owoców
+Mus czekoladowy
+Panna Cotta
+Crème brûlée
+Budyń waniliowy
+Ciasto czekoladowe
+Kawa mrożona
+Shake mleczny
+Banana split
+Espresso
+Latte macchiato
+Iced Matcha Latte
+Chai Latte
+Pumpkin Spice Latte
+Herbata rumiankowa
+Mrożona herbata
+Lemoniada
+Tonik
+Woda gazowana
+Yerba mate
+Sok pomidorowy
+Piwo pszeniczne
+Piwo bezalkoholowe
+Kölsch
+Feuerzangenbowle
+Ajerkoniak
+Wódka
+Whisky
+Rum
+Pfeffi
+Ouzo
+Sangria
+Szampan
+Hugo
+Caipirinha
+Piña Colada
+Cuba Libre
+Moscow Mule
+Long Island Iced Tea
+Bloody Mary
+Cydr
+Espresso Martini

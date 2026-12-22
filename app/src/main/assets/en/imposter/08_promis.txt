@@ -1,0 +1,286 @@
+# promis|Celebrities|⭐|0
+Angela Merkel|Rhombus
+Olaf Scholz|SPD
+Helene Fischer|Schlager
+Taylor Swift|Tour
+Beyoncé|Diva
+Rihanna|Barbados
+Kim Kardashian|Reality
+Elon Musk|Rocket
+Mark Zuckerberg|Algorithm
+Steve Jobs|Turtleneck
+Albert Einstein|Formula
+Barack Obama|President
+Donald Trump|Golf course
+Queen Elizabeth II|Crown
+Thomas Müller|Bayern
+Manuel Neuer|Gloves
+Toni Kroos|Madrid
+Cristiano Ronaldo|Celebration
+Lionel Messi|World champion
+Michael Schumacher|Racing
+Boris Becker|Wimbledon
+Dirk Nowitzki|Dallas
+Heidi Klum|Costume
+Dieter Bohlen|Jury
+Stefan Raab|Show
+Joko Winterscheidt|Duo
+Jan Böhmermann|Satire
+Kanye West|Sneaker
+Billie Eilish|Whispering
+Ed Sheeran|Guitar
+Justin Bieber|Teen
+Leonardo DiCaprio|Oscar
+Brad Pitt|Hollywood
+Til Schweiger|Mumbling
+Matthias Schweighöfer|Comedy
+Elyas M'Barek|Teacher
+Capital Bra|Rap
+Apache 207|Scooter
+Shirin David|Diva
+Lena Meyer-Landrut|Eurovision
+MontanaBlack|Stream
+Knossi|Twitch
+Julien Bam|Music video
+Pamela Reif|Workout
+Mozart|Salzburg
+Napoleon|Short
+Cleopatra|Pyramids
+Michael Jackson|Pop
+Barbara Schöneberger|Hosting
+Günther Jauch|Millionaire
+Friedrich Merz|CDU
+Robert Habeck|Greens
+Markus Söder|Franconia
+Karl Lauterbach|Pandemic
+Vladimir Putin|Kremlin
+Volodymyr Zelenskyy|Kyiv
+Emmanuel Macron|Paris
+Pope Leo XIV|America
+King Charles III.|Waiting
+Prince Harry|California
+Princess Diana|London
+Bill Gates|Software
+Jeff Bezos|Packages
+Greta Thunberg|Friday
+Jürgen Klopp|Coach
+Lukas Podolski|Cologne
+Bastian Schweinsteiger|Midfield
+Jamal Musiala|Dribbling
+Florian Wirtz|Leverkusen
+Kylian Mbappé|France
+Neymar|Brazil
+David Beckham|Free kick
+Sebastian Vettel|Helmet
+Lewis Hamilton|England
+Usain Bolt|Lightning
+Muhammad Ali|Ring
+Roger Federer|Switzerland
+Steffi Graf|Forehand
+Lady Gaga|Meat
+Ariana Grande|Ponytail
+Adele|Ballads
+Eminem|Detroit
+Drake|Canada
+Harry Styles|Boy band
+Bruno Mars|Hawaii
+Elvis Presley|Hips
+Freddie Mercury|Mustache
+Herbert Grönemeyer|Bochum
+Udo Lindenberg|Hat
+Sido|Mask
+Mark Forster|Cap
+Johnny Depp|Pirate
+Tom Cruise|Stunts
+Will Smith|Slap
+Dwayne Johnson|Muscles
+Arnold Schwarzenegger|Austria
+Emma Watson|Book
+Marilyn Monroe|Blonde
+Thomas Gottschalk|Curls
+Klaas Heufer-Umlauf|Bet
+Katy Perry|Fireworks
+Lana Del Rey|Melancholy
+Dua Lipa|Disco
+Miley Cyrus|Wrecking ball
+Selena Gomez|Disney
+Madonna|Eighties
+Shakira|Hips
+Jennifer Lopez|Bronx
+Olivia Rodrigo|License
+Sabrina Carpenter|Espresso
+Travis Scott|Autotune
+Snoop Dogg|California
+Jay-Z|Entrepreneur
+50 Cent|Club
+The Weeknd|Blinding
+Post Malone|Face tattoo
+Bob Marley|Dreadlocks
+John Lennon|Glasses
+Kurt Cobain|Grunge
+David Guetta|Turntable
+Robin Schulz|Remix
+Paul Kalkbrenner|Techno
+Peter Fox|Lake
+Nena|Balloons
+Nina Chuba|Wildberry
+Ayliva|Heartbreak
+Tim Bendzko|World
+Max Giesinger|Dancing
+Andreas Bourani|Anthem
+Cro|Panda
+Bushido|Tempelhof
+RAF Camora|Vienna
+Marteria|Rostock
+Casper|Bielefeld
+Beethoven|Bonn
+Johann Sebastian Bach|Organ
+Johann Wolfgang von Goethe|Weimar
+Friedrich Schiller|Robbers
+William Shakespeare|Drama
+Leonardo da Vinci|Smile
+Vincent van Gogh|Ear
+Pablo Picasso|Cubism
+Frida Kahlo|Eyebrows
+Salvador Dalí|Clocks
+Andy Warhol|Can
+Karl Marx|Capital
+Martin Luther|Theses
+Martin Luther King|Speech
+Nelson Mandela|South Africa
+Mahatma Gandhi|Nonviolence
+Mother Teresa|Kolkata
+Dalai Lama|Tibet
+Julius Caesar|Salad
+Christopher Columbus|Ship
+Isaac Newton|Apple
+Marie Curie|Radiation
+Stephen Hawking|Time
+Sigmund Freud|Couch
+Neil Armstrong|Footprint
+Alexander Gerst|Space station
+Otto von Bismarck|Empire
+Konrad Adenauer|Rhine
+Willy Brandt|Kneeling
+Helmut Kohl|Unity
+Helmut Schmidt|Cigarette
+Gerhard Schröder|Hanover
+Joachim Gauck|Pastor
+Frank-Walter Steinmeier|Bellevue
+Annalena Baerbock|Diplomacy
+Christian Lindner|Finances
+Heidi Reichinnek|Left
+Ursula von der Leyen|Brussels
+Joe Biden|Sunglasses
+Kamala Harris|Vice
+Michelle Obama|Autobiography
+Prince William|Succession
+Kate Middleton|Wales
+Meghan Markle|Series
+Franz Beckenbauer|Emperor
+Oliver Kahn|Goal
+Miroslav Klose|Somersault
+Philipp Lahm|Captain
+Mario Götze|Final
+Mats Hummels|Defense
+Marco Reus|Dortmund
+Joshua Kimmich|Ambition
+Harry Kane|Penalty
+Robert Lewandowski|Poland
+Erling Haaland|Norway
+Zlatan Ibrahimović|Confidence
+Zinédine Zidane|Marseille
+Diego Maradona|Hand
+Joachim Löw|Scarf
+Julian Nagelsmann|Young
+Pep Guardiola|Tactics
+Alexandra Popp|Header
+Michael Jordan|Shoes
+LeBron James|Basket
+Tiger Woods|Golf
+Serena Williams|Serve
+Rafael Nadal|Clay
+Novak Djokovic|Serbia
+Alexander Zverev|Hamburg
+Max Verstappen|Netherlands
+Wladimir Klitschko|Ukraine
+Michael Phelps|Water
+Hape Kerkeling|Camino
+Otto Waalkes|East Frisia
+Bully Herbig|Parody
+Mario Barth|Girlfriend
+Bülent Ceylan|Mannheim
+Kaya Yanar|Accent
+Anke Engelke|Comedy
+Carolin Kebekus|Cologne
+Felix Lobrecht|Podcast
+Olaf Schubert|Sweater vest
+Palina Rojinski|Dance
+Markus Lanz|Talk show
+Sonja Zietlow|Jungle
+Kai Pflaume|Quiz
+Christoph Maria Herbst|Office
+Bjarne Mädel|Cleaning
+Jan Josef Liefers|Münster
+Moritz Bleibtreu|Acting
+Christoph Waltz|Villain
+Daniel Brühl|Barcelona
+Nora Tschirner|Bunnies
+Karoline Herfurth|Directing
+Steffen Henssler|Fish
+Tim Mälzer|Kitchen
+Gordon Ramsay|Yelling
+Jamie Oliver|Oil
+Frank Rosin|Restaurant
+Bob Ross|Clouds
+Verona Pooth|Advertising
+Karl Lagerfeld|Gloves
+Guido Maria Kretschmer|Fashion
+Paris Hilton|Hotel
+Rezo|Destruction
+Gronkh|Gaming
+LeFloid|News
+Dagi Bee|Cosmetics
+Papaplatte|Reaction
+Trymacs|Chess
+MrBeast|Money
+Mai Thi Nguyen-Kim|Chemistry
+Harald Lesch|Universe
+Robert Geiss|Monaco
+Robbie Williams|Entertainer
+Elton John|Piano
+Mick Jagger|Tongue
+Tom Hanks|Island
+Morgan Freeman|Voice
+Samuel L. Jackson|Swearing
+Keanu Reeves|Motorcycle
+Ryan Reynolds|Humor
+Ryan Gosling|Jazz
+George Clooney|Coffee
+Daniel Radcliffe|Scar
+Robert Pattinson|Vampire
+Zendaya|Desert
+Tom Holland|Climbing
+Timothée Chalamet|Curls
+Margot Robbie|Doll
+Scarlett Johansson|Agent
+Jennifer Aniston|Hairstyle
+Angelina Jolie|Archaeologist
+Julia Roberts|Laugh
+Jennifer Lawrence|Bow
+Meryl Streep|Awards
+Sylvester Stallone|Boxing
+Bruce Lee|Martial arts
+Jackie Chan|Acrobatics
+Chuck Norris|Jokes
+Charlie Chaplin|Bowler
+Walt Disney|Mouse
+Steven Spielberg|Directing
+J.K. Rowling|Magic
+Stephen King|Horror
+Astrid Lindgren|Childhood
+Oprah Winfrey|Interview
+Whitney Houston|Bodyguard
+Pelé|Santos
+Amy Winehouse|Soul
+Britney Spears|2000s

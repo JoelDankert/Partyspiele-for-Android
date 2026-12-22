@@ -1,0 +1,188 @@
+# orte|Miejsca|📍|0
+Dworzec|Tory
+Lotnisko|Walizka
+Kino|Ekran
+Basen odkryty|Oparzenie słoneczne
+Szpital|Ostry dyżur
+Supermarket|Kasa
+Piekarnia|Bułki
+Biblioteka|Cicho
+Muzeum|Wystawa
+Siłownia|Hantle
+Plaża|Piasek
+Kemping|Namiot
+Park rozrywki|Kolejka
+Zoo|Wybieg
+Jarmark bożonarodzeniowy|Budka
+Festival|Błoto
+Klub|Bramkarz
+Knajpa|Lada
+Ogródek piwny|Kasztany
+Stacja benzynowa|Przekąski
+Market budowlany|Śruby
+Cmentarz|Znicze
+Kościół|Dzwony
+Szkoła|Przerwa
+Uniwersytet|Stołówka
+Bar koktajlowy|Słomka
+Więzienie|Kraty
+Ratusz|Pieczątka
+Poczta|Kolejka
+Pralnia samoobsługowa|Bęben
+Plac zabaw|Piaskownica
+Statek wycieczkowy|Bufet
+Ośrodek narciarski|Wyciąg
+Schronisko górskie|Wędrówka
+Gospodarstwo rolne|Traktor
+Autostrada|Korek
+Parking wielopoziomowy|Bilet
+Hotel|Recepcja
+Schronisko młodzieżowe|Łóżko piętrowe
+Escape Room|Zagadka
+Kręgielnia|Buty
+Ścianka wspinaczkowa|Lina
+Sauna|Pocenie się
+Stadion|Trybuna
+Teatr|Kurtyna
+Gabinet lekarski|Poczekalnia
+Las|Grzyby
+Wyspa|Palmy
+Latarnia morska|Wybrzeże
+Lodziarnia|Lato
+Kebab|Późny wieczór
+Restauracja|Rezerwacja
+Kawiarnia|Ciasto
+Kiosk|Drobne
+Apteka|Recepta
+Drogeria|Regały
+Sklep meblowy|Strzałki
+Pchli targ|Targowanie się
+Centrum handlowe|Schody ruchome
+Księgarnia|Szperanie
+Przedszkole|Kalosze
+Sala wykładowa|Składane siedzenie
+Biuro|Drukarka
+Plac budowy|Hałas
+Fabryka|Taśma
+Komisariat|Zgłoszenie
+Sala sądowa|Wyrok
+Urząd miasta|Cierpliwość
+Bank|Sejf
+Garaż podziemny|Szlaban
+Przystanek autobusowy|Czekanie
+Metro|Ścisk
+Zajazd przy autostradzie|Postój
+Port|Dźwigi
+Most|Przejście
+Zamek|Rycerze
+Pałac|Przepych
+Akwarium|Szyba
+Planetarium|Kopuła
+Cyrk|Arena
+Wesołe miasteczko|Losy
+Kasyno|Szczęście
+Pole do minigolfa|Przeszkoda
+Park trampolin|Skakanie
+Lodowisko|Zima
+Szkoła tańca|Kroki
+Salon fryzjerski|Peleryna
+Salon paznokci|Kolor
+Studio tatuażu|Ból
+Pustynia|Pustka
+Dżungla|Liany
+Jaskinia|Echo
+Wulkan|Popiół
+Jezioro|Pomost
+Strych|Kurz
+Łazienka|Płytki
+Kuchnia|Zapach
+Sypialnia|Prywatny
+Piwnica|Pajęczyny
+Balkon|Widok
+Garaż|Auto
+Klatka schodowa|Sąsiedzi
+Winda|Milczenie
+Mieszkanie studenckie|Grafik sprzątania
+Akademik|Wspólna kuchnia
+Ogródek działkowy|Krasnal
+Szklarnia|Pomidory
+Domek na drzewie|Dzieciństwo
+Pokój nauczycielski|Kawa
+Sala gimnastyczna|Materace
+Przebieralnia|Szafka
+Boisko szkolne|Paczka
+Stołówka|Taca
+Laboratorium|Kitel
+Open space|Rozmowy telefoniczne
+Punkt zbiórki odpadów|Kontener
+Sklep mięsny|Wędliny
+Azjatycki bar|Makaron w pudełku
+Pizzeria|Piec
+Fast food|Taca
+Shisha bar|Mgła
+Targ|Warzywa
+Oktoberfest|Strój ludowy
+Sklep odzieżowy|Przymierzanie
+Sklep obuwniczy|Kartony
+Jubiler|Błysk
+Schronisko dla zwierząt|Adopcja
+Winnica|Krzewy
+Pole kukurydzy|Zgubienie się
+Warsztat|Olej
+Myjnia samochodowa|Szczotki
+Szkoła jazdy|Teoria
+Samolot|Turbulencje
+ICE|Opóźnienie
+Prom|Przeprawa
+Okręt podwodny|Ciśnienie
+Stacja kosmiczna|Nieważkość
+Księżyc|Krater
+Remiza strażacka|Alarm
+Koszary|Apel
+Dom seniora|Bingo
+Bunkier|Beton
+Centrum krwiodawstwa|Igła
+Urząd stanu cywilnego|Podpis
+Ambasada|Wiza
+Bundestag|Debata
+Meczet|Dywan
+Klasztor|Milczenie
+Świątynia|Kolumny
+Piramida|Faraon
+Ruiny|Rozpad
+Pomnik|Cokół
+Wieża widokowa|Schody
+Rynek|Fontanna
+Deptak|Muzyka uliczna
+Rondo|Pierwszeństwo
+Tunnel|Ciemno
+Przejście dla pieszych|Ostrożność
+Parkiet|Kula dyskotekowa
+Hala koncertowa|Bis
+Opera|Aria
+Studio telewizyjne|Reflektory
+Salon gier|Automaty
+Aquapark|Zjeżdżalnia
+Tor kartingowy|Opony
+Pole golfowe|Trawa
+Skatepark|Kółka
+Boisko osiedlowe|Bramki
+Park linowy|Uprząż
+Spa|Szlafrok
+Solarium|Opalenizna
+Safari|Jeep
+Biegun północny|Kompas
+Wodospad|Szum
+Lodowiec|Topnienie
+Bagno|Tonięcie
+Oaza|Wielbłąd
+Klif|Przepaść
+Szczyt góry|Krzyż
+Łąka|Piknik
+Rzeka|Nurt
+Park miejski|Kaczki
+Toaleta|Spłuczka
+Miejsce zbrodni|Taśma policyjna
+Sklep z pamiątkami|Kicz
+Punkt ksero|Praca dyplomowa
+Second-hand|Vintage

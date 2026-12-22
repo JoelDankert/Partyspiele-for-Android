@@ -1,0 +1,281 @@
+# berufe|Profesiones|👷
+Médico
+Dentista
+Enfermero
+Veterinario
+Policía
+Bombero
+Profesor
+Educador infantil
+Panadero
+Carnicero
+Cocinero
+Camarero
+Barman
+Peluquero
+Piloto
+Auxiliar de vuelo
+Capitán
+Maquinista
+Conductor de autobús
+Taxista
+Cartero
+Repartidor de paquetes
+Obrero de la construcción
+Electricista
+Fontanero
+Techador
+Carpintero
+Pintor
+Jardinero
+Agricultor
+Guarda forestal
+Deshollinador
+Basurero
+Mecánico
+Programador
+Abogado
+Juez
+Empleado de banca
+Asesor fiscal
+Periodista
+Fotógrafo
+Actor
+Cantante
+DJ
+Modelo
+Influencer
+Youtuber
+Astronauta
+Científico
+Detective
+Soldado
+Guardaespaldas
+Portero de discoteca
+Cajero
+Conserje
+Bibliotecario
+Tatuador
+Entrenador personal
+Alcalde
+Canciller alemán
+Mago
+Payaso
+Árbitro
+Empleado de funeraria
+Técnico de emergencias
+Arquitecto
+Cirujano
+Matrona
+Psicólogo
+Fisioterapeuta
+Farmacéutico
+Óptico
+Cuidador de animales
+Pastelero
+Heladero
+Barista
+Apicultor
+Pescador
+Cazador
+Florista
+Sastre
+Zapatero
+Orfebre
+Herrero
+Albañil
+Operador de grúa
+Camionero
+Controlador aéreo
+Ingeniero
+Matemático
+Profesor universitario
+Arqueólogo
+Político
+Diplomático
+Agente secreto
+Fiscal
+Agente judicial
+Agente inmobiliario
+Agente de seguros
+Vendedor de coches
+Profesor de autoescuela
+Monitor de esquí
+Socorrista de piscina
+Guía turístico
+Recepcionista
+Personal de limpieza
+Limpiacristales
+Director de cine
+Especialista de cine
+Humorista
+Escritor
+Presentador
+Director de orquesta
+Diseñador de moda
+Maquillador
+Futbolista profesional
+Piloto de carreras
+Párroco
+Intérprete
+Esteticista
+Bailarín
+Músico
+Rapero
+Productor musical
+Técnico de sonido
+Cámara
+Guionista
+Caracterizador
+Actor de doblaje
+Dibujante de cómics
+Ilustrador
+Diseñador gráfico
+Escultor
+Alfarero
+Soplador de vidrio
+Titiritero
+Ventrílocuo
+Acróbata
+Domador
+Vidente
+Presentador de informativos
+Locutor de radio
+Corresponsal de guerra
+Paparazzi
+Podcaster
+Streamer
+Community manager
+Desarrollador de videojuegos
+Diseñador web
+Hacker
+Soporte informático
+Consultor de empresas
+Fundador de una startup
+Director general
+Jefe de personal
+Secretaria
+Becario
+Aprendiz
+Estudiante en prácticas
+Comité de empresa
+Contable
+Corredor de bolsa
+Notario
+Comisario
+Agente de la policía científica
+Funcionario de prisiones
+Agente de aduanas
+Vigilante de tienda
+Controladora de aparcamiento
+Portero
+Subastador
+Vigilante de museo
+Historiador
+Biólogo
+Químico
+Físico
+Geólogo
+Meteorólogo
+Filósofo
+Librero
+Director de colegio
+Profesor de Educación Física
+Profesor particular
+Pediatra
+Dermatólogo
+Oculista
+Ginecólogo
+Anestesista
+Radiólogo
+Médico de cabecera
+Auxiliar de consulta médica
+Cuidador de ancianos
+Trabajador social
+Educador de calle
+Logopeda
+Masajista
+Nutricionista
+Profesor de yoga
+Profesor de tenis
+Profesor de baile
+Profesor de equitación
+Monitor de surf
+Instructor de buceo
+Guía de montaña
+Entrenador de fútbol
+Boxeador profesional
+Jinete de carreras
+Recogepelotas
+Comentarista deportivo
+Jugador de e-sports
+Animador turístico
+Mayordomo
+Niñera
+Au pair
+Canguro
+Cuidador de perros
+Adiestrador de perros
+Pastor
+Viticultor
+Cervecero
+Sumiller
+Pizzero
+Vendedor de kebabs
+Chef con estrella Michelin
+Friegaplatos
+Recolector de espárragos
+Vendedor ambulante de mercado
+Dueño de un quiosco
+Mozo de almacén
+Conductor de carretilla elevadora
+Mozo de mudanzas
+Mensajero en bici
+Repartidor de pizza
+Conductor de tranvía
+Revisor de tren
+Marinero
+Pirata
+Farero
+Socorrista
+Piloto de helicóptero
+Minero
+Soldador
+Alicatador
+Montador de andamios
+Cristalero
+Cerrajero
+Relojero
+Joyero
+Interiorista
+Jefe de obra
+Chatarrero
+Pocero
+Barrendero
+Exterminador de plagas
+Leñador
+Sepulturero
+Monje
+Monja
+Papa
+Verdugo
+Caballero medieval
+Alquimista
+Bufón
+Rey
+Lobista
+Portavoz de prensa
+Ministro de Exteriores
+Drag queen
+Organizador de bodas
+Oficiante de bodas
+Organizador de eventos
+Manicurista
+Perfumista
+Estilista
+Catador de comida
+Inspector de alimentos
+Taquillero
+Cerrajero de urgencia
+Teleoperador
+Presentadora de la lotería

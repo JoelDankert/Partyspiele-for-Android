@@ -1,0 +1,131 @@
+# getraenke|Bebidas|🍹|0
+Água da torneira|Grátis
+Água com gás|Bolhas
+Água sem gás|Sem graça
+Apfelschorle|Trilha
+Suco de maçã|Crianças
+Suco de laranja|Café da manhã
+Suco multivitamínico|Colorido
+Suco de tomate|Avião
+Suco de cereja|Manchas
+Suco de uva|Santa Ceia
+Suco de groselha|Frutinhas
+KiBa|Duas cores
+Suco de cenoura|Laranja
+Suco de abacaxi|Tropical
+Limonada|Verão
+Coca|Cafeína
+Coca light|Dieta
+Sprite|Transparente
+Mezzo Mix|Mistura
+Almdudler|Áustria
+Club-Mate|Hacker
+Bionade|Sabugueiro
+Ginger Ale|Gengibre
+Água tônica|Amargo
+Bitter Lemon|Cítrico
+Café gelado|Baunilha
+Espresso|Pequeno
+Cappuccino|Espuma
+Latte macchiato|Camadas
+Flat White|Hipster
+Café americano|Diluído
+Café coado|Jarra
+Espresso macchiato|Mancha
+Latte gelado|Cubos
+Café turco|Borra
+Pumpkin Spice Latte|Outono
+Café solúvel|Pó
+Leite de aveia|Vegano
+Leite de vaca|Fazenda
+Leite de soja|Alternativa
+Leite com banana|Amarelo
+Leite com morango|Rosa
+Leitelho|Azedinho
+Chocolate quente|Chantilly
+Milkshake|Lanchonete
+Soro de leite|Proteína
+Ayran|Döner
+Lassi de manga|Índia
+Chá preto|Inglaterra
+Chá verde|Ásia
+Chá de hortelã|Folhas
+Chá de camomila|Doente
+Chá de frutas|Vermelho
+Chai Latte|Especiarias
+Matcha|Pó
+Chá de gengibre|Picante
+Chá de rooibos|África do Sul
+Kombuchá|Fermentado
+Shake de proteína|Músculos
+Água de coco|Isotônico
+Bebida isotônica|Atleta
+Xarope de flor de sabugueiro|Pétalas
+Cerveja pilsen|Chope
+Cerveja de trigo|Fermento
+Radler|Bicicleta
+Cerveja sem álcool|Motorista
+Kölsch|Catedral
+Altbier|Düsseldorf
+Helles|Munique
+Guinness|Irlanda
+Cerveja artesanal|Caro
+Caneca de um litro|Pesado
+Vinho tinto|Jantar
+Vinho branco|Peixe
+Vinho rosé|Varanda
+Vinho com água com gás|Palatinado
+Prosecco|Itália
+Champanhe|Luxo
+Federweißer|Torta de cebola
+Sangria|Balde
+Vinho de maçã|Frankfurt
+Sidra|Maçãs
+Hidromel|Vikings
+Feuerzangenbowle|Cone de açúcar
+Gemada alcoólica|Mercado de Natal
+Ponche de morango|Frutas
+Ponche infantil|Sem álcool
+Hugo|Sabugueiro
+Lillet Wild Berry|Noite das garotas
+Gim-tônica|Pepino
+Cuba Libre|Limão
+Uísque|Defumado
+Vodca|Rússia
+Rum|Piratas
+Tequila|Sal
+Sambuca|Acender
+Ouzo|Grego
+Grappa|Digestão
+Absinto|Verde
+Baileys|Cremoso
+Licor de ovos|Vó
+Malibu|Coco
+Limoncello|Amarelo
+Pfeffi|Pasta de dente
+Berliner Luft|Hortelã
+Klopfer|Pequeno
+Ramazzotti|Ervas
+Obstler|Cabana
+Korn|Norte da Alemanha
+Mexikaner|Tomate
+Vodca com energético|Acordado
+Jägerbomb|Afundar
+Piña Colada|Abacaxi
+Caipirinha|Brasil
+Sex on the Beach|Pêssego
+Tequila Sunrise|Degradê
+Long Island Iced Tea|Forte
+Margarita|Borda de sal
+Cosmopolitan|Cranberry
+Bloody Mary|Aipo
+Moscow Mule|Caneca de cobre
+Martini|Azeitona
+Negroni|Laranja
+Whiskey Sour|Clara de ovo
+Espresso Martini|Despertar
+White Russian|Creme de leite
+Mai Tai|Guarda-chuvinha
+Mimosa|Brunch
+Raspadinha|Piscina
+Suco de caixinha|Canudo

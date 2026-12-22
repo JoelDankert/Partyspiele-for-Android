@@ -1,0 +1,295 @@
+# laender|Countries & Cities|🌍|0
+Italy|Pasta
+France|Baguette
+Spain|Siesta
+Greece|Islands
+Turkey|Bazaar
+USA|Freedom
+Canada|Maple
+Mexico|Sombrero
+Brazil|Carnival
+Argentina|Tango
+Japan|Cherry blossom
+China|Wall
+India|Spices
+Thailand|Temple
+Australia|Outback
+Egypt|Pharaoh
+Sweden|Moose
+Norway|Fjords
+Iceland|Volcano
+Netherlands|Tulips
+Switzerland|Mountains
+Austria|Skiing
+Poland|Neighbor
+England|Tea
+Ireland|Leprechaun
+Cuba|Cigar
+Jamaica|Reggae
+Hawaii|Lei
+Dubai|Skyscraper
+Berlin|Techno
+Hamburg|Harbor
+Munich|Weißwurst
+Cologne|Cathedral
+Paris|Romance
+London|Double-decker
+New York|Taxi
+Rome|Antiquity
+Venice|Gondola
+Barcelona|Beach
+Amsterdam|Canals
+Las Vegas|Casino
+Los Angeles|Palms
+Tokyo|Neon
+Mallorca|Ballermann
+Ibiza|Party
+Vienna|Waltz
+Frankfurt|Banks
+Sylt|Champagne
+Croatia|Coast
+Portugal|Surfing
+Denmark|Hygge
+Finland|Sauna
+Belgium|Waffles
+Luxembourg|Gas
+Czechia|Beer
+Hungary|Paprika
+Romania|Vampire
+Bulgaria|Golden Sands
+Russia|Cold
+Ukraine|Wheat
+Scotland|Kilt
+Malta|Knights
+Cyprus|Divided
+Morocco|Mint
+Tunisia|Sahara
+South Africa|Safari
+Kenya|Marathon
+Madagascar|Lemurs
+Israel|Saltwater
+Saudi Arabia|Oil
+Qatar|World Cup
+South Korea|Pop music
+Vietnam|Rice fields
+Indonesia|Archipelago
+Bali|Yoga
+Singapore|Clean
+Maldives|Honeymoon
+New Zealand|Sheep
+Peru|Llama
+Chile|Long
+Colombia|Coffee
+Greenland|Ice
+Stuttgart|Cars
+Düsseldorf|Old town
+Leipzig|Trade fair
+Dresden|Stollen
+Bremen|Donkey
+Hanover|Standard German
+Nuremberg|Gingerbread
+Heidelberg|Students
+Prague|Bridge
+Budapest|Thermal bath
+Copenhagen|Mermaid
+Stockholm|Nobel Prize
+Lisbon|Streetcar
+Athens|Columns
+Istanbul|Cats
+Miami|Heat
+San Francisco|Fog
+Sydney|Harbor
+Albania|Eagle
+Serbia|Balkans
+Bosnia and Herzegovina|Ćevapčići
+Slovenia|Small
+Slovakia|Castles
+Montenegro|Bay
+North Macedonia|Balkans
+Kosovo|Independence
+Estonia|Digital
+Latvia|Baltic Sea
+Lithuania|Baltics
+Belarus|Dictatorship
+Liechtenstein|Prince
+Monaco|Yachts
+Vatican City|Pope
+San Marino|Microstate
+Andorra|Pyrenees
+Georgia|Wine
+Kazakhstan|Steppe
+Iran|Persia
+Iraq|Mesopotamia
+Syria|Damascus
+Lebanon|Cedar
+Jordan|Petra
+Afghanistan|Mountains
+Pakistan|Cricket
+Nepal|Summit
+Sri Lanka|Cinnamon
+Bangladesh|Textiles
+Mongolia|Yurt
+North Korea|Isolated
+Taiwan|Microchips
+Philippines|Islands
+Malaysia|Rainforest
+Cambodia|Temple
+Nigeria|Populous
+Ghana|Cocoa
+Ethiopia|Runners
+Tanzania|Kilimanjaro
+Namibia|Desert
+Cameroon|Lions
+Senegal|Dakar
+Congo|Gorillas
+Algeria|Maghreb
+Libya|Desert
+Mauritius|Dodo
+Seychelles|Turtles
+Venezuela|Petroleum
+Ecuador|Bananas
+Bolivia|Salt flat
+Uruguay|World champion
+Costa Rica|Sloth
+Panama|Canal
+Dominican Republic|All-inclusive
+Puerto Rico|Reggaeton
+Bahamas|Caribbean
+Bavaria|Lederhosen
+Saxony|Dialect
+Saarland|Comparison
+Texas|Cowboy
+California|Sun
+Florida|Alligator
+Alaska|Gold
+Sicily|Mafia
+Sardinia|Mediterranean
+Tuscany|Cypresses
+Corsica|Hiking
+Crete|Labyrinth
+Santorini|White
+Mykonos|Windmills
+Rhodes|Colossus
+Tenerife|Volcano
+Gran Canaria|Dunes
+Fuerteventura|Wind
+Madeira|Flowers
+Azores|Weather
+Rügen|Chalk
+Usedom|Pier
+Heligoland|Duty-free
+Dortmund|Soccer
+Essen|Coal mine
+Gelsenkirchen|Schalke
+Bochum|Currywurst
+Duisburg|Port
+Wuppertal|Monorail
+Bielefeld|Conspiracy
+Münster|Bicycle
+Bonn|Rhine
+Aachen|Printen
+Mainz|Carnival
+Wiesbaden|Spa town
+Mannheim|Grid
+Karlsruhe|Constitution
+Freiburg|Sunny
+Konstanz|Lake Constance
+Ulm|Sparrow
+Augsburg|Puppets
+Regensburg|Danube
+Würzburg|Vineyards
+Kassel|Art
+Göttingen|University
+Braunschweig|Lion
+Wolfsburg|Cars
+Lübeck|Marzipan
+Kiel|Sailing
+Rostock|Baltic Sea
+Flensburg|Points
+Potsdam|Palace
+Erfurt|Flowers
+Weimar|Poets
+Jena|Optics
+Magdeburg|Elbe
+Trier|Romans
+Salzburg|Mozart
+Innsbruck|Ski jumping
+Graz|Styria
+Zurich|Expensive
+Geneva|Watches
+Basel|Chemistry
+Bern|Bear
+Milan|Fashion
+Florence|Renaissance
+Naples|Pizza
+Pisa|Leaning
+Verona|Balcony
+Turin|Shroud
+Madrid|King
+Seville|Flamenco
+Valencia|Paella
+Granada|Alhambra
+Porto|Wine
+Nice|Promenade
+Marseille|Harbor
+Lyon|Gastronomy
+Strasbourg|Europe
+Bordeaux|Red wine
+Cannes|Film festival
+Brussels|Fries
+Bruges|Middle Ages
+Antwerp|Diamonds
+Rotterdam|Container
+The Hague|Court
+Dublin|Pub
+Edinburgh|Bagpipes
+Liverpool|Beatles
+Manchester|Soccer
+Oxford|Elite
+Oslo|Expensive
+Bergen|Rain
+Helsinki|Design
+Reykjavík|Geyser
+Warsaw|Reconstruction
+Kraków|Dragon
+Gdańsk|Amber
+Wrocław|Gnomes
+Bratislava|Danube
+Bucharest|Parliament
+Sofia|Balkans
+Belgrade|Nightlife
+Sarajevo|Assassination
+Zagreb|Capital
+Dubrovnik|City wall
+Split|Ferry
+Moscow|Onion domes
+Saint Petersburg|Tsars
+Kyiv|Eastern Europe
+Tel Aviv|Beach
+Jerusalem|Western Wall
+Cairo|Nile
+Marrakesh|Spices
+Cape Town|Table Mountain
+Abu Dhabi|Mosque
+Mumbai|Bollywood
+New Delhi|Rickshaw
+Bangkok|Tuk-Tuk
+Hong Kong|High-rises
+Shanghai|Skyline
+Beijing|Palace
+Seoul|Cosmetics
+Kyoto|Geisha
+Hiroshima|Peace
+Melbourne|Kangaroo
+Rio de Janeiro|Christ
+Buenos Aires|Steak
+Havana|Classic cars
+Chicago|Wind
+Boston|Harbor
+Washington, D.C.|Government
+New Orleans|Jazz
+Seattle|Coffee
+Dallas|Oil tycoon
+Toronto|TV tower
+Vancouver|Pacific
+Casablanca|Movie classic

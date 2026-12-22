@@ -1,0 +1,131 @@
+# getraenke|Bevande|🍹|0
+Acqua del rubinetto|Gratis
+Acqua frizzante|Bollicine
+Acqua naturale|Noioso
+Apfelschorle|Escursione
+Succo di mela|Bambini
+Succo d'arancia|Colazione
+Succo multivitaminico|Colorato
+Succo di pomodoro|Aereo
+Succo di ciliegia|Macchie
+Succo d'uva|Comunione
+Succo di ribes|Bacche
+KiBa|Bicolore
+Succo di carota|Arancione
+Succo d'ananas|Tropicale
+Limonata|Estate
+Coca-Cola|Caffeina
+Coca-Cola Light|Dieta
+Sprite|Trasparente
+Mezzo Mix|Miscela
+Almdudler|Austria
+Club-Mate|Hacker
+Bionade|Sambuco
+Ginger ale|Zenzero
+Acqua tonica|Amaro
+Bitter Lemon|Agrumi
+Caffè con gelato|Vaniglia
+Espresso|Piccolo
+Cappuccino|Schiuma
+Latte macchiato|Strati
+Flat white|Hipster
+Caffè americano|Diluito
+Caffè filtro|Caraffa
+Caffè macchiato|Goccia
+Iced latte|Cubetti
+Caffè turco|Fondi
+Pumpkin spice latte|Autunno
+Caffè istantaneo|Polvere
+Latte d'avena|Vegano
+Latte di mucca|Fattoria
+Latte di soia|Alternativa
+Latte alla banana|Giallo
+Latte alla fragola|Rosa
+Latticello|Acidulo
+Cioccolata calda|Panna
+Milkshake|Diner
+Siero di latte|Proteine
+Ayran|Kebab
+Mango lassi|India
+Tè nero|Inghilterra
+Tè verde|Asia
+Tè alla menta|Foglie
+Camomilla|Malato
+Tè alla frutta|Rosso
+Chai latte|Spezie
+Matcha|Polvere
+Tè allo zenzero|Piccante
+Tè rooibos|Sudafrica
+Kombucha|Fermentato
+Frullato proteico|Muscoli
+Acqua di cocco|Isotonico
+Bevanda isotonica|Sportivo
+Sciroppo di sambuco|Fiori
+Pils|Spina
+Weizenbier|Lievito
+Radler|Bicicletta
+Birra analcolica|Autista
+Kölsch|Duomo
+Altbier|Düsseldorf
+Helles|Monaco
+Guinness|Irlanda
+Birra artigianale|Caro
+Boccale da un litro|Pesante
+Vino rosso|Cena
+Vino bianco|Pesce
+Rosé|Terrazza
+Spritzer|Palatinato
+Prosecco|Italia
+Champagne|Lusso
+Federweißer|Cipolle
+Sangria|Secchio
+Vino di mele|Francoforte
+Sidro|Mele
+Idromele|Vichinghi
+Feuerzangenbowle|Zucchero
+Punch all'uovo|Natale
+Punch alle fragole|Frutta
+Punch per bambini|Analcolico
+Hugo|Sambuco
+Lillet Wild Berry|Amiche
+Gin tonic|Cetriolo
+Cuba libre|Lime
+Whisky|Affumicato
+Vodka|Russia
+Rum|Pirati
+Tequila|Sale
+Sambuca|Accendere
+Ouzo|Greco
+Grappa|Digestione
+Assenzio|Verde
+Baileys|Cremoso
+Liquore all'uovo|Nonna
+Malibu|Cocco
+Limoncello|Giallo
+Pfeffi|Dentifricio
+Berliner Luft|Menta
+Klopfer|Piccolo
+Ramazzotti|Erbe
+Obstler|Baita
+Korn|Nord
+Mexikaner|Pomodoro
+Vodka Energy|Sveglio
+Jägerbomb|Affondare
+Piña colada|Ananas
+Caipirinha|Brasile
+Sex on the Beach|Pesca
+Tequila Sunrise|Sfumatura
+Long Island Iced Tea|Forte
+Margarita|Sale
+Cosmopolitan|Mirtillo
+Bloody Mary|Sedano
+Moscow Mule|Rame
+Martini|Oliva
+Negroni|Arancia
+Whiskey sour|Albume
+Espresso Martini|Sveglia
+White Russian|Panna
+Mai Tai|Ombrellino
+Mimosa|Brunch
+Granita|Piscina
+Succo in brick|Cannuccia

@@ -1,0 +1,247 @@
+# tiere|Animaux|🦁
+Chien
+Chat
+Éléphant
+Girafe
+Lion
+Tigre
+Zèbre
+Hippopotame
+Rhinocéros
+Crocodile
+Singe
+Gorille
+Pingouin
+Ours polaire
+Panda
+Koala
+Kangourou
+Chameau
+Lama
+Alpaga
+Cheval
+Âne
+Vache
+Cochon
+Mouton
+Chèvre
+Poule
+Canard
+Oie
+Dinde
+Lièvre
+Cochon d'Inde
+Hamster
+Souris
+Rat
+Écureuil
+Hérisson
+Renard
+Loup
+Chevreuil
+Cerf
+Sanglier
+Blaireau
+Castor
+Taupe
+Chauve-souris
+Chouette
+Aigle
+Perroquet
+Flamant rose
+Cigogne
+Paon
+Autruche
+Requin
+Baleine
+Dauphin
+Phoque
+Pieuvre
+Méduse
+Hippocampe
+Crabe
+Tortue
+Grenouille
+Serpent
+Caméléon
+Araignée
+Abeille
+Fourmi
+Papillon
+Coccinelle
+Escargot
+Paresseux
+Raton laveur
+Moufette
+Guépard
+Tatou
+Fourmilier
+Suricate
+Hyène
+Léopard
+Jaguar
+Lynx
+Ours brun
+Chimpanzé
+Orang-outan
+Babouin
+Buffle
+Antilope
+Élan
+Renne
+Loutre
+Furet
+Martre
+Chinchilla
+Cygne
+Pigeon
+Mouette
+Corbeau
+Pic-vert
+Colibri
+Pélican
+Vautour
+Perruche
+Coq
+Poisson rouge
+Saumon
+Poisson-clown
+Poisson-globe
+Piranha
+Orque
+Homard
+Étoile de mer
+Salamandre
+Gecko
+Iguane
+Scorpion
+Moustique
+Libellule
+Ver de terre
+Teckel
+Berger allemand
+Carlin
+Golden retriever
+Caniche
+Chihuahua
+Dalmatien
+Husky
+Saint-bernard
+Lévrier
+Poney
+Mulet
+Taureau
+Poussin
+Agneau
+Porcelet
+Dromadaire
+Bison
+Yak
+Gnou
+Bouquetin
+Chamois
+Marmotte
+Belette
+Hermine
+Loir
+Ragondin
+Capybara
+Porc-épic
+Puma
+Panthère
+Chacal
+Coyote
+Dingo
+Wombat
+Diable de Tasmanie
+Ornithorynque
+Panda roux
+Tapir
+Phacochère
+Mammouth
+Tigre à dents de sabre
+Tyrannosaure
+Tricératops
+Ptérosaure
+Dinosaure à long cou
+Morse
+Otarie
+Baleine bleue
+Narval
+Lamantin
+Raie
+Requin-marteau
+Espadon
+Thon
+Truite
+Carpe
+Brochet
+Hareng
+Anguille
+Anguille électrique
+Sardine
+Carpe koï
+Poisson combattant
+Crevette
+Moule
+Huître
+Oursin
+Bernard-l'ermite
+Têtard
+Crapaud
+Axolotl
+Lézard
+Dragon de Komodo
+Agame barbu
+Cobra
+Serpent à sonnette
+Anaconda
+Alligator
+Merle
+Moineau
+Mésange
+Rouge-gorge
+Pie
+Corneille
+Hirondelle
+Coucou
+Rossignol
+Canari
+Cacatoès
+Ara
+Toucan
+Faucon
+Grand-duc
+Buse
+Grue
+Héron
+Caille
+Faisan
+Émeu
+Albatros
+Martin-pêcheur
+Guêpe
+Frelon
+Bourdon
+Mouche
+Mite
+Chenille
+Ver luisant
+Sauterelle
+Grillon
+Mante religieuse
+Cafard
+Lucane cerf-volant
+Bousier
+Hanneton
+Perce-oreille
+Mille-pattes
+Tique
+Puce
+Pou
+Punaise de lit
+Sangsue
+Mygale
+Veuve noire
+Faucheux
+Poisson d'argent

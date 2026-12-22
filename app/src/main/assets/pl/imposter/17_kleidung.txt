@@ -1,0 +1,116 @@
+# kleidung|Ubrania i moda|👗|0
+Dżinsy|Niebieski
+Dresy|Kanapa
+Legginsy|Obcisły
+Bojówki|Kieszenie
+Skórzane spodnie|Bawaria
+Szorty|Nogi
+Dzwony|Lata siedemdziesiąte
+Ogrodniczki|Rzemieślnik
+Kąpielówki|Basen
+Bikini|Plaża
+Strój kąpielowy|Pływanie
+T-Shirt|Bawełna
+Koszulka polo|Kołnierzyk
+Koszula|Prasowanie
+Bluzka|Elegancki
+Top|Bez rękawów
+Krótki top|Pępek
+Bluza z kapturem|Przytulny
+Sweter z dzianiny|Drapiący
+Golf|Szyja
+Kardigan|Babcia
+Kamizelka|Pod spodem
+Marynarka|Bal maturalny
+Smoking|Agent
+Garnitur|Rozmowa o pracę
+Krawat|Węzeł
+Muszka|Kelner
+Poszetka|Pierś
+Spinki do mankietów|Rękaw
+Szelki|Klaun
+Kurtka zimowa|Ocieplany
+Skórzana kurtka|Motocykl
+Kurtka dżinsowa|Naszywka
+Kurtka przeciwdeszczowa|Kaptur
+Kurtka puchowa|Pióra
+Trencz|Detektyw
+Polar|Wędrówki
+Bomberka|Pilot
+Kamizelka odblaskowa|Wypadek
+Ponczo|Meksyk
+Letnia sukienka|Przewiewny
+Suknia ślubna|Biały
+Suknia wieczorowa|Gala
+Dirndl|Fartuszek
+Spódniczka mini|Krótki
+Kilt|Szkocja
+Tutu|Balet
+Kimono|Japonia
+Szlafrok|Sauna
+Piżama|Noc
+Kombinezon|Jednoczęściowy
+Majtki|Gumka
+Bokserki|Luźny
+Stringi|Skąpy
+Stanik|Zapięcie
+Skarpetki|Para
+Podkolanówki|Piłka nożna
+Rajstopy|Oczko
+Sneakersy|Kolekcjoner
+Szpilki|Ból
+Sandały|Turyści
+Japonki|Odgłos
+Kalosze|Błoto
+Buty trekkingowe|Góra
+Kowbojki|Teksas
+Kapcie|Wejście
+Baleriny|Płaski
+Buty piłkarskie|Korki
+Buty narciarskie|Niewygodny
+Sznurowadła|Kokarda
+Rzep|Buty dziecięce
+Zamek błyskawiczny|Zacięcie
+Guzik|Przyszywanie
+Kieszeń spodni|Telefon
+Kaptur|Deszcz
+Szalik|Owijanie
+Rękawiczki|Palce
+Czapka z pomponem|Zima
+Czapka z daszkiem|Cień
+Słomkowy kapelusz|Słońce
+Cylinder|Magik
+Beret|Francja
+Opaska na czoło|Pocenie się
+Opaska do włosów|Dziewczynka
+Gumka do włosów|Kucyk
+Welon|Ślub
+Kominiarka|Napad na bank
+Kolczyki|Przekłuwanie
+Naszyjnik|Zawieszka
+Bransoletka|Przyjaźń
+Obrączka|Złoto
+Piercing|Igła
+Tatuaż|Wieczny
+Torebka|Szminka
+Nerka|Festiwal
+Torba płócienna|Zakupy
+Koszulka piłkarska|Numer
+Spodenki kolarskie|Wkładka
+Mundurek szkolny|Anglia
+Świąteczny sweter|Brzydki
+Pasujące stroje|Para
+Second-hand|Używany
+Przymierzalnia|Lustro
+Paragon|Zwrot
+Wieszak|Szafa
+Wybieg|Model
+Maszyna do szycia|Nić
+Fast Fashion|Tani
+Panterka|Dziki
+Krata|Drwal
+Paski|Marynarz
+Koszulka tie-dye|Hipis
+Jedwab|Gąsienica
+Aksamit|Miękki
+Pasek|Dziurka

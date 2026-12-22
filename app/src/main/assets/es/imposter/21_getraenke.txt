@@ -1,0 +1,131 @@
+# getraenke|Bebidas|🍹|0
+Agua del grifo|Gratis
+Agua con gas|Burbujas
+Agua sin gas|Aburrido
+Apfelschorle|Senderismo
+Zumo de manzana|Niños
+Zumo de naranja|Desayuno
+Zumo multivitaminas|Colorido
+Zumo de tomate|Avión
+Zumo de cereza|Manchas
+Mosto|Eucaristía
+Zumo de grosella|Bayas
+KiBa|Bicolor
+Zumo de zanahoria|Naranja
+Zumo de piña|Tropical
+Limonada|Verano
+Cola|Cafeína
+Cola light|Dieta
+Sprite|Transparente
+Mezzo Mix|Mezcla
+Almdudler|Austria
+Club-Mate|Hacker
+Bionade|Saúco
+Ginger Ale|Jengibre
+Tónica|Amargo
+Bitter Lemon|Cítrico
+Café con helado|Vainilla
+Espresso|Pequeño
+Capuchino|Espuma
+Latte macchiato|Capas
+Flat White|Hipster
+Café americano|Aguado
+Café de filtro|Jarra
+Café cortado|Mancha
+Iced Latte|Cubitos
+Café turco|Posos
+Pumpkin Spice Latte|Otoño
+Café instantáneo|Polvo
+Leche de avena|Vegano
+Leche de vaca|Granja
+Leche de soja|Alternativa
+Batido de plátano|Amarillo
+Batido de fresa|Rosa
+Suero de mantequilla|Ácido
+Chocolate caliente|Nata
+Milkshake|Diner
+Suero de leche|Proteína
+Ayran|Kebab
+Mango Lassi|India
+Té negro|Inglaterra
+Té verde|Asia
+Infusión de menta|Hojas
+Manzanilla|Enfermo
+Infusión de frutas|Rojo
+Chai Latte|Especias
+Matcha|Polvo
+Infusión de jengibre|Picante
+Rooibos|Sudáfrica
+Kombucha|Fermentado
+Batido de proteínas|Músculos
+Agua de coco|Isotónico
+Bebida isotónica|Deportista
+Sirope de saúco|Flores
+Pils|Tirador
+Cerveza de trigo|Levadura
+Clara|Mezcla
+Cerveza sin alcohol|Conductor
+Kölsch|Catedral
+Altbier|Düsseldorf
+Helles|Múnich
+Guinness|Irlanda
+Cerveza artesanal|Caro
+Jarra de litro|Pesado
+Vino tinto|Cena
+Vino blanco|Pescado
+Vino rosado|Terraza
+Vino con gaseosa|Palatinado
+Prosecco|Italia
+Champán|Lujo
+Federweißer|Cebolla
+Sangría|Cubo
+Vino de manzana|Fráncfort
+Sidra|Manzanas
+Hidromiel|Vikingos
+Feuerzangenbowle|Azúcar
+Ponche de huevo|Navidad
+Ponche de fresas|Frutas
+Ponche infantil|Abstemio
+Hugo|Saúco
+Lillet Wild Berry|Amigas
+Gin Tonic|Pepino
+Cuba Libre|Lima
+Whisky|Ahumado
+Vodka|Rusia
+Ron|Piratas
+Tequila|Sal
+Sambuca|Encender
+Ouzo|Griego
+Grappa|Digestión
+Absenta|Verde
+Baileys|Cremoso
+Licor de huevo|Abuela
+Malibu|Coco
+Limoncello|Amarillo
+Pfeffi|Dentífrico
+Berliner Luft|Menta
+Klopfer|Pequeño
+Ramazzotti|Hierbas
+Aguardiente de frutas|Refugio
+Korn|Norte
+Mexikaner|Tomate
+Vodka con bebida energética|Despierto
+Jägerbomb|Hundir
+Piña Colada|Coco
+Caipirinha|Brasil
+Sex on the Beach|Melocotón
+Tequila Sunrise|Degradado
+Long Island Iced Tea|Fuerte
+Margarita|Sal
+Cosmopolitan|Arándanos
+Bloody Mary|Apio
+Moscow Mule|Cobre
+Martini|Aceituna
+Negroni|Naranja
+Whiskey Sour|Clara
+Espresso Martini|Estimulante
+Ruso blanco|Nata
+Mai Tai|Sombrillita
+Mimosa|Brunch
+Granizado|Piscina
+Zumo en brik|Pajita

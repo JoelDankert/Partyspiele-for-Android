@@ -1,0 +1,226 @@
+# dinge|Objetos|🧸|0
+Guarda-chuva|Poça
+Escova de dentes|Banheiro
+Tesoura|Artesanato
+Chave|Porta
+Óculos|Nariz
+Controle remoto|Sofá
+Espelho|Rotina matinal
+Travesseiro|Fronha
+Despertador|Soneca
+Celular|Bateria
+Fones de ouvido|Bluetooth
+Notebook|Tela
+Mochila|Excursão
+Isqueiro|Vela
+Lanterna|Escuro
+Vassoura|Bruxa
+Aspirador de pó|Barulho
+Frigideira|Fogão
+Geladeira|Ímã
+Máquina de lavar|Meias
+Torradeira|Migalhas
+Micro-ondas|Esquentar
+Óculos escuros|Férias
+Relógio de pulso|Braço
+Carteira|Moedas
+Batom|Bolsa
+Balão|Festa
+Bichinho de pelúcia|Cama
+Dado|Tabuleiro
+Baralho|Embaralhar
+Bicicleta|Campainha
+Chave de fenda|Caixa de ferramentas
+Fita adesiva|Rolo
+Caneta esferográfica|Clique
+Borracha|Erro
+Régua|Matemática
+Calendário|Compromissos
+Lixeira|Tampa
+Gel de banho|Perfume
+Ferro de passar|Vincos
+Pregador de roupa|Varal
+Garrafa térmica|Quente
+Regador|Varanda
+Rede|Jardim
+Abridor de garrafas|Chaveiro
+Power bank|Na rua
+Cabo carregador|Tomada
+Xícara|Alça
+Garfo|Talher
+Panela|Vapor
+Tábua de corte|Cebolas
+Saca-rolhas|Girar
+Chaleira elétrica|Calcário
+Cafeteira|Escritório
+Liquidificador|Barulhento
+Forno|Preaquecer
+Lava-louças|Arrumar
+Esponja|Absorver
+Lancheira|Recreio
+Garrafinha de água|Esporte
+Vela|Clima
+Edredom|Aconchegante
+Colchão|Firmeza
+Tapete|Manchas
+Cortina|Luz
+Sofá|Visita
+Porta-retrato|Parede
+Vaso de flores|Frágil
+Planta de interior|Esquecer
+Cordão de luzes|Aconchegante
+Bolsa de água quente|Barriga
+Toalha|Espreguiçadeira
+Fio dental|Vão
+Barbeador|Lâmina
+Escova de cabelo|Nós
+Secador de cabelo|Barulho
+Esmalte|Secar
+Perfume|Toque
+Papel higiênico|Estoque
+Curativo|Dodói
+Lenço de papel|Chorar
+Martelo|Polegar
+Furadeira|Vizinhos
+Serra|Dentes
+Parafusadeira|Móveis
+Prego|Quadro
+Escada|Superstição
+Carrinho de mão|Empurrar
+Cortador de grama|Sábado
+Gorro|Frio
+Cinto|Calça
+Mala|Rodinhas
+Calculadora|Números
+Envelope|Saliva
+Grampeador|Papel
+Câmera|Momento
+Prato|Porcelana
+Faca|Afiado
+Colher|Sopa
+Canudo|Proibição
+Taça de vinho|Haste
+Caneca de cerveja|Baviera
+Batedor de claras|Mexer
+Rolo de massa|Biscoito
+Abridor de latas|Metal
+Espremedor de alho|Esmagar
+Ralador de queijo|Ponta do dedo
+Balança de cozinha|Gramas
+Saleiro|Pitada
+Assadeira|Biscoitos
+Papel-alumínio|Brilhante
+Pote de plástico|Sobras
+Airfryer|Moda
+Máquina de waffle|Massa
+Pegador de churrasco|Verão
+Descascador|Batatas
+Pegador de panela|Crochê
+Cesto de roupa|Pilha
+Cabide|Arara
+Guarda-roupa|Traças
+Escrivaninha|Caos
+Cadeira|Encosto
+Pufe|Confortável
+Estante de livros|Suécia
+Luminária|Interruptor
+Lâmpada|Ideia
+Televisão|Noite
+Aquecedor|Contas
+Ventilador|Calor
+Detector de fumaça|Apitar
+Filtro de linha|Extensão
+Campainha|Visita
+Capacho|Bem-vindo
+Caixa de correio|Fenda
+Banheira|Espuma
+Escova de privada|Impopular
+Pia|Ralo
+Sabonete|Escorregadio
+Xampu|Caspa
+Desodorante|Axila
+Protetor solar|Fator
+Cotonete|Ouvido
+Pinça|Sobrancelhas
+Modelador de cachos|Calor
+Rímel|À prova d'água
+Lixa de unha|Áspero
+Termômetro|Doente
+Absorvente interno|Mensal
+Comprimido|Engolir
+Muletas|Gesso
+Cadeira de rodas|Rampa
+Aparelho dentário|Adolescente
+Lentes de contato|Líquido
+Carteira de identidade|Foto
+Passaporte|Fronteira
+Cartão de crédito|Plástico
+Cofrinho|Quebrar
+Aliança|Ouro
+Colar|Pingente
+Luvas|Neve
+Cachecol|Estádio
+Tênis|Colecionador
+Chinelos|Praia
+Salto alto|Bolhas
+Galochas|Lama
+Gravata|Escritório
+Biquíni|Bronzear
+Calça de moletom|Preguiça
+Calça jeans|Azul
+Moletom|Capuz
+Sutiã|Fecho
+Pochete|Anos noventa
+Ecobag|Compras
+Saco de dormir|Acampar
+Colchão inflável|Bombear
+Isolante térmico|Festival
+Canivete|Suíça
+Binóculo|Distância
+Bússola|Norte
+Mapa|Dobrar
+Globo terrestre|Girar
+Fósforos|Atrito
+Churrasqueira|Fumaça
+Espreguiçadeira|Reservar
+Anão de jardim|Careta
+Pá|Cavar
+Machado|Filme de terror
+Metro dobrável|Medir
+Nível de bolha|Reto
+Parafuso|Rosca
+Supercola|Dedos
+Extintor de incêndio|Emergência
+Triângulo de sinalização|Pane
+Raspador de gelo|De manhã
+Cadeirinha infantil|Banco traseiro
+Pneu|Perfil
+Volante|Buzina
+Patinete elétrico|Calçada
+Carrinho de bebê|Empurrar
+Chupeta|Bebê
+Drone|Hélice
+Impressora|Cartucho
+Mouse|Clique
+Pen drive|Memória
+Smartwatch|Passos
+Videogame|Controle
+Disco de vinil|Nostalgia
+Caixa de som|Grave
+Microfone|Palco
+Marca-texto|Neon
+Caneta-tinteiro|Escrita
+Caderninho|Pensamentos
+Clipe de papel|Entortar
+Furador|Confete
+Post-it|Amarelo
+Apontador|Madeira
+Compasso|Círculo
+Lupa|Detetive
+Cubo mágico|Cores
+Lego|Descalço
+Boneca|Assustador
+Globo de neve|Sacudir
+Estrelinha|Faíscas
+Cinzeiro|Fumante
+Apito|Estridente

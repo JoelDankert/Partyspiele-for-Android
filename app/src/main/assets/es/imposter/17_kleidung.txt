@@ -1,0 +1,116 @@
+# kleidung|Ropa y moda|👗|0
+Vaqueros|Azul
+Pantalón de chándal|Sofá
+Leggings|Ajustado
+Pantalón cargo|Bolsillos
+Lederhose|Baviera
+Pantalón corto|Piernas
+Pantalón de campana|Setenta
+Pantalón de peto|Obrero
+Bañador de hombre|Piscina
+Bikini|Playa
+Bañador de mujer|Nadar
+Camiseta|Algodón
+Polo|Cuello
+Camisa|Planchar
+Blusa|Elegante
+Top|Tirantes
+Camiseta corta|Ombligo
+Sudadera con capucha|Cómodo
+Jersey de punto|Áspero
+Cuello alto|Garganta
+Rebeca|Abuela
+Chaleco|Debajo
+Americana|Graduación
+Esmoquin|Agente
+Traje|Entrevista
+Corbata|Nudo
+Pajarita|Camarero
+Pañuelo de bolsillo|Pecho
+Gemelos|Mangas
+Tirantes|Payaso
+Chaqueta de invierno|Forrado
+Chaqueta de cuero|Moto
+Chaqueta vaquera|Parches
+Chubasquero|Capucha
+Plumífero|Relleno
+Gabardina|Detective
+Forro polar|Senderismo
+Cazadora bómber|Piloto
+Chaleco reflectante|Accidente
+Poncho|México
+Vestido de verano|Ligero
+Vestido de novia|Blanco
+Vestido de noche|Gala
+Dirndl|Delantal
+Minifalda|Corto
+Kilt|Escocia
+Tutú|Ballet
+Kimono|Japón
+Albornoz|Sauna
+Pijama|Noche
+Mono|Entero
+Calzoncillos|Elástico
+Bóxers|Ancho
+Tanga|Escueto
+Sujetador|Cierre
+Calcetines|Par
+Medias hasta la rodilla|Fútbol
+Medias|Carrera
+Zapatillas|Coleccionista
+Tacones|Dolor
+Sandalias|Turistas
+Chanclas|Ruido
+Botas de agua|Barro
+Botas de senderismo|Montaña
+Botas de vaquero|Texas
+Zapatillas de estar por casa|Entrada
+Bailarinas|Plano
+Botas de fútbol|Tacos
+Botas de esquí|Incómodo
+Cordones|Lazo
+Velcro|Niños
+Cremallera|Atascarse
+Botón|Coser
+Bolsillo del pantalón|Móvil
+Capucha|Lluvia
+Bufanda|Enrollar
+Guantes|Dedos
+Gorro con pompón|Invierno
+Gorra|Visera
+Sombrero de paja|Sol
+Chistera|Mago
+Boina|Francia
+Cinta para la frente|Sudar
+Diadema|Niña
+Goma del pelo|Coleta
+Velo|Boda
+Pasamontañas|Atracador
+Pendientes|Perforar
+Collar|Colgante
+Pulsera|Amistad
+Alianza|Oro
+Piercing|Aguja
+Tatuaje|Eterno
+Bolso|Pintalabios
+Riñonera|Festival
+Bolsa de tela|Compra
+Camiseta de equipo|Número
+Culote de ciclismo|Acolchado
+Uniforme escolar|Inglaterra
+Jersey navideño|Feo
+Ir conjuntados|Parejita
+Segunda mano|Usado
+Probador|Espejo
+Tique de compra|Cambio
+Percha|Armario
+Pasarela|Modelo
+Máquina de coser|Hilo
+Moda rápida|Barato
+Estampado de leopardo|Salvaje
+Estampado de cuadros|Leñador
+Rayas|Marinero
+Camiseta tie-dye|Hippie
+Seda|Oruga
+Terciopelo|Suave
+Cinturón|Agujero

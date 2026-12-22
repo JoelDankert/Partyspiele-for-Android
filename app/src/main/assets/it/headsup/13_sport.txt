@@ -1,0 +1,141 @@
+# sport|Sport|⚽
+Calcio
+Pallamano
+Basket
+Pallavolo
+Beach volley
+Tennis
+Ping pong
+Badminton
+Squash
+Padel
+Golf
+Minigolf
+Hockey su prato
+Hockey su ghiaccio
+Football americano
+Rugby
+Baseball
+Cricket
+Pallanuoto
+Nuoto
+Tuffi
+Nuoto sincronizzato
+Immersioni
+Surf
+Windsurf
+Kitesurf
+Stand up paddle
+Canottaggio
+Canoa
+Vela
+Sci nautico
+Sci
+Snowboard
+Sci di fondo
+Salto con gli sci
+Biathlon
+Slittino
+Bob
+Curling
+Pattinaggio artistico
+Pattinaggio su ghiaccio
+Pattinaggio in linea
+Skateboard
+Corsa ciclistica
+Mountain bike
+BMX
+Maratona
+Sprint
+Corsa a ostacoli
+Staffetta
+Salto in lungo
+Salto in alto
+Salto con l'asta
+Lancio del peso
+Lancio del giavellotto
+Lancio del disco
+Lancio del martello
+Triathlon
+Ginnastica artistica
+Ginnastica a corpo libero
+Trampolino elastico
+Sbarra
+Trave
+Parallele
+Pugilato
+Kickboxing
+Judo
+Karate
+Taekwondo
+Lotta
+Lotta sumo
+Wrestling
+Scherma
+Tiro con l'arco
+Equitazione
+Polo
+Formula 1
+Motocross
+Go-kart
+Arrampicata
+Bouldering
+Paracadutismo
+Bungee jumping
+Parapendio
+Parkour
+Yoga
+Pilates
+Zumba
+CrossFit
+Spinning
+Bodybuilding
+Sollevamento pesi
+Panca piana
+Squat
+Flessioni
+Trazione alla sbarra
+Addominali
+Plank
+Salto della corda
+Jumping jack
+Danza classica
+Breakdance
+Cheerleading
+Freccette
+Biliardo
+Bowling
+Birilli
+Pétanque
+Frisbee
+Tiro alla fune
+Palla avvelenata
+Brennball
+Giochi sportivi studenteschi
+Olimpiadi
+Mondiali
+Champions League
+Arbitro
+Portiere
+Calcio di rigore
+Fuorigioco
+Cartellino rosso
+Calcio d'angolo
+Rimessa laterale
+Autogol
+Rovesciata
+VAR
+Intervallo
+Tempi supplementari
+Maglia
+Fischietto
+Medaglia d'oro
+Premiazione
+Curva dei tifosi
+Ola
+Dolori muscolari
+Fitta al fianco
+Doping
+Allenatore
+Manubrio
+Tapis roulant

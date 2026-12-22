@@ -1,0 +1,190 @@
+# berufe|Jobs|👷|0
+Firefighter|Ladder
+Police officer|Patrol
+Doctor|Coat
+Nurse|Shift
+Teacher|Blackboard
+Cook|Apron
+Baker|Flour
+Hairdresser|Blow-dryer
+Pilot|Cockpit
+Flight attendant|Uniform
+Astronaut|Weightless
+Detective|Magnifier
+Mail carrier|Bicycle
+Chimney sweep|Soot
+DJ|Nightlife
+Farmer|Field
+Referee|Whistle
+Veterinarian|Syringe
+Dentist|Drill
+Lawyer|Court
+Judge|Gavel
+Mechanic|Workshop
+Electrician|Cable
+Plumber|Pipe
+Gardener|Hedge
+Waiter|Tip
+Bartender|Shaker
+Taxi driver|Backseat
+Bus driver|Stop
+Train driver|Signal
+Cashier|Scanner
+Model|Runway
+Actor|Stage
+Singer|Microphone
+Influencer|Collab
+Journalist|Interview
+Photographer|Flash
+Architect|Blueprint
+Programmer|Keyboard
+Banker|Tie
+Butcher|Counter
+Soldier|Barracks
+Undertaker|Coffin
+Paramedic|Siren
+Midwife|Birth
+Psychologist|Couch
+Tattoo artist|Needle
+Personal Trainer|Motivation
+Magician|Top hat
+Lifeguard|Whistle
+Surgeon|Gloves
+Pharmacist|Drawer
+Physical therapist|Stretching
+Optician|Letters
+Preschool teacher|Crafts
+Professor|Lecture
+Janitor|Keyring
+Secretary|Phone
+Cleaner|Bucket
+Garbage collector|Orange
+Painter|White
+Roofer|Height
+Bricklayer|Trowel
+Carpenter|Shavings
+Welder|Sparks
+Tailor|Tape
+Shoemaker|Sole
+Goldsmith|Ring
+Watchmaker|Precision
+Tiler|Grout
+Florist|Bouquet
+Forest ranger|Lookout
+Hunter|Dawn
+Fisherman|Trawler
+Winemaker|Slope
+Beekeeper|Veil
+Brewer|Kettle
+Pastry chef|Decoration
+Pizza delivery driver|Doorbell
+Package courier|Rush
+Truck driver|Rest stop
+Captain|Command
+Sailor|Knots
+Driving instructor|Passenger
+Air traffic controller|Radar
+Politician|Promises
+German chancellor|Berlin
+Interpreter|Headphones
+Author|Paper
+Comedian|Audience
+Director|Instructions
+TV host|Cards
+Bouncer|Selection
+Croupier|Chips
+Real estate agent|Viewing
+Tax advisor|Receipts
+Secret agent|Disguise
+Principal|Authority
+Student teacher|Observation
+Librarian|Quiet
+Scientist|Lab
+Chemist|Test tube
+Physicist|Formulas
+Mathematician|Proof
+Biologist|Microscope
+Archaeologist|Brush
+Historian|Past
+Meteorologist|Forecast
+Engineer|Technology
+Dermatologist|Cream
+Pediatrician|Fever
+Eye doctor|Drops
+Orthopedist|Back
+Radiologist|Rays
+Geriatric nurse|Care
+Speech therapist|Pronunciation
+Beautician|Mask
+Massage therapist|Oil
+Yoga teacher|Breathing
+Pro soccer player|Transfer
+Race car driver|Risk
+Bodyguard|Sunglasses
+Police detective|Murder
+Medical examiner|Corpse
+Prosecutor|Charges
+Notary|Seal
+Prison guard|Keys
+Customs officer|Border
+Mayor|Ribbon
+Diplomat|Negotiation
+Pastor|Sermon
+Nun|Robe
+Pope|Balcony
+Press secretary|Statement
+Management consultant|Slides
+Accountant|Numbers
+Insurance agent|Doorstep
+Car salesman|Test drive
+Stockbroker|Prices
+Startup founder|Risk
+HR manager|Application
+Intern|Coffee
+Working student|Part-time
+Call center agent|Headset
+Graphic designer|Logo
+YouTuber|Clicks
+Streamer|Chat
+News anchor|Serious
+Voice actor|Dubbing
+Camera operator|Tripod
+Stuntman|Danger
+Makeup artist|Brush
+Musician|Tour
+Rapper|Rhymes
+Conductor|Baton
+Ballerina|Discipline
+Clown|Nose
+Sculptor|Stone
+Wedding planner|Perfection
+Fortune teller|Ball
+Tour guide|Group
+Receptionist|Keycard
+Hotel maid|Sheets
+Dishwasher|Career
+Sommelier|Tasting
+Ice cream vendor|Cone
+Barista|Froth
+Restaurant critic|Review
+Streetcar driver|Rails
+Ticket inspector|Fare-dodging
+Bike courier|Hurry
+Train conductor|Whistle
+Construction worker|Helmet
+Crane operator|Overview
+Miner|Darkness
+Lumberjack|Ax
+Blacksmith|Anvil
+Glazier|Shards
+Locksmith|Rip-off
+Window cleaner|Streak-free
+Exterminator|Vermin
+Zookeeper|Feeding
+Dog trainer|Treat
+Babysitter|Evening
+Butler|Tray
+Nanny|Toddlers
+Social worker|Support
+Aid worker|Abroad
+Shepherd|Flock

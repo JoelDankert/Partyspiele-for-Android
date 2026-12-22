@@ -1,0 +1,131 @@
+# getraenke|Napoje|🍹|0
+Woda z kranu|Darmowy
+Woda gazowana|Bąbelki
+Woda niegazowana|Nudny
+Sok jabłkowy z wodą gazowaną|Wędrówki
+Sok jabłkowy|Dzieci
+Sok pomarańczowy|Śniadanie
+Sok multiwitaminowy|Kolorowy
+Sok pomidorowy|Samolot
+Sok wiśniowy|Plamy
+Sok winogronowy|Komunia
+Sok porzeczkowy|Owoce jagodowe
+KiBa|Dwukolorowy
+Sok marchewkowy|Pomarańczowy
+Sok ananasowy|Tropikalny
+Lemoniada|Lato
+Cola|Kofeina
+Cola light|Dieta
+Sprite|Przezroczysty
+Mezzo Mix|Mieszanka
+Almdudler|Austria
+Club-Mate|Haker
+Bionade|Czarny bez
+Ginger Ale|Imbir
+Tonik|Gorzki
+Bitter Lemon|Cytrusy
+Kawa mrożona|Wanilia
+Espresso|Mały
+Cappuccino|Pianka
+Latte macchiato|Warstwy
+Flat White|Hipster
+Americano|Rozcieńczony
+Kawa przelewowa|Dzbanek
+Espresso Macchiato|Plamka
+Iced Latte|Kostki lodu
+Kawa po turecku|Fusy
+Pumpkin Spice Latte|Jesień
+Kawa rozpuszczalna|Proszek
+Mleko owsiane|Wegański
+Mleko krowie|Gospodarstwo
+Mleko sojowe|Alternatywa
+Mleko bananowe|Żółty
+Mleko truskawkowe|Różowy
+Maślanka|Kwaskowy
+Gorąca czekolada|Śmietana
+Shake mleczny|Diner
+Serwatka|Białko
+Ayran|Kebab
+Mango Lassi|Indie
+Czarna herbata|Anglia
+Zielona herbata|Azja
+Herbata miętowa|Liście
+Herbata rumiankowa|Chory
+Herbata owocowa|Czerwony
+Chai Latte|Przyprawy
+Matcha|Proszek
+Herbata imbirowa|Ostry
+Rooibos|RPA
+Kombucha|Fermentowany
+Shake proteinowy|Mięśnie
+Woda kokosowa|Izotoniczny
+Napój izotoniczny|Sportowiec
+Syrop z czarnego bzu|Kwiaty
+Pils|Nalewanie
+Piwo pszeniczne|Drożdże
+Radler|Rower
+Piwo bezalkoholowe|Kierowca
+Kölsch|Katedra
+Altbier|Düsseldorf
+Helles|Monachium
+Guinness|Irlandia
+Piwo kraftowe|Drogi
+Litrowy kufel|Ciężki
+Czerwone wino|Kolacja
+Białe wino|Ryba
+Różowe wino|Taras
+Szprycer|Palatynat
+Prosecco|Włochy
+Szampan|Luksus
+Federweißer|Placek cebulowy
+Sangria|Wiadro
+Wino jabłkowe|Frankfurt
+Cydr|Jabłka
+Miód pitny|Wikingowie
+Feuerzangenbowle|Głowa cukru
+Poncz jajeczny|Jarmark bożonarodzeniowy
+Poncz truskawkowy|Owoce
+Poncz dla dzieci|Bezalkoholowy
+Hugo|Czarny bez
+Lillet Wild Berry|Babski wieczór
+Gin z tonikiem|Ogórek
+Cuba Libre|Limonka
+Whisky|Dymny
+Wódka|Rosja
+Rum|Piraci
+Tequila|Sól
+Sambuca|Podpalanie
+Ouzo|Grek
+Grappa|Trawienie
+Absynt|Zielony
+Baileys|Kremowy
+Ajerkoniak|Babcia
+Malibu|Kokos
+Limoncello|Żółty
+Pfeffi|Pasta do zębów
+Berliner Luft|Mięta
+Klopfer|Mały
+Ramazzotti|Zioła
+Obstler|Schronisko górskie
+Korn|Północne Niemcy
+Mexikaner|Pomidor
+Wódka z energetykiem|Pobudzony
+Jägerbomb|Zatapianie
+Piña Colada|Ananas
+Caipirinha|Brazylia
+Sex on the Beach|Brzoskwinia
+Tequila Sunrise|Przejście kolorów
+Long Island Iced Tea|Mocny
+Margarita|Solny brzeg
+Cosmopolitan|Żurawina
+Krwawa Mary|Seler
+Moscow Mule|Miedziany kubek
+Martini|Oliwka
+Negroni|Pomarańcza
+Whiskey Sour|Białko
+Espresso Martini|Pobudka
+White Russian|Śmietanka
+Mai Tai|Parasolka
+Mimosa|Brunch
+Granita|Basen
+Soczek w kartoniku|Słomka

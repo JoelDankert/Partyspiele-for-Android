@@ -1,0 +1,188 @@
+# orte|Lugares|📍|0
+Estación de tren|Vías
+Aeropuerto|Maleta
+Cine|Pantalla
+Piscina al aire libre|Quemadura
+Hospital|Urgencias
+Supermercado|Caja
+Panadería|Bollos
+Biblioteca|Silencio
+Museo|Exposición
+Gimnasio|Pesas
+Playa|Arena
+Camping|Tienda
+Parque de atracciones|Cola
+Zoo|Recinto
+Mercado navideño|Caseta
+Festival|Barro
+Discoteca|Portero
+Bar|Mostrador
+Terraza de cerveza|Castaños
+Gasolinera|Snacks
+Ferretería|Tornillos
+Cementerio|Velas
+Iglesia|Campanas
+Colegio|Recreo
+Universidad|Comedor
+Coctelería|Pajita
+Cárcel|Rejas
+Ayuntamiento|Sello
+Oficina de correos|Cola
+Lavandería|Tambor
+Parque infantil|Arenero
+Crucero|Bufé
+Estación de esquí|Telesilla
+Refugio de montaña|Senderismo
+Granja|Tractor
+Autopista|Atasco
+Parking|Tique
+Hotel|Recepción
+Albergue juvenil|Litera
+Escape Room|Enigma
+Bolera|Zapatos
+Rocódromo|Cuerda
+Sauna|Sudar
+Estadio|Grada
+Teatro|Telón
+Consulta médica|Espera
+Bosque|Setas
+Isla|Palmeras
+Faro|Costa
+Heladería|Verano
+Kebab|Madrugada
+Restaurante|Reserva
+Cafetería|Tarta
+Quiosco|Calderilla
+Farmacia|Receta
+Droguería|Estanterías
+Tienda de muebles|Flechas
+Mercadillo|Regatear
+Centro comercial|Escaleras
+Librería|Curiosear
+Guardería|Botas
+Aula magna|Asientos
+Oficina|Impresora
+Obra|Ruido
+Fábrica|Cinta
+Comisaría|Denuncia
+Sala de juicios|Sentencia
+Oficina municipal|Paciencia
+Banco|Bóveda
+Garaje subterráneo|Barrera
+Parada de autobús|Esperar
+Metro|Apretujones
+Área de servicio|Escala
+Puerto|Grúas
+Puente|Cruce
+Castillo|Caballero
+Palacio|Esplendor
+Acuario|Cristal
+Planetario|Cúpula
+Circo|Pista
+Feria|Boletos
+Casino|Suerte
+Minigolf|Obstáculo
+Parque de trampolines|Brincar
+Pista de patinaje|Invierno
+Escuela de baile|Pasos
+Peluquería|Capa
+Salón de uñas|Color
+Estudio de tatuajes|Dolor
+Desierto|Vacío
+Jungla|Lianas
+Cueva|Eco
+Volcán|Ceniza
+Lago|Embarcadero
+Desván|Polvo
+Cuarto de baño|Azulejos
+Cocina|Olor
+Dormitorio|Privado
+Sótano|Telarañas
+Balcón|Vistas
+Garaje|Coche
+Escalera del edificio|Vecinos
+Ascensor|Silencio
+Piso compartido|Limpieza
+Residencia universitaria|Cocina
+Huerto urbano|Enano
+Invernadero|Tomates
+Casa del árbol|Infancia
+Sala de profesores|Café
+Pabellón deportivo|Colchonetas
+Vestuario|Taquilla
+Patio del colegio|Pandilla
+Comedor universitario|Bandeja
+Laboratorio|Bata
+Oficina diáfana|Llamadas
+Punto limpio|Contenedor
+Carnicería|Embutido
+Puesto de comida asiática|Fideos
+Pizzeria|Horno
+Restaurante de comida rápida|Bandeja
+Bar de cachimbas|Niebla
+Mercado semanal|Verdura
+Oktoberfest|Traje
+Tienda de ropa|Probarse
+Zapatería|Cajas
+Joyería|Brillar
+Protectora de animales|Adopción
+Viñedo|Vides
+Maizal|Perderse
+Taller|Aceite
+Túnel de lavado|Cepillos
+Autoescuela|Teoría
+Avión|Turbulencias
+ICE|Retraso
+Ferri|Travesía
+Submarino|Presión
+Estación espacial|Ingravidez
+Luna|Cráter
+Parque de bomberos|Alarma
+Cuartel|Formación
+Residencia de ancianos|Bingo
+Búnker|Hormigón
+Centro de donación de sangre|Aguja
+Registro civil|Firma
+Embajada|Visado
+Bundestag|Debate
+Mezquita|Alfombra
+Monasterio|Silencio
+Templo|Columnas
+Pirámide|Faraón
+Ruina|Deterioro
+Monumento|Pedestal
+Mirador|Escaleras
+Plaza del mercado|Fuente
+Zona peatonal|Músicos
+Rotonda|Prioridad
+Túnel|Oscuro
+Paso de cebra|Respeto
+Pista de baile|Bola
+Sala de conciertos|Bis
+Ópera|Aria
+Estudio de televisión|Focos
+Salón recreativo|Máquinas
+Parque acuático|Tobogán
+Circuito de karts|Neumáticos
+Campo de golf|Césped
+Skatepark|Ruedas
+Campo de fútbol de barrio|Porterías
+Parque de aventura|Arnés
+Spa|Albornoz
+Solárium|Bronceado
+Safari|Jeep
+Polo Norte|Brújula
+Cascada|Rumor
+Glaciar|Derretirse
+Pantano|Hundirse
+Oasis|Camello
+Acantilado|Abismo
+Cima|Cruz
+Prado|Pícnic
+Río|Corriente
+Parque municipal|Patos
+Baño|Cisterna
+Escena del crimen|Precinto
+Tienda de recuerdos|Kitsch
+Copistería|Tesis
+Tienda de segunda mano|Vintage

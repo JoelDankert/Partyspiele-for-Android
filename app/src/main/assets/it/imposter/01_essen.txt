@@ -1,0 +1,199 @@
+# essen|Cibo e bevande|🍕|0
+Pizza|Forno
+Kebab|Notte
+Currywurst|Chiosco
+Sushi|Riso
+Spaghetti|Pomodoro
+Patatine fritte|Sale
+Hamburger|Panino
+Lasagne|Strati
+Schnitzel|Limone
+Raclette|Capodanno
+Fonduta|Spiedino
+Brezel|Panetteria
+Croissant|Colazione
+Pancake|Domenica
+Waffle|Cuore
+Popcorn|Salato
+Spätzle|Svevia
+Insalata di patate|Grigliata
+Tiramisù|Dessert
+Nutella|Barattolo
+Avocado|Toast
+Ramen|Ciotola
+Tacos|Piccante
+Caffè|Chicco
+Birra|Cassa
+Vino|Tappo
+Aperol Spritz|Estate
+Vin brulé|Tazza
+Spezi|Arancia
+Energy drink|Lattina
+Smoothie|Frullatore
+Gelato|Pallina
+Orsetti gommosi|Sacchetto
+Patatine|Divano
+Cioccolato|Tavoletta
+Muesli|Latte
+Uova strapazzate|Padella
+Miele|Appiccicoso
+Banana|Buccia
+Anguria|Semi
+Fragola|Panna
+Limone|Aspro
+Aglio|Vampiro
+Senape|Würstel
+Gulasch|Ungheria
+Maultaschen|Brodo
+Lebkuchen|Avvento
+Kaiserschmarrn|Alpi
+Bratwurst|Carbonella
+Cocco|Palma
+Cheesecake|Quark
+Strudel di mele|Cannella
+Torta Foresta Nera|Grappa
+Krapfen|Ripieno
+Donut|Buco
+Muffin|Pirottino
+Brownie|Teglia
+Riso al latte|Infanzia
+Semolino dolce|Cucchiaio
+Zuppa di pomodoro|Lattina
+Zuppa di zucca|Autunno
+Zuppa di lenticchie|Piatto
+Falafel|Vegetariano
+Hummus|Salsa
+Bruschetta|Antipasto
+Risotto|Mescolare
+Gnocchi|Patata
+Ravioli|Campeggio
+Leberkäse|Macelleria
+Weißwurst|Mattina
+Polpetta|Mensa
+Nuggets di pollo|Salsa
+Bastoncini di pesce|Congelatore
+Involtini di manzo|Nonni
+Crauti|Botte
+Cavolo rosso|Banchetto
+Asparagi|Stagione
+Broccoli|Verde
+Carota|Sgranocchiare
+Cetriolo|Insalata
+Cipolla|Lacrime
+Mais|Pannocchia
+Ananas|Litigio
+Mango|Tropicale
+Ketchup|Bottiglia
+Maionese|Grasso
+Burro d'arachidi|America
+Marmellata|Conserva
+Mozzarella|Palla
+Yogurt|Vasetto
+Cacao|Inverno
+Tè freddo|Pesca
+Bubble tea|Moda
+Mojito|Menta
+Spumante|Brindisi
+Carbonara|Pancetta
+Mac and cheese|America
+Pad thai|Wok
+Curry|Spezia
+Involtino primavera|Croccante
+Burrito|Arrotolato
+Nachos|Cinema
+Quesadilla|Messico
+Paella|Spagna
+Tapas|Condividere
+Gyros|Grecia
+Tzatziki|Alito
+Lahmacun|Arrotolato
+Börek|Sfoglia
+Baklava|Pistacchi
+Bistecca|Sangue
+Spareribs|Dita
+Chili con carne|Fagioli
+Hot dog|Svezia
+Club sandwich|Triangolare
+Bagel|Buco
+Toast Hawaii|Gratinato
+Flammkuchen|Sottile
+Torta di cipolle|Autunno
+Frittelle di patate|Mele
+Patate saltate|Padella
+Canederli|Rotondo
+Königsberger Klopse|Capperi
+Arrosto di maiale|Crosta
+Stinco di maiale|Oktoberfest
+Mettbrötchen|Crudo
+Leberwurst|Spalmare
+Salame|Fette
+Uovo al tegamino|Tuorlo
+Omelette|Piegato
+Porridge|Avena
+Cornflakes|Ciotola
+Salmone|Affumicare
+Gamberi|Mare
+Tonno|Scatoletta
+Tofu|Vegano
+Feta|Salamoia
+Camembert|Puzza
+Parmigiano|Grattugiare
+Burro|Spalmare
+Riso|Contorno
+Funghi|Raccogliere
+Peperone|Colorato
+Pomodoro|Rosso
+Spinaci|Popeye
+Cavolfiore|Bianco
+Melanzana|Emoji
+Zucchina|Orto
+Zucca|Intagliare
+Ravanello|Piccante
+Olive|Mediterraneo
+Cavoletti di Bruxelles|Amaro
+Patata dolce|Arancione
+Mela|Albero
+Pera|Frutta
+Ciliegia|Nocciolo
+Uva|Vite
+Pesca|Vellutato
+Kiwi|Peloso
+Lampone|Cespuglio
+Melagrana|Schizzare
+Datteri|Deserto
+Noce|Schiacciare
+Liquirizia|Gusti
+Zucchero filato|Giostre
+Lecca-lecca|Bastoncino
+Gomma da masticare|Bolla
+Marshmallow|Falò
+Spaghettieis|Gelateria
+Schokokuss|Schiuma
+Spekulatius|Dicembre
+Stollen|Zucchero
+Vanillekipferl|Mezzaluna
+Bienenstich|Mandorle
+Donauwelle|Ciliegie
+Rote Grütze|Bacche
+Panna cotta|Italia
+Crème brûlée|Fiamma
+Macarons|Parigi
+Girella alla cannella|Lievito
+Budino di gelatina|Tremolare
+Coca-Cola|Caffeina
+Apfelschorle|Sete
+Limonata|Frizzare
+Succo d'arancia|Spremere
+Matcha|Polvere
+Cappuccino|Schiuma
+Espresso|Piccolo
+Tè alla menta|Raffreddore
+Radler|Miscela
+Weizenbier|Baviera
+Gin tonic|Ginepro
+Tequila|Sale
+Vodka|Russia
+Jägermeister|Erbe
+Whisky|Scozia
+Piña colada|Caraibi
+Cuba libre|Lime

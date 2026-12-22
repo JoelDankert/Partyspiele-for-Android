@@ -1,0 +1,281 @@
+# berufe|Jobs|👷
+Doctor
+Dentist
+Nurse
+Vet
+Police officer
+Firefighter
+Teacher
+Preschool teacher
+Baker
+Butcher
+Cook
+Waiter
+Bartender
+Hairdresser
+Pilot
+Flight attendant
+Captain
+Train driver
+Bus driver
+Taxi driver
+Mail carrier
+Package courier
+Construction worker
+Electrician
+Plumber
+Roofer
+Carpenter
+Painter
+Gardener
+Farmer
+Forest ranger
+Chimney sweep
+Garbage collector
+Mechanic
+Programmer
+Lawyer
+Judge
+Banker
+Tax advisor
+Journalist
+Photographer
+Actor
+Singer
+DJ
+Model
+Influencer
+YouTuber
+Astronaut
+Scientist
+Detective
+Soldier
+Bodyguard
+Bouncer
+Cashier
+Janitor
+Librarian
+Tattoo artist
+Personal trainer
+Mayor
+Chancellor
+Magician
+Clown
+Referee
+Undertaker
+Paramedic
+Architect
+Surgeon
+Midwife
+Psychologist
+Physical therapist
+Pharmacist
+Optician
+Zookeeper
+Pastry chef
+Ice cream vendor
+Barista
+Beekeeper
+Fisherman
+Hunter
+Florist
+Tailor
+Shoemaker
+Goldsmith
+Blacksmith
+Bricklayer
+Crane operator
+Truck driver
+Air traffic controller
+Engineer
+Mathematician
+Professor
+Archaeologist
+Politician
+Diplomat
+Secret agent
+Prosecutor
+Bailiff
+Real estate agent
+Insurance agent
+Car salesman
+Driving instructor
+Ski instructor
+Pool attendant
+Tour guide
+Receptionist
+Cleaner
+Window cleaner
+Director
+Stunt performer
+Comedian
+Writer
+TV host
+Conductor
+Fashion designer
+Makeup artist
+Pro soccer player
+Race car driver
+Pastor
+Interpreter
+Beautician
+Dancer
+Musician
+Rapper
+Music producer
+Sound engineer
+Cameraman
+Screenwriter
+Stage makeup artist
+Voice actor
+Comic artist
+Illustrator
+Graphic designer
+Sculptor
+Potter
+Glassblower
+Puppeteer
+Ventriloquist
+Acrobat
+Circus animal trainer
+Psychic
+News anchor
+Radio host
+War correspondent
+Paparazzo
+Podcaster
+Streamer
+Social media manager
+Game developer
+Web designer
+Hacker
+IT support
+Management consultant
+Startup founder
+CEO
+HR manager
+Secretary
+Intern
+Apprentice
+Working student
+Works council
+Accountant
+Stockbroker
+Notary
+Police inspector
+Crime scene technician
+Prison guard
+Customs officer
+Store detective
+Meter maid
+Doorman
+Auctioneer
+Museum guard
+Historian
+Biologist
+Chemist
+Physicist
+Geologist
+Meteorologist
+Philosopher
+Bookseller
+Principal
+PE teacher
+Tutor
+Pediatrician
+Dermatologist
+Eye doctor
+Gynecologist
+Anesthesiologist
+Radiologist
+Family doctor
+Medical assistant
+Geriatric nurse
+Social worker
+Outreach worker
+Speech therapist
+Massage therapist
+Nutritionist
+Yoga teacher
+Tennis coach
+Dance teacher
+Riding instructor
+Surf instructor
+Diving instructor
+Mountain guide
+Soccer coach
+Professional boxer
+Jockey
+Ball boy
+Sports commentator
+Esports player
+Resort entertainer
+Butler
+Nanny
+Au pair
+Babysitter
+Dog sitter
+Dog trainer
+Shepherd
+Winemaker
+Brewer
+Sommelier
+Pizza maker
+Döner seller
+Michelin-starred chef
+Dishwasher
+Asparagus picker
+Market crier
+Kiosk owner
+Warehouse worker
+Forklift driver
+Mover
+Bike courier
+Pizza delivery driver
+Streetcar driver
+Train conductor
+Sailor
+Pirate
+Lighthouse keeper
+Lifeguard
+Helicopter pilot
+Miner
+Welder
+Tiler
+Scaffolder
+Glazier
+Metalworker
+Watchmaker
+Jeweler
+Interior designer
+Construction manager
+Scrap dealer
+Sewer worker
+Street sweeper
+Exterminator
+Lumberjack
+Gravedigger
+Monk
+Nun
+Pope
+Executioner
+Knight
+Alchemist
+Court jester
+King
+Lobbyist
+Press secretary
+Foreign minister
+Drag queen
+Wedding planner
+Wedding officiant
+Event manager
+Nail artist
+Perfumer
+Stylist
+Food taster
+Food inspector
+Ticket taker
+Locksmith
+Call center agent
+Lottery presenter

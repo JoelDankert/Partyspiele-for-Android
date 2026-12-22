@@ -1,0 +1,370 @@
+# orte|Luoghi e Paesi|🌍
+Germania
+Austria
+Svizzera
+Francia
+Italia
+Spagna
+Portogallo
+Grecia
+Turchia
+Paesi Bassi
+Inghilterra
+Irlanda
+Svezia
+Norvegia
+Islanda
+Polonia
+Croazia
+Russia
+Egitto
+Marocco
+Sudafrica
+Stati Uniti
+Canada
+Messico
+Brasile
+Argentina
+Giappone
+Cina
+India
+Thailandia
+Australia
+Nuova Zelanda
+Berlino
+Amburgo
+Monaco di Baviera
+Colonia
+Francoforte
+Stoccarda
+Dresda
+Lipsia
+Düsseldorf
+Costanza
+Parigi
+Londra
+Roma
+Venezia
+Barcellona
+Maiorca
+Ibiza
+Amsterdam
+Vienna
+Praga
+New York
+Las Vegas
+Los Angeles
+Hawaii
+Dubai
+Tokyo
+Bali
+Maldive
+Torre Eiffel
+Porta di Brandeburgo
+Duomo di Colonia
+Castello di Neuschwanstein
+Statua della Libertà
+Colosseo
+Torre di Pisa
+Piramidi di Giza
+Grande Muraglia cinese
+Big Ben
+Taj Mahal
+Monte Everest
+Zugspitze
+Lago di Costanza
+Mare del Nord
+Oktoberfest
+Disneyland
+Sahara
+Rio delle Amazzoni
+Polo Nord
+Danimarca
+Finlandia
+Belgio
+Lussemburgo
+Repubblica Ceca
+Ungheria
+Romania
+Ucraina
+Scozia
+Israele
+Tunisia
+Kenya
+Madagascar
+Cuba
+Colombia
+Perù
+Corea del Sud
+Vietnam
+Indonesia
+Vaticano
+Norimberga
+Brema
+Hannover
+Heidelberg
+Lisbona
+Atene
+Istanbul
+Budapest
+Copenaghen
+Stoccolma
+Mosca
+Zurigo
+San Francisco
+Miami
+Rio de Janeiro
+Sydney
+Sylt
+Rügen
+Mar Baltico
+Foresta Nera
+Alpi
+Europa-Park
+Reeperbahn
+Grand Canyon
+Cascate del Niagara
+Machu Picchu
+Hollywood
+Liechtenstein
+Principato di Monaco
+Slovenia
+Slovacchia
+Serbia
+Albania
+Bulgaria
+Montenegro
+Estonia
+Lettonia
+Lituania
+Bielorussia
+Malta
+Cipro
+Georgia
+Iran
+Iraq
+Siria
+Libano
+Giordania
+Arabia Saudita
+Qatar
+Afghanistan
+Pakistan
+Nepal
+Sri Lanka
+Mongolia
+Corea del Nord
+Taiwan
+Filippine
+Malesia
+Singapore
+Cambogia
+Nigeria
+Ghana
+Camerun
+Etiopia
+Namibia
+Tanzania
+Zanzibar
+Congo
+Algeria
+Seychelles
+Mauritius
+Giamaica
+Repubblica Dominicana
+Costa Rica
+Panama
+Cile
+Bolivia
+Venezuela
+Ecuador
+Groenlandia
+Dortmund
+Essen
+Bielefeld
+Münster
+Bonn
+Aquisgrana
+Magonza
+Friburgo
+Karlsruhe
+Mannheim
+Augusta
+Ratisbona
+Ulma
+Kiel
+Lubecca
+Rostock
+Erfurt
+Weimar
+Magdeburgo
+Potsdam
+Kassel
+Göttingen
+Tubinga
+Salisburgo
+Innsbruck
+Basilea
+Berna
+Ginevra
+Strasburgo
+Bruxelles
+Rotterdam
+L'Aia
+Madrid
+Siviglia
+Valencia
+Porto
+Milano
+Firenze
+Napoli
+Verona
+Pompei
+Nizza
+Marsiglia
+Bordeaux
+Dublino
+Edimburgo
+Liverpool
+Manchester
+Oslo
+Helsinki
+Reykjavik
+Varsavia
+Cracovia
+Danzica
+Bucarest
+Dubrovnik
+Santorini
+Creta
+Rodi
+Corfù
+Sicilia
+Sardegna
+Corsica
+Tenerife
+Gran Canaria
+Madera
+Azzorre
+Antalya
+Il Cairo
+Marrakech
+Città del Capo
+Gerusalemme
+Abu Dhabi
+Bangkok
+Hong Kong
+Shanghai
+Pechino
+Seul
+Kyoto
+Washington
+Chicago
+Boston
+Texas
+Florida
+California
+Alaska
+Toronto
+Buenos Aires
+Cancún
+Chernobyl
+Casa Bianca
+Buckingham Palace
+Tower Bridge
+Stonehenge
+Louvre
+Arco di Trionfo
+Notre-Dame
+Reggia di Versailles
+Mont-Saint-Michel
+Sagrada Família
+Acropoli
+Fontana di Trevi
+Scalinata di Trinità dei Monti
+Vesuvio
+Etna
+Cervino
+Monte Bianco
+Kilimangiaro
+Monte Fuji
+Golden Gate Bridge
+Times Square
+Central Park
+Empire State Building
+Mount Rushmore
+Area 51
+Triangolo delle Bermuda
+Burj Khalifa
+Teatro dell'opera di Sydney
+Grande barriera corallina
+Uluru
+Copacabana
+Isola di Pasqua
+Isole Galápagos
+Loch Ness
+Atlantide
+Mar Morto
+Mar Rosso
+Mar Mediterraneo
+Mar Nero
+Oceano Atlantico
+Oceano Pacifico
+Caraibi
+Mari del Sud
+Canale di Suez
+Canale di Panama
+Nilo
+Reno
+Danubio
+Elba
+Mosella
+Neckar
+Meno
+Lago di Garda
+Chiemsee
+Königssee
+Cascate del Reno
+Loreley
+Harz
+Brocken
+Alpi Sveve
+Allgäu
+Eifel
+Sauerland
+Bacino della Ruhr
+Selva di Turingia
+Foresta Bavarese
+Brughiera di Luneburgo
+Spreewald
+Mare dei Wadden
+Helgoland
+Usedom
+Norderney
+Fehmarn
+Toscana
+Costa Azzurra
+Ballermann
+Lapponia
+Siberia
+Himalaya
+Reichstag
+Muro di Berlino
+Checkpoint Charlie
+Alexanderplatz
+Berghain
+Elbphilharmonie
+Porto di Amburgo
+Miniatur Wunderland
+Allianz Arena
+Hofbräuhaus
+Marienplatz
+Semperoper
+Wartburg
+Duomo di Ulma
+Isola di Mainau
+Phantasialand
+Nürburgring
+Hogwarts
+Luna
+Marte

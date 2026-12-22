@@ -1,0 +1,226 @@
+# filme|Film e serie|🎬|0
+Harry Potter|Bacchetta
+Il Signore degli Anelli|Viaggio
+Star Wars|Galassia
+Titanic|Nave
+Il re leone|Africa
+Alla ricerca di Nemo|Oceano
+Frozen|Neve
+Shrek|Palude
+Toy Story|Giocattoli
+Pirati dei Caraibi|Rum
+Jurassic Park|Isola
+Avatar|Blu
+Barbie|Rosa
+Oppenheimer|Bomba
+Fast & Furious|Famiglia
+James Bond|Martini
+Matrix|Pillola
+Inception|Sogno
+Interstellar|Spazio
+Il padrino|Mafia
+Pulp Fiction|Valigetta
+Batman|Mantello
+Spider-Man|Ragnatela
+Avengers|Squadra
+Minions|Giallo
+Fuck you, prof!|Scuola
+Keinohrhasen|Romanticismo
+Der Schuh des Manitu|Western
+Squid Game|Corea
+Stranger Things|Ottanta
+La casa di carta|Maschere
+Dark|Tempo
+Breaking Bad|Camper
+Il Trono di Spade|Draghi
+The Walking Dead|Zombie
+Friends|Caffè
+How I Met Your Mother|Bar
+I Simpson|Giallo
+SpongeBob|Mare
+Bridgerton|Ballo
+Mercoledì|Collegio
+Tatort|Domenica
+Germany's Next Topmodel|Passerella
+Love Island|Villa
+Dschungelcamp|Trash
+Der Bachelor|Rose
+Babylon Berlin|Venti
+U-Boot 96|Guerra
+Mamma Mia!|ABBA
+Mamma, ho perso l'aereo|Ladri
+Lo Hobbit|Nani
+Hunger Games|Arena
+Twilight|Pallido
+Forrest Gump|Panchina
+Ritorno al futuro|Auto
+Terminator|Macchina
+Rocky|Scalinata
+Indiana Jones|Cappello
+E.T.|Bicicletta
+Lo squalo|Spiaggia
+King Kong|Grattacielo
+Godzilla|Tokyo
+Ghostbusters|Slime
+Men in Black|Occhiali
+Iron Man|Armatura
+Superman|Kryptonite
+Joker|Trucco
+Deadpool|Battute
+Black Panther|Africa
+Il gladiatore|Roma
+Pretty Woman|Shopping
+Dirty Dancing|Anguria
+Grease|Pelle
+La La Land|Jazz
+Una notte da leoni|Celibato
+Quasi amici|Carrozzina
+Ratatouille|Cucina
+Cars|Corsa
+Up|Palloncini
+L'era glaciale|Mammut
+Madagascar|Zoo
+Dragon Trainer|Vichinghi
+Il libro della giungla|Orso
+La bella e la bestia|Rosa
+La sirenetta|Voce
+Oceania|Polinesia
+It|Fogne
+Scream|Telefono
+Saw|Trappole
+The Big Bang Theory|Fisica
+Due uomini e mezzo|Malibu
+Grey's Anatomy|Ospedale
+Peaky Blinders|Coppola
+Sherlock|Londra
+I Griffin|Cane
+South Park|Cappuccio
+Pokémon|Catturare
+Die Sendung mit der Maus|Arancione
+Chi vuol essere milionario?|Aiuto
+Der Tatortreiniger|Pulire
+Gli Incredibili|Superpoteri
+Monsters & Co.|Porte
+Inside Out|Emozioni
+Zootropolis|Polizia
+Rapunzel|Torre
+Aladdin|Desiderio
+Mulan|Esercito
+Biancaneve|Mela
+Cenerentola|Scarpa
+La bella addormentata nel bosco|Sonno
+Peter Pan|Volare
+Pinocchio|Legno
+Bambi|Bosco
+Dumbo|Circo
+Lilli e il vagabondo|Spaghetti
+La carica dei 101|Macchie
+I Puffi|Funghi
+WALL-E|Spazzatura
+Coco|Scheletro
+Encanto|Colombia
+Kung Fu Panda|Noodles
+Cattivissimo me|Malvagio
+Paddington|Marmellata
+La fabbrica di cioccolato|Biglietto
+Tre nocciole per Cenerentola|Inverno
+Tom & Jerry|Inseguimento
+Scooby-Doo|Fantasmi
+Phineas e Ferb|Vacanze
+L'ape Maia|Prato
+Vicky il vichingo|Naso
+Pippi Calzelunghe|Cavallo
+Heidi|Alpi
+Bibi Blocksberg|Scopa
+La tribù del pallone|Calcio
+Die Wilden Hühner|Banda
+Das Sandmännchen|Sera
+Sesame Street|Pupazzi
+Löwenzahn|Carrozzone
+Wetten, dass..?|Divano
+Let's Dance|Parquet
+Deutschland sucht den Superstar|Casting
+The Voice of Germany|Sedia
+The Masked Singer|Enigma
+Schlag den Raab|Resistenza
+Das perfekte Dinner|Padrone
+Die Höhle der Löwen|Investimento
+Bares für Rares|Antiquario
+Shopping Queen|Budget
+Bauer sucht Frau|Fattoria
+Frauentausch|Casa
+Berlin – Tag & Nacht|Coinquilini
+Gute Zeiten, schlechte Zeiten|Preserale
+Promi Big Brother|Telecamere
+Squadra speciale Cobra 11|Autostrada
+Last Cop - L'ultimo sbirro|Coma
+Stromberg|Ufficio
+Pastewka|Vicina
+jerks.|Imbarazzo
+Kebab for Breakfast|Famiglia
+Come vendere droga online (in fretta)|Cameretta
+Niente di nuovo sul fronte occidentale|Trincea
+Good Bye, Lenin!|Muro
+L'onda|Esperimento
+Profumo - Storia di un assassino|Odore
+Lui è tornato|Satira
+Honig im Kopf|Nonno
+(T)Raumschiff Surprise|Spazio
+Benvenuto in Germania!|Ospite
+Emily in Paris|Marketing
+The Witcher|Mostro
+Vikings|Ascia
+Prison Break|Tatuaggio
+Lost|Schianto
+Dexter|Sangue
+Better Call Saul|Avvocato
+House of Cards|Politica
+The Last of Us|Fungo
+Die Discounter|Cassa
+Gossip Girl|Pettegolezzi
+Sex and the City|Amiche
+Una mamma per amica|Cittadina
+The Vampire Diaries|Fratelli
+Riverdale|Milkshake
+Pretty Little Liars|Messaggi
+Élite|Uniforme
+Sex Education|Terapia
+Euphoria|Glitter
+Black Mirror|Tecnologia
+Modern Family|Parentela
+Brooklyn Nine-Nine|Distretto
+Scrubs|Camice
+Dr. House|Bastone
+Malcolm|Caos
+Baywatch|Costume
+Rick and Morty|Portale
+Naruto|Ninja
+One Piece|Tesoro
+Dragon Ball|Sfere
+Death Note|Quaderno
+American Pie|Dolce
+Il diavolo veste Prada|Moda
+Love Actually|Natale
+Il Grinch|Verde
+Bridget Jones|Diario
+Ocean's Eleven|Casinò
+Mission: Impossible|Autodistruzione
+Top Gun|Pilota
+The Wolf of Wall Street|Azioni
+Fight Club|Sapone
+Django Unchained|Taglia
+Kill Bill|Spada
+Il silenzio degli innocenti|Colloquio
+Shining|Hotel
+L'esorcista|Prete
+Shutter Island|Manicomio
+Sopravvissuto - The Martian|Patate
+Dune|Sabbia
+Il pianeta delle scimmie|Rivolta
+Transformers|Trasformazione
+Jumanji|Dadi
+Una notte al museo|Mostra
+Sister Act|Convento
+High School Musical|Basket
+Mr. Bean|Orsacchiotto
+Cena con delitto - Knives Out|Eredità

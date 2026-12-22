@@ -1,0 +1,139 @@
+# fahrzeuge|Auto & Circulation|🚗|0
+Voiture|Parking
+Moto|Virages
+Scooter|Italie
+Trottinette électrique|Trottoir
+Vélo électrique|Retraités
+Vélo de course|Serré
+VTT|Terrain
+Vélo cargo|Enfants
+Tandem|Duo
+Monocycle|Cirque
+Draisienne|Bambin
+Tricycle|Stable
+Bus de ville|Arrêt
+Autocar|Voyage scolaire
+Bus à impériale|Londres
+Bus scolaire|Cohue
+Tramway|Rails
+Métro|Tunnel
+RER|Banlieusards
+ICE|Rapide
+Train régional|Village
+Train de marchandises|Long
+Locomotive à vapeur|Charbon
+Monorail suspendu|Wuppertal
+Téléphérique|Cabine
+Taxi|Retour
+Limousine|Stars
+Cabriolet|Vent
+SUV|Gros
+Break|Famille
+Citadine|Créneau
+Voiture de sport|Frimeur
+4x4|Boue
+Voiture ancienne|Collectionneur
+Voiture électrique|Recharger
+Camping-car|Liberté
+Caravane|Hollande
+Camion|Aire
+Sprinter|Déménagement
+Pick-up|Amérique
+Remorque|Attelage
+Tracteur|Champ
+Moissonneuse-batteuse|Récolte
+Pelleteuse|Chantier
+Grue|Haut
+Chariot élévateur|Entrepôt
+Bétonnière|Tourner
+Bulldozer|Plat
+Camion-poubelle|Matin
+Camion de pompiers|Échelle
+Voiture de police|Sirène
+Ambulance|Hâte
+Dépanneuse|Stationnement
+Chasse-neige|Hiver
+Balayeuse|Brosses
+Corbillard|Noir
+Char d'assaut|Chenilles
+Quad|Quatre
+Voiturette de golf|Gazon
+Bobbycar|Glisser
+Karting|Casque
+Calèche|Chevaux
+Rickshaw|Asie
+Luge|Colline
+Motoneige|Scandinavie
+Avion|Turbine
+Hélicoptère|Rotor
+Montgolfière|Panier
+Planeur|Silencieux
+Zeppelin|Lac
+Fusée|Décompte
+Bateau de croisière|Buffet
+Ferry|Île
+Porte-conteneurs|Quai
+Voilier|Vent
+Bateau pneumatique|Gonfler
+Pédalo|Lac
+Sous-marin|Profondeur
+Gondole|Venise
+Jet-ski|Éclabousser
+Yacht|Richesse
+Radeau|Bois
+Volant|Mains
+Accélérateur|Pied
+Frein|Crisser
+Boîte de vitesses|Levier
+Frein à main|Côte
+Clignotant|Oublier
+Klaxon|Impatience
+Essuie-glace|Pluie
+Airbag|Choc
+Ceinture de sécurité|Clic
+Rétroviseur|Derrière
+Coffre|Courses
+Capot|Avant
+Pot d'échappement|Gaz
+Catalyseur|Vol
+Pneus hiver|Octobre
+Roue de secours|Panne
+Sapin désodorisant|Vanille
+Siège auto|Arrière
+Plaque d'immatriculation|Lettres
+Permis de conduire|Foto
+Moniteur d'auto-école|Passager
+Feu tricolore|Attendre
+Passage piéton|Marcheurs
+Rond-point|Sortie
+Panneau stop|S'arrêter
+Priorité|Droite
+Autoroute|Gauche
+Couloir de secours|Milieu
+Chantier|Déviation
+Radar|Foto
+PV|Pare-brise
+Parcmètre|Pièces
+Parking à étages|Niveau
+Disque de stationnement|Bleu
+Créneau|Reculer
+Station-service|Cher
+Station de lavage|Brosses
+Garage automobile|Facture
+TÜV|Vignette
+Passage à niveau|Patience
+Gare|Quai
+Aéroport|Valise
+Piste d'atterrissage|Droit
+Piste cyclable|Rouge
+Contrôle routier|Papiers
+Contrôle d'alcoolémie|Souffler
+Voyager sans billet|Contrôleur
+Covoiturage|Inconnus
+Auto-stop|Pouce
+Conducteur à contresens|Radio
+Collision par l'arrière|Distance
+Triangle de signalisation|Installer
+Limitation de vitesse|Débat
+Vignette écologique|Vert
+Deutschlandticket|Mensuel

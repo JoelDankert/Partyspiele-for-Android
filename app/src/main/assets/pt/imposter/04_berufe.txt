@@ -1,0 +1,190 @@
+# berufe|Profissões|👷|0
+Bombeiro|Escada
+Policial|Patrulha
+Médico|Jaleco
+Enfermeiro|Plantão
+Professor|Lousa
+Cozinheiro|Avental
+Padeiro|Farinha
+Cabeleireiro|Secador
+Piloto|Cabine
+Comissário de bordo|Uniforme
+Astronauta|Gravidade zero
+Detetive|Lupa
+Carteiro|Bicicleta
+Limpador de chaminés|Fuligem
+DJ|Vida noturna
+Agricultor|Campo
+Árbitro|Apito
+Veterinário|Injeção
+Dentista|Broca
+Advogado|Tribunal
+Juiz|Martelo
+Mecânico|Oficina
+Eletricista|Cabo
+Encanador|Cano
+Jardineiro|Cerca viva
+Garçom|Gorjeta
+Bartender|Coqueteleira
+Taxista|Banco de trás
+Motorista de ônibus|Ponto
+Maquinista|Sinal
+Operador de caixa|Scanner
+Modelo|Passarela
+Ator|Palco
+Cantor|Microfone
+Influenciador|Parceria
+Jornalista|Entrevista
+Fotógrafo|Flash
+Arquiteto|Planta
+Programador|Teclado
+Banqueiro|Gravata
+Açougueiro|Balcão
+Soldado|Quartel
+Agente funerário|Caixão
+Socorrista|Sirene
+Parteira|Nascimento
+Psicólogo|Divã
+Tatuador|Agulha
+Personal trainer|Motivação
+Mágico|Cartola
+Salva-vidas|Apito
+Cirurgião|Luvas
+Farmacêutico|Gaveta
+Fisioterapeuta|Alongar
+Óptico|Letras
+Educador infantil|Artesanato
+Professor universitário|Aula
+Zelador|Molho de chaves
+Secretária|Telefone
+Faxineiro|Balde
+Gari|Laranja
+Pintor|Branco
+Telhadista|Altura
+Pedreiro|Colher
+Marceneiro|Serragem
+Soldador|Faíscas
+Alfaiate|Fita métrica
+Sapateiro|Sola
+Ourives|Anel
+Relojoeiro|Precisão
+Azulejista|Rejunte
+Florista|Buquê
+Guarda-florestal|Mirante
+Caçador|Amanhecer
+Pescador|Barco
+Viticultor|Encosta
+Apicultor|Véu
+Cervejeiro|Caldeirão
+Confeiteiro|Decoração
+Entregador de pizza|Campainha
+Entregador de encomendas|Pressa
+Caminhoneiro|Parada
+Capitão|Comando
+Marinheiro|Nó
+Instrutor de autoescola|Passageiro
+Controlador de voo|Radar
+Político|Promessa
+Chanceler da Alemanha|Berlim
+Intérprete|Fone
+Autor|Papel
+Comediante|Plateia
+Diretor de cinema|Instruções
+Apresentador|Fichas
+Segurança de balada|Seleção
+Crupiê|Fichas
+Corretor de imóveis|Visita
+Consultor tributário|Recibos
+Agente secreto|Disfarce
+Diretor de escola|Autoridade
+Professor estagiário|Avaliação
+Bibliotecário|Silêncio
+Cientista|Laboratório
+Químico|Tubo de ensaio
+Físico|Fórmulas
+Matemático|Prova
+Biólogo|Microscópio
+Arqueólogo|Pincel
+Historiador|Passado
+Meteorologista|Previsão
+Engenheiro|Técnica
+Dermatologista|Creme
+Pediatra|Febre
+Oftalmologista|Colírio
+Ortopedista|Costas
+Radiologista|Radiação
+Cuidador de idosos|Carinho
+Fonoaudiólogo|Pronúncia
+Esteticista|Máscara
+Massagista|Óleo
+Professor de ioga|Respiração
+Jogador de futebol|Transferência
+Piloto de corrida|Risco
+Guarda-costas|Óculos escuros
+Comissário de polícia|Assassinato
+Médico-legista|Cadáver
+Promotor|Acusação
+Tabelião|Selo
+Carcereiro|Chave
+Fiscal da alfândega|Fronteira
+Prefeito|Fita
+Diplomata|Negociação
+Pastor|Sermão
+Freira|Hábito
+Papa|Sacada
+Porta-voz|Declaração
+Consultor empresarial|Slides
+Contador|Números
+Corretor de seguros|Porta
+Vendedor de carros|Test-drive
+Corretor da bolsa|Cotações
+Fundador de startup|Risco
+Gerente de RH|Candidatura
+Estagiário|Café
+Estudante que trabalha na área|Meio período
+Atendente de call center|Headset
+Designer gráfico|Logotipo
+YouTuber|Cliques
+Streamer|Chat
+Âncora de telejornal|Seriedade
+Dublador|Voz
+Cinegrafista|Tripé
+Dublê|Perigo
+Maquiador|Pincel
+Músico|Turnê
+Rapper|Rimas
+Maestro|Batuta
+Bailarina|Disciplina
+Palhaço|Nariz
+Escultor|Pedra
+Cerimonialista de casamento|Perfeição
+Vidente|Bola
+Guia turístico|Grupo
+Recepcionista|Cartão
+Camareira|Lençol
+Lavador de pratos|Carreira
+Sommelier|Degustação
+Sorveteiro|Casquinha
+Barista|Espuma
+Crítico gastronômico|Avaliação
+Condutor de bonde|Trilhos
+Fiscal de passagens|Calote
+Entregador de bicicleta|Pressa
+Cobrador de trem|Apito
+Operário da construção|Capacete
+Operador de guindaste|Visão geral
+Mineiro|Escuridão
+Lenhador|Machado
+Ferreiro|Bigorna
+Vidraceiro|Cacos
+Chaveiro|Abuso
+Limpador de janelas|Sem manchas
+Dedetizador|Pragas
+Tratador de animais|Alimentar
+Adestrador de cães|Petisco
+Babá|Noite
+Mordomo|Bandeja
+Cuidadora de crianças|Pequenos
+Assistente social|Apoio
+Trabalhador humanitário|Exterior
+Pastor de ovelhas|Rebanho

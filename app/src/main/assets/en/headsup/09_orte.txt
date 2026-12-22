@@ -1,0 +1,370 @@
+# orte|Places & Countries|🌍
+Germany
+Austria
+Switzerland
+France
+Italy
+Spain
+Portugal
+Greece
+Turkey
+Netherlands
+England
+Ireland
+Sweden
+Norway
+Iceland
+Poland
+Croatia
+Russia
+Egypt
+Morocco
+South Africa
+USA
+Canada
+Mexico
+Brazil
+Argentina
+Japan
+China
+India
+Thailand
+Australia
+New Zealand
+Berlin
+Hamburg
+Munich
+Cologne
+Frankfurt
+Stuttgart
+Dresden
+Leipzig
+Düsseldorf
+Konstanz
+Paris
+London
+Rome
+Venice
+Barcelona
+Mallorca
+Ibiza
+Amsterdam
+Vienna
+Prague
+New York
+Las Vegas
+Los Angeles
+Hawaii
+Dubai
+Tokyo
+Bali
+Maldives
+Eiffel Tower
+Brandenburg Gate
+Cologne Cathedral
+Neuschwanstein Castle
+Statue of Liberty
+Colosseum
+Leaning Tower of Pisa
+Pyramids of Giza
+Great Wall of China
+Big Ben
+Taj Mahal
+Mount Everest
+Zugspitze
+Lake Constance
+North Sea
+Oktoberfest
+Disneyland
+Sahara
+Amazon
+North Pole
+Denmark
+Finland
+Belgium
+Luxembourg
+Czech Republic
+Hungary
+Romania
+Ukraine
+Scotland
+Israel
+Tunisia
+Kenya
+Madagascar
+Cuba
+Colombia
+Peru
+South Korea
+Vietnam
+Indonesia
+Vatican City
+Nuremberg
+Bremen
+Hanover
+Heidelberg
+Lisbon
+Athens
+Istanbul
+Budapest
+Copenhagen
+Stockholm
+Moscow
+Zurich
+San Francisco
+Miami
+Rio de Janeiro
+Sydney
+Sylt
+Rügen
+Baltic Sea
+Black Forest
+The Alps
+Europa-Park
+Reeperbahn
+Grand Canyon
+Niagara Falls
+Machu Picchu
+Hollywood
+Liechtenstein
+Monaco
+Slovenia
+Slovakia
+Serbia
+Albania
+Bulgaria
+Montenegro
+Estonia
+Latvia
+Lithuania
+Belarus
+Malta
+Cyprus
+Georgia
+Iran
+Iraq
+Syria
+Lebanon
+Jordan
+Saudi Arabia
+Qatar
+Afghanistan
+Pakistan
+Nepal
+Sri Lanka
+Mongolia
+North Korea
+Taiwan
+Philippines
+Malaysia
+Singapore
+Cambodia
+Nigeria
+Ghana
+Cameroon
+Ethiopia
+Namibia
+Tanzania
+Zanzibar
+Congo
+Algeria
+Seychelles
+Mauritius
+Jamaica
+Dominican Republic
+Costa Rica
+Panama
+Chile
+Bolivia
+Venezuela
+Ecuador
+Greenland
+Dortmund
+Essen
+Bielefeld
+Münster
+Bonn
+Aachen
+Mainz
+Freiburg
+Karlsruhe
+Mannheim
+Augsburg
+Regensburg
+Ulm
+Kiel
+Lübeck
+Rostock
+Erfurt
+Weimar
+Magdeburg
+Potsdam
+Kassel
+Göttingen
+Tübingen
+Salzburg
+Innsbruck
+Basel
+Bern
+Geneva
+Strasbourg
+Brussels
+Rotterdam
+The Hague
+Madrid
+Seville
+Valencia
+Porto
+Milan
+Florence
+Naples
+Verona
+Pompeii
+Nice
+Marseille
+Bordeaux
+Dublin
+Edinburgh
+Liverpool
+Manchester
+Oslo
+Helsinki
+Reykjavik
+Warsaw
+Krakow
+Gdańsk
+Bucharest
+Dubrovnik
+Santorini
+Crete
+Rhodes
+Corfu
+Sicily
+Sardinia
+Corsica
+Tenerife
+Gran Canaria
+Madeira
+Azores
+Antalya
+Cairo
+Marrakesh
+Cape Town
+Jerusalem
+Abu Dhabi
+Bangkok
+Hong Kong
+Shanghai
+Beijing
+Seoul
+Kyoto
+Washington, D.C.
+Chicago
+Boston
+Texas
+Florida
+California
+Alaska
+Toronto
+Buenos Aires
+Cancún
+Chernobyl
+White House
+Buckingham Palace
+Tower Bridge
+Stonehenge
+Louvre
+Arc de Triomphe
+Notre-Dame
+Palace of Versailles
+Mont-Saint-Michel
+Sagrada Família
+Acropolis
+Trevi Fountain
+Spanish Steps
+Mount Vesuvius
+Mount Etna
+Matterhorn
+Mont Blanc
+Mount Kilimanjaro
+Mount Fuji
+Golden Gate Bridge
+Times Square
+Central Park
+Empire State Building
+Mount Rushmore
+Area 51
+Bermuda Triangle
+Burj Khalifa
+Sydney Opera House
+Great Barrier Reef
+Uluru
+Copacabana
+Easter Island
+Galápagos Islands
+Loch Ness
+Atlantis
+Dead Sea
+Red Sea
+Mediterranean Sea
+Black Sea
+Atlantic Ocean
+Pacific Ocean
+The Caribbean
+South Seas
+Suez Canal
+Panama Canal
+Nile
+Rhine
+Danube
+Elbe
+Moselle
+Neckar
+Main
+Lake Garda
+Chiemsee
+Königssee
+Rhine Falls
+Loreley
+Harz
+Brocken
+Swabian Jura
+Allgäu
+Eifel
+Sauerland
+Ruhr area
+Thuringian Forest
+Bavarian Forest
+Lüneburg Heath
+Spreewald
+Wadden Sea
+Helgoland
+Usedom
+Norderney
+Fehmarn
+Tuscany
+French Riviera
+Ballermann
+Lapland
+Siberia
+Himalayas
+Reichstag
+Berlin Wall
+Checkpoint Charlie
+Alexanderplatz
+Berghain
+Elbphilharmonie
+Port of Hamburg
+Miniatur Wunderland
+Allianz Arena
+Hofbräuhaus
+Marienplatz
+Semperoper
+Wartburg
+Ulm Minster
+Mainau Island
+Phantasialand
+Nürburgring
+Hogwarts
+Moon
+Mars

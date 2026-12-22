@@ -1,0 +1,112 @@
+# uni|École & Fac|🎓|0
+Resto U|Plateau
+Amphithéâtre|Rangées
+Cours magistral|Écouter
+Bibliothèque|Silencieux
+Mémoire de licence|Rendu
+Master|Après
+Thèse de doctorat|Titre
+Professeur d'université|Bureau
+Étudiant de première année|Nouveau
+Semaine d'intégration|Rencontres
+Vacances universitaires|Dossier
+Résidence étudiante|Cuisine commune
+BAföG|Demande
+Carte de transport étudiante|Bus
+Partiel|Transpirer
+Examen oral|Nerveux
+Antisèche|Manche
+Annales|Transmettre
+Rattrapage|Recalé
+Durée normale des études|Dépasser
+Désinscription de la fac|Dehors
+Numerus clausus|Médecine
+Semestre à l'étranger|Espagne
+Job d'assistant à la fac|Appoint
+Groupe de révision|Distraction
+Tutorat|Aide
+Feuille d'exercices|Hebdomadaire
+Séminaire|Présence
+Exposé|Notes
+Travail de groupe|Paresseux
+Présentation PowerPoint|Diapos
+Plagiat|Politicien
+Note de bas de page|Source
+Bibliographie|Alphabétique
+Crédits ECTS|Accumuler
+Stage|Expérience
+Blouse de labo|Blanc
+Études en alternance|Entreprise
+Association étudiante|Soirées
+Inscription à la fac|Début
+Remise des diplômes|Chapeaux
+Procrastination|Demain
+Bachotage|Oublier
+Fiches de révision|Verso
+Surligneur|Jaune
+Bloc-notes|Trous
+École primaire|Petit
+Lycée|Long
+Maternelle|Jouer
+Auto-école|Code
+Baccalauréat|Maturité
+Bulletin|Été
+Redoublement|Répéter
+Heure de colle|Punition
+Devoirs|Après-midi
+Dictée|Orthographe
+Contrôle de vocabulaire|Anglais
+Mathématiques|Formules
+Cours d'allemand|Poèmes
+Cours d'EPS|Vestiaire
+Cours d'arts plastiques|Pinceau
+Cours de musique|Chanter
+Cours de religion|Foi
+Chimie|Explosion
+Physique|Force
+Biologie|Cellule
+Histoire|Passé
+Géographie|Atlas
+Latin|Romains
+Français|Échange
+Informatique|Ordinateur
+Philosophie|Penser
+Droit|Articles
+Gestion|Chemise
+Études d'enseignement|Élèves
+Psychologie|Divan
+Génie mécanique|Engrenages
+Professeur principal|Interlocuteur
+Heure de remplacement|Film
+Heure de libre|Chance
+Cour de récré|Pause
+Sonnerie de l'école|Gong
+Concierge|Clé
+Secrétariat|Absence
+Directeur d'école|Ennuis
+Délégué de classe|Élection
+Clown de la classe|Attention
+Intello|Doigt
+Tableau|Craie
+Éponge|Mouillé
+Rétroprojecteur|Transparent
+Tableau blanc|Feutre
+Trousse|Fermeture éclair
+Stylo plume|Encre
+Effaceur d'encre|Bleu
+Compas|Cercle
+Équerre|Angle
+Cartable|Dos
+Cornet de rentrée|Sucreries
+Rencontre parents-profs|Entretien
+Cahier de classe|Remarque
+Emploi du temps|Tableau
+Journée canicule sans école|Joie
+Kiosque de l'école|Queue
+Journal du lycée|Article
+Blague de fin de lycée|Chaos
+Bundesjugendspiele|Diplôme
+Seepferdchen|Insigne
+Commentaire de poème|Vers
+Étude de fonction|Dérivée
+Tableau périodique|Éléments

@@ -1,0 +1,139 @@
+# fahrzeuge|Carros e trânsito|🚗|0
+Carro|Estacionamento
+Moto|Curvas
+Lambreta|Itália
+Patinete elétrico|Calçada
+Bicicleta elétrica|Aposentados
+Bicicleta de corrida|Estreito
+Mountain bike|Terreno
+Bicicleta de carga|Crianças
+Bicicleta tandem|A dois
+Monociclo|Circo
+Bicicleta de equilíbrio|Criancinha
+Triciclo|Estável
+Ônibus de linha|Ponto
+Ônibus de viagem|Excursão
+Ônibus de dois andares|Londres
+Ônibus escolar|Aperto
+Bonde|Trilhos
+Metrô|Túnel
+Trem urbano|Trabalhadores
+ICE|Rápido
+Trem regional|Vilarejo
+Trem de carga|Comprido
+Locomotiva a vapor|Carvão
+Trem suspenso|Wuppertal
+Teleférico|Cabine
+Táxi|Volta para casa
+Limusine|Famosos
+Conversível|Vento
+SUV|Grande
+Perua|Família
+Carro compacto|Vaga
+Carro esportivo|Exibido
+Jipe|Lama
+Carro antigo|Colecionador
+Carro elétrico|Carregar
+Motorhome|Liberdade
+Trailer|Holanda
+Caminhão|Parada
+Van|Mudança
+Picape|EUA
+Reboque|Engate
+Trator|Lavoura
+Colheitadeira|Safra
+Escavadeira|Obra
+Guindaste|Alto
+Empilhadeira|Depósito
+Betoneira|Girar
+Trator de esteira|Plano
+Caminhão de lixo|De manhã
+Caminhão de bombeiros|Escada
+Viatura de polícia|Sirene
+Ambulância|Pressa
+Guincho|Estacionamento proibido
+Limpa-neve|Inverno
+Varredeira de rua|Escovas
+Carro funerário|Preto
+Tanque de guerra|Esteiras
+Quadriciclo|Quatro
+Carrinho de golfe|Grama
+Carrinho Bobby Car|Escorregar
+Kart|Capacete
+Carruagem|Cavalos
+Riquixá|Ásia
+Trenó|Colina
+Moto de neve|Escandinávia
+Avião|Turbina
+Helicóptero|Rotor
+Balão de ar quente|Cesto
+Planador|Silencioso
+Zepelim|Lago
+Foguete|Contagem regressiva
+Navio de cruzeiro|Bufê
+Balsa|Ilha
+Navio porta-contêineres|Porto
+Veleiro|Vento
+Bote inflável|Encher
+Pedalinho|Lago
+Submarino|Profundeza
+Gôndola|Veneza
+Jet ski|Respingar
+Iate|Riqueza
+Jangada|Madeira
+Volante|Mãos
+Acelerador|Pé
+Freio|Ranger
+Câmbio|Alavanca
+Freio de mão|Ladeira
+Pisca-pisca|Esquecer
+Buzina|Impaciência
+Limpador de para-brisa|Chuva
+Airbag|Impacto
+Cinto de segurança|Clique
+Retrovisor|Atrás
+Porta-malas|Compras
+Capô|Frente
+Escapamento|Fumaça
+Catalisador|Roubo
+Pneu de inverno|Outubro
+Estepe|Pane
+Aromatizante de carro|Baunilha
+Cadeirinha infantil|Atrás
+Placa do carro|Letras
+Carteira de motorista|Foto
+Instrutor de autoescola|Banco do passageiro
+Semáforo|Esperar
+Faixa de pedestres|Zebra
+Rotatória|Saída
+Placa de pare|Frear
+Preferência|Direita
+Rodovia|Faixa da esquerda
+Corredor de emergência|Meio
+Obra na pista|Desvio
+Radar de velocidade|Foto
+Multa|Para-brisa
+Parquímetro|Moedas
+Edifício-garagem|Andar
+Disco de estacionamento|Azul
+Estacionar|Ré
+Posto de gasolina|Caro
+Lava-rápido|Escovas
+Oficina mecânica|Conta
+TÜV|Selo
+Cancela ferroviária|Paciência
+Estação de trem|Trilho
+Aeroporto|Mala
+Pista de pouso|Reta
+Ciclovia|Vermelho
+Blitz de trânsito|Documentos
+Teste do bafômetro|Soprar
+Viajar sem passagem|Fiscal
+Carona|Estranhos
+Pedir carona|Polegar
+Motorista na contramão|Rádio
+Batida traseira|Distância
+Triângulo de sinalização|Montar
+Limite de velocidade|Discussão
+Selo ambiental|Verde
+Deutschlandticket|Mensal

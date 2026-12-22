@@ -1,0 +1,281 @@
+# berufe|Métiers|👷
+Médecin
+Dentiste
+Infirmier
+Vétérinaire
+Policier
+Pompier
+Professeur
+Éducateur
+Boulanger
+Boucher
+Cuisinier
+Serveur
+Barman
+Coiffeur
+Pilote
+Steward
+Capitaine
+Conducteur de train
+Chauffeur de bus
+Chauffeur de taxi
+Facteur
+Livreur de colis
+Ouvrier du bâtiment
+Électricien
+Plombier
+Couvreur
+Menuisier
+Peintre
+Jardinier
+Agriculteur
+Garde forestier
+Ramoneur
+Éboueur
+Mécanicien
+Programmeur
+Avocat
+Juge
+Employé de banque
+Conseiller fiscal
+Journaliste
+Photographe
+Acteur
+Chanteur
+DJ
+Mannequin
+Influenceur
+Youtubeur
+Astronaute
+Scientifique
+Détective
+Soldat
+Garde du corps
+Videur
+Caissier
+Concierge
+Bibliothécaire
+Tatoueur
+Coach sportif
+Maire
+Chancelier allemand
+Magicien
+Clown
+Arbitre
+Croque-mort
+Ambulancier
+Architecte
+Chirurgien
+Sage-femme
+Psychologue
+Kinésithérapeute
+Pharmacien
+Opticien
+Soigneur animalier
+Pâtissier
+Vendeur de glaces
+Barista
+Apiculteur
+Pêcheur
+Chasseur
+Fleuriste
+Tailleur
+Cordonnier
+Orfèvre
+Forgeron
+Maçon
+Grutier
+Chauffeur routier
+Contrôleur aérien
+Ingénieur
+Mathématicien
+Professeur d'université
+Archéologue
+Politicien
+Diplomate
+Agent secret
+Procureur
+Huissier
+Agent immobilier
+Agent d'assurances
+Vendeur de voitures
+Moniteur d'auto-école
+Moniteur de ski
+Maître-nageur
+Guide touristique
+Réceptionniste
+Agent d'entretien
+Laveur de vitres
+Réalisateur
+Cascadeur
+Humoriste
+Écrivain
+Animateur télé
+Chef d'orchestre
+Créateur de mode
+Maquilleur
+Footballeur professionnel
+Pilote de course
+Curé
+Interprète
+Esthéticienne
+Danseur
+Musicien
+Rappeur
+Producteur de musique
+Ingénieur du son
+Caméraman
+Scénariste
+Maquilleur de cinéma
+Doubleur
+Dessinateur de BD
+Illustrateur
+Graphiste
+Sculpteur
+Potier
+Souffleur de verre
+Marionnettiste
+Ventriloque
+Acrobate
+Dompteur
+Voyante
+Présentateur du JT
+Animateur radio
+Reporter de guerre
+Paparazzi
+Podcasteur
+Streameur
+Social media manager
+Développeur de jeux vidéo
+Webdesigner
+Hacker
+Support informatique
+Consultant en entreprise
+Fondateur de start-up
+Directeur général
+DRH
+Secrétaire
+Stagiaire
+Apprenti
+Étudiant salarié
+Comité d'entreprise
+Comptable
+Trader
+Notaire
+Commissaire
+Technicien de scène de crime
+Gardien de prison
+Douanier
+Vigile de magasin
+Contractuelle
+Portier
+Commissaire-priseur
+Gardien de musée
+Historien
+Biologiste
+Chimiste
+Physicien
+Géologue
+Météorologue
+Philosophe
+Libraire
+Directeur d'école
+Prof de sport
+Prof particulier
+Pédiatre
+Dermatologue
+Ophtalmologue
+Gynécologue
+Anesthésiste
+Radiologue
+Médecin généraliste
+Assistante médicale
+Aide-soignant en EHPAD
+Assistant social
+Éducateur de rue
+Orthophoniste
+Masseur
+Nutritionniste
+Prof de yoga
+Prof de tennis
+Prof de danse
+Moniteur d'équitation
+Prof de surf
+Moniteur de plongée
+Guide de haute montagne
+Entraîneur de foot
+Boxeur professionnel
+Jockey
+Ramasseur de balles
+Commentateur sportif
+Joueur d'e-sport
+Animateur de club de vacances
+Majordome
+Nounou
+Fille au pair
+Baby-sitter
+Dog-sitter
+Éducateur canin
+Berger
+Vigneron
+Brasseur
+Sommelier
+Pizzaïolo
+Vendeur de kebabs
+Chef étoilé
+Plongeur en restauration
+Cueilleur d'asperges
+Crieur de marché
+Patron de kiosque
+Magasinier
+Cariste
+Déménageur
+Coursier à vélo
+Livreur de pizzas
+Conducteur de tram
+Contrôleur de train
+Matelot
+Pirate
+Gardien de phare
+Sauveteur en mer
+Pilote d'hélicoptère
+Mineur
+Soudeur
+Carreleur
+Monteur d'échafaudages
+Vitrier
+Serrurier
+Horloger
+Bijoutier
+Architecte d'intérieur
+Chef de chantier
+Ferrailleur
+Égoutier
+Balayeur
+Exterminateur de nuisibles
+Bûcheron
+Fossoyeur
+Moine
+Bonne sœur
+Pape
+Bourreau
+Chevalier
+Alchimiste
+Bouffon du roi
+Roi
+Lobbyiste
+Porte-parole
+Ministre des Affaires étrangères
+Drag queen
+Wedding planner
+Orateur funéraire
+Organisateur d'événements
+Prothésiste ongulaire
+Parfumeur
+Styliste
+Goûteur
+Inspecteur sanitaire
+Déchireur de tickets
+Dépanneur en serrurerie
+Téléconseiller
+Présentatrice du loto

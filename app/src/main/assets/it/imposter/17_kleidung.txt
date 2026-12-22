@@ -1,0 +1,116 @@
+# kleidung|Vestiti e moda|👗|0
+Jeans|Blu
+Pantaloni della tuta|Divano
+Leggings|Stretto
+Pantaloni cargo|Tasche
+Lederhose|Baviera
+Shorts|Gambe
+Pantaloni a zampa|Settanta
+Salopette|Artigiano
+Costume da uomo|Piscina
+Bikini|Spiaggia
+Costume intero|Nuotare
+T-shirt|Cotone
+Polo|Colletto
+Camicia|Stirare
+Camicetta|Elegante
+Top|Smanicato
+Crop top|Ombelico
+Felpa col cappuccio|Accogliente
+Maglione di lana|Pruriginoso
+Dolcevita|Collo
+Cardigan|Nonna
+Gilet|Sotto
+Blazer|Ballo
+Smoking|Agente
+Completo|Candidatura
+Cravatta|Nodo
+Papillon|Cameriere
+Fazzoletto da taschino|Petto
+Gemelli da camicia|Manica
+Bretelle|Clown
+Giacca invernale|Imbottito
+Giacca di pelle|Moto
+Giacca di jeans|Toppe
+Giacca antipioggia|Cappuccio
+Piumino|Piume
+Trench|Detective
+Giacca in pile|Escursione
+Bomber|Pilota
+Gilet catarifrangente|Incidente
+Poncho|Messico
+Vestito estivo|Arioso
+Abito da sposa|Bianco
+Abito da sera|Gala
+Dirndl|Grembiule
+Minigonna|Corto
+Kilt|Scozia
+Tutù|Danza
+Kimono|Giappone
+Accappatoio|Sauna
+Pigiama|Notte
+Jumpsuit|Intero
+Mutande|Elastico
+Boxer|Largo
+Perizoma|Ridotto
+Reggiseno|Chiusura
+Calzini|Paio
+Calzettoni|Calcio
+Collant|Smagliatura
+Sneaker|Collezionista
+Tacchi alti|Dolori
+Sandali|Turisti
+Infradito|Rumore
+Stivali di gomma|Fango
+Scarponi da trekking|Montagna
+Stivali da cowboy|Texas
+Pantofole|Ingresso
+Ballerine|Piatto
+Scarpe da calcio|Tacchetti
+Scarponi da sci|Scomodo
+Lacci delle scarpe|Fiocco
+Velcro|Bambini
+Cerniera|Incepparsi
+Bottone|Cucire
+Tasca dei pantaloni|Cellulare
+Cappuccio|Pioggia
+Sciarpa|Avvolgere
+Guanti|Dita
+Berretto col pompon|Inverno
+Cappellino|Visiera
+Cappello di paglia|Sole
+Cilindro|Mago
+Basco|Francia
+Fascia per la testa|Sudare
+Cerchietto|Ragazza
+Elastico per capelli|Coda
+Velo|Matrimonio
+Passamontagna|Rapinatore
+Orecchini|Forare
+Collana|Ciondolo
+Bracciale|Amicizia
+Fede nuziale|Oro
+Piercing|Ago
+Tatuaggio|Eterno
+Borsetta|Rossetto
+Marsupio|Festival
+Borsa di tela|Spesa
+Maglia da calcio|Numero
+Pantaloncini da ciclista|Imbottitura
+Uniforme scolastica|Inghilterra
+Maglione di Natale|Brutto
+Look coordinato|Coppia
+Second hand|Usato
+Camerino|Specchio
+Scontrino|Cambio
+Gruccia|Armadio
+Passerella|Modella
+Macchina da cucire|Filo
+Fast fashion|Economico
+Stampa leopardata|Selvaggio
+Motivo a quadri|Boscaiolo
+Righe|Marinaio
+Maglietta tie-dye|Hippie
+Seta|Bruco
+Velluto|Morbido
+Cintura|Buco

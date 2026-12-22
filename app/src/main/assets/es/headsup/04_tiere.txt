@@ -1,0 +1,247 @@
+# tiere|Animales|🦁
+Perro
+Gato
+Elefante
+Jirafa
+León
+Tigre
+Cebra
+Hipopótamo
+Rinoceronte
+Cocodrilo
+Mono
+Gorila
+Pingüino
+Oso polar
+Panda
+Koala
+Canguro
+Camello
+Llama
+Alpaca
+Caballo
+Burro
+Vaca
+Cerdo
+Oveja
+Cabra
+Gallina
+Pato
+Ganso
+Pavo
+Liebre
+Cobaya
+Hámster
+Ratón
+Rata
+Ardilla
+Erizo
+Zorro
+Lobo
+Corzo
+Ciervo
+Jabalí
+Tejón
+Castor
+Topo
+Murciélago
+Búho
+Águila
+Loro
+Flamenco
+Cigüeña
+Pavo real
+Avestruz
+Tiburón
+Ballena
+Delfín
+Foca
+Pulpo
+Medusa
+Caballito de mar
+Cangrejo
+Tortuga
+Rana
+Serpiente
+Camaleón
+Araña
+Abeja
+Hormiga
+Mariposa
+Mariquita
+Caracol
+Perezoso
+Mapache
+Mofeta
+Guepardo
+Armadillo
+Oso hormiguero
+Suricata
+Hiena
+Leopardo
+Jaguar
+Lince
+Oso pardo
+Chimpancé
+Orangután
+Babuino
+Búfalo
+Antílope
+Alce
+Reno
+Nutria
+Hurón
+Marta
+Chinchilla
+Cisne
+Paloma
+Gaviota
+Cuervo
+Pájaro carpintero
+Colibrí
+Pelícano
+Buitre
+Periquito
+Gallo
+Pez dorado
+Salmón
+Pez payaso
+Pez globo
+Piraña
+Orca
+Bogavante
+Estrella de mar
+Salamandra
+Geco
+Iguana
+Escorpión
+Mosquito
+Libélula
+Lombriz
+Perro salchicha
+Pastor alemán
+Carlino
+Golden Retriever
+Caniche
+Chihuahua
+Dálmata
+Husky
+San bernardo
+Galgo
+Poni
+Mulo
+Toro
+Pollito
+Cordero
+Lechón
+Dromedario
+Bisonte
+Yak
+Ñu
+Íbice
+Rebeco
+Marmota
+Comadreja
+Armiño
+Lirón
+Coipú
+Capibara
+Puercoespín
+Puma
+Pantera
+Chacal
+Coyote
+Dingo
+Wombat
+Demonio de Tasmania
+Ornitorrinco
+Panda rojo
+Tapir
+Facóquero
+Mamut
+Tigre dientes de sable
+Tiranosaurio rex
+Triceratops
+Pterosaurio
+Dinosaurio de cuello largo
+Morsa
+León marino
+Ballena azul
+Narval
+Manatí
+Raya
+Tiburón martillo
+Pez espada
+Atún
+Trucha
+Carpa
+Lucio
+Arenque
+Anguila
+Anguila eléctrica
+Sardina
+Carpa koi
+Pez luchador
+Gamba
+Mejillón
+Ostra
+Erizo de mar
+Cangrejo ermitaño
+Renacuajo
+Sapo
+Ajolote
+Lagartija
+Dragón de Komodo
+Dragón barbudo
+Cobra
+Serpiente de cascabel
+Anaconda
+Aligátor
+Mirlo
+Gorrión
+Herrerillo
+Petirrojo
+Urraca
+Corneja
+Golondrina
+Cuco
+Ruiseñor
+Canario
+Cacatúa
+Guacamayo
+Tucán
+Halcón
+Búho real
+Ratonero
+Grulla
+Garza
+Codorniz
+Faisán
+Emú
+Albatros
+Martín pescador
+Avispa
+Avispón
+Abejorro
+Mosca
+Polilla
+Oruga
+Luciérnaga
+Saltamontes
+Grillo
+Mantis religiosa
+Cucaracha
+Ciervo volante
+Escarabajo pelotero
+Escarabajo sanjuanero
+Tijereta
+Ciempiés
+Garrapata
+Pulga
+Piojo
+Chinche
+Sanguijuela
+Tarántula
+Viuda negra
+Opilión
+Pececillo de plata

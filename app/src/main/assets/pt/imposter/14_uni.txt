@@ -1,0 +1,112 @@
+# uni|Escola e faculdade|🎓|0
+Bandejão|Fila
+Auditório|Fileiras
+Aula na faculdade|Escutar
+Biblioteca|Silêncio
+TCC|Entrega
+Mestrado|Depois
+Tese de doutorado|Título
+Professor universitário|Escritório
+Calouro|Novato
+Semana de recepção|Conhecer
+Férias da faculdade|Trabalho
+Residência estudantil|Cozinha compartilhada
+BAföG|Requerimento
+Passe estudantil|Ônibus
+Prova|Suar
+Prova oral|Nervoso
+Cola|Manga
+Provas antigas|Repassar
+Segunda tentativa|Reprovado
+Duração padrão do curso|Ultrapassar
+Desligamento da faculdade|Fora
+Nota de corte|Medicina
+Semestre no exterior|Espanha
+Monitoria remunerada|Renda extra
+Grupo de estudos|Distração
+Aula de reforço|Ajuda
+Lista de exercícios|Semanal
+Seminário|Presença
+Apresentação oral|Tópicos
+Trabalho em grupo|Preguiçoso
+Apresentação de PowerPoint|Slides
+Plágio|Político
+Nota de rodapé|Fonte
+Referências bibliográficas|Alfabético
+Créditos ECTS|Juntar
+Estágio|Experiência
+Jaleco de laboratório|Branco
+Faculdade integrada ao trabalho|Empresa
+Centro acadêmico|Festas
+Matrícula|Começo
+Formatura|Chapéus
+Procrastinação|Amanhã
+Decoreba de véspera|Esquecer
+Fichas de estudo|Verso
+Marca-texto|Amarelo
+Caderno universitário|Furos
+Escola primária|Pequeno
+Gymnasium|Longo
+Jardim de infância|Brincar
+Autoescola|Teoria
+Abitur|Maturidade
+Boletim|Verão
+Repetir de ano|De novo
+Castigo na escola|Punição
+Lição de casa|Tarde
+Ditado|Ortografia
+Teste de vocabulário|Inglês
+Matemática|Fórmulas
+Aula de alemão|Poemas
+Educação física|Vestiário
+Aula de artes|Pincel
+Aula de música|Cantar
+Aula de religião|Fé
+Química|Explosão
+Física|Força
+Biologia|Célula
+História|Passado
+Geografia|Atlas
+Latim|Romanos
+Francês|Intercâmbio
+Informática|Computador
+Filosofia|Pensar
+Direito|Parágrafos
+Administração|Camisa
+Licenciatura|Crianças
+Psicologia|Divã
+Engenharia mecânica|Engrenagens
+Professor responsável pela turma|Contato
+Aula com substituto|Filme
+Aula vaga|Sorte
+Pátio da escola|Recreio
+Sinal da escola|Gongo
+Zelador|Chaves
+Secretaria|Atestado
+Diretor da escola|Bronca
+Representante de turma|Eleição
+Palhaço da turma|Atenção
+Nerd|Dedo
+Lousa|Giz
+Esponja|Molhado
+Retroprojetor|Transparência
+Quadro branco|Caneta
+Estojo|Zíper
+Caneta-tinteiro|Escrita
+Apagador de tinta|Azul
+Compasso|Círculo
+Esquadro|Ângulo
+Mochila escolar|Costas
+Cone de doces do primeiro dia de aula|Guloseimas
+Reunião de pais e professores|Conversa
+Diário de classe|Registro
+Horário das aulas|Tabela
+Dispensa por calor|Alegria
+Cantina da escola|Fila
+Jornal da escola|Artigo
+Trote dos formandos|Caos
+Bundesjugendspiele|Certificado
+Seepferdchen|Distintivo
+Interpretação de poema|Versos
+Estudo de funções|Derivada
+Tabela periódica|Elementos

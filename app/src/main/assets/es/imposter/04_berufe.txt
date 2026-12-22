@@ -1,0 +1,190 @@
+# berufe|Profesiones|👷|0
+Bombero|Escalera
+Policía|Patrulla
+Médico|Bata
+Enfermero|Turno
+Profesor|Pizarra
+Cocinero|Delantal
+Panadero|Harina
+Peluquero|Secador
+Piloto|Cabina
+Auxiliar de vuelo|Uniforme
+Astronauta|Ingravidez
+Detective|Lupa
+Cartero|Bicicleta
+Deshollinador|Hollín
+DJ|Noche
+Agricultor|Campo
+Árbitro|Silbato
+Veterinario|Inyección
+Dentista|Taladro
+Abogado|Tribunal
+Juez|Mazo
+Mecánico|Taller
+Electricista|Cable
+Fontanero|Tubería
+Jardinero|Seto
+Camarero|Propina
+Barman|Coctelera
+Taxista|Asiento
+Conductor de autobús|Parada
+Maquinista|Señal
+Cajero|Escáner
+Modelo|Pasarela
+Actor|Escenario
+Cantante|Micrófono
+Influencer|Colaboración
+Periodista|Entrevista
+Fotógrafo|Flash
+Arquitecto|Plano
+Programador|Teclado
+Banquero|Corbata
+Carnicero|Mostrador
+Soldado|Cuartel
+Funerario|Ataúd
+Técnico de ambulancia|Sirena
+Matrona|Parto
+Psicólogo|Diván
+Tatuador|Aguja
+Entrenador personal|Motivación
+Mago|Chistera
+Socorrista|Silbato
+Cirujano|Guantes
+Farmacéutico|Cajón
+Fisioterapeuta|Estirar
+Óptico|Letras
+Educador infantil|Manualidades
+Catedrático|Lección
+Conserje|Llavero
+Secretaria|Teléfono
+Limpiador|Cubo
+Basurero|Naranja
+Pintor|Blanco
+Techador|Altura
+Albañil|Paleta
+Carpintero|Virutas
+Soldador|Chispas
+Sastre|Metro
+Zapatero|Suela
+Orfebre|Anillo
+Relojero|Precisión
+Alicatador|Juntas
+Florista|Ramo
+Guarda forestal|Puesto
+Cazador|Amanecer
+Pescador|Barco
+Viticultor|Ladera
+Apicultor|Velo
+Cervecero|Caldera
+Pastelero|Decoración
+Repartidor de pizza|Timbre
+Repartidor de paquetes|Prisa
+Camionero|Descanso
+Capitán|Mando
+Marinero|Nudo
+Profesor de autoescuela|Copiloto
+Controlador aéreo|Radar
+Político|Promesa
+Canciller alemán|Berlín
+Intérprete|Auriculares
+Escritor|Papel
+Cómico|Público
+Director de cine|Instrucciones
+Presentador|Tarjetas
+Portero de discoteca|Selección
+Crupier|Fichas
+Agente inmobiliario|Visita
+Asesor fiscal|Recibos
+Agente secreto|Camuflaje
+Director de colegio|Autoridad
+Profesor en prácticas|Examen
+Bibliotecario|Silencio
+Científico|Laboratorio
+Químico|Probeta
+Físico|Fórmulas
+Matemático|Demostración
+Biólogo|Microscopio
+Arqueólogo|Pincel
+Historiador|Pasado
+Meteorólogo|Pronóstico
+Ingeniero|Técnica
+Dermatólogo|Crema
+Pediatra|Fiebre
+Oftalmólogo|Gotas
+Traumatólogo|Espalda
+Radiólogo|Rayos
+Cuidador de ancianos|Atención
+Logopeda|Pronunciación
+Esteticista|Mascarilla
+Masajista|Aceite
+Profesor de yoga|Respiración
+Futbolista profesional|Traspaso
+Piloto de carreras|Riesgo
+Guardaespaldas|Gafas
+Comisario|Asesinato
+Médico forense|Cadáver
+Fiscal|Acusación
+Notario|Sello
+Carcelero|Llave
+Agente de aduanas|Frontera
+Alcalde|Cinta
+Diplomático|Negociación
+Cura|Sermón
+Monja|Hábito
+Papa|Balcón
+Portavoz|Declaración
+Consultor|Diapositivas
+Contable|Números
+Agente de seguros|Puerta
+Vendedor de coches|Prueba
+Corredor de bolsa|Cotizaciones
+Fundador|Riesgo
+Jefe de personal|Candidatura
+Becario|Café
+Estudiante trabajador|Parcial
+Teleoperador|Cascos
+Diseñador gráfico|Logo
+YouTuber|Clics
+Streamer|Chat
+Presentador de noticias|Seriedad
+Actor de doblaje|Voz
+Cámara|Trípode
+Especialista de cine|Peligro
+Maquillador|Pincel
+Músico|Gira
+Rapero|Rimas
+Director de orquesta|Batuta
+Bailarina de ballet|Disciplina
+Payaso|Nariz
+Escultor|Piedra
+Organizador de bodas|Perfección
+Adivina|Bola
+Guía turístico|Grupo
+Recepcionista|Tarjeta
+Camarera de piso|Sábanas
+Lavaplatos|Carrera
+Sumiller|Cata
+Heladero|Cucurucho
+Barista|Espuma
+Crítico gastronómico|Valoración
+Conductor de tranvía|Raíles
+Revisor|Colarse
+Mensajero en bici|Prisa
+Jefe de tren|Silbato
+Obrero|Casco
+Operador de grúa|Panorámica
+Minero|Oscuridad
+Leñador|Hacha
+Herrero|Yunque
+Cristalero|Añicos
+Cerrajero|Estafa
+Limpiacristales|Impecable
+Exterminador|Plaga
+Cuidador de animales|Alimentar
+Adiestrador de perros|Premio
+Canguro|Noche
+Mayordomo|Bandeja
+Madre de día|Niños
+Trabajador social|Apoyo
+Cooperante|Extranjero
+Pastor|Rebaño

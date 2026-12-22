@@ -40,26 +40,25 @@ object WordParser {
     }
 }
 
+/** Content of the active language. State, so the UI follows a language change. */
 object Words {
-    var imposter: List<Category> = emptyList(); private set
-    var headsUp: List<Deck> = emptyList(); private set
-    var pantomime: List<String> = emptyList(); private set
-    var pantomimeSpicy: List<String> = emptyList(); private set
-    var wwe: List<String> = emptyList(); private set
-    var wweSpicy: List<String> = emptyList(); private set
+    var imposter: List<Category> by mutableStateOf(emptyList()); private set
+    var headsUp: List<Deck> by mutableStateOf(emptyList()); private set
+    var pantomime: List<String> by mutableStateOf(emptyList()); private set
+    var pantomimeSpicy: List<String> by mutableStateOf(emptyList()); private set
+    var wwe: List<String> by mutableStateOf(emptyList()); private set
+    var wweSpicy: List<String> by mutableStateOf(emptyList()); private set
+    var bombe: List<String> by mutableStateOf(emptyList()); private set
+    var bombeSpicy: List<String> by mutableStateOf(emptyList()); private set
 
-    var bombe: List<String> = emptyList(); private set
-    var bombeSpicy: List<String> = emptyList(); private set
-
-    fun load(c: Context) {
-        if (imposter.isNotEmpty()) return
+    fun load(c: Context, lang: String) {
         val am = c.assets
-        fun read(p: String) = am.open(p).bufferedReader().use { it.readText() }
+        fun read(p: String) = am.open("$lang/$p").bufferedReader().use { it.readText() }
         // The 18+ lists are only part of the "full" flavor.
-        val root = am.list("").orEmpty().toSet()
+        val root = am.list(lang).orEmpty().toSet()
         fun optional(p: String) = if (p in root) WordParser.lines(read(p)) else emptyList()
-        imposter = am.list("imposter").orEmpty().sorted().map { WordParser.category(read("imposter/$it")) }
-        headsUp = am.list("headsup").orEmpty().sorted().map { WordParser.deck(read("headsup/$it")) }
+        imposter = am.list("$lang/imposter").orEmpty().sorted().map { WordParser.category(read("imposter/$it")) }
+        headsUp = am.list("$lang/headsup").orEmpty().sorted().map { WordParser.deck(read("headsup/$it")) }
         pantomime = WordParser.lines(read("pantomime.txt"))
         pantomimeSpicy = optional("pantomime_spicy.txt")
         wwe = WordParser.lines(read("wwe.txt"))
@@ -75,7 +74,11 @@ object Draw {
     internal var load: (String) -> Set<String> = { emptySet() }
     internal var save: (String, Set<String>) -> Unit = { _, _ -> }
 
-    fun <T> pick(key: String, pool: List<T>): T {
+    /** Separate history per language; German keeps its original keys. */
+    var scope = ""
+
+    fun <T> pick(name: String, pool: List<T>): T {
+        val key = scope + name
         val u = used.getOrPut(key) { load(key).toMutableSet() }
         var free = pool.filter { it.toString() !in u }
         if (free.isEmpty()) {
@@ -162,6 +165,15 @@ object Prefs {
         fun set(v: Set<String>) { value = v; sp.edit().putStringSet(key, v).apply() }
     }
 
+    /** Chosen language code, empty = follow the system. */
+    var lang = mutableStateOf("")
+        private set
+
+    fun setLang(code: String) {
+        lang.value = code
+        sp.edit().putString("lang", code).apply()
+    }
+
     val sound = B("sound", true)
     val vibe = B("vibe", true)
     val impPlayers = I("imp_players", 5)
@@ -193,6 +205,11 @@ object Prefs {
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
         listOf(sound, vibe, impHint, wweCount, impTroll, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
         listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme).forEach { it.load() }
+        lang.value = sp.getString("lang", "").orEmpty()
+    }
+
+    /** Needs the loaded word lists. */
+    fun loadCategories() {
         impCats.load(Words.imposter.filter { !it.spicy }.map { it.id }.toSet(), IMP_V1)
         wbiCats.load(Words.headsUp.map { it.id }.filter { it != "spicy" }.toSet(), WBI_V1)
     }
@@ -200,10 +217,17 @@ object Prefs {
 
 /** Real CC0 recordings (wood, cards, switches), see NOTICE. */
 object Sfx {
-    enum class S(val res: Int) {
-        TAP1(R.raw.tap1), TAP2(R.raw.tap2), TAP3(R.raw.tap3), TOGGLE(R.raw.toggle), STEP(R.raw.step),
-        FLIP(R.raw.flip), UNFLIP(R.raw.unflip), SWOOSH(R.raw.swoosh), CORRECT(R.raw.correct), SKIP(R.raw.skip),
-        TICK(R.raw.tick), GO(R.raw.go), END(R.raw.end), WIN(R.raw.win), DRAMA(R.raw.drama), BOOM(R.raw.boom),
+    /** [drift] is how far the pitch may wander per play, as a fraction (0.12 = about two semitones). */
+    enum class S(val res: Int, val drift: Float) {
+        TAP1(R.raw.tap1, 0.06f), TAP2(R.raw.tap2, 0.06f), TAP3(R.raw.tap3, 0.06f),
+        TOGGLE(R.raw.toggle, 0.04f), STEP(R.raw.step, 0.05f),
+        FLIP(R.raw.flip, 0.12f), UNFLIP(R.raw.unflip, 0.12f), SWOOSH(R.raw.swoosh, 0.12f),
+        CORRECT(R.raw.correct, 0.06f), SKIP(R.raw.skip, 0.08f),
+        // Small, so the rising countdowns keep rising.
+        TICK(R.raw.tick, 0.02f),
+        GO(R.raw.go, 0.05f), END(R.raw.end, 0.04f), WIN(R.raw.win, 0.04f),
+        // Small, so the impact stays in sync with the reveal.
+        DRAMA(R.raw.drama, 0.03f), BOOM(R.raw.boom, 0.1f),
     }
 
     /** Position of the impact inside the drama sound; the reveal is timed to it. */
@@ -214,6 +238,7 @@ object Sfx {
     private var vib: Vibrator? = null
     private var rich = false
     private var lastTap = 0
+    private val lastDrift = FloatArray(S.entries.size)
 
     fun init(c: Context) {
         if (pool != null) return
@@ -237,13 +262,24 @@ object Sfx {
     }
 
     fun play(s: S, vol: Float = 1f, rate: Float = 1f) {
-        if (Prefs.sound.value) pool?.play(ids[s.ordinal], vol, vol, 1, 0, rate.coerceIn(0.5f, 2f))
+        if (!Prefs.sound.value) return
+        val d = nextDrift(lastDrift[s.ordinal])
+        lastDrift[s.ordinal] = d
+        pool?.play(ids[s.ordinal], vol, vol, 1, 0, (rate * (1f + d * s.drift)).coerceIn(0.5f, 2f))
+    }
+
+    /** Random position in -1..1 that is always audibly away from the previous one. */
+    fun nextDrift(last: Float, rnd: Random = Random): Float {
+        while (true) {
+            val d = rnd.nextFloat() * 2f - 1f
+            if (abs(d - last) >= 0.4f) return d
+        }
     }
 
     /** Alternating takes with slight pitch drift, like a real key: never the same sample twice in a row. */
     fun tap() {
         lastTap = (lastTap + (1..2).random()) % 3
-        play(S.entries[lastTap], 0.8f + Random.nextFloat() * 0.2f, 0.96f + Random.nextFloat() * 0.08f)
+        play(S.entries[lastTap], 0.8f + Random.nextFloat() * 0.2f)
         haptic(VibrationEffect.EFFECT_CLICK)
     }
 

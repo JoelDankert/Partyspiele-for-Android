@@ -1,0 +1,188 @@
+# orte|Lugares|📍|0
+Estação de trem|Trilhos
+Aeroporto|Mala
+Cinema|Tela
+Piscina pública|Queimadura
+Hospital|Emergência
+Supermercado|Caixa
+Padaria|Pãozinho
+Biblioteca|Silêncio
+Museu|Exposição
+Academia|Halteres
+Praia|Areia
+Camping|Barraca
+Parque de diversões|Fila
+Zoológico|Jaula
+Mercado de Natal|Barraquinha
+Festival|Lama
+Balada|Segurança
+Boteco|Balcão
+Biergarten|Castanheiras
+Posto de gasolina|Snacks
+Loja de construção|Parafusos
+Cemitério|Velas
+Igreja|Sinos
+Escola|Recreio
+Universidade|Bandejão
+Bar de coquetéis|Canudo
+Prisão|Grades
+Prefeitura|Carimbo
+Correio|Fila
+Lavanderia|Tambor
+Parquinho|Caixa de areia
+Navio de cruzeiro|Bufê
+Estação de esqui|Teleférico
+Cabana na montanha|Trilha
+Fazenda|Trator
+Rodovia|Engarrafamento
+Edifício-garagem|Ticket
+Hotel|Recepção
+Albergue da juventude|Beliche
+Escape Room|Enigma
+Pista de boliche|Sapatos
+Ginásio de escalada|Corda
+Sauna|Suar
+Estádio|Arquibancada
+Teatro|Cortina
+Consultório médico|Sala de espera
+Floresta|Cogumelos
+Ilha|Palmeiras
+Farol|Costa
+Sorveteria|Verão
+Loja de döner|Madrugada
+Restaurante|Reserva
+Café|Bolo
+Quiosque|Trocado
+Farmácia|Receita
+Drogaria|Prateleiras
+Loja de móveis|Setas
+Mercado de pulgas|Pechinchar
+Shopping|Escada rolante
+Livraria|Folhear
+Jardim de infância|Galochas
+Auditório da faculdade|Assento dobrável
+Escritório|Impressora
+Canteiro de obras|Barulho
+Fábrica|Esteira
+Delegacia|Denúncia
+Tribunal|Sentença
+Cartório de registro|Paciência
+Banco|Cofre
+Garagem subterrânea|Cancela
+Ponto de ônibus|Esperar
+Metrô|Aperto
+Parada de estrada|Pausa
+Porto|Guindastes
+Ponte|Travessia
+Fortaleza|Cavaleiro
+Castelo|Pompa
+Aquário|Vidro
+Planetário|Cúpula
+Circo|Picadeiro
+Quermesse|Rifa
+Cassino|Sorte
+Campo de minigolfe|Obstáculo
+Parque de trampolins|Pular
+Pista de patinação no gelo|Inverno
+Escola de dança|Passos
+Salão de cabeleireiro|Capa
+Esmalteria|Cor
+Estúdio de tatuagem|Dor
+Deserto|Vazio
+Selva|Cipós
+Caverna|Eco
+Vulcão|Cinzas
+Lago|Píer
+Sótão|Poeira
+Banheiro|Azulejos
+Cozinha|Cheiro
+Quarto|Privado
+Porão|Teias de aranha
+Varanda|Vista
+Garagem|Carro
+Escadaria do prédio|Vizinhos
+Elevador|Silêncio
+República|Escala de limpeza
+Residência estudantil|Cozinha compartilhada
+Horta comunitária|Anão
+Estufa|Tomates
+Casa na árvore|Infância
+Sala dos professores|Café
+Quadra coberta|Colchonetes
+Vestiário|Armário
+Pátio da escola|Panelinha
+Bandejão|Fila
+Laboratório|Jaleco
+Escritório aberto|Telefonemas
+Ecoponto|Caçamba
+Açougue|Frios
+Lanchonete asiática|Caixinha de macarrão
+Pizzaria|Forno
+Restaurante de fast-food|Bandeja
+Bar de narguilé|Névoa
+Feira|Verduras
+Oktoberfest|Traje
+Loja de roupas|Provador
+Loja de sapatos|Caixas
+Joalheria|Brilho
+Abrigo de animais|Adoção
+Vinhedo|Videiras
+Milharal|Perder-se
+Oficina|Óleo
+Lava-rápido|Escovas
+Autoescola|Teoria
+Avião|Turbulência
+ICE|Atraso
+Balsa|Travessia
+Submarino|Pressão
+Estação espacial|Gravidade zero
+Lua|Cratera
+Corpo de bombeiros|Alarme
+Quartel|Chamada
+Asilo|Bingo
+Bunker|Concreto
+Centro de doação de sangue|Agulha
+Cartório de casamento|Assinatura
+Embaixada|Visto
+Bundestag|Debate
+Mesquita|Tapete
+Mosteiro|Silêncio
+Templo|Colunas
+Pirâmide|Faraó
+Ruína|Decadência
+Monumento|Pedestal
+Mirante|Escadas
+Praça do mercado|Fonte
+Calçadão|Música de rua
+Rotatória|Preferência
+Túnel|Escuro
+Faixa de pedestres|Consideração
+Pista de dança|Globo espelhado
+Casa de shows|Bis
+Casa de ópera|Ária
+Estúdio de TV|Holofotes
+Fliperama|Máquinas
+Parque aquático|Toboágua
+Pista de kart|Pneus
+Campo de golfe|Grama
+Pista de skate|Rodinhas
+Campinho de futebol|Gols
+Parque de arvorismo|Cinto
+Spa|Roupão
+Câmara de bronzeamento|Pele
+Safári|Jipe
+Polo Norte|Bússola
+Cachoeira|Barulho
+Geleira|Derreter
+Pântano|Afundar
+Oásis|Camelo
+Penhasco|Abismo
+Pico da montanha|Cruz
+Campina|Piquenique
+Rio|Correnteza
+Parque da cidade|Patos
+Banheiro público|Descarga
+Cena do crime|Fita de isolamento
+Loja de souvenirs|Kitsch
+Copiadora|TCC
+Brechó|Vintage

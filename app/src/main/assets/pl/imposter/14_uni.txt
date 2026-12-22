@@ -1,0 +1,112 @@
+# uni|Szkoła i studia|🎓|0
+Stołówka|Taca
+Aula|Rzędy siedzeń
+Wykład|Słuchanie
+Biblioteka|Cicho
+Praca licencjacka|Oddanie
+Studia magisterskie|Później
+Praca doktorska|Tytuł
+Profesor|Gabinet
+Pierwszoroczniak|Nowicjusz
+Tydzień orientacyjny|Poznawanie się
+Przerwa semestralna|Esej
+Akademik|Wspólna kuchnia
+BAföG|Wniosek
+Bilet semestralny|Autobus
+Egzamin pisemny|Pocenie się
+Egzamin ustny|Nerwy
+Ściąga|Rękaw
+Stare egzaminy|Przekazywanie
+Drugi termin|Oblany
+Planowy czas studiów|Przekroczenie
+Skreślenie z listy studentów|Koniec
+Numerus clausus|Medycyna
+Semestr za granicą|Hiszpania
+Praca na uczelni|Dorabianie
+Grupa do nauki|Rozproszenie
+Zajęcia z tutorem|Pomoc
+Lista zadań|Co tydzień
+Seminarium|Obecność
+Referat|Hasła
+Praca w grupie|Leniwy
+Prezentacja w PowerPoincie|Slajdy
+Plagiat|Polityk
+Przypis|Źródło
+Bibliografia|Alfabetycznie
+Punkty ECTS|Zbieranie
+Praktyki|Doświadczenie
+Kitel laboratoryjny|Biały
+Studia dualne|Firma
+Samorząd studencki|Imprezy
+Immatrykulacja|Początek
+Rozdanie dyplomów|Czapki
+Prokrastynacja|Jutro
+Zakuwanie|Zapominanie
+Fiszki|Druga strona
+Zakreślacz|Żółty
+Kołonotatnik|Dziurki
+Podstawówka|Mały
+Liceum|Długo
+Przedszkole|Zabawa
+Szkoła jazdy|Teoria
+Matura|Dojrzałość
+Świadectwo|Lato
+Kiblowanie|Powtarzanie
+Siedzenie w kozie|Kara
+Zadanie domowe|Popołudnie
+Dyktando|Ortografia
+Kartkówka ze słówek|Angielski
+Matematyka|Wzory
+Lekcja niemieckiego|Wiersze
+Lekcja WF-u|Szatnia
+Plastyka|Pędzel
+Lekcja muzyki|Śpiewanie
+Lekcja religii|Wiara
+Chemia|Wybuch
+Fizyka|Siła
+Biologia|Komórka
+Historia|Przeszłość
+Geografia|Atlas
+Łacina|Rzymianie
+Francuski|Wymiana
+Informatyka|Komputer
+Filozofia|Myślenie
+Prawo|Paragrafy
+Zarządzanie|Koszula
+Studia nauczycielskie|Dzieci
+Psychologia|Kozetka
+Budowa maszyn|Koła zębate
+Wychowawca klasy|Osoba kontaktowa
+Zastępstwo|Film
+Okienko|Szczęście
+Boisko szkolne|Przerwa
+Dzwonek szkolny|Gong
+Woźny|Klucze
+Sekretariat|Zwolnienie lekarskie
+Dyrektor szkoły|Kłopoty
+Przewodniczący klasy|Wybory
+Klasowy błazen|Uwaga
+Kujon|Palec
+Tablica|Kreda
+Gąbka|Mokry
+Rzutnik|Folia
+Biała tablica|Pisak
+Piórnik|Zamek błyskawiczny
+Pióro wieczne|Atrament
+Zmazik|Niebieski
+Cyrkiel|Koło
+Ekierka|Kąt
+Tornister|Plecy
+Tyta|Słodycze
+Zebranie z rodzicami|Rozmowa
+Dziennik lekcyjny|Wpis
+Plan lekcji|Tabela
+Zwolnienie z lekcji przez upał|Radość
+Sklepik szkolny|Kolejka
+Gazetka szkolna|Artykuł
+Psikus maturzystów|Chaos
+Szkolne zawody sportowe|Dyplom
+Odznaka pływacka|Konik morski
+Interpretacja wiersza|Wersy
+Badanie przebiegu funkcji|Pochodna
+Układ okresowy|Pierwiastki

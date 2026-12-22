@@ -1,0 +1,138 @@
+# figuren|Characters & Tales|🧙|0
+Little Red Riding Hood|Forest
+Snow White|Apple
+Sleeping Beauty|Nap
+Cinderella|Shoe
+Rapunzel|Tower
+Hansel and Gretel|Oven
+Mother Holle|Snow
+Rumpelstiltskin|Name
+The Frog Prince|Kiss
+Puss in Boots|Miller
+The Bremen Town Musicians|Stack
+The Wolf and the Seven Young Goats|Hiding place
+The Three Little Pigs|House
+Hans in Luck|Trading
+The Star Money|Shirt
+The Brave Little Tailor|Flies
+The Princess and the Pea|Mattresses
+The Emperor's New Clothes|Naked
+The Ugly Duckling|Swan
+The Little Mermaid|Voice
+The Pied Piper of Hamelin|Flute
+Snow-White and Rose-Red|Sisters
+The Wishing-Table|Donkey
+Dwarf|Beard
+Giant|Big
+Witch|Broom
+Wizard|Hat
+Fairy godmother|Wishes
+Princess|Crown
+Knight|Armor
+Dragon|Fire
+Unicorn|Rainbow
+Vampire|Garlic
+Werewolf|Moon
+Zombie|Slow
+Ghost|Sheet
+Mummy|Egypt
+Goblin|Cheeky
+Elf|Ears
+Troll|Bridge
+Genie|Lamp
+Mermaid|Water
+Tooth fairy|Pillow
+Easter bunny|Hiding
+Santa Claus|Reindeer
+Christkind|Curls
+Krampus|Switch
+Sandman|Evening
+Robin Hood|Bow
+King Arthur|Round Table
+Merlin|Wise
+Peter Pan|Flying
+Captain Hook|Crocodile
+Tinker Bell|Glitter
+Pinocchio|Lie
+Aladdin|Carpet
+Alice in Wonderland|Rabbit
+The Mad Hatter|Tea
+Winnie the Pooh|Honey
+Bambi|Deer
+Dumbo|Circus
+Mulan|China
+Pocahontas|River
+Tarzan|Vine
+Mowgli|Bear
+Simba|Africa
+Mickey Mouse|Gloves
+Donald Duck|Sailor
+Scrooge McDuck|Stinginess
+Goofy|Clumsy
+Elsa|Ice
+Olaf|Carrot
+Bugs Bunny|Carrot
+Tom and Jerry|Chase
+Scooby-Doo|Ghosts
+Garfield|Lasagna
+Snoopy|Doghouse
+The Pink Panther|Sneaking
+Tweety|Cage
+Homer Simpson|Donut
+Patrick Star|Pink
+Pikachu|Lightning
+Hello Kitty|Bow
+Pippi Longstocking|Braids
+Emil of Lönneberga|Pranks
+Ronia, the Robber's Daughter|Castle
+Karlsson-on-the-Roof|Propeller
+Maya the Bee|Yellow
+Heidi|Alp
+Vicky the Viking|Norse
+Pumuckl|Carpenter
+Das Sams|Saturday
+The Robber Hotzenplotz|Coffee grinder
+The Little Witch|Raven
+Jim Button|Locomotive
+Benjamin the Elephant|Zoo
+Bibi Blocksberg|Audio play
+Bob the Builder|Helmet
+Fireman Sam|Mission
+The Smurfs|Blue
+Max and Moritz|Pranks
+Struwwelpeter|Fingernails
+Asterix|Magic potion
+Obelix|Boar
+Lucky Luke|Shadow
+Tintin|Reporter
+The Gruffalo|Mouse
+The Very Hungry Caterpillar|Fruit
+The Little Prince|Planet
+Captain Bluebear|Tall tales
+Bernd the Bread|Grumpy
+Peppa Pig|Swine
+Paw Patrol|Dogs
+Sherlock Holmes|Pipe
+Dracula|Castle
+Frankenstein's monster|Bolts
+Hulk|Rage
+Wonder Woman|Lasso
+Catwoman|Claws
+Thor|Hammer
+Darth Vader|Breathing
+Yoda|Small
+Gollum|Treasure
+Gandalf|Staff
+Hermione|Books
+Dobby|Sock
+Voldemort|Nose
+Jack Sparrow|Rum
+Katniss Everdeen|Arrow
+Zorro|Mask
+Medusa|Snakes
+Zeus|Olympus
+Hercules|Strong
+Baron Munchausen|Cannonball
+Ali Baba|Thieves
+Quasimodo|Bells
+Moby Dick|Whale

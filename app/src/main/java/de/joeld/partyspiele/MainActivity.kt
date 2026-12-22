@@ -71,8 +71,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
-        Words.load(this)
         Prefs.init(this)
+        Lang.init(this)
         Sfx.init(this)
         setContent { AppTheme { App() } }
     }
@@ -121,11 +121,11 @@ private class GameInfo(val screen: Screen, val name: String, val tag: String, va
 fun Home(onOpen: (Screen) -> Unit) {
     var settings by remember { mutableStateOf(false) }
     val games = listOf(
-        GameInfo(Screen.Imposter, "Imposter", "Einer blufft.", Accents.imposter),
-        GameInfo(Screen.Pantomime, "Pantomime", "Ohne ein Wort.", Accents.pantomime),
-        GameInfo(Screen.WerWuerde, "Wer würde eher", "Alle zeigen.", Accents.wwe),
-        GameInfo(Screen.WerBinIch, "Wer bin ich", "Handy an die Stirn.", Accents.wbi),
-        GameInfo(Screen.Bombe, "Bombe", "Weitergeben!", Accents.bombe),
+        GameInfo(Screen.Imposter, tr(R.string.g_imposter), tr(R.string.tag_imposter), Accents.imposter),
+        GameInfo(Screen.Pantomime, tr(R.string.g_pantomime), tr(R.string.tag_pantomime), Accents.pantomime),
+        GameInfo(Screen.WerWuerde, tr(R.string.g_wwe), tr(R.string.tag_wwe), Accents.wwe),
+        GameInfo(Screen.WerBinIch, tr(R.string.g_wbi), tr(R.string.tag_wbi), Accents.wbi),
+        GameInfo(Screen.Bombe, tr(R.string.g_bomb), tr(R.string.tag_bomb), Accents.bombe),
     )
     val safe = WindowInsets.safeDrawing
     val navBottom = safe.asPaddingValues().calculateBottomPadding()
@@ -139,13 +139,13 @@ fun Home(onOpen: (Screen) -> Unit) {
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Text(
-                "Partyspiele",
+                tr(R.string.app_name),
                 style = MaterialTheme.typography.displaySmall,
                 fontWeight = FontWeight.Black,
                 modifier = Modifier.weight(1f),
             )
-            IconBtn(AppIcons.Heart, "Unterstützen", Accents.imposter.text) { onOpen(Screen.Support) }
-            IconBtn(AppIcons.Tune, "Einstellungen") { settings = true }
+            IconBtn(AppIcons.Heart, tr(R.string.support), Accents.imposter.text) { onOpen(Screen.Support) }
+            IconBtn(AppIcons.Tune, tr(R.string.settings)) { settings = true }
         }
         // A hand of cards: each one covers the one before; the last runs off the screen.
         BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
@@ -160,7 +160,7 @@ fun Home(onOpen: (Screen) -> Unit) {
             }
         }
     }
-    if (settings) SettingsSheet("Einstellungen", { settings = false }) {}
+    if (settings) SettingsSheet(tr(R.string.settings), { settings = false }, global = true) {}
 }
 
 @Composable

@@ -1,0 +1,255 @@
+# anlaesse|Dia a dia e festas|🎉|0
+Aniversário|Velas
+Casamento|Alianças
+Despedida de solteiro|Bandeja
+Réveillon|Fogos
+Natal|Presentes
+Páscoa|Ninho
+Halloween|Abóbora
+Carnaval|Confete
+Oktoberfest|Dirndl
+Baile de formatura|Vestido longo
+Primeiro dia de escola|Cone de doces
+Enterro|Preto
+Batizado|Padrinho
+Chá de bebê|Presentes
+Mudança|Caixas
+Festa na república|Cozinha
+Churrasco|Vizinhos
+Noite de jogos|Petiscos
+Primeiro encontro|Nervoso
+Entrevista de emprego|Terno
+Prova de direção|Examinador
+Semana de provas|Estudar
+Segunda-feira de manhã|Cansado
+Ressaca de manhã|Dor de cabeça
+Home office|Calça de moletom
+Cerveja depois do trabalho|Colegas
+Férias|Mala
+Viagem de carro|Playlist
+Amigo secreto|Sorteio
+Festa de Natal da firma|Chefe
+Excursão da escola|Saudade
+Declaração de imposto de renda|Formulário
+Festa de família|Tia
+Brunch|Domingo
+Piquenique|Toalha
+Fogueira|Pão no espeto
+Jogo no telão|Camisa
+Show|Bis
+Dia das Mães|Flores
+Dia dos Namorados|Rosas
+Polterabend|Porcelana
+Festa de casa nova|Pão
+Grupo do WhatsApp|Notificação
+Black Friday|Desconto
+Faxina de primavera|Janela
+Férias de verão|Calor
+Dia de eleição|Voto
+Dia dos Pais|Carrinho
+Dia de São Nicolau|Bota
+Calendário do Advento|Portinha
+Véspera de Natal|Igreja
+Ano-Novo|Resoluções
+Confirmação|Envelope
+Pedido de casamento|Joelho
+Lua de mel|Praia
+Aniversário de namoro|Esquecer
+Término|Sorvete
+Reencontro da turma|Antigamente
+Prova final|Suar
+Primeiro dia de trabalho|Nomes
+Demissão|Carta
+Aumento de salário|Coragem
+Aposentadoria|Liberdade
+Pausa para o almoço|Refeitório
+Reunião de equipe|Agenda
+Reunião de pais|Cadeiras
+Passeio da escola|Ônibus
+Bundesjugendspiele|Certificado
+Entrega do boletim|Notas
+Festa do pijama|Saco de dormir
+Café com as amigas|Fofoca
+Noite de filmes|Coberta
+Quiz no bar|Conhecimentos gerais
+Fim de semana de festival|Cerveja em lata
+Passeio de domingo|Digestão
+Compras da semana|Lista
+Consulta no dentista|Medo
+Ida ao cabeleireiro|Papo furado
+Visita a apartamento|Multidão
+Entrevista para a república|Simpatia
+Apagão|Vela
+Engarrafamento|Buzinar
+Atraso do trem|Plataforma
+Pneu furado|Acostamento
+Viagem de avião|Turbulência
+Lavagem do carro|Espuma
+Doação de sangue|Biscoito
+Resfriado|Chá
+Soneca da tarde|Sofá
+Liquidação|Revirar
+Entrega de encomenda|Campainha
+Dia do Trabalho|Manifestação
+Ida ao mercado de pulgas|Velharia
+Começo da dieta|Segunda-feira
+Trote dos formandos|Pátio
+Festa infantil|Brincadeiras
+Bodas de ouro|Décadas
+Primeira comunhão|Branco
+Festa temática|Fantasia
+Festa na piscina|Inflável
+Festa em casa|Polícia
+Noite de karaokê|Microfone
+Ida à balada|Segurança
+Esquenta|Barato
+Rolê de bar em bar|Sede
+Noite no cassino|Fichas
+Degustação de vinhos|Cuspir
+Noite de culinária|Avental
+Noite de raclette|Panelinha
+Noite da pizza|Caixa
+Maratona de séries|Sofá
+LAN-Party|Cabos
+Escape Room|Enigma
+Noite de boliche|Sapatos alugados
+Ida ao cinema|Pipoca
+Ida ao teatro|Cortina
+Visita ao museu|Audioguide
+Ida ao zoológico|Jaula
+Parque de diversões|Fila
+Dia de piscina|Batata frita
+Dia de praia|Protetor solar
+Ida à sauna|Toalha
+Férias na neve|Cabana
+Férias no camping|Estacas
+Viagem a uma cidade|Bolhas
+Mochilão|Hostel
+Cruzeiro|Bufê
+Trilha|Cruz no cume
+Passeio de bicicleta|Capacete
+Passeio de barco|Colete salva-vidas
+Pescaria|Silêncio
+Mercado de Natal|Vinho quente
+Fazer biscoitos de Natal|Massa
+Enfeitar a árvore de Natal|Bolas
+Caça aos ovos de Páscoa|Jardim
+Procissão das lanternas|Canções
+Rosenmontag|Balas
+Altweiber|Gravata
+Baile da véspera de maio|Primavera
+Quermesse|Barraca da sorte
+Festa de rua|Vizinhança
+Schützenfest|Uniforme
+Parada do Orgulho LGBT|Arco-íris
+Dia da Unidade Alemã|Outubro
+Primeiro de abril|Pegadinha
+Sexta-feira 13|Superstição
+Mudança para o horário de verão|Relógio
+Ano bissexto|Fevereiro
+Guerra de bolas de neve|Luvas
+Primeira neve|Trenó
+Tempestade de verão|Trovão
+Onda de calor|Ventilador
+Eclipse solar|Óculos
+Copa do Mundo|Carreata
+Ida ao estádio|Cachecol
+Corrida de maratona|Número
+Academia|Toalha
+Aula de ioga|Tapete
+Aula de dança|Ritmo
+Aula de natação|Medalha
+Treino experimental|Dor muscular
+Primeira aula de direção|Deixar morrer
+Radar de velocidade|Foto
+Blitz de trânsito|Documentos
+Estacionar em local proibido|Multa
+Abastecer|Preço
+Procurar vaga|Voltas
+Vistoria do carro|Selo
+Viajar sem passagem|Fiscal
+Perder a hora|Despertador
+Consulta médica|Sala de espera
+Vacinação|Braço
+Afastamento por doença|Atestado
+Visita no hospital|Uvas
+Ida ao cartório|Senha
+Troca de produto|Nota fiscal
+Montagem de móveis|Parafusos
+Reforma|Tinta
+Queda do Wi-Fi|Roteador
+Perda do celular|Pânico
+Esquecer a chave|Trancado
+Lavar roupa|Meias
+Levar o lixo para fora|Lixeira
+Escala de limpeza|República
+Conta do condomínio|Aquecimento
+Sair da casa dos pais|Independência
+Briga de vizinhos|Barulho
+Turno da noite|Café
+Passeio da empresa|Obrigação
+Estágio|Xerox
+Dia de teste no trabalho|Impressão
+Foto para currículo|Sorriso
+Pausa para o café|Máquina
+Videoconferência|Mudo
+Happy hour|Drinks
+Viagem a trabalho|Despesas
+Contracheque|Descontos
+Semana dos calouros|Conhecer
+Aula na faculdade|Auditório
+Trabalho em grupo|Encostado
+Seminário|Slides
+TCC|Fontes
+Inscrição na prova|Prazo
+Semestre no exterior|Erasmus
+Desligamento da faculdade|Fim
+Almoço no bandejão|Fila
+Festa universitária|Alojamento
+Aula particular|Matemática
+Ficar de castigo na escola|Punição
+Aula de educação física|Sacola
+Dispensa por calor|Termômetro
+Prova oral|Branco
+Noivado|Diamante
+Ir morar junto|Chave
+Conhecer os sogros|Impressão
+Divórcio|Advogado
+Jantar à luz de velas|Romance
+Encontro de aplicativo|Foto de perfil
+Ghosting|Silêncio
+Parto|Maternidade
+Trabalho de babá|Mesada
+Primeiro dente|Fada
+Compra de um pet|Responsabilidade
+Passear com o cachorro|Saquinho
+Ida ao veterinário|Caixa de transporte
+Compras on-line|Carrinho
+Visita ao cemitério|Vela
+Abertura do testamento|Herança
+Missa|Órgão
+Sessão de tatuagem|Agulha
+Tarde de compras|Sacolas
+Ida ao restaurante|Gorjeta
+Parada para o döner|Madrugada
+Noite de fast-food|Arrependimento
+Fazer bolo|Tigela
+Acampamento no festival|Banheiro químico
+Descarte de móveis velhos|Rua
+Alarme de incêndio|Ponto de encontro
+Ficar preso no elevador|Emergência
+Selfie|Ângulo
+Ajudante de mudança|Pizza
+Queimadura de sol|Babosa
+Fazer as malas|Zíper
+Controle de segurança|Líquidos
+Jet lag|Fuso horário
+Café da manhã do hotel|Bufê
+Foto de família|Piscar
+Festa surpresa|Esconder-se
+Ramadã|Pôr do sol
+Festa do fim do Ramadã|Doces
+Dia de Reis|Cantores
+Quaresma|Renúncia
+Trabalho voluntário|Espontâneo
+Maioridade|Dezoito

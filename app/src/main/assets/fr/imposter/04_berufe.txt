@@ -1,0 +1,190 @@
+# berufe|Métiers|👷|0
+Pompier|Échelle
+Policier|Patrouille
+Médecin|Blouse
+Infirmier|Garde
+Professeur|Tableau
+Cuisinier|Tablier
+Boulanger|Farine
+Coiffeur|Sèche-cheveux
+Pilote|Cockpit
+Steward|Uniforme
+Astronaute|Apesanteur
+Détective|Loupe
+Facteur|Vélo
+Ramoneur|Suie
+DJ|Nuit
+Agriculteur|Champ
+Arbitre|Sifflet
+Vétérinaire|Piqûre
+Dentiste|Roulette
+Avocat|Tribunal
+Juge|Marteau
+Mécanicien|Garage
+Électricien|Câble
+Plombier|Tuyau
+Jardinier|Haie
+Serveur|Pourboire
+Barman|Shaker
+Chauffeur de taxi|Banquette
+Chauffeur de bus|Arrêt
+Conducteur de train|Signal
+Caissier|Scanner
+Mannequin|Podium
+Acteur|Scène
+Chanteur|Micro
+Influenceur|Partenariat
+Journaliste|Interview
+Photographe|Flash
+Architecte|Plan
+Programmeur|Clavier
+Banquier|Cravate
+Boucher|Comptoir
+Soldat|Caserne
+Croque-mort|Cercueil
+Ambulancier|Gyrophare
+Sage-femme|Naissance
+Psychologue|Divan
+Tatoueur|Aiguille
+Coach sportif|Motivation
+Magicien|Haut-de-forme
+Maître-nageur|Sifflet
+Chirurgien|Gants
+Pharmacien|Tiroir
+Kinésithérapeute|Étirer
+Opticien|Lettres
+Éducateur de jeunes enfants|Bricolage
+Professeur d'université|Cours
+Concierge|Trousseau
+Secrétaire|Téléphone
+Agent d'entretien|Seau
+Éboueur|Orange
+Peintre en bâtiment|Blanc
+Couvreur|Hauteur
+Maçon|Truelle
+Menuisier|Copeaux
+Soudeur|Étincelles
+Tailleur|Mètre
+Cordonnier|Semelle
+Orfèvre|Bague
+Horloger|Précision
+Carreleur|Joints
+Fleuriste|Bouquet
+Garde forestier|Mirador
+Chasseur|Aube
+Pêcheur|Chalutier
+Vigneron|Coteau
+Apiculteur|Voile
+Brasseur|Cuve
+Pâtissier|Décoration
+Livreur de pizza|Sonner
+Livreur de colis|Urgence
+Routier|Aire
+Capitaine|Commandement
+Matelot|Nœud
+Moniteur d'auto-école|Passager
+Contrôleur aérien|Radar
+Politicien|Promesse
+Chancelier|Berlin
+Interprète|Casque
+Auteur|Papier
+Humoriste|Public
+Réalisateur|Consignes
+Animateur|Fiches
+Videur|Sélection
+Croupier|Jetons
+Agent immobilier|Visite
+Conseiller fiscal|Justificatifs
+Agent secret|Couverture
+Directeur d'école|Autorité
+Professeur stagiaire|Inspection
+Bibliothécaire|Calme
+Scientifique|Laboratoire
+Chimiste|Éprouvette
+Physicien|Formules
+Mathématicien|Preuve
+Biologiste|Microscope
+Archéologue|Pinceau
+Historien|Passé
+Météorologue|Prévision
+Ingénieur|Technique
+Dermatologue|Crème
+Pédiatre|Fièvre
+Ophtalmologue|Gouttes
+Orthopédiste|Dos
+Radiologue|Rayons
+Aide-soignant en gériatrie|Bienveillance
+Orthophoniste|Prononciation
+Esthéticienne|Masque
+Masseur|Huile
+Professeur de yoga|Respiration
+Footballeur professionnel|Transfert
+Pilote de course|Risque
+Garde du corps|Lunettes de soleil
+Commissaire|Meurtre
+Médecin légiste|Cadavre
+Procureur|Accusation
+Notaire|Sceau
+Gardien de prison|Clés
+Douanier|Frontière
+Maire|Ruban
+Diplomate|Négociation
+Pasteur|Sermon
+Bonne sœur|Habit
+Pape|Balcon
+Porte-parole|Déclaration
+Consultant|Diapos
+Comptable|Chiffres
+Agent d'assurances|Porte
+Vendeur de voitures|Essai
+Courtier en bourse|Cours
+Fondateur de start-up|Risque
+Responsable RH|Candidature
+Stagiaire|Café
+Étudiant salarié|Temps partiel
+Téléconseiller|Casque
+Graphiste|Logo
+YouTubeur|Clics
+Streamer|Tchat
+Présentateur du JT|Sérieux
+Doubleur|Voix
+Caméraman|Trépied
+Cascadeur|Danger
+Maquilleur|Pinceau
+Musicien|Tournée
+Rappeur|Rimes
+Chef d'orchestre|Baguette
+Danseuse de ballet|Discipline
+Clown|Nez
+Sculpteur|Pierre
+Organisateur de mariages|Perfection
+Voyante|Boule
+Guide touristique|Groupe
+Réceptionniste|Badge
+Femme de chambre|Draps
+Plongeur en restauration|Carrière
+Sommelier|Dégustation
+Marchand de glaces|Cornet
+Barista|Mousse
+Critique gastronomique|Note
+Conducteur de tram|Rails
+Contrôleur|Fraude
+Coursier à vélo|Hâte
+Chef de bord|Sifflet
+Ouvrier du bâtiment|Casque
+Grutier|Panorama
+Mineur|Obscurité
+Bûcheron|Hache
+Forgeron|Enclume
+Vitrier|Débris
+Serrurier|Arnaque
+Laveur de vitres|Traces
+Dératiseur|Vermine
+Soigneur animalier|Nourrir
+Dresseur de chiens|Friandise
+Baby-sitter|Soirée
+Majordome|Plateau
+Assistante maternelle|Bambins
+Travailleur social|Soutien
+Travailleur humanitaire|Étranger
+Berger|Troupeau

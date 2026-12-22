@@ -1,5 +1,8 @@
 package de.joeld.partyspiele
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.core.view.WindowCompat
 import androidx.core.graphics.drawable.toDrawable
 import androidx.compose.ui.graphics.toArgb
@@ -334,14 +337,14 @@ fun TopBar(title: String, onBack: () -> Unit, onSettings: (() -> Unit)? = null) 
         Modifier.fillMaxWidth().height(64.dp).padding(horizontal = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        IconBtn(AppIcons.Back, "Zurück", onClick = onBack)
+        IconBtn(AppIcons.Back, tr(R.string.back), onClick = onBack)
         Text(
             title,
             style = MaterialTheme.typography.titleLarge,
             fontWeight = FontWeight.ExtraBold,
             modifier = Modifier.weight(1f).padding(start = 4.dp),
         )
-        if (onSettings != null) IconBtn(AppIcons.Tune, "Einstellungen", onClick = onSettings)
+        if (onSettings != null) IconBtn(AppIcons.Tune, tr(R.string.settings), onClick = onSettings)
     }
 }
 
@@ -479,13 +482,27 @@ fun SwitchRow(label: String, checked: Boolean, onChange: (Boolean) -> Unit) {
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun LanguageRow() {
+    val ctx = LocalContext.current.applicationContext
+    Text(tr(R.string.language), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(top = 10.dp, bottom = 10.dp))
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Chip(tr(R.string.system), Prefs.lang.value.isEmpty(), Accents.wwe) { Lang.choose(ctx, "") }
+        Lang.names.forEach { (code, name) ->
+            Chip(name, Prefs.lang.value == code, Accents.wwe) { Lang.choose(ctx, code) }
+        }
+    }
+    Spacer(Modifier.height(10.dp))
+}
+
 @Composable
 private fun ThemeRow() {
     val cs = MaterialTheme.colorScheme
     Row(Modifier.fillMaxWidth().padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text("Design", style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+        Text(tr(R.string.design), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
         Row(Modifier.clip(ButtonShape).background(cs.surfaceContainerHigh).padding(4.dp)) {
-            listOf("System", "Hell", "Dunkel").forEachIndexed { i, name ->
+            listOf(tr(R.string.system), tr(R.string.light), tr(R.string.dark)).forEachIndexed { i, name ->
                 val on = Prefs.theme.value == i
                 Box(
                     Modifier
@@ -508,7 +525,7 @@ private fun ThemeRow() {
     }
 }
 
-class SheetSpec(val title: String, val onDismiss: () -> Unit, val content: @Composable ColumnScope.() -> Unit)
+class SheetSpec(val title: String, val global: Boolean, val onDismiss: () -> Unit, val content: @Composable ColumnScope.() -> Unit)
 
 /** In-app sheet host: no separate dialog window, so closing never moves window focus (no IME flash). */
 object SheetHost {
@@ -516,8 +533,8 @@ object SheetHost {
 }
 
 @Composable
-fun SettingsSheet(title: String, onDismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit) {
-    val s = SheetSpec(title, onDismiss, content)
+fun SettingsSheet(title: String, onDismiss: () -> Unit, global: Boolean = false, content: @Composable ColumnScope.() -> Unit) {
+    val s = SheetSpec(title, global, onDismiss, content)
     SideEffect { SheetHost.spec = s }
     DisposableEffect(Unit) { onDispose { SheetHost.spec = null } }
 }
@@ -562,9 +579,10 @@ fun BoxScope.SheetOverlay() {
             Text(sh.title, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(8.dp))
             sh.content(this)
-            HorizontalDivider(Modifier.padding(vertical = 10.dp))
-            SwitchRow("Sound", Prefs.sound.value) { Prefs.sound.set(it) }
-            SwitchRow("Vibration", Prefs.vibe.value) { Prefs.vibe.set(it) }
+            if (!sh.global) HorizontalDivider(Modifier.padding(vertical = 10.dp))
+            if (sh.global) LanguageRow()
+            SwitchRow(tr(R.string.sound), Prefs.sound.value) { Prefs.sound.set(it) }
+            SwitchRow(tr(R.string.vibration), Prefs.vibe.value) { Prefs.vibe.set(it) }
             ThemeRow()
         }
     }

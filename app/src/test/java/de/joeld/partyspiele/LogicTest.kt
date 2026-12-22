@@ -48,14 +48,16 @@ class TrollModeTest {
 }
 
 class ContentTest {
-    private val root = File("src/main/assets")
-    private val full = File("src/full/assets")
+    private val assets = File("src/main/assets")
+    private val langs = Lang.names.map { it.first }
 
     @Test fun adultListsStayOutOfTheSharedAssets() {
-        assertTrue(root.walk().none { "spicy" in it.name })
+        assertTrue(assets.walk().none { "spicy" in it.name })
     }
 
-    @Test fun imposterCategories() {
+    @Test fun imposterCategories() = langs.forEach { lang ->
+        val root = File(assets, lang)
+        val full = File("src/full/assets", lang)
         val cats = (File(root, "imposter").listFiles()!! + File(full, "imposter").listFiles()!!).sorted().map { WordParser.category(it.readText()) }
         assertTrue("zu wenige Kategorien: ${cats.size}", cats.size >= 10)
         assertTrue(cats.any { it.spicy })
@@ -72,7 +74,9 @@ class ContentTest {
         }
     }
 
-    @Test fun pools() {
+    @Test fun pools() = langs.forEach { lang ->
+        val root = File(assets, lang)
+        val full = File("src/full/assets", lang)
         val pan = WordParser.lines(File(root, "pantomime.txt").readText())
         assertTrue("pantomime ${pan.size}", pan.size >= 150)
         assertEquals(pan.size, pan.map { it.lowercase() }.toSet().size)
@@ -84,13 +88,50 @@ class ContentTest {
         val bomb = listOf(File(root, "bombe.txt"), File(full, "bombe_spicy.txt")).flatMap { WordParser.lines(it.readText()) }
         assertTrue("bombe ${bomb.size}", bomb.size >= 230)
         assertEquals(bomb.size, bomb.map { it.lowercase() }.toSet().size)
-        bomb.forEach { assertTrue("zu lang: $it", it.length <= 45) }
+        bomb.forEach { assertTrue("zu lang: $it", it.length <= 55) }
         assertEquals((wwe + spicy).size, (wwe + spicy).map { it.lowercase() }.toSet().size)
         val decks = (File(root, "headsup").listFiles()!! + File(full, "headsup").listFiles()!!).sorted().map { WordParser.deck(it.readText()) }
         assertTrue(decks.size >= 8)
         decks.forEach { d ->
             assertTrue("${d.id}: ${d.words.size}", d.words.size >= 40)
             assertEquals("Duplikate in ${d.id}", d.words.size, d.words.map { it.lowercase() }.toSet().size)
+        }
+    }
+
+    @Test fun everyLanguageHasTheSameCategories() {
+        fun ids(lang: String) = listOf("src/main/assets", "src/full/assets").flatMap { b ->
+            listOf("imposter", "headsup").flatMap { d -> File("$b/$lang/$d").list()!!.map { "$d/$it" } }
+        }.toSet()
+        langs.forEach { assertEquals(it, ids("de"), ids(it)) }
+    }
+
+    @Test fun pitchDriftVariesWithinRange() {
+        val rnd = kotlin.random.Random(1)
+        var last = 0f
+        repeat(5000) {
+            val d = Sfx.nextDrift(last, rnd)
+            assertTrue(d in -1f..1f && kotlin.math.abs(d - last) >= 0.4f)
+            last = d
+        }
+    }
+
+    @Test fun languageFallback() {
+        assertEquals("fr", Lang.resolve("fr", listOf("de")))
+        assertEquals("de", Lang.resolve("", listOf("de", "en")))
+        assertEquals("pl", Lang.resolve("", listOf("cs", "pl")))
+        assertEquals("en", Lang.resolve("", listOf("ja")))
+        assertEquals("en", Lang.resolve("xx", emptyList()))
+    }
+
+    @Test fun textsAreComplete() {
+        fun strings(dir: String) = Regex("<string name=\"(\\w+)\"[^>]*>(.*?)</string>")
+            .findAll(File("src/main/res/$dir/strings.xml").readText()).associate { it.groupValues[1] to it.groupValues[2] }
+        val base = strings("values") - "app_name"
+        val arg = Regex("%[ds]")
+        langs.filter { it != "en" }.forEach { l ->
+            val t = strings("values-$l")
+            assertEquals(l, base.keys, t.keys)
+            base.forEach { (k, v) -> assertEquals("$l/$k", arg.findAll(v).count(), arg.findAll(t.getValue(k)).count()) }
         }
     }
 }

@@ -1,0 +1,226 @@
+# filme|Movies & Shows|🎬|0
+Harry Potter|Wand
+The Lord of the Rings|Journey
+Star Wars|Galaxy
+Titanic|Ship
+The Lion King|Africa
+Finding Nemo|Ocean
+Frozen|Snow
+Shrek|Swamp
+Toy Story|Playthings
+Pirates of the Caribbean|Rum
+Jurassic Park|Island
+Avatar|Blue
+Barbie|Pink
+Oppenheimer|Bomb
+Fast & Furious|Family
+James Bond|Martini
+The Matrix|Pill
+Inception|Dream
+Interstellar|Space
+The Godfather|Mafia
+Pulp Fiction|Briefcase
+Batman|Cape
+Spider-Man|Web
+The Avengers|Team
+Minions|Yellow
+Fack ju Göhte|School
+Keinohrhasen|Romance
+Der Schuh des Manitu|Western
+Squid Game|Korea
+Stranger Things|Eighties
+Money Heist|Masks
+Dark|Time travel
+Breaking Bad|RV
+Game of Thrones|Dragons
+The Walking Dead|Zombies
+Friends|Café
+How I Met Your Mother|Bar
+The Simpsons|Yellow
+SpongeBob|Ocean
+Bridgerton|Ball
+Wednesday|Boarding school
+Tatort|Sunday
+Germany's Next Topmodel|Runway
+Love Island|Villa
+Dschungelcamp|Trash
+The Bachelor|Roses
+Babylon Berlin|Twenties
+Das Boot|War
+Mamma Mia|ABBA
+Home Alone|Burglars
+The Hobbit|Dwarves
+The Hunger Games|Arena
+Twilight|Pale
+Forrest Gump|Bench
+Back to the Future|Car
+The Terminator|Machine
+Rocky|Stairs
+Indiana Jones|Hat
+E.T.|Bicycle
+Jaws|Beach
+King Kong|Skyscraper
+Godzilla|Tokyo
+Ghostbusters|Slime
+Men in Black|Sunglasses
+Iron Man|Armor
+Superman|Kryptonite
+Joker|Makeup
+Deadpool|Wisecracks
+Black Panther|Africa
+Gladiator|Rome
+Pretty Woman|Shopping
+Dirty Dancing|Watermelon
+Grease|Leather jacket
+La La Land|Jazz
+The Hangover|Bachelors
+The Intouchables|Wheelchair
+Ratatouille|Kitchen
+Cars|Race
+Up|Balloons
+Ice Age|Mammoth
+Madagascar|Zoo
+How to Train Your Dragon|Vikings
+The Jungle Book|Bear
+Beauty and the Beast|Rose
+The Little Mermaid|Voice
+Moana|South Seas
+It|Sewer
+Scream|Phone
+Saw|Traps
+The Big Bang Theory|Physics
+Two and a Half Men|Malibu
+Grey's Anatomy|Hospital
+Peaky Blinders|Cap
+Sherlock|London
+Family Guy|Dog
+South Park|Hood
+Pokémon|Catching
+Die Sendung mit der Maus|Orange
+Who Wants to Be a Millionaire|Lifeline
+Der Tatortreiniger|Cleaning
+The Incredibles|Superpowers
+Monsters, Inc.|Doors
+Inside Out|Emotions
+Zootopia|Police
+Tangled|Tower
+Aladdin|Wish
+Mulan|Army
+Snow White|Apple
+Cinderella|Shoe
+Sleeping Beauty|Nap
+Peter Pan|Flying
+Pinocchio|Wood
+Bambi|Forest
+Dumbo|Circus
+Lady and the Tramp|Spaghetti
+101 Dalmatians|Dots
+The Smurfs|Mushrooms
+Wall-E|Trash
+Coco|Skeleton
+Encanto|Colombia
+Kung Fu Panda|Noodle soup
+Despicable Me|Villain
+Paddington|Marmalade
+Charlie and the Chocolate Factory|Ticket
+Three Wishes for Cinderella|Winter
+Tom and Jerry|Chase
+Scooby-Doo|Ghosts
+Phineas and Ferb|Summer vacation
+Maya the Bee|Meadow
+Vicky the Viking|Nose
+Pippi Longstocking|Horse
+Heidi|Alps
+Bibi Blocksberg|Broom
+The Wild Soccer Bunch|Ball
+Wild Chicks|Gang
+Das Sandmännchen|Evening
+Sesame Street|Puppets
+Löwenzahn|Trailer
+Wetten, dass..?|Couch
+Let's Dance|Dance floor
+Deutschland sucht den Superstar|Casting
+The Voice of Germany|Chair
+The Masked Singer|Riddle
+Schlag den Raab|Endurance
+Das perfekte Dinner|Host
+Die Höhle der Löwen|Investment
+Bares für Rares|Dealers
+Shopping Queen|Budget
+Bauer sucht Frau|Farm
+Frauentausch|Household
+Berlin – Tag & Nacht|Flatshare
+Gute Zeiten, schlechte Zeiten|Evening
+Promi Big Brother|Cameras
+Alarm für Cobra 11|Highway
+Der letzte Bulle|Coma
+Stromberg|Office
+Pastewka|Neighbor
+jerks.|Cringe
+Turkish for Beginners|Patchwork
+How to Sell Drugs Online (Fast)|Bedroom
+All Quiet on the Western Front|Trench
+Good Bye, Lenin!|Reunification
+The Wave|Experiment
+Perfume|Smell
+Look Who's Back|Satire
+Honig im Kopf|Grandfather
+(T)Raumschiff Surprise|Space
+Willkommen bei den Hartmanns|Guest
+Emily in Paris|Marketing
+The Witcher|Monster
+Vikings|Ax
+Prison Break|Tattoo
+Lost|Crash
+Dexter|Blood
+Better Call Saul|Lawyer
+House of Cards|Politics
+The Last of Us|Fungus
+Die Discounter|Checkout
+Gossip Girl|Rumors
+Sex and the City|Girlfriends
+Gilmore Girls|Small town
+The Vampire Diaries|Brothers
+Riverdale|Milkshake
+Pretty Little Liars|Texts
+Elite|Uniform
+Sex Education|Therapy
+Euphoria|Glitter
+Black Mirror|Technology
+Modern Family|Relatives
+Brooklyn Nine-Nine|Precinct
+Scrubs|Lab coat
+House|Cane
+Malcolm in the Middle|Chaos
+Baywatch|Swimsuit
+Rick and Morty|Portal
+Naruto|Ninja
+One Piece|Treasure
+Dragon Ball|Balls
+Death Note|Journal
+American Pie|Pastry
+The Devil Wears Prada|Fashion
+Love Actually|Christmas
+The Grinch|Green
+Bridget Jones|Diary
+Ocean's Eleven|Casino
+Mission: Impossible|Self-destruct
+Top Gun|Pilot
+The Wolf of Wall Street|Stocks
+Fight Club|Soap
+Django Unchained|Bounty
+Kill Bill|Sword
+The Silence of the Lambs|Interview
+The Shining|Hotel
+The Exorcist|Priest
+Shutter Island|Asylum
+The Martian|Potatoes
+Dune|Sand
+Planet of the Apes|Uprising
+Transformers|Metamorphosis
+Jumanji|Dice
+Night at the Museum|Exhibition
+Sister Act|Convent
+High School Musical|Basketball
+Mr. Bean|Teddy
+Knives Out|Inheritance

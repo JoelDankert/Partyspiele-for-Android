@@ -1,0 +1,112 @@
+# uni|Scuola e uni|🎓|0
+Mensa|Vassoio
+Aula magna|File
+Lezione|Ascoltare
+Biblioteca|Silenzioso
+Tesi triennale|Consegna
+Laurea magistrale|Dopo
+Tesi di dottorato|Titolo
+Professore|Ufficio
+Matricola|Principiante
+Settimana di orientamento|Conoscersi
+Pausa tra i semestri|Tesina
+Studentato|Cucina
+BAföG|Domanda
+Abbonamento studenti|Autobus
+Esame scritto|Sudare
+Esame orale|Nervoso
+Bigliettino per copiare|Manica
+Vecchi esami|Passare
+Secondo tentativo|Bocciato
+Durata regolare degli studi|Sforare
+Rinuncia agli studi|Fuori
+Numero chiuso|Medicina
+Semestre all'estero|Spagna
+Lavoro da assistente studente|Guadagno
+Gruppo di studio|Distrazione
+Tutorato|Aiuto
+Foglio di esercizi|Settimanale
+Seminario|Presenza
+Relazione orale|Appunti
+Lavoro di gruppo|Pigro
+Presentazione PowerPoint|Slide
+Plagio|Politico
+Nota a piè di pagina|Fonte
+Bibliografia|Alfabetico
+Crediti ECTS|Raccogliere
+Tirocinio|Esperienza
+Camice da laboratorio|Bianco
+Studio duale|Azienda
+Rappresentanza studentesca|Feste
+Immatricolazione|Inizio
+Cerimonia di laurea|Cappelli
+Procrastinazione|Domani
+Studiare tutto all'ultimo|Dimenticare
+Flashcard|Retro
+Evidenziatore|Giallo
+Blocco per appunti|Fori
+Scuola elementare|Piccolo
+Liceo|Lungo
+Asilo|Giocare
+Autoscuola|Teoria
+Maturità|Diploma
+Pagella|Estate
+Bocciatura|Ripetere
+Punizione dopo scuola|Castigo
+Compiti a casa|Pomeriggio
+Dettato|Ortografia
+Verifica di vocaboli|Inglese
+Matematica|Formule
+Lezione di tedesco|Poesie
+Ora di ginnastica|Spogliatoio
+Lezione di arte|Pennello
+Lezione di musica|Cantare
+Ora di religione|Fede
+Chimica|Esplosione
+Fisica|Forza
+Biologia|Cellula
+Storia|Passato
+Geografia|Atlante
+Latino|Romani
+Francese|Scambio
+Informatica|Computer
+Filosofia|Pensare
+Giurisprudenza|Commi
+Economia aziendale|Camicia
+Scienze della formazione|Bambini
+Psicologia|Divano
+Ingegneria meccanica|Ingranaggi
+Coordinatore di classe|Referente
+Ora di supplenza|Film
+Ora buca|Fortuna
+Cortile della scuola|Pausa
+Campanella|Gong
+Bidello|Chiave
+Segreteria|Malattia
+Preside|Guai
+Rappresentante di classe|Elezione
+Buffone della classe|Attenzione
+Secchione|Dito
+Lavagna|Gesso
+Spugna|Bagnato
+Lavagna luminosa|Lucido
+Lavagna bianca|Pennarello
+Astuccio|Cerniera
+Penna stilografica|Inchiostro
+Cancellina|Blu
+Compasso|Cerchio
+Squadra|Angolo
+Zaino di scuola|Schiena
+Cono di dolciumi|Caramelle
+Colloquio con i genitori|Conversazione
+Registro di classe|Nota
+Orario delle lezioni|Tabella
+Scuola chiusa per caldo|Gioia
+Bar della scuola|Coda
+Giornalino scolastico|Articolo
+Scherzi dei maturandi|Caos
+Bundesjugendspiele|Attestato
+Primo brevetto di nuoto|Distintivo
+Analisi di una poesia|Versi
+Studio di funzione|Derivata
+Tavola periodica|Elementi

@@ -1,0 +1,226 @@
+# filme|Filmy i seriale|🎬|0
+Harry Potter|Różdżka
+Władca Pierścieni|Podróż
+Gwiezdne wojny|Galaktyka
+Titanic|Statek
+Król Lew|Afryka
+Gdzie jest Nemo?|Ocean
+Kraina lodu|Śnieg
+Shrek|Bagno
+Toy Story|Zabawki
+Piraci z Karaibów|Rum
+Park Jurajski|Wyspa
+Avatar|Niebieski
+Barbie|Róż
+Oppenheimer|Bomba
+Szybcy i wściekli|Rodzina
+James Bond|Martini
+Matrix|Pigułka
+Incepcja|Sen
+Interstellar|Kosmos
+Ojciec chrzestny|Mafia
+Pulp Fiction|Walizka
+Batman|Peleryna
+Spider-Man|Sieć
+Avengers|Drużyna
+Minionki|Żółty
+Fack ju Göhte|Szkoła
+Keinohrhasen|Romans
+Der Schuh des Manitu|Western
+Squid Game|Korea
+Stranger Things|Lata osiemdziesiąte
+Dom z papieru|Maski
+Dark|Podróż w czasie
+Breaking Bad|Kamper
+Gra o tron|Smoki
+The Walking Dead|Zombie
+Przyjaciele|Kawiarnia
+Jak poznałem waszą matkę|Bar
+Simpsonowie|Żółty
+SpongeBob|Morze
+Bridgertonowie|Bal
+Wednesday|Internat
+Tatort|Niedzielny wieczór
+Germany's Next Topmodel|Wybieg
+Love Island|Willa
+Dschungelcamp|Tandeta
+Der Bachelor|Róże
+Babylon Berlin|Lata dwudzieste
+Okręt|Wojna
+Mamma Mia|ABBA
+Kevin sam w domu|Włamywacze
+Hobbit|Krasnoludy
+Igrzyska śmierci|Arena
+Zmierzch|Blady
+Forrest Gump|Ławka
+Powrót do przyszłości|Samochód
+Terminator|Maszyna
+Rocky|Schody
+Indiana Jones|Kapelusz
+E.T.|Rower
+Szczęki|Plaża
+King Kong|Wieżowiec
+Godzilla|Tokio
+Pogromcy duchów|Śluz
+Faceci w czerni|Okulary przeciwsłoneczne
+Iron Man|Zbroja
+Superman|Kryptonit
+Joker|Makijaż
+Deadpool|Teksty
+Czarna Pantera|Afryka
+Gladiator|Rzym
+Pretty Woman|Zakupy
+Dirty Dancing|Arbuz
+Grease|Skórzana kurtka
+La La Land|Jazz
+Kac Vegas|Kawalerowie
+Nietykalni|Wózek inwalidzki
+Ratatuj|Kuchnia
+Auta|Wyścig
+Odlot|Balony
+Epoka lodowcowa|Mamut
+Madagaskar|Zoo
+Jak wytresować smoka|Wikingowie
+Księga dżungli|Niedźwiedź
+Piękna i Bestia|Róża
+Mała Syrenka|Głos
+Vaiana|Morza Południowe
+To|Kanalizacja
+Krzyk|Telefon
+Piła|Pułapki
+Teoria wielkiego podrywu|Fizyka
+Dwóch i pół|Malibu
+Chirurdzy|Szpital
+Peaky Blinders|Kaszkiet
+Sherlock|Londyn
+Family Guy|Pies
+South Park|Kaptur
+Pokémon|Łapanie
+Die Sendung mit der Maus|Pomarańczowy
+Milionerzy|Koło ratunkowe
+Der Tatortreiniger|Sprzątanie
+Iniemamocni|Supermoce
+Potwory i spółka|Drzwi
+W głowie się nie mieści|Uczucia
+Zwierzogród|Policja
+Zaplątani|Wieża
+Aladyn|Życzenie
+Mulan|Armia
+Królewna Śnieżka|Jabłko
+Kopciuszek|But
+Śpiąca królewna|Drzemka
+Piotruś Pan|Latanie
+Pinokio|Drewno
+Bambi|Las
+Dumbo|Cyrk
+Zakochany kundel|Spaghetti
+101 dalmatyńczyków|Kropki
+Smerfy|Grzyby
+Wall-E|Śmieci
+Coco|Szkielet
+Nasze magiczne Encanto|Kolumbia
+Kung Fu Panda|Zupa z makaronem
+Jak ukraść Księżyc|Złoczyńca
+Paddington|Marmolada
+Charlie i fabryka czekolady|Bilet
+Trzy orzeszki dla Kopciuszka|Zima
+Tom i Jerry|Pościg
+Scooby-Doo|Duchy
+Fineasz i Ferb|Wakacje
+Pszczółka Maja|Łąka
+Wickie, mały wiking|Nos
+Pippi Pończoszanka|Koń
+Heidi|Alpy
+Bibi Blocksberg|Miotła
+Die wilden Kerle|Piłka nożna
+Die Wilden Hühner|Banda
+Piaskowy Dziadek|Wieczór
+Ulica Sezamkowa|Kukiełki
+Löwenzahn|Barakowóz
+Wetten, dass..?|Kanapa
+Let's Dance|Parkiet
+Deutschland sucht den Superstar|Casting
+The Voice of Germany|Fotel
+The Masked Singer|Zagadka
+Schlag den Raab|Wytrzymałość
+Das perfekte Dinner|Gospodarz
+Die Höhle der Löwen|Inwestycja
+Bares für Rares|Handlarze
+Shopping Queen|Budżet
+Bauer sucht Frau|Gospodarstwo
+Frauentausch|Dom
+Berlin – Tag & Nacht|Współlokatorzy
+Gute Zeiten, schlechte Zeiten|Przedwieczór
+Promi Big Brother|Kamery
+Kobra – oddział specjalny|Autostrada
+Der letzte Bulle|Śpiączka
+Stromberg|Biuro
+Pastewka|Sąsiadka
+jerks.|Żenada
+Turecki dla początkujących|Patchwork
+Jak sprzedawać dragi w sieci (szybko)|Pokój nastolatka
+Na Zachodzie bez zmian|Okopy
+Good bye, Lenin!|Upadek muru
+Fala|Eksperyment
+Pachnidło|Woń
+On wrócił|Satyra
+Honig im Kopf|Dziadek
+(T)Raumschiff Surprise|Kosmos
+Witamy u Hartmannów|Gość
+Emily w Paryżu|Marketing
+Wiedźmin|Potwór
+Wikingowie|Topór
+Skazany na śmierć|Tatuaż
+Zagubieni|Katastrofa
+Dexter|Krew
+Zadzwoń do Saula|Prawnik
+House of Cards|Polityka
+The Last of Us|Grzyb
+Die Discounter|Kasa
+Plotkara|Pogłoski
+Seks w wielkim mieście|Przyjaciółki
+Kochane kłopoty|Miasteczko
+Pamiętniki wampirów|Bracia
+Riverdale|Shake mleczny
+Słodkie kłamstewka|Wiadomości
+Szkoła dla elity|Mundurek
+Sex Education|Terapia
+Euforia|Brokat
+Czarne lustro|Technologia
+Współczesna rodzina|Krewni
+Brooklyn Nine-Nine|Komisariat
+Hoży doktorzy|Kitel
+Dr. House|Laska
+Zwariowany świat Malcolma|Chaos
+Słoneczny patrol|Strój kąpielowy
+Rick i Morty|Portal
+Naruto|Ninja
+One Piece|Skarb
+Dragon Ball|Kule
+Death Note|Zeszyt
+American Pie|Ciasto
+Diabeł ubiera się u Prady|Moda
+To właśnie miłość|Święta
+Grinch: Świąt nie będzie|Zielony
+Dziennik Bridget Jones|Pamiętnik
+Ocean's Eleven: Ryzykowna gra|Kasyno
+Mission: Impossible|Samozniszczenie
+Top Gun|Pilot
+Wilk z Wall Street|Akcje
+Podziemny krąg|Mydło
+Django Unchained|Nagroda za głowę
+Kill Bill|Miecz
+Milczenie owiec|Wywiad
+Lśnienie|Hotel
+Egzorcysta|Ksiądz
+Wyspa tajemnic|Zakład psychiatryczny
+Marsjanin|Ziemniaki
+Diuna|Piasek
+Planeta małp|Bunt
+Transformers|Przemiana
+Jumanji|Kostka
+Noc w muzeum|Wystawa
+Zakonnica w przebraniu|Klasztor
+High School Musical|Koszykówka
+Jaś Fasola|Miś
+Na noże|Spadek

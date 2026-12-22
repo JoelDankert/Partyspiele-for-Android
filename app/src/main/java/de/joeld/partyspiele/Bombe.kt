@@ -71,7 +71,7 @@ fun BombeGame(onExit: () -> Unit) {
 
     Column(Modifier.fillMaxSize().safeDrawingPadding()) {
         TopBar(
-            "Bombe",
+            tr(R.string.g_bomb),
             onBack = { if (phase == BP.Ready) onExit() else phase = BP.Ready },
             onSettings = if (phase == BP.Run) null else ({ settings = true }),
         )
@@ -84,16 +84,16 @@ fun BombeGame(onExit: () -> Unit) {
         }
     }
     if (settings) {
-        SettingsSheet("Bombe", { settings = false }) {
-            StepperRow("Knallt frühestens nach", Prefs.bombMin.value, 5, 90, 5, { "$it s" }) {
+        SettingsSheet(tr(R.string.g_bomb), { settings = false }) {
+            StepperRow(tr(R.string.bomb_min), Prefs.bombMin.value, 5, 90, 5, { "$it s" }) {
                 Prefs.bombMin.set(it)
                 if (Prefs.bombMax.value < it) Prefs.bombMax.set(it)
             }
-            StepperRow("Knallt spätestens nach", Prefs.bombMax.value, 5, 120, 5, { "$it s" }) {
+            StepperRow(tr(R.string.bomb_max), Prefs.bombMax.value, 5, 120, 5, { "$it s" }) {
                 Prefs.bombMax.set(it)
                 if (Prefs.bombMin.value > it) Prefs.bombMin.set(it)
             }
-            if (Words.bombeSpicy.isNotEmpty()) SwitchRow("18+ Kategorien", Prefs.bombSpicy.value) { Prefs.bombSpicy.set(it) }
+            if (Words.bombeSpicy.isNotEmpty()) SwitchRow(tr(R.string.spicy_cats), Prefs.bombSpicy.value) { Prefs.bombSpicy.set(it) }
         }
     }
 }
@@ -105,14 +105,14 @@ private fun BombReady(acc: Accent, onStart: () -> Unit) {
         ArtImage(acc.art, acc.text, MaterialTheme.colorScheme.background, 170.dp)
         Spacer(Modifier.height(24.dp))
         Text(
-            "Nenne etwas zur Kategorie und gib das Handy weiter.",
+            tr(R.string.bomb_how),
             style = MaterialTheme.typography.titleLarge,
             fontWeight = FontWeight.Bold,
             textAlign = TextAlign.Center,
             modifier = Modifier.padding(horizontal = 12.dp),
         )
         Spacer(Modifier.weight(1f))
-        BigButton("Zünden", acc, sound = false, onClick = onStart)
+        BigButton(tr(R.string.ignite), acc, sound = false, onClick = onStart)
         Spacer(Modifier.height(12.dp))
     }
 }
@@ -186,13 +186,13 @@ private fun BombBoom(category: String, acc: Accent, onNext: () -> Unit) {
             ArtImage(Art.Boom, acc.text, Color.Transparent, 170.dp, Modifier.popIn())
             Spacer(Modifier.height(12.dp))
             Text(
-                "BUMM!",
+                tr(R.string.boom),
                 style = MaterialTheme.typography.displayLarge.copy(color = acc.text, fontSize = 84.sp, lineHeight = 88.sp, fontWeight = FontWeight.Black),
                 modifier = Modifier.popIn(60),
             )
             Spacer(Modifier.height(8.dp))
             Text(
-                "Wer das Handy hält, verliert.",
+                tr(R.string.bomb_loser),
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
                 textAlign = TextAlign.Center,
@@ -205,7 +205,7 @@ private fun BombBoom(category: String, acc: Accent, onNext: () -> Unit) {
                 textAlign = TextAlign.Center,
             )
             Spacer(Modifier.weight(1f))
-            BigButton("Nächste Runde", acc, enabled = ready, sound = false, onClick = onNext)
+            BigButton(tr(R.string.next_round), acc, enabled = ready, sound = false, onClick = onNext)
             Spacer(Modifier.height(12.dp))
         }
         Box(Modifier.fillMaxSize().graphicsLayer { alpha = flash.value }.background(Color.White))

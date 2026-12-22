@@ -1,0 +1,185 @@
+# tiere|Animals|🦁|0
+Penguin|Ice
+Giraffe|Savanna
+Elephant|Circus
+Lion|King
+Tiger|Stripes
+Zebra|Africa
+Monkey|Jungle
+Sloth|Branch
+Koala|Sleepy
+Kangaroo|Pouch
+Shark|Fin
+Dolphin|Smart
+Whale|Ocean
+Octopus|Ink
+Jellyfish|Beach
+Turtle|Shell
+Crocodile|River
+Snake|Venom
+Frog|Pond
+Owl|Night
+Parrot|Colorful
+Eagle|Emblem
+Flamingo|Pink
+Peacock|Feathers
+Chicken|Coop
+Cow|Pasture
+Pig|Mud
+Horse|Saddle
+Sheep|Wool
+Dog|Walk
+Cat|Apartment
+Hamster|Cage
+Rabbit|Carrot
+Mouse|Cheese
+Bat|Cave
+Hedgehog|Spines
+Fox|Sly
+Wolf|Pack
+Bear|Hibernation
+Squirrel|Nuts
+Bee|Buzzing
+Spider|Web
+Butterfly|Caterpillar
+Ladybug|Luck
+Ant|Hardworking
+Dinosaur|Extinct
+Panda|Bamboo
+Llama|Spitting
+Camel|Desert
+Polar bear|Floe
+Rhino|Skin
+Hippo|Mouth
+Gorilla|Strength
+Chimpanzee|Related
+Orangutan|Rainforest
+Cheetah|Speed
+Hyena|Laughing
+Meerkat|Lookout
+Ostrich|Running
+Raccoon|Dumpster
+Skunk|Distance
+Otter|Swimming
+Beaver|Wood
+Seal|Coast
+Badger|Burrow
+Wild boar|Forest
+Roe deer|Clearing
+Stag|Antlers
+Moose|Scandinavia
+Hare|Escape
+Guinea pig|Squeaking
+Rat|Sewer
+Mole|Hill
+Donkey|Stubborn
+Goat|Bleating
+Duck|Bread
+Goose|Roast
+Swan|Elegant
+Stork|Chimney
+Pigeon|Downtown
+Seagull|Theft
+Raven|Creepy
+Woodpecker|Knocking
+Hummingbird|Tiny
+Turkey|America
+Goldfish|Forgetful
+Clownfish|Coral
+Salmon|Smoking
+Seahorse|Badge
+Crab|Sideways
+Snail|Slow
+Earthworm|Soil
+Mosquito|Summer
+Wasp|Patio
+Chameleon|Color
+Scorpion|Zodiac
+Bumblebee|Fuzzy
+Hornet|Threatening
+Dragonfly|Pond
+Grasshopper|Plague
+Fly|Annoying
+Flea|Jumping
+Tick|Vaccination
+Cockroach|Disgust
+Millipede|Legs
+Moth|Closet
+Firefly|Glowing
+Woodlouse|Damp
+Bedbug|Hotel
+Head louse|Kindergarten
+Praying mantis|Mating
+Dung beetle|Ball
+Lobster|Luxury
+Shrimp|Backwards
+Clam|Pearl
+Starfish|Arms
+Sea urchin|Spiky
+Eel|Slippery
+Trout|Brook
+Carp|New Year's
+Piranha|Snappy
+Pufferfish|Inflating
+Stingray|Flat
+Tuna|School
+Herring|North Sea
+Swordfish|Blade
+Orca|Black-and-white
+Walrus|Tusks
+Manatee|Leisurely
+Iguana|Crest
+Gecko|Walls
+Lizard|Tail
+Toad|Warts
+Fire salamander|Rain
+Tadpole|Transformation
+Cobra|Charmer
+Anaconda|Strangling
+Komodo dragon|Prehistoric
+Vulture|Carrion
+Falcon|Dive
+Pelican|Beak
+Sparrow|Cheeky
+Blackbird|Song
+Blue tit|Feeder
+Robin|Winter
+Magpie|Glitter
+Cuckoo|Clock
+Parakeet|Aviary
+Toucan|Rainforest
+Swallow|South
+Chick|Fluffy
+Leopard|Spots
+Black panther|Silent
+Cougar|Mountains
+Lynx|Ears
+Armadillo|Curling
+Anteater|Tongue
+Platypus|Strange
+Wombat|Australia
+Tasmanian devil|Wild
+Marten|Cables
+Ferret|Leash
+Chinchilla|Fur
+Groundhog|Daily
+Ibex|Rock
+Antelope|Prey
+Wildebeest|Herd
+Bison|Prairie
+Alpaca|Hairstyle
+Pony|Birthday
+Baboon|Butt
+Mammoth|Ice Age
+Coyote|Howling
+Reindeer|Sleigh
+Porcupine|Prickling
+Dormouse|Weather
+Dachshund|Short
+Pug|Snoring
+Poodle|Curls
+Husky|Cold
+Dalmatian|Dots
+German shepherd|Police
+Golden Retriever|Family
+Koi|Japan

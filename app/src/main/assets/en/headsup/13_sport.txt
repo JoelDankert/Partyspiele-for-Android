@@ -1,0 +1,141 @@
+# sport|Sports|⚽
+Soccer
+Handball
+Basketball
+Volleyball
+Beach volleyball
+Tennis
+Table tennis
+Badminton
+Squash
+Padel
+Golf
+Mini golf
+Field hockey
+Ice hockey
+Football
+Rugby
+Baseball
+Cricket
+Water polo
+Swimming
+Platform diving
+Synchronized swimming
+Scuba diving
+Surfing
+Windsurfing
+Kitesurfing
+Stand-up paddleboarding
+Rowing
+Canoeing
+Sailing
+Water skiing
+Skiing
+Snowboarding
+Cross-country skiing
+Ski jumping
+Biathlon
+Luge
+Bobsledding
+Curling
+Figure skating
+Ice skating
+Inline skating
+Skateboarding
+Bike race
+Mountain biking
+BMX
+Marathon
+Sprint
+Hurdles
+Relay race
+Long jump
+High jump
+Pole vault
+Shot put
+Javelin throw
+Discus throw
+Hammer throw
+Triathlon
+Artistic gymnastics
+Floor exercise
+Trampoline
+Horizontal bar
+Balance beam
+Parallel bars
+Boxing
+Kickboxing
+Judo
+Karate
+Taekwondo
+Wrestling
+Sumo wrestling
+Pro wrestling
+Fencing
+Archery
+Horseback riding
+Polo
+Formula 1
+Motocross
+Go-karting
+Rock climbing
+Bouldering
+Skydiving
+Bungee jumping
+Paragliding
+Parkour
+Yoga
+Pilates
+Zumba
+CrossFit
+Spinning
+Bodybuilding
+Weightlifting
+Bench press
+Squat
+Push-ups
+Pull-up
+Sit-ups
+Plank
+Jumping rope
+Jumping jack
+Ballet
+Breakdancing
+Cheerleading
+Darts
+Pool
+Bowling
+Ninepin bowling
+Boules
+Frisbee
+Tug of war
+Dodgeball
+Brennball
+Bundesjugendspiele
+Olympic Games
+World Cup
+Champions League
+Referee
+Goalkeeper
+Penalty kick
+Offside
+Red card
+Corner kick
+Throw-in
+Own goal
+Bicycle kick
+Video review
+Halftime
+Extra time
+Jersey
+Whistle
+Gold medal
+Medal ceremony
+Fan section
+The wave
+Sore muscles
+Side stitch
+Doping
+Coach
+Dumbbell
+Treadmill

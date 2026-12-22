@@ -1,0 +1,126 @@
+# koerper|Ciało i medycyna|🫀|0
+Serce|Miłość
+Mózg|Myślenie
+Płuca|Powietrze
+Wątroba|Alkohol
+Nerka|Para
+Żołądek|Burczenie
+Jelito|Długi
+Wyrostek robaczkowy|Operacja
+Pęcherz moczowy|Pełny
+Skóra|Krem
+Kość|Pies
+Kręgosłup|Postawa
+Żebra|Klatka
+Czaszka|Pirat
+Rzepka|Upadek
+Łokieć|Stół
+Bark|Noszenie
+Nadgarstek|Zegarek
+Kciuk|W górę
+Palec wskazujący|Kierunek
+Środkowy palec|Obelga
+Paznokieć|Obgryzanie
+Duży palec u nogi|Uderzenie
+Pięta|Pęcherz
+Podeszwa stopy|Łaskotanie
+Kostka|Skręcenie
+Łydka|Skurcz
+Udo|Siła
+Pupa|Siedzenie
+Biodro|Kołysanie
+Pępek|Piercing
+Biceps|Popisywanie się
+Kaloryfer|Trening
+Pacha|Dezodorant
+Kark|Napięcie
+Krtań|Głos
+Nos|Katar
+Płatek ucha|Biżuteria
+Brew|Wyrywanie
+Rzęsy|Życzenie
+Źrenica|Czarny
+Usta|Pocałunek
+Język|Smak
+Ząb mądrości|Wyrywanie
+Czoło|Zmarszczki
+Podbródek|Zarost
+Policzek|Czerwony
+Dołeczki|Uśmiech
+Piegi|Słońce
+Znamię|Narodziny
+Gęsia skórka|Zimno
+Blizna|Wspomnienie
+Pryszcz|Dojrzewanie
+Pot|Lato
+Łzy|Cebula
+Krew|Wampir
+Włosy|Nożyczki
+Łysina|Głowa
+Wąsy|Górna warga
+Ząb mleczny|Wróżka
+Czkawka|Przestraszenie
+Kichanie|Na zdrowie
+Ziewanie|Zaraźliwy
+Kaszel|Suchy
+Chrapanie|Noc
+Zakwasy|Przesada
+Ból głowy|Woda
+Ból brzucha|Herbata
+Gorączka|Ciepło
+Grypa|Zima
+Koronawirus|Maska
+Katar sienny|Wiosna
+Grypa żołądkowa|Kibel
+Angina|Lody
+Oparzenie słoneczne|Plaża
+Siniak|Uderzenie
+Złamanie kości|Wypadek
+Wstrząśnienie mózgu|Spokój
+Lumbago|Schylanie się
+Próchnica|Cukier
+Migrena|Ciemno
+Nietolerancja laktozy|Mleko
+Alergia na orzechy|Ostrożność
+Ospa wietrzna|Swędzenie
+Wszy|Przedszkole
+Kleszcz|Las
+Zatrucie pokarmowe|Jajko
+Choroba lokomocyjna|Samochód
+Lunatykowanie|Księżyc
+Bezsenność|Owce
+Gips|Podpisywanie
+Kule ortopedyczne|Chodzenie
+Wózek inwalidzki|Koła
+Aparat na zęby|Młodość
+Soczewki kontaktowe|Palec
+Aparat słuchowy|Bateria
+Szczepienie|Ramię
+Zastrzyk|Strach
+Zdjęcie rentgenowskie|Promienie
+Rezonans magnetyczny|Tuba
+Termometr|Liczba
+Stetoskop|Zimny
+Ciśnienie krwi|Pompowanie
+Puls|Liczenie
+Narkoza|Sen
+Ostry dyżur|Czekanie
+Karetka|Niebieskie światła
+Poczekalnia|Czasopisma
+Zwolnienie lekarskie|Pracodawca
+Recepta|Karteczka
+Apteka|Glukoza
+Ibuprofen|Ból
+Antybiotyki|Bakterie
+Syrop na kaszel|Łyżka
+Spray do nosa|Uzależnienie
+Witamina C|Pomarańcza
+Apteczka|Bagażnik
+Okłady na łydki|Domowy sposób
+Masaż|Olejek
+Fizjoterapia|Ćwiczenia
+Oddanie narządów|Legitymacja
+DNA|Spirala
+Odcisk palca|Policja
+Szkielet|Halloween
+Ciąża|Miesiące

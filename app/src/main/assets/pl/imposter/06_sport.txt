@@ -1,0 +1,213 @@
+# sport|Sport i hobby|⚽|0
+Piłka nożna|Murawa
+Koszykówka|Obręcz
+Tenis|Rakieta
+Tenis stołowy|Piwnica
+Siatkówka|Odbicie dołem
+Piłka ręczna|Żywica
+Hokej na lodzie|Łyżwy
+Golf|Caddie
+Boks|Rękawice
+Pływanie|Tory
+Jazda na nartach|Stok
+Snowboard|Halfpipe
+Surfing|Fala
+Wspinaczka|Karabinek
+Jogging|Wytrzymałość
+Joga|Mata
+Jazda konna|Turniej
+Jazda na rowerze|Kask
+Jazda na deskorolce|Rampa
+Darty|Celowanie
+Bilard|Kreda
+Szachy|Strategia
+Wędkarstwo|Cierpliwość
+Taniec|Rytm
+Granie w gry|Konsola
+Gitara|Struny
+Pianino|Klawisze
+Karaoke|Fałsz
+Malowanie|Pędzel
+Robienie na drutach|Babcia
+Wędrówki|Szczyt
+Układanie puzzli|Elementy
+Czytanie|Strony
+Formuła 1|Pit stop
+Maraton|Kilometry
+Skoki spadochronowe|Samolot
+Skok na bungee|Próba odwagi
+Kajak|Wiosło
+Nurkowanie|Butla
+Karate|Pas
+Beerpong|Kubek
+Poker|Blef
+Badminton|Hala
+Skok wzwyż|Poprzeczka
+Baseball|Ameryka
+Futbol amerykański|Ochraniacze
+Rugby|Błoto
+Hokej na trawie|Zakrzywiony
+Squash|Ściany
+Padel|Trend
+Minigolf|Tor
+Kręgle|Kula
+Łucznictwo|Spokój
+Szermierka|Maska
+Zapasy|Parter
+Judo|Upadek
+Kick-boxing|Kopniak
+Gimnastyka|Przyrządy
+Skoki na trampolinie|Salto
+Skok w dal|Piasek
+Skok o tyczce|Wyginanie
+Rzut oszczepem|Rozbieg
+Pchnięcie kulą|Ciężki
+Sprint|Blok startowy
+Bieg sztafetowy|Przekazanie
+Triathlon|Potrójny
+Podnoszenie ciężarów|Magnezja
+Trening siłowy|Lustro
+Pilates|Tułów
+Balet|Pointy
+Cheerleading|Piramida
+Piłka wodna|Czepek
+Skoki do wody|Postawa
+Wioślarstwo|Tempo
+Żeglarstwo|Wiatr
+Pływanie na desce SUP|Równowaga
+Saneczkarstwo|Zbocze
+Łyżwiarstwo figurowe|Obrót
+Curling|Szczotkowanie
+Biathlon|Puls
+Skoki narciarskie|Lot
+Motocross|Brud
+Karting|Zakręt
+Bouldering|Magnezja
+Geocaching|Skrytka
+Paintball|Farba
+Lasertag|Ciemno
+Piłkarzyki|Knajpa
+Perkusja|Hałas
+Fotografowanie|Motyw
+Gotowanie|Przepis
+Szydełkowanie|Oczko
+Ogrodnictwo|Ziemia
+Sztuczki magiczne|Trik
+Biegi narciarskie|Tor
+Jazda na łyżwach|Śliski
+Jazda na rolkach|Asfalt
+Jazda na longboardzie|Kółka
+Windsurfing|Żagiel
+Kitesurfing|Latawiec
+Wakeboarding|Lina
+Narty wodne|Łódź
+Snorkeling|Rafa
+Rafting|Rwąca rzeka
+Pływanie synchroniczne|Klips na nos
+Paralotniarstwo|Prądy wznoszące
+Szybownictwo|Bezgłośny
+Kolarstwo górskie|Teren
+BMX|Triki
+Spinning|Pot
+CrossFit|Społeczność
+Zumba|Latynoski
+Aerobik|Lata osiemdziesiąte
+Skakanie na skakance|Rytm
+Pompki|Ramiona
+Podciąganie|Drążek
+Plank|Drżenie
+Wyciskanie na ławce|Klatka
+Hula-hoop|Biodra
+Medytacja|Cisza
+Nordic Walking|Kijki
+Spacerowanie|Pandemia
+Bieg przez płotki|Skakanie
+Rzut dyskiem|Krążek
+Rzut młotem|Klatka
+Dziesięciobój|Wszechstronny
+Taekwondo|Korea
+Kung-Fu|Mnisi
+MMA|Oktagon
+Wrestling|Show
+Sumo|Japonia
+Siłowanie na rękę|Stół
+Przeciąganie liny|Drużyna
+Skoki w workach|Urodziny dziecka
+Zbijak|WF
+Brennball|WF
+Lacrosse|Siatka
+Krykiet|Anglia
+Polo|Konie
+Quidditch|Miotła
+Frisbee|Park
+Bule|Francja
+Kręgle klasyczne|Klub
+Kubb|Drewno
+Spikeball|Łąka
+Flunkyball|Festiwal
+Żonglowanie|Piłki
+Diabolo|Sznurek
+Jazda na monocyklu|Równowaga
+Slackline|Drzewa
+Parkour|Przeszkoda
+Breakdance|Głowa
+Hip-hop|Ulica
+Salsa|Kuba
+Walc|Wesele
+Tango|Namiętność
+Discofox|Szlagier
+Pole dance|Rura
+Corrida|Czerwony
+Wyścigi konne|Zakłady
+Bobsleje|Tor lodowy
+Bitwa na śnieżki|Zima
+Puszczanie latawca|Jesień
+E-sport|Turniej
+Monopoly|Czynsz
+UNO|Kolory
+Chińczyk|Zbijanie
+Scrabble|Litery
+Catan|Surowce
+Skat|Lewa
+Makao|Siódemka
+Kości|Rzucanie
+Activity|Pantomima
+Wilkołaki|Wioska
+Państwa-miasta|Długopis
+Prawda czy wyzwanie|Butelka
+Dungeons & Dragons|Fantazja
+Sudoku|Dziewięć
+Krzyżówka|Gazeta
+Cymbergaj|Salon gier
+Pinball|Automat
+Kolejka elektryczna|Miniatura
+Zbieranie znaczków|Album
+Karty Pokémon|Wymiana
+Origami|Papier
+Garncarstwo|Glina
+Szycie|Nić
+Haftowanie|Wzór
+Majsterkowanie|Klej
+Rysowanie|Ołówek
+Pisanie pamiętnika|Tajemnica
+Pieczenie|Ciasto
+Grillowanie|Węgiel
+Słuchanie podcastów|Głosy
+Oglądanie seriali|Kanapa
+Zakupy|Torby
+Podróżowanie|Walizka
+Biwakowanie|Namiot
+Śpiewanie|Prysznic
+Skrzypce|Smyczek
+Flet prosty|Podstawówka
+Saksofon|Jazz
+Trąbka|Dmuchanie
+Ukulele|Hawaje
+Miksowanie muzyki|Suwak
+Gra w teatrze|Rola
+Obserwowanie ptaków|Lornetka
+Oglądanie gwiazd|Noc
+Grzybobranie|Koszyk
+Polowanie|Ambona
+Strzelanie do rzutków|Strzelba
+Tuning aut|Parking

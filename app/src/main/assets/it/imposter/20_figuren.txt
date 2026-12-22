@@ -1,0 +1,138 @@
+# figuren|Personaggi e fiabe|🧙|0
+Cappuccetto Rosso|Bosco
+Biancaneve|Mela
+La bella addormentata|Sonno
+Cenerentola|Scarpa
+Raperonzolo|Torre
+Hansel e Gretel|Forno
+Madama Holle|Neve
+Tremotino|Nome
+Il principe ranocchio|Bacio
+Il gatto con gli stivali|Mugnaio
+I musicanti di Brema|Pila
+Il lupo e i sette capretti|Nascondiglio
+I tre porcellini|Casa
+Hans il fortunato|Scambiare
+La pioggia di stelle|Camicia
+Il prode piccolo sarto|Mosche
+La principessa sul pisello|Materassi
+I vestiti nuovi dell'imperatore|Nudo
+Il brutto anatroccolo|Cigno
+La sirenetta|Voce
+Il pifferaio di Hamelin|Flauto
+Biancaneve e Rosarossa|Sorelle
+Il tavolino magico|Asino
+Nano|Barba
+Gigante|Grande
+Strega|Scopa
+Mago|Cappello
+Fata buona|Desideri
+Principessa|Corona
+Cavaliere|Armatura
+Drago|Fuoco
+Unicorno|Arcobaleno
+Vampiro|Aglio
+Lupo mannaro|Luna
+Zombie|Lento
+Fantasma|Lenzuolo
+Mummia|Egitto
+Coboldo|Birichino
+Elfa|Orecchie
+Troll|Ponte
+Genio della lampada|Strofinare
+Ninfa|Acqua
+Fatina dei denti|Cuscino
+Coniglio pasquale|Nascondere
+Babbo Natale|Renne
+Gesù Bambino|Riccioli
+Krampus|Verga
+Omino della sabbia|Sera
+Robin Hood|Arco
+Re Artù|Tavola
+Mago Merlino|Saggio
+Peter Pan|Volare
+Capitan Uncino|Coccodrillo
+Trilli|Glitter
+Pinocchio|Bugia
+Aladdin|Tappeto
+Alice nel paese delle meraviglie|Coniglio
+Il Cappellaio Matto|Tè
+Winnie the Pooh|Miele
+Bambi|Capriolo
+Dumbo|Circo
+Mulan|Cina
+Pocahontas|Fiume
+Tarzan|Liana
+Mowgli|Orso
+Simba|Africa
+Topolino|Guanti
+Paperino|Marinaio
+Paperon de' Paperoni|Avarizia
+Pippo|Goffo
+Elsa|Ghiaccio
+Olaf|Carota
+Bugs Bunny|Carota
+Tom & Jerry|Caccia
+Scooby-Doo|Fantasmi
+Garfield|Lasagne
+Snoopy|Cuccia
+La Pantera Rosa|Sgattaiolare
+Titti|Gabbia
+Homer Simpson|Ciambella
+Patrick Stella|Rosa
+Pikachu|Fulmine
+Hello Kitty|Fiocco
+Pippi Calzelunghe|Trecce
+Emil|Marachelle
+Ronja, la figlia del brigante|Castello
+Karlsson sul tetto|Elica
+L'ape Maia|Giallo
+Heidi|Alpeggio
+Vicky il vichingo|Nave
+Pumuckl|Falegname
+Das Sams|Sabato
+Il brigante Hotzenplotz|Macinacaffè
+La piccola strega|Corvo
+Jim Bottone|Locomotiva
+Benjamin Blümchen|Zoo
+Bibi Blocksberg|Audiolibro
+Bob aggiustatutto|Casco
+Sam il pompiere|Intervento
+I Puffi|Blu
+Max e Moritz|Marachelle
+Pierino Porcospino|Unghie
+Asterix|Pozione
+Obelix|Cinghiale
+Lucky Luke|Ombra
+Tintin|Reporter
+Il Gruffalò|Topo
+Il piccolo Bruco Maisazio|Frutta
+Il piccolo principe|Pianeta
+Capitan Orso Blu|Frottole
+Bernd das Brot|Scontroso
+Peppa Pig|Maiale
+Paw Patrol|Cani
+Sherlock Holmes|Pipa
+Dracula|Castello
+Il mostro di Frankenstein|Viti
+Hulk|Rabbia
+Wonder Woman|Lazo
+Catwoman|Artigli
+Thor|Martello
+Darth Vader|Respirare
+Yoda|Piccolo
+Gollum|Tesoro
+Gandalf|Bastone
+Hermione|Libri
+Dobby|Calzino
+Voldemort|Naso
+Jack Sparrow|Rum
+Katniss Everdeen|Freccia
+Zorro|Maschera
+Medusa|Serpenti
+Zeus|Olimpo
+Ercole|Forte
+Barone di Münchhausen|Cannone
+Alì Babà|Ladroni
+Quasimodo|Campane
+Moby Dick|Balena

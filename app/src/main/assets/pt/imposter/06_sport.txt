@@ -1,0 +1,213 @@
+# sport|Esporte e hobbies|⚽|0
+Futebol|Grama
+Basquete|Cesta
+Tênis|Raquete
+Tênis de mesa|Porão
+Vôlei|Manchete
+Handebol|Resina
+Hóquei no gelo|Lâminas
+Golfe|Caddie
+Boxe|Luvas
+Natação|Raias
+Esqui|Pista
+Snowboard|Halfpipe
+Surfe|Onda
+Escalada|Mosquetão
+Corrida|Resistência
+Ioga|Tapete
+Hipismo|Torneio
+Ciclismo|Capacete
+Skate|Rampa
+Dardos|Mirar
+Sinuca|Giz
+Xadrez|Estratégia
+Pesca|Paciência
+Dança|Ritmo
+Videogame|Console
+Violão|Cordas
+Piano|Teclas
+Karaokê|Desafinado
+Pintura|Pincel
+Tricô|Vó
+Trilha|Cume
+Quebra-cabeça|Peças
+Leitura|Páginas
+Fórmula 1|Pit stop
+Maratona|Quilômetros
+Paraquedismo|Avião
+Bungee jumping|Coragem
+Caiaque|Remo
+Mergulho|Cilindro
+Caratê|Faixa
+Beer pong|Copo
+Pôquer|Blefe
+Badminton|Quadra
+Salto em altura|Barra
+Beisebol|EUA
+Futebol americano|Proteções
+Rúgbi|Lama
+Hóquei|Curvo
+Squash|Paredes
+Padel|Moda
+Minigolfe|Pista
+Boliche|Bola
+Tiro com arco|Calma
+Esgrima|Máscara
+Luta olímpica|Chão
+Judô|Cair
+Kickboxing|Chute
+Ginástica artística|Aparelhos
+Cama elástica|Mortal
+Salto em distância|Areia
+Salto com vara|Envergar
+Lançamento de dardo|Impulso
+Arremesso de peso|Força
+Corrida de velocidade|Bloco de partida
+Corrida de revezamento|Passagem
+Triatlo|Triplo
+Levantamento de peso|Magnésio
+Musculação|Espelho
+Pilates|Tronco
+Balé|Ponta
+Cheerleading|Pirâmide
+Polo aquático|Touca
+Salto ornamental|Postura
+Remo|Compasso
+Vela|Vento
+Stand-up paddle|Equilíbrio
+Descida de trenó|Encosta
+Patinação artística|Giro
+Curling|Esfregar
+Biatlo|Pulso
+Salto de esqui|Voo
+Motocross|Terra
+Kart|Curva
+Boulder|Giz
+Geocaching|Esconderijo
+Paintball|Tinta
+Laser tag|Escuro
+Pebolim|Boteco
+Bateria|Barulho
+Fotografia|Paisagem
+Culinária|Receita
+Crochê|Ponto
+Jardinagem|Terra
+Mágica|Truque
+Esqui cross-country|Trilha
+Patinação no gelo|Escorregadio
+Patins em linha|Asfalto
+Longboard|Rodinhas
+Windsurfe|Vela
+Kitesurf|Pipa
+Wakeboard|Corda
+Esqui aquático|Barco
+Snorkel|Recife
+Rafting|Corredeira
+Nado sincronizado|Prendedor de nariz
+Parapente|Corrente térmica
+Voo a vela|Silencioso
+Mountain bike|Terreno
+BMX|Manobras
+Spinning|Suor
+CrossFit|Comunidade
+Zumba|Latino
+Aeróbica|Anos oitenta
+Pular corda|Ritmo
+Flexões|Braços
+Barra fixa|Puxar
+Prancha|Tremer
+Supino|Peito
+Bambolê|Quadril
+Meditação|Silêncio
+Caminhada nórdica|Bastões
+Caminhada|Pandemia
+Corrida com barreiras|Pular
+Lançamento de disco|Girar
+Lançamento de martelo|Gaiola
+Decatlo|Versátil
+Taekwondo|Coreia
+Kung fu|Monges
+MMA|Octógono
+Luta livre|Show
+Sumô|Japão
+Queda de braço|Mesa
+Cabo de guerra|Equipe
+Corrida do saco|Festa infantil
+Queimada|Educação física
+Brennball|Educação física
+Lacrosse|Rede
+Críquete|Inglaterra
+Polo|Cavalos
+Quadribol|Vassoura
+Frisbee|Parque
+Bocha francesa|França
+Bolão|Clube
+Kubb|Madeira
+Spikeball|Gramado
+Flunkyball|Festival
+Malabarismo|Bolas
+Diabolô|Cordão
+Monociclo|Equilíbrio
+Slackline|Árvores
+Parkour|Obstáculo
+Breakdance|Cabeça
+Hip-Hop|Rua
+Salsa|Cuba
+Valsa|Casamento
+Tango|Paixão
+Discofox|Schlager
+Pole dance|Barra
+Tourada|Vermelho
+Corrida de cavalos|Apostas
+Bobsled|Pista de gelo
+Guerra de bolas de neve|Inverno
+Soltar pipa|Outono
+E-sports|Torneio
+Banco Imobiliário|Aluguel
+UNO|Cores
+Ludo|Expulsar
+Scrabble|Letras
+Catan|Recursos
+Skat|Vaza
+Mau-Mau|Sete
+Yahtzee|Dados
+Activity|Mímica
+Lobisomem|Vilarejo
+Stop|Caneta
+Verdade ou desafio|Garrafa
+Dungeons & Dragons|Fantasia
+Sudoku|Nove
+Palavras cruzadas|Jornal
+Hóquei de mesa|Fliperama
+Pinball|Máquina
+Ferromodelismo|Miniatura
+Filatelia|Álbum
+Cartas Pokémon|Trocar
+Origami|Papel
+Cerâmica|Argila
+Costura|Linha
+Bordado|Padrão
+Artesanato|Cola
+Desenho|Lápis
+Escrever diário|Segredo
+Confeitaria|Massa
+Churrasco|Carvão
+Ouvir podcasts|Vozes
+Maratonar séries|Sofá
+Compras|Sacolas
+Viajar|Mala
+Acampar|Barraca
+Cantar|Chuveiro
+Violino|Arco
+Flauta doce|Escola primária
+Saxofone|Jazz
+Trompete|Soprar
+Ukulele|Havaí
+Discotecagem|Botões
+Teatro|Papel
+Observação de pássaros|Binóculo
+Observar estrelas|Noite
+Colher cogumelos|Cesta
+Caça|Mirante
+Tiro ao prato|Espingarda
+Tuning de carros|Estacionamento

@@ -1,0 +1,336 @@
+# marken|Marques|🛍️|0
+Apple|Cher
+Samsung|Corée
+Nike|Baskets
+Adidas|Bandes
+Puma|Félin
+IKEA|Meubles
+H&M|Fringues
+Zara|Mode
+Coca-Cola|Recette
+Red Bull|Ailes
+McDonald's|Clown
+Burger King|Couronne
+Lidl|Discount
+Aldi|Frères
+Edeka|Régional
+dm|Droguerie
+Amazon|Colis
+Netflix|Abonnement
+Spotify|Playlist
+YouTube|Vidéo
+Instagram|Filtre
+TikTok|Danse
+WhatsApp|Coches
+Google|Recherche
+Microsoft|Bureau
+PlayStation|Manette
+Nintendo|Plombier
+Lego|Briques
+Playmobil|Figurines
+BMW|Bavière
+Mercedes|Étoile
+Volkswagen|Wolfsburg
+Porsche|Stuttgart
+Tesla|Électrique
+Ferrari|Rouge
+Haribo|Bonn
+Milka|Violet
+Rolex|Montre
+Gucci|Luxe
+Louis Vuitton|Sac à main
+Starbucks|Gobelet
+Deutsche Bahn|Retard
+Lufthansa|Voler
+Tempo|Rhume
+Nivea|Crème
+Ritter Sport|Carré
+Crocs|Trous
+Birkenstock|Liège
+Jägermeister|Cerf
+Disney|Château
+Audi|Anneaux
+Opel|Rüsselsheim
+Ford|Chaîne
+Toyota|Fiable
+Lamborghini|Taureau
+Harley-Davidson|Cuir
+Vespa|Italie
+Michelin|Bonhomme
+Shell|Coquillage
+ADAC|Panne
+Pepsi|Concurrence
+Fanta|Orange
+Capri-Sun|Paille
+Nespresso|Capsule
+Monster Energy|Griffe
+Subway|Garnir
+KFC|Seau
+Domino's|Livraison
+Dr. Oetker|Pâtisserie
+Maggi|Assaisonnement
+Knorr|Sachet
+Kinder Riegel|Lait
+Oreo|Tremper
+Toblerone|Aéroport
+Pringles|Pile
+Duplo|Praline
+Rewe|Caisse
+Kaufland|Courses
+Rossmann|Shampoing
+MediaMarkt|Électronique
+Zalando|Retour
+eBay|Enchères
+PayPal|Amis
+Airbnb|Logement
+Uber|Trajet
+Snapchat|Flammes
+Facebook|Parents
+Sony|Japon
+Canon|Objectif
+Bosch|Outils
+Miele|Électroménager
+Tupperware|Restes
+Pampers|Bébé
+Labello|Hiver
+Ray-Ban|Soleil
+Levi's|Rivets
+Converse|Toile
+The North Face|Veste
+Lacoste|Tennis
+Chanel|Parfum
+Penny|Discount
+Netto|Chien
+Alnatura|Bio
+Müller|Droguerie
+Saturn|Technique
+OBI|Castor
+Hornbach|Projet
+Bauhaus|Bricolage
+Decathlon|Sport
+Deichmann|Chaussures
+C&A|Famille
+Primark|Économique
+Shein|Chine
+Temu|Aubaine
+Vinted|Occasion
+Kleinanzeigen|Négocier
+Otto|Catalogue
+About You|Influenceur
+Douglas|Parfum
+Thalia|Livres
+Tchibo|Grains
+Depot|Déco
+Action|Bricoles
+TEDi|Euro
+Lieferando|Faim
+HelloFresh|Box
+Flixbus|Vert
+Ryanair|Bagage cabine
+Booking.com|Hôtel
+Sixt|Location
+Check24|Comparaison
+DHL|Jaune
+Hermes|Point relais
+Telekom|Magenta
+Vodafone|Réseau
+O2|Bulles
+Sparkasse|Rouge
+Visa|Carte
+Klarna|Plus tard
+N26|Compte
+Allianz|Assurance
+Siemens|Technologie
+Bayer|Aspirine
+Braun|Rasage
+Gillette|Lame
+Oral-B|Dents
+Dyson|Poussière
+Thermomix|Remuer
+Weber|Barbecue
+WMF|Couverts
+Tesa|Coller
+Pritt|Bricolage
+Edding|Permanent
+Stabilo|Fluo
+Lamy|Stylo plume
+Faber-Castell|Crayon de couleur
+Duden|Orthographe
+Post-it|Papillon
+Eastpak|Sac à dos
+Jack Wolfskin|Patte
+Fjällräven|Renard
+Patagonia|Outdoor
+Vans|Skate
+New Balance|Lettre
+Asics|Jogging
+Reebok|Fitness
+Dr. Martens|Bottes
+Timberland|Jaune
+UGG|Fourré
+Calvin Klein|Élastique
+Tommy Hilfiger|Drapeau
+Ralph Lauren|Polo
+Hugo Boss|Costume
+Prada|Milan
+Versace|Méduse
+Dior|Parfum
+Balenciaga|Massif
+Supreme|Streetwear
+Carhartt|Travail
+Victoria's Secret|Anges
+Swarovski|Scintiller
+Pandora|Bracelet
+Casio|Digital
+Fossil|Montre
+Sprite|Citron
+Club-Mate|Hacker
+fritz-kola|Hambourg
+Volvic|Volcan
+Lipton|Thé
+Nescafé|Soluble
+Jacobs|Filtre
+Dallmayr|Munich
+Hohes C|Vitamines
+Beck's|Brême
+Krombacher|Jungle
+Heineken|Pays-Bas
+Corona|Citron vert
+Guinness|Noir
+Paulaner|Blé
+Augustiner|Munich
+Absolut|Suède
+Jack Daniel's|Tennessee
+Bacardi|Chauve-souris
+Aperol|Orange
+Baileys|Crème
+Berentzen|Pomme
+Kleiner Feigling|Figue
+Nutella|Huile de palme
+Ferrero Rocher|Or
+Raffaello|Coco
+Snickers|Cacahuète
+Mars|Barre
+Twix|Double
+Bounty|Caraïbes
+KitKat|Pause
+M&M's|Coloré
+Smarties|Lentilles
+Lindt|Lapin
+Merci|Gratitude
+Mon Chéri|Cerise
+Kinder Surprise|Bricolage
+Kinder Bueno|Noisette
+Hanuta|Sticker
+Knoppers|Matinée
+Leibniz|Dents
+Prinzenrolle|Biscuits
+Dickmann's|Mousse
+tic tac|Cliqueter
+Mentos|Fontaine
+Fisherman's Friend|Fort
+Ricola|Plantes
+Wrigley's|Mâcher
+Ahoj-Brause|Picoter
+Chio|Paprika
+Funny-frisch|Grignoter
+Ben & Jerry's|Pot
+Magnum|Craquer
+Langnese|Piscine
+Iglo|Capitaine
+Wagner|Congélateur
+Barilla|Pâtes
+Miracoli|Enfance
+Heinz|Tomate
+Thomy|Tube
+Philadelphia|Fromage frais
+Oatly|Avoine
+Alpro|Végétal
+Müllermilch|Shake
+Rügenwalder Mühle|Végétarien
+Kellogg's|Petit-déjeuner
+Pom-Bär|Anniversaire
+Ültje|Noix
+Hipp|Bouillie
+Vapiano|Carte
+Nordsee|Poisson
+BackWerk|Snack
+Dunkin'|Glaçage
+Pizza Hut|Toit
+Xbox|Vert
+Steam|Soldes
+Logitech|Souris
+Huawei|Chine
+Xiaomi|Abordable
+Nokia|Indestructible
+HP|Imprimante
+Lenovo|Ordinateur
+Bose|Casque
+JBL|Basses
+GoPro|Casque
+Fitbit|Pas
+Garmin|Courir
+Philips|Ampoule
+LG|Télévision
+Intel|Processeur
+Adobe|Retouche
+Zoom|Pandémie
+Discord|Serveur
+Twitch|Tchat
+Reddit|Forum
+Pinterest|Inspiration
+LinkedIn|Carrière
+Tinder|Match
+Wikipédia|Savoir
+ChatGPT|Réponse
+Duolingo|Chouette
+Twitter|Oiseau
+Telegram|Avion en papier
+Sky|Bundesliga
+DAZN|Sport
+RTL|Téléréalité
+Skoda|Tchéquie
+Seat|Espagne
+Renault|Losange
+Peugeot|Lion
+Fiat|Citadine
+Mini|Angleterre
+Smart|Créneau
+Volvo|Sécurité
+Bugatti|Vitesse
+Rolls-Royce|Majordome
+Jaguar|Britannique
+Jeep|Tout-terrain
+Kia|Corée du Sud
+Trabant|RDA
+Aral|Bleu
+Continental|Pneus
+Lime|Trottinette
+BlaBlaCar|Covoiturage
+Stihl|Scie
+Kärcher|Haute pression
+Vorwerk|Porte
+Persil|Blanc
+Lenor|Doux
+Pril|Vaisselle
+Monsieur Propre|Chauve
+Canard WC|Rebord
+Swiffer|Essuyer
+Zewa|Essuie-tout
+o.b.|Mensuel
+Durex|Contraception
+Axe|Vestiaire
+Old Spice|Navigation
+Head & Shoulders|Pellicules
+L'Oréal|Valoir
+Maybelline|Cils
+essence|Bon marché
+Schwarzkopf|Cheveux
+Listerine|Bouche
+Penaten|Irritation
+Ravensburger|Puzzle
+Hasbro|Jeu de société
+Mattel|Poupée
+Steiff|Bouton
+Tamagotchi|Soin
+Carrera|Circuit

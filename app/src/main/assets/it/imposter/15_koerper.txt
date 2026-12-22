@@ -1,0 +1,126 @@
+# koerper|Corpo e medicina|🫀|0
+Cuore|Amore
+Cervello|Pensare
+Polmone|Aria
+Fegato|Alcol
+Rene|Paio
+Stomaco|Brontolare
+Intestino|Lungo
+Appendice|Operazione
+Vescica|Piena
+Pelle|Crema
+Osso|Cane
+Colonna vertebrale|Postura
+Costole|Gabbia
+Teschio|Pirata
+Rotula|Caduta
+Gomito|Tavolo
+Spalla|Portare
+Polso|Orologio
+Pollice|Su
+Indice|Direzione
+Dito medio|Insulto
+Unghia|Mangiare
+Alluce|Urtare
+Tallone|Vescica
+Pianta del piede|Solletico
+Caviglia|Storta
+Polpaccio|Crampo
+Coscia|Forza
+Sedere|Sedia
+Anca|Slancio
+Ombelico|Piercing
+Bicipite|Vantarsi
+Addominali|Allenamento
+Ascella|Deodorante
+Nuca|Tensione
+Laringe|Voce
+Naso|Raffreddore
+Lobo dell'orecchio|Gioiello
+Sopracciglio|Pinzetta
+Ciglia|Desiderio
+Pupilla|Nero
+Labbra|Bacio
+Lingua|Gusto
+Dente del giudizio|Estrarre
+Fronte|Rughe
+Mento|Barba
+Guancia|Rosso
+Fossetta|Sorriso
+Lentiggini|Sole
+Voglia|Nascita
+Pelle d'oca|Freddo
+Cicatrice|Ricordo
+Brufolo|Pubertà
+Sudore|Estate
+Lacrime|Cipolla
+Sangue|Vampiro
+Capelli|Forbici
+Testa calva|Lucido
+Baffi|Labbro
+Dente da latte|Fatina
+Singhiozzo|Spavento
+Starnuto|Salute
+Sbadiglio|Contagioso
+Tosse|Secco
+Russare|Notte
+Indolenzimento muscolare|Esagerazione
+Mal di testa|Acqua
+Mal di pancia|Tè
+Febbre|Caldo
+Influenza|Inverno
+Covid|Mascherina
+Raffreddore da fieno|Primavera
+Gastroenterite|Gabinetto
+Tonsillite|Gelato
+Scottatura solare|Spiaggia
+Livido|Botta
+Frattura ossea|Incidente
+Commozione cerebrale|Riposo
+Colpo della strega|Chinarsi
+Carie|Zucchero
+Emicrania|Buio
+Intolleranza al lattosio|Latte
+Allergia alle noci|Cautela
+Varicella|Prurito
+Pidocchi|Asilo
+Zecca|Bosco
+Intossicazione alimentare|Uovo
+Mal d'auto|Viaggio
+Sonnambulismo|Luna
+Insonnia|Pecore
+Gesso|Firmare
+Stampelle|Camminare
+Sedia a rotelle|Ruote
+Apparecchio ai denti|Gioventù
+Lenti a contatto|Dito
+Apparecchio acustico|Batteria
+Vaccinazione|Braccio
+Siringa|Paura
+Radiografia|Raggi
+Risonanza magnetica|Tubo
+Termometro|Numero
+Stetoscopio|Freddo
+Pressione sanguigna|Pompare
+Battito cardiaco|Contare
+Anestesia|Sonno
+Pronto soccorso|Attesa
+Ambulanza|Lampeggiante
+Sala d'attesa|Riviste
+Certificato di malattia|Datore
+Ricetta medica|Foglietto
+Farmacia|Caramella
+Ibuprofene|Dolore
+Antibiotici|Batteri
+Sciroppo per la tosse|Cucchiaio
+Spray nasale|Dipendenza
+Vitamina C|Arancia
+Cassetta del pronto soccorso|Bagagliaio
+Impacchi ai polpacci|Rimedio
+Massaggio|Olio
+Fisioterapia|Esercizi
+Donazione di organi|Tessera
+DNA|Elica
+Impronta digitale|Polizia
+Scheletro|Halloween
+Gravidanza|Mesi

@@ -1,0 +1,139 @@
+# fahrzeuge|Auta i ruch|🚗|0
+Samochód|Parking
+Motocykl|Zakręty
+Skuter|Włochy
+Hulajnoga elektryczna|Chodnik
+Rower elektryczny|Emeryt
+Rower szosowy|Obcisły
+Rower górski|Teren
+Rower cargo|Dzieci
+Tandem|We dwoje
+Monocykl|Cyrk
+Rowerek biegowy|Maluch
+Rowerek trójkołowy|Stabilny
+Autobus miejski|Przystanek
+Autokar|Wycieczka klasowa
+Autobus piętrowy|Londyn
+Autobus szkolny|Ścisk
+Tramwaj|Szyny
+Metro|Tunnel
+S-Bahn|Dojeżdżający
+ICE|Szybki
+Pociąg regionalny|Wieś
+Pociąg towarowy|Długi
+Parowóz|Węgiel
+Kolej podwieszana|Wuppertal
+Kolejka linowa|Gondola
+Taksówka|Droga do domu
+Limuzyna|Celebryci
+Kabriolet|Wiatr
+SUV|Duży
+Kombi|Rodzina
+Małe auto|Miejsce parkingowe
+Samochód sportowy|Szpaner
+Samochód terenowy|Błoto
+Zabytkowe auto|Kolekcjoner
+Samochód elektryczny|Ładowanie
+Kamper|Wolność
+Przyczepa kempingowa|Holandia
+Ciężarówka|Parking
+Bus dostawczy|Przeprowadzka
+Pick-up|Ameryka
+Przyczepa|Hak
+Traktor|Pole
+Kombajn|Żniwa
+Koparka|Budowa
+Dźwig|Wysoki
+Wózek widłowy|Magazyn
+Betoniarka|Obracanie
+Spychacz|Płaski
+Śmieciarka|Poranek
+Wóz strażacki|Drabina
+Radiowóz|Syrena
+Karetka|Pośpiech
+Laweta|Złe parkowanie
+Pług śnieżny|Zima
+Zamiatarka|Szczotki
+Karawan|Czarny
+Czołg|Gąsienice
+Quad|Cztery
+Wózek golfowy|Trawa
+Jeździk dla dzieci|Zjeżdżanie
+Gokart|Kask
+Kareta|Konie
+Riksza|Azja
+Sanki|Górka
+Skuter śnieżny|Skandynawia
+Samolot|Turbina
+Helikopter|Wirnik
+Balon na ogrzane powietrze|Kosz
+Szybowiec|Cichy
+Sterowiec|Jezioro Bodeńskie
+Rakieta|Odliczanie
+Statek wycieczkowy|Bufet
+Prom|Wyspa
+Kontenerowiec|Port
+Żaglówka|Wiatr
+Ponton|Pompowanie
+Rower wodny|Jezioro
+Okręt podwodny|Głębia
+Gondola|Wenecja
+Skuter wodny|Pryskanie
+Jacht|Bogactwo
+Tratwa|Drewno
+Kierownica|Dłonie
+Pedał gazu|Stopa
+Hamulec|Pisk
+Skrzynia biegów|Dźwignia
+Hamulec ręczny|Górka
+Kierunkowskaz|Zapominanie
+Klakson|Niecierpliwość
+Wycieraczka|Deszcz
+Poduszka powietrzna|Zderzenie
+Pas bezpieczeństwa|Kliknięcie
+Lusterko wsteczne|Z tyłu
+Bagażnik|Zakupy
+Maska samochodu|Z przodu
+Rura wydechowa|Spaliny
+Katalizator|Kradzież
+Opony zimowe|Październik
+Koło zapasowe|Awaria
+Choinka zapachowa|Wanilia
+Fotelik dziecięcy|Z tyłu
+Tablica rejestracyjna|Litery
+Prawo jazdy|Zdjęcie
+Instruktor jazdy|Fotel pasażera
+Sygnalizacja świetlna|Czekanie
+Zebra|Pieszy
+Rondo|Zjazd
+Znak stop|Zatrzymanie się
+Pierwszeństwo|Z prawej
+Autostrada|Lewy pas
+Korytarz życia|Środek
+Roboty drogowe|Objazd
+Fotoradar|Zdjęcie
+Mandat|Szyba
+Parkometr|Monety
+Parking wielopoziomowy|Piętro
+Tarcza parkingowa|Niebieski
+Parkowanie|Tyłem
+Stacja benzynowa|Drogi
+Myjnia samochodowa|Szczotki
+Warsztat samochodowy|Rachunek
+Przegląd techniczny|Naklejka
+Szlaban kolejowy|Cierpliwość
+Dworzec|Tor
+Lotnisko|Walizka
+Pas startowy|Prosta
+Ścieżka rowerowa|Czerwony
+Kontrola drogowa|Dokumenty
+Kontrola trzeźwości|Dmuchanie
+Jazda na gapę|Kontroler
+Wspólny przejazd|Obcy
+Autostop|Kciuk
+Kierowca jadący pod prąd|Radio
+Najechanie na tył|Odstęp
+Trójkąt ostrzegawczy|Ustawianie
+Ograniczenie prędkości|Dyskusja
+Plakietka ekologiczna|Zielony
+Deutschlandticket|Co miesiąc

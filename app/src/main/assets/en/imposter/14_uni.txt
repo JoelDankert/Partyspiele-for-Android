@@ -1,0 +1,112 @@
+# uni|School & College|🎓|0
+Cafeteria|Tray
+Lecture hall|Rows
+Lecture|Listening
+Library|Quiet
+Bachelor's thesis|Submission
+Master's degree|Afterwards
+Doctoral dissertation|Title
+Professor|Office
+Freshman|Newbie
+Orientation week|Mingling
+Semester break|Term paper
+Dorm|Communal
+BAföG|Application
+Semester ticket|Bus
+Written exam|Sweating
+Oral exam|Nervous
+Cheat sheet|Sleeve
+Old exams|Passing on
+Second attempt|Failed
+Standard study period|Exceeding
+Leaving university|Out
+Numerus clausus|Medicine
+Semester abroad|Spain
+Student assistant job|Side income
+Study group|Distraction
+Tutorial|Help
+Problem set|Weekly
+Seminar|Attendance
+Class presentation|Notes
+Group project|Lazy
+PowerPoint presentation|Slides
+Plagiarism|Politician
+Footnote|Source
+Bibliography|Alphabetical
+ECTS credits|Collecting
+Internship|Experience
+Lab coat|White
+Work-study program|Company
+Student council|Parties
+Enrollment|Beginning
+Graduation ceremony|Hats
+Procrastination|Tomorrow
+Cramming|Forgetting
+Flashcards|Back
+Highlighter|Yellow
+College notepad|Holes
+Elementary school|Small
+Academic high school|Long
+Kindergarten|Playing
+Driving school|Theory
+Abitur|Maturity
+Report card|Summer
+Repeating a year|Again
+Detention|Punishment
+Homework|Afternoon
+Dictation|Spelling
+Vocabulary test|English
+Mathematics|Formulas
+German class|Poems
+PE class|Locker room
+Art class|Brush
+Music class|Singing
+Religion class|Faith
+Chemistry|Explosion
+Physics|Force
+Biology|Cell
+History|Past
+Geography|Atlas
+Latin|Romans
+French|Exchange
+Computer science|IT
+Philosophy|Thinking
+Law|Clauses
+Business studies|Shirt
+Teacher training|Children
+Psychology|Couch
+Mechanical engineering|Gears
+Homeroom teacher|Contact
+Substitute lesson|Movie
+Free period|Luck
+Schoolyard|Recess
+School bell|Gong
+Janitor|Keys
+School office|Sick note
+Principal|Trouble
+Class president|Election
+Class clown|Attention
+Teacher's pet|Finger
+Blackboard|Chalk
+Sponge|Wet
+Overhead projector|Transparency
+Whiteboard|Marker
+Pencil case|Zipper
+Fountain pen|Ink
+Ink eraser|Blue
+Drawing compass|Circle
+Set square|Angle
+School bag|Back
+School cone|Sweets
+Parent-teacher conference|Conversation
+Class register|Entry
+Class schedule|Table
+Heat day off school|Joy
+School snack bar|Line
+School newspaper|Article
+Senior prank|Chaos
+Bundesjugendspiele|Certificate
+Seepferdchen|Badge
+Poetry analysis|Verses
+Curve sketching|Derivative
+Periodic table|Elements

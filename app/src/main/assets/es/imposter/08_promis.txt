@@ -1,0 +1,286 @@
+# promis|Famosos|⭐|0
+Angela Merkel|Rombo
+Olaf Scholz|SPD
+Helene Fischer|Schlager
+Taylor Swift|Gira
+Beyoncé|Diva
+Rihanna|Barbados
+Kim Kardashian|Reality
+Elon Musk|Cohete
+Mark Zuckerberg|Algoritmo
+Steve Jobs|Jersey
+Albert Einstein|Fórmula
+Barack Obama|Presidente
+Donald Trump|Golf
+Isabel II|Corona
+Thomas Müller|Baviera
+Manuel Neuer|Guantes
+Toni Kroos|Madrid
+Cristiano Ronaldo|Celebración
+Lionel Messi|Campeón
+Michael Schumacher|Carreras
+Boris Becker|Wimbledon
+Dirk Nowitzki|Dallas
+Heidi Klum|Disfraz
+Dieter Bohlen|Jurado
+Stefan Raab|Show
+Joko Winterscheidt|Dúo
+Jan Böhmermann|Sátira
+Kanye West|Zapatillas
+Billie Eilish|Susurrar
+Ed Sheeran|Guitarra
+Justin Bieber|Adolescente
+Leonardo DiCaprio|Óscar
+Brad Pitt|Hollywood
+Til Schweiger|Farfullar
+Matthias Schweighöfer|Comedia
+Elyas M'Barek|Profesor
+Capital Bra|Rap
+Apache 207|Escúter
+Shirin David|Diva
+Lena Meyer-Landrut|Eurovisión
+MontanaBlack|Directo
+Knossi|Twitch
+Julien Bam|Videoclip
+Pamela Reif|Entrenamiento
+Mozart|Salzburgo
+Napoleón|Bajito
+Cleopatra|Pirámides
+Michael Jackson|Pop
+Barbara Schöneberger|Presentadora
+Günther Jauch|Millonario
+Friedrich Merz|CDU
+Robert Habeck|Verdes
+Markus Söder|Franconia
+Karl Lauterbach|Pandemia
+Vladímir Putin|Kremlin
+Volodímir Zelenski|Kiev
+Emmanuel Macron|París
+Papa León XIV|América
+Carlos III|Espera
+Príncipe Harry|California
+Lady Diana|Londres
+Bill Gates|Software
+Jeff Bezos|Paquetes
+Greta Thunberg|Viernes
+Jürgen Klopp|Entrenador
+Lukas Podolski|Colonia
+Bastian Schweinsteiger|Centrocampista
+Jamal Musiala|Regate
+Florian Wirtz|Leverkusen
+Kylian Mbappé|Francia
+Neymar|Brasil
+David Beckham|Falta
+Sebastian Vettel|Casco
+Lewis Hamilton|Inglaterra
+Usain Bolt|Rayo
+Muhammad Ali|Ring
+Roger Federer|Suiza
+Steffi Graf|Derecha
+Lady Gaga|Carne
+Ariana Grande|Coleta
+Adele|Baladas
+Eminem|Detroit
+Drake|Canadá
+Harry Styles|Boygroup
+Bruno Mars|Hawái
+Elvis Presley|Cadera
+Freddie Mercury|Bigote
+Herbert Grönemeyer|Bochum
+Udo Lindenberg|Sombrero
+Sido|Máscara
+Mark Forster|Gorra
+Johnny Depp|Pirata
+Tom Cruise|Acrobacias
+Will Smith|Bofetada
+Dwayne Johnson|Músculos
+Arnold Schwarzenegger|Austria
+Emma Watson|Libro
+Marilyn Monroe|Rubio
+Thomas Gottschalk|Rizos
+Klaas Heufer-Umlauf|Apuesta
+Katy Perry|Pirotecnia
+Lana Del Rey|Melancolía
+Dua Lipa|Disco
+Miley Cyrus|Demolición
+Selena Gomez|Disney
+Madonna|Ochenta
+Shakira|Cadera
+Jennifer Lopez|Bronx
+Olivia Rodrigo|Carné
+Sabrina Carpenter|Café
+Travis Scott|Autotune
+Snoop Dogg|California
+Jay-Z|Empresario
+50 Cent|Club
+The Weeknd|Luces
+Post Malone|Tatuaje
+Bob Marley|Rastas
+John Lennon|Gafas
+Kurt Cobain|Grunge
+David Guetta|Mesa
+Robin Schulz|Remix
+Paul Kalkbrenner|Techno
+Peter Fox|Lago
+Nena|Globos
+Nina Chuba|Wildberry
+Ayliva|Desamor
+Tim Bendzko|Mundo
+Max Giesinger|Bailar
+Andreas Bourani|Himno
+Cro|Panda
+Bushido|Tempelhof
+RAF Camora|Viena
+Marteria|Rostock
+Casper|Bielefeld
+Beethoven|Bonn
+Johann Sebastian Bach|Órgano
+Johann Wolfgang von Goethe|Weimar
+Friedrich Schiller|Bandidos
+William Shakespeare|Drama
+Leonardo da Vinci|Sonrisa
+Vincent van Gogh|Oreja
+Pablo Picasso|Cubismo
+Frida Kahlo|Cejas
+Salvador Dalí|Relojes
+Andy Warhol|Lata
+Karl Marx|Capital
+Martín Lutero|Tesis
+Martin Luther King|Discurso
+Nelson Mandela|Sudáfrica
+Mahatma Gandhi|Pacifismo
+Madre Teresa|Calcuta
+Dalái Lama|Tíbet
+Julio César|Ensalada
+Cristóbal Colón|Barco
+Isaac Newton|Manzana
+Marie Curie|Radiación
+Stephen Hawking|Tiempo
+Sigmund Freud|Diván
+Neil Armstrong|Huella
+Alexander Gerst|Estación
+Otto von Bismarck|Imperio
+Konrad Adenauer|Rin
+Willy Brandt|Arrodillarse
+Helmut Kohl|Unidad
+Helmut Schmidt|Cigarrillo
+Gerhard Schröder|Hannover
+Joachim Gauck|Pastor
+Frank-Walter Steinmeier|Bellevue
+Annalena Baerbock|Exteriores
+Christian Lindner|Finanzas
+Heidi Reichinnek|Izquierda
+Ursula von der Leyen|Bruselas
+Joe Biden|Gafas
+Kamala Harris|Vicepresidenta
+Michelle Obama|Autobiografía
+Príncipe Guillermo|Sucesión
+Kate Middleton|Gales
+Meghan Markle|Serie
+Franz Beckenbauer|Káiser
+Oliver Kahn|Portería
+Miroslav Klose|Voltereta
+Philipp Lahm|Capitán
+Mario Götze|Final
+Mats Hummels|Defensa
+Marco Reus|Dortmund
+Joshua Kimmich|Ambición
+Harry Kane|Penalti
+Robert Lewandowski|Polonia
+Erling Haaland|Noruega
+Zlatan Ibrahimović|Ego
+Zinédine Zidane|Marsella
+Diego Maradona|Mano
+Joachim Löw|Bufanda
+Julian Nagelsmann|Joven
+Pep Guardiola|Táctica
+Alexandra Popp|Cabezazo
+Michael Jordan|Zapatillas
+LeBron James|Canasta
+Tiger Woods|Golf
+Serena Williams|Saque
+Rafael Nadal|Tierra
+Novak Djokovic|Serbia
+Alexander Zverev|Hamburgo
+Max Verstappen|Holanda
+Wladimir Klitschko|Ucrania
+Michael Phelps|Agua
+Hape Kerkeling|Peregrinación
+Otto Waalkes|Frisia
+Bully Herbig|Parodia
+Mario Barth|Novia
+Bülent Ceylan|Mannheim
+Kaya Yanar|Acento
+Anke Engelke|Comedia
+Carolin Kebekus|Colonia
+Felix Lobrecht|Pódcast
+Olaf Schubert|Chaleco
+Palina Rojinski|Baile
+Markus Lanz|Tertulia
+Sonja Zietlow|Jungla
+Kai Pflaume|Concurso
+Christoph Maria Herbst|Oficina
+Bjarne Mädel|Limpiar
+Jan Josef Liefers|Münster
+Moritz Bleibtreu|Actuación
+Christoph Waltz|Villano
+Daniel Brühl|Barcelona
+Nora Tschirner|Conejos
+Karoline Herfurth|Dirección
+Steffen Henssler|Pescado
+Tim Mälzer|Cocina
+Gordon Ramsay|Gritar
+Jamie Oliver|Aceite
+Frank Rosin|Restaurante
+Bob Ross|Nubes
+Verona Pooth|Publicidad
+Karl Lagerfeld|Guantes
+Guido Maria Kretschmer|Moda
+Paris Hilton|Hotel
+Rezo|Destrucción
+Gronkh|Videojuegos
+LeFloid|Noticias
+Dagi Bee|Cosmética
+Papaplatte|Reacción
+Trymacs|Ajedrez
+MrBeast|Dinero
+Mai Thi Nguyen-Kim|Química
+Harald Lesch|Universo
+Robert Geiss|Mónaco
+Robbie Williams|Showman
+Elton John|Piano
+Mick Jagger|Lengua
+Tom Hanks|Isla
+Morgan Freeman|Voz
+Samuel L. Jackson|Palabrotas
+Keanu Reeves|Moto
+Ryan Reynolds|Humor
+Ryan Gosling|Jazz
+George Clooney|Café
+Daniel Radcliffe|Cicatriz
+Robert Pattinson|Vampiro
+Zendaya|Desierto
+Tom Holland|Trepar
+Timothée Chalamet|Rizos
+Margot Robbie|Muñeca
+Scarlett Johansson|Agente
+Jennifer Aniston|Peinado
+Angelina Jolie|Arqueóloga
+Julia Roberts|Risa
+Jennifer Lawrence|Arco
+Meryl Streep|Premios
+Sylvester Stallone|Boxeo
+Bruce Lee|Kung-fu
+Jackie Chan|Acrobacias
+Chuck Norris|Chistes
+Charlie Chaplin|Bombín
+Walt Disney|Ratón
+Steven Spielberg|Dirección
+J. K. Rowling|Magia
+Stephen King|Terror
+Astrid Lindgren|Infancia
+Oprah Winfrey|Entrevista
+Whitney Houston|Guardaespaldas
+Pelé|Santos
+Amy Winehouse|Soul
+Britney Spears|Dosmil

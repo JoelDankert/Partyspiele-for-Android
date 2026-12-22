@@ -1,0 +1,111 @@
+# musik|Música|🎵|0
+Guitarra|Hoguera
+Piano|Teclas
+Batería|Vecinos
+Violín|Orquesta
+Flauta dulce|Primaria
+Trompeta|Metal
+Saxofón|Jazz
+Acordeón|Verbena
+Arpa|Ángel
+Armónica|Western
+Bajo eléctrico|Grave
+Triángulo|Pequeño
+Violonchelo|Sentado
+Ukelele|Hawái
+Gaita|Escocia
+Xilófono|Infantil
+Órgano|Iglesia
+Trombón|Deslizar
+Tuba|Pesado
+Flauta de Pan|Peatonal
+Trompa alpina|Suiza
+Didgeridoo|Australia
+Teclado|Electricidad
+Pandereta|Agitar
+Tambor|Ritmo
+Sintetizador|Ochenta
+Techno|Berlín
+Schlager|Mallorca
+Hip-Hop|Calle
+Rock|Ruidoso
+Heavy Metal|Melena
+Música clásica|Auditorio
+Reggae|Jamaica
+Punk|Rebelión
+Country|Vaquero
+K-Pop|Coreografía
+Drum and Bass|Rápido
+House|Discoteca
+Blues|Triste
+Ópera|Drama
+Musical|Hamburgo
+Música folclórica|Traje
+Góspel|Coro
+Dubstep|Temblar
+Rap|Rimas
+Villancico|Diciembre
+Himno nacional|Estadio
+Nana|Bebé
+Rammstein|Fuego
+Die Ärzte|Humor
+Die Toten Hosen|Düsseldorf
+Tokio Hotel|Gemelos
+Seeed|Vientos
+Kraftklub|Chemnitz
+AnnenMayKantereit|Colonia
+Die Fantastischen Vier|Stuttgart
+Wir sind Helden|Dosmil
+Sportfreunde Stiller|Mundial
+Scorpions|Silbar
+Modern Talking|Dúo
+The Beatles|Inglaterra
+Queen|Bigote
+ABBA|Suecia
+AC/DC|Uniforme
+Coldplay|Colorido
+Linkin Park|Juventud
+Nirvana|Noventa
+Metallica|Negro
+Backstreet Boys|Chillidos
+Spice Girls|Cinco
+One Direction|Adolescentes
+BTS|Corea
+The Rolling Stones|Lengua
+Red Hot Chili Peppers|California
+Pink Floyd|Luna
+Daft Punk|Casco
+Micrófono|Escenario
+Amplificador|Cable
+Altavoz|Caja
+Disco de vinilo|Retro
+Casete|Enredo
+CD|Disco
+Tocadiscos|Aguja
+Clave de sol|Líneas
+Metrónomo|Tictac
+Diapasón|Tono
+Púa|Perder
+Director de orquesta|Batuta
+DJ|Mesa
+Canción pegadiza|Molesto
+Estribillo|Corear
+Estrofa|Letra
+Playlist|Compartir
+Festival|Tienda
+Bis|Final
+Pogo|Empujar
+Teloneros|Esperar
+Backstage|Acreditación
+Autotune|Voz
+Guitarra de aire|Ridículo
+Remix|Nuevo
+Videoclip|Vídeo
+Prueba de sonido|Ensayo
+Músico callejero|Sombrero
+Festival de Eurovisión|Puntos
+SingStar|Salón
+Banda de marcha|Desfile
+Beatbox|Boca
+Escala|Practicar
+Portada de álbum|Imagen

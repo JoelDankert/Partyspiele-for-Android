@@ -1,0 +1,213 @@
+# sport|Deporte y hobbies|⚽|0
+Fútbol|Césped
+Baloncesto|Canasta
+Tenis|Raqueta
+Ping-pong|Sótano
+Voleibol|Antebrazos
+Balonmano|Resina
+Hockey sobre hielo|Cuchillas
+Golf|Caddie
+Boxeo|Guantes
+Natación|Calles
+Esquí|Pista
+Snowboard|Halfpipe
+Surf|Ola
+Escalada|Mosquetón
+Correr|Resistencia
+Yoga|Esterilla
+Equitación|Torneo
+Ciclismo|Casco
+Skate|Rampa
+Dardos|Apuntar
+Billar|Tiza
+Ajedrez|Estrategia
+Pesca|Paciencia
+Baile|Ritmo
+Jugar a videojuegos|Consola
+Guitarra|Cuerdas
+Piano|Teclas
+Karaoke|Desafinado
+Pintar|Pincel
+Hacer punto|Abuela
+Senderismo|Cumbre
+Hacer puzles|Piezas
+Leer|Páginas
+Fórmula 1|Boxes
+Maratón|Kilómetros
+Paracaidismo|Avión
+Puenting|Valentía
+Kayak|Pala
+Buceo|Bombona
+Kárate|Cinturón
+Beerpong|Vasos
+Póker|Farol
+Bádminton|Pabellón
+Salto de altura|Listón
+Béisbol|América
+Fútbol americano|Hombreras
+Rugby|Barro
+Hockey|Curvo
+Squash|Paredes
+Pádel|Moda
+Minigolf|Recorrido
+Bolos|Bola
+Tiro con arco|Calma
+Esgrima|Careta
+Lucha|Suelo
+Judo|Caer
+Kickboxing|Patada
+Gimnasia artística|Aparatos
+Salto en trampolín elástico|Mortal
+Salto de longitud|Arena
+Salto con pértiga|Doblar
+Lanzamiento de jabalina|Carrerilla
+Lanzamiento de peso|Pesado
+Esprint|Tacos
+Carrera de relevos|Entrega
+Triatlón|Triple
+Halterofilia|Magnesio
+Musculación|Espejo
+Pilates|Abdomen
+Ballet|Puntas
+Animación deportiva|Pirámide
+Waterpolo|Gorro
+Saltos de trampolín|Postura
+Remo|Compás
+Vela|Viento
+Paddle surf|Equilibrio
+Trineo|Ladera
+Patinaje artístico|Giro
+Curling|Barrer
+Biatlón|Pulso
+Salto de esquí|Vuelo
+Motocross|Tierra
+Karting|Curva
+Búlder|Magnesio
+Geocaching|Escondite
+Paintball|Pintura
+Lasertag|Oscuro
+Futbolín|Bar
+Batería|Ruido
+Fotografía|Motivo
+Cocinar|Receta
+Ganchillo|Punto
+Jardinería|Tierra
+Hacer magia|Truco
+Esquí de fondo|Huella
+Patinaje sobre hielo|Resbaladizo
+Patinaje en línea|Asfalto
+Longboard|Ruedas
+Windsurf|Vela
+Kitesurf|Cometa
+Wakeboard|Cuerda
+Esquí acuático|Lancha
+Esnórquel|Arrecife
+Rafting|Rápidos
+Natación sincronizada|Pinza
+Parapente|Térmica
+Vuelo sin motor|Silencioso
+Ciclismo de montaña|Terreno
+BMX|Trucos
+Spinning|Sudor
+Crossfit|Comunidad
+Zumba|Latino
+Aeróbic|Ochenta
+Saltar a la comba|Ritmo
+Flexiones|Brazos
+Dominadas|Barra
+Plancha|Temblar
+Press de banca|Pecho
+Hula-Hoop|Cadera
+Meditación|Silencio
+Marcha nórdica|Bastones
+Pasear|Pandemia
+Carrera de vallas|Saltar
+Lanzamiento de disco|Plato
+Lanzamiento de martillo|Jaula
+Decatlón|Polivalente
+Taekwondo|Corea
+Kung-fu|Monjes
+MMA|Octágono
+Lucha libre|Espectáculo
+Sumo|Japón
+Pulso de brazos|Mesa
+Tirar de la cuerda|Equipo
+Carrera de sacos|Cumpleaños
+Balón prisionero|Colegio
+Brennball|Colegio
+Lacrosse|Red
+Críquet|Inglaterra
+Polo|Caballos
+Quidditch|Escoba
+Frisbee|Parque
+Petanca|Francia
+Bolos alemanes|Club
+Kubb|Madera
+Spikeball|Prado
+Flunkyball|Festival
+Malabares|Pelotas
+Diábolo|Cordel
+Monociclo|Equilibrio
+Slackline|Árboles
+Parkour|Obstáculo
+Breakdance|Cabeza
+Hip-Hop|Calle
+Salsa|Cuba
+Vals|Boda
+Tango|Pasión
+Discofox|Schlager
+Pole dance|Barra
+Tauromaquia|Rojo
+Carreras de caballos|Apostar
+Bobsleigh|Hielo
+Guerra de bolas de nieve|Invierno
+Volar cometas|Otoño
+Esports|Torneo
+Monopoly|Alquiler
+UNO|Colores
+Parchís|Comer
+Scrabble|Letras
+Catan|Recursos
+Skat|Baza
+Mau-Mau|Siete
+Yahtzee|Dados
+Activity|Mímica
+Los hombres lobo de Castronegro|Pueblo
+Tutti frutti|Boli
+Verdad o reto|Botella
+Dungeons & Dragons|Fantasía
+Sudoku|Nueve
+Crucigrama|Periódico
+Air hockey|Recreativos
+Pinball|Máquina
+Trenes en miniatura|Maqueta
+Filatelia|Álbum
+Cartas Pokémon|Intercambiar
+Origami|Papel
+Alfarería|Arcilla
+Coser|Hilo
+Bordar|Patrón
+Manualidades|Pegamento
+Dibujar|Lápiz
+Escribir un diario|Secreto
+Repostería|Masa
+Hacer barbacoas|Carbón
+Escuchar pódcast|Voces
+Ver series|Sofá
+Ir de compras|Bolsas
+Viajar|Maleta
+Acampar|Tienda
+Cantar|Ducha
+Violín|Arco
+Flauta dulce|Primaria
+Saxofón|Jazz
+Trompeta|Soplar
+Ukelele|Hawái
+Pinchar música|Mezclador
+Hacer teatro|Papel
+Observación de aves|Prismáticos
+Mirar las estrellas|Noche
+Buscar setas|Cesta
+Caza|Puesto
+Tiro al plato|Escopeta
+Tunear coches|Aparcamiento

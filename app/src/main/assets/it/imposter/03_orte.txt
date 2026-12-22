@@ -1,0 +1,188 @@
+# orte|Luoghi|📍|0
+Stazione|Binari
+Aeroporto|Valigia
+Cinema|Schermo
+Piscina all'aperto|Scottatura
+Ospedale|Emergenza
+Supermercato|Cassa
+Panetteria|Panini
+Biblioteca|Silenzioso
+Museo|Mostra
+Palestra|Manubri
+Spiaggia|Sabbia
+Campeggio|Tenda
+Parco divertimenti|Coda
+Zoo|Recinto
+Mercatino di Natale|Bancarella
+Festival|Fango
+Discoteca|Buttafuori
+Pub|Bancone
+Biergarten|Castagni
+Benzinaio|Snack
+Negozio di bricolage|Viti
+Cimitero|Candele
+Chiesa|Campane
+Scuola|Ricreazione
+Università|Mensa
+Cocktail bar|Cannuccia
+Prigione|Sbarre
+Municipio|Timbro
+Ufficio postale|Fila
+Lavanderia a gettoni|Cestello
+Parco giochi|Sabbiera
+Nave da crociera|Buffet
+Comprensorio sciistico|Seggiovia
+Rifugio alpino|Escursione
+Fattoria|Trattore
+Autostrada|Ingorgo
+Parcheggio multipiano|Biglietto
+Hotel|Reception
+Ostello della gioventù|Dormitorio
+Escape room|Enigma
+Pista da bowling|Scarpe
+Palestra di arrampicata|Corda
+Sauna|Sudare
+Stadio|Tribuna
+Teatro|Sipario
+Studio medico|Attesa
+Bosco|Funghi
+Isola|Palme
+Faro|Costa
+Gelateria|Estate
+Kebabbaro|Notte
+Ristorante|Prenotazione
+Caffetteria|Torta
+Chiosco|Spiccioli
+Farmacia|Ricetta
+Drogheria|Scaffali
+Negozio di mobili|Frecce
+Mercatino delle pulci|Contrattare
+Centro commerciale|Negozi
+Libreria|Curiosare
+Asilo|Stivali
+Aula universitaria|Seggiolino
+Ufficio|Stampante
+Cantiere|Rumore
+Fabbrica|Nastro
+Stazione di polizia|Denuncia
+Aula di tribunale|Sentenza
+Ufficio anagrafe|Pazienza
+Banca|Cassaforte
+Garage sotterraneo|Sbarra
+Fermata dell'autobus|Aspettare
+Metropolitana|Calca
+Autogrill|Sosta
+Porto|Gru
+Ponte|Passaggio
+Fortezza|Cavalieri
+Castello|Sfarzo
+Acquario|Vetro
+Planetario|Cupola
+Circo|Pista
+Luna park|Lotteria
+Casinò|Fortuna
+Minigolf|Ostacolo
+Parco trampolini|Saltare
+Pista di pattinaggio|Inverno
+Scuola di ballo|Passi
+Parrucchiere|Mantella
+Salone di manicure|Colore
+Studio di tatuaggi|Dolore
+Deserto|Vuoto
+Giungla|Liane
+Grotta|Eco
+Vulcano|Cenere
+Lago|Pontile
+Soffitta|Polvere
+Bagno|Piastrelle
+Cucina|Odore
+Camera da letto|Privato
+Cantina|Ragnatele
+Balcone|Vista
+Garage|Auto
+Tromba delle scale|Vicini
+Ascensore|Silenzio
+Appartamento condiviso|Turni
+Studentato|Cucina
+Orto urbano|Gnomo
+Serra|Pomodori
+Casa sull'albero|Infanzia
+Sala professori|Caffè
+Palestra scolastica|Materassini
+Spogliatoio|Armadietto
+Cortile della scuola|Cricca
+Mensa|Vassoio
+Laboratorio|Camice
+Open space|Telefonate
+Centro di riciclaggio|Container
+Macelleria|Affettati
+Asporto asiatico|Noodles
+Pizzeria|Forno
+Fast food|Vassoio
+Shisha bar|Nebbia
+Mercato settimanale|Verdura
+Oktoberfest|Costume
+Negozio di vestiti|Prova
+Negozio di scarpe|Scatole
+Gioielleria|Brillare
+Rifugio per animali|Adozione
+Vigneto|Viti
+Campo di mais|Perdersi
+Officina|Olio
+Autolavaggio|Spazzole
+Autoscuola|Teoria
+Aereo|Turbolenza
+ICE|Ritardo
+Traghetto|Traversata
+Sottomarino|Pressione
+Stazione spaziale|Gravità
+Luna|Cratere
+Caserma dei pompieri|Allarme
+Caserma|Appello
+Casa di riposo|Tombola
+Bunker|Cemento
+Centro trasfusionale|Ago
+Ufficio di stato civile|Firma
+Ambasciata|Visto
+Bundestag|Dibattito
+Moschea|Tappeto
+Monastero|Silenzio
+Tempio|Colonne
+Piramide|Faraone
+Rovina|Decadenza
+Monumento|Piedistallo
+Torre panoramica|Scale
+Piazza del mercato|Fontana
+Zona pedonale|Musicisti
+Rotonda|Precedenza
+Galleria|Buio
+Strisce pedonali|Riguardo
+Pista da ballo|Strobosfera
+Sala concerti|Bis
+Teatro dell'opera|Aria
+Studio televisivo|Riflettori
+Sala giochi|Macchinette
+Parco acquatico|Scivolo
+Pista di kart|Gomme
+Campo da golf|Prato
+Skatepark|Rotelle
+Campetto da calcio|Porte
+Parco avventura|Imbracatura
+Spa|Accappatoio
+Solarium|Abbronzatura
+Safari|Jeep
+Polo Nord|Bussola
+Cascata|Scroscio
+Ghiacciaio|Sciogliersi
+Palude|Sprofondare
+Oasi|Cammello
+Scogliera|Abisso
+Vetta|Croce
+Prato|Picnic
+Fiume|Corrente
+Parco cittadino|Anatre
+Gabinetto|Sciacquone
+Scena del crimine|Nastro
+Negozio di souvenir|Kitsch
+Copisteria|Tesi
+Negozio dell'usato|Vintage

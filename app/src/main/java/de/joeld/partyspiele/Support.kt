@@ -37,7 +37,7 @@ fun SupportScreen(onBack: () -> Unit) {
     val acc = Accents.imposter
     var noBrowser by remember { mutableStateOf(false) }
     Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-        TopBar("Unterstützen", onBack)
+        TopBar(tr(R.string.support), onBack)
         Column(
             Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 28.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
@@ -46,7 +46,7 @@ fun SupportScreen(onBack: () -> Unit) {
             AceOfHearts(acc)
             Spacer(Modifier.height(28.dp))
             Text(
-                "Ein Kaffee würde mir echt guttun ;)",
+                tr(R.string.coffee_title),
                 fontSize = 32.sp,
                 lineHeight = 35.sp,
                 fontWeight = FontWeight.Black,
@@ -54,8 +54,7 @@ fun SupportScreen(onBack: () -> Unit) {
             )
             Spacer(Modifier.height(14.dp))
             Text(
-                "Die App ist kostenlos, Open Source und läuft komplett offline. Keine Werbung, kein Tracking, keine In-App-Käufe. " +
-                    "Wenn sie euch einen guten Abend gebracht hat, freue ich mich über einen Kaffee.",
+                tr(R.string.coffee_body),
                 style = MaterialTheme.typography.bodyLarge,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 textAlign = TextAlign.Center,
@@ -64,9 +63,9 @@ fun SupportScreen(onBack: () -> Unit) {
         }
         Column(Modifier.padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             if (noBrowser) {
-                Text("Kein Browser gefunden. Adresse: ko-fi.com/joeldankert", textAlign = TextAlign.Center, modifier = Modifier.padding(bottom = 12.dp))
+                Text(tr(R.string.no_browser, "ko-fi.com/joeldankert"), textAlign = TextAlign.Center, modifier = Modifier.padding(bottom = 12.dp))
             }
-            BigButton("Spendier mir einen Kaffee", acc) {
+            BigButton(tr(R.string.buy_coffee), acc) {
                 noBrowser = runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(SUPPORT_URL))) }.isFailure
             }
             Spacer(Modifier.height(12.dp))
@@ -76,9 +75,9 @@ fun SupportScreen(onBack: () -> Unit) {
 
 @Composable
 private fun AceOfHearts(acc: Accent) {
-    Box(Modifier.width(210.dp).aspectRatio(0.7f).playCard(acc.fill, Ink).padding(20.dp)) {
+    Box(Modifier.width(168.dp).aspectRatio(0.7f).playCard(acc.fill, Ink).padding(20.dp)) {
         Corner(acc, Modifier.align(Alignment.TopStart))
-        ArtImage(Art.Heart, Ink, acc.fill, 96.dp, Modifier.align(Alignment.Center))
+        ArtImage(Art.Heart, Ink, acc.fill, 76.dp, Modifier.align(Alignment.Center))
         Corner(acc, Modifier.align(Alignment.BottomEnd).graphicsLayer { rotationZ = 180f })
     }
 }

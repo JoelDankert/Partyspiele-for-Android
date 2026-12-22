@@ -1,0 +1,281 @@
+# berufe|Profissões|👷
+Médico
+Dentista
+Enfermeiro
+Veterinário
+Policial
+Bombeiro
+Professor
+Educador infantil
+Padeiro
+Açougueiro
+Cozinheiro
+Garçom
+Barman
+Cabeleireiro
+Piloto
+Comissário de bordo
+Capitão
+Maquinista
+Motorista de ônibus
+Taxista
+Carteiro
+Entregador de encomendas
+Operário da construção
+Eletricista
+Encanador
+Telhadista
+Marceneiro
+Pintor
+Jardineiro
+Agricultor
+Guarda-florestal
+Limpador de chaminés
+Lixeiro
+Mecânico
+Programador
+Advogado
+Juiz
+Bancário
+Consultor fiscal
+Jornalista
+Fotógrafo
+Ator
+Cantor
+DJ
+Modelo
+Influencer
+Youtuber
+Astronauta
+Cientista
+Detetive
+Soldado
+Guarda-costas
+Segurança de balada
+Caixa de supermercado
+Zelador
+Bibliotecário
+Tatuador
+Personal trainer
+Prefeito
+Chanceler da Alemanha
+Mágico
+Palhaço
+Árbitro
+Agente funerário
+Socorrista
+Arquiteto
+Cirurgião
+Parteira
+Psicólogo
+Fisioterapeuta
+Farmacêutico
+Óptico
+Tratador de animais
+Confeiteiro
+Sorveteiro
+Barista
+Apicultor
+Pescador
+Caçador
+Florista
+Alfaiate
+Sapateiro
+Ourives
+Ferreiro
+Pedreiro
+Operador de guindaste
+Caminhoneiro
+Controlador de voo
+Engenheiro
+Matemático
+Professor universitário
+Arqueólogo
+Político
+Diplomata
+Agente secreto
+Promotor de justiça
+Oficial de justiça
+Corretor de imóveis
+Corretor de seguros
+Vendedor de carros
+Instrutor de autoescola
+Instrutor de esqui
+Salva-vidas de piscina
+Guia de turismo
+Recepcionista
+Faxineiro
+Limpador de janelas
+Diretor de cinema
+Dublê
+Comediante
+Escritor
+Apresentador
+Maestro
+Estilista
+Maquiador
+Jogador de futebol
+Piloto de corrida
+Pastor
+Intérprete
+Esteticista
+Dançarino
+Músico
+Rapper
+Produtor musical
+Técnico de som
+Cinegrafista
+Roteirista
+Caracterizador
+Dublador
+Quadrinista
+Ilustrador
+Designer gráfico
+Escultor
+Ceramista
+Soprador de vidro
+Marionetista
+Ventríloquo
+Acrobata
+Domador
+Vidente
+Âncora de telejornal
+Locutor de rádio
+Correspondente de guerra
+Paparazzo
+Podcaster
+Streamer
+Social media
+Desenvolvedor de jogos
+Web designer
+Hacker
+Suporte de TI
+Consultor empresarial
+Fundador de startup
+Diretor executivo
+Chefe de RH
+Secretária
+Estagiário
+Jovem aprendiz
+Estudante que trabalha na área
+Conselho de trabalhadores
+Contador
+Corretor da bolsa
+Tabelião
+Delegado
+Perito criminal
+Carcereiro
+Fiscal da alfândega
+Segurança de loja
+Guarda de trânsito
+Porteiro
+Leiloeiro
+Vigia de museu
+Historiador
+Biólogo
+Químico
+Físico
+Geólogo
+Meteorologista
+Filósofo
+Livreiro
+Diretor de escola
+Professor de educação física
+Professor particular
+Pediatra
+Dermatologista
+Oftalmologista
+Ginecologista
+Anestesista
+Radiologista
+Médico de família
+Auxiliar de consultório médico
+Cuidador de idosos
+Assistente social
+Educador social de rua
+Fonoaudiólogo
+Massagista
+Nutricionista
+Professor de ioga
+Professor de tênis
+Professor de dança
+Professor de equitação
+Professor de surfe
+Instrutor de mergulho
+Guia de montanha
+Técnico de futebol
+Boxeador profissional
+Jóquei
+Gandula
+Comentarista esportivo
+Jogador de e-sports
+Animador de hotel
+Mordomo
+Babá
+Au pair
+Babysitter
+Pet sitter
+Adestrador de cães
+Pastor de ovelhas
+Vinicultor
+Cervejeiro
+Sommelier
+Pizzaiolo
+Vendedor de döner
+Chef com estrela Michelin
+Lavador de pratos
+Colhedor de aspargos
+Feirante
+Dono de quiosque
+Estoquista
+Operador de empilhadeira
+Carregador de mudança
+Bike courier
+Entregador de pizza
+Condutor de bonde
+Cobrador de trem
+Marinheiro
+Pirata
+Faroleiro
+Salva-vidas
+Piloto de helicóptero
+Minerador
+Soldador
+Azulejista
+Montador de andaimes
+Vidraceiro
+Serralheiro
+Relojoeiro
+Joalheiro
+Designer de interiores
+Mestre de obras
+Dono de ferro-velho
+Trabalhador do esgoto
+Gari
+Dedetizador
+Lenhador
+Coveiro
+Monge
+Freira
+Papa
+Carrasco
+Cavaleiro
+Alquimista
+Bobo da corte
+Rei
+Lobista
+Porta-voz
+Ministro das Relações Exteriores
+Drag queen
+Cerimonialista de casamento
+Celebrante de casamento
+Produtor de eventos
+Nail designer
+Perfumista
+Stylist
+Provador de comida
+Fiscal de alimentos
+Bilheteiro
+Chaveiro
+Atendente de call center
+Moça do sorteio da loteria

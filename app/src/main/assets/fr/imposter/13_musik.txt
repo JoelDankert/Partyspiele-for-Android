@@ -1,0 +1,111 @@
+# musik|Musique|🎵|0
+Guitare|Feu de camp
+Piano|Touches
+Batterie|Voisins
+Violon|Orchestre
+Flûte à bec|Primaire
+Trompette|Cuivre
+Saxophone|Jazz
+Accordéon|Bal
+Harpe|Ange
+Harmonica|Western
+Basse électrique|Grave
+Triangle|Petit
+Violoncelle|Assis
+Ukulele|Hawaii
+Cornemuse|Écosse
+Xylophone|Enfants
+Orgue|Église
+Trombone|Coulisse
+Tuba|Lourd
+Flûte de Pan|Rue piétonne
+Cor des Alpes|Suisse
+Didgeridoo|Australie
+Clavier électronique|Courant
+Tambourin|Secouer
+Tambour|Rythme
+Synthétiseur|Eighties
+Techno|Berlin
+Schlager|Majorque
+Hip-Hop|Rue
+Rock|Bruyant
+Heavy Metal|Cheveux
+Musique classique|Philharmonie
+Reggae|Jamaïque
+Punk|Rébellion
+Country|Cow-boy
+K-Pop|Danseurs
+Drum and Bass|Rapide
+House|Club
+Blues|Triste
+Opéra|Drame
+Comédie musicale|Hambourg
+Musique folklorique|Costume
+Gospel|Chœur
+Dubstep|Trembler
+Rap|Rimes
+Chant de Noël|Décembre
+Hymne national|Stade
+Berceuse|Bébé
+Rammstein|Feu
+Die Ärzte|Humour
+Die Toten Hosen|Düsseldorf
+Tokio Hotel|Jumeaux
+Seeed|Cuivres
+Kraftklub|Chemnitz
+AnnenMayKantereit|Cologne
+Die Fantastischen Vier|Stuttgart
+Wir sind Helden|2000
+Sportfreunde Stiller|Mondial
+Scorpions|Siffler
+Modern Talking|Duo
+The Beatles|Angleterre
+Queen|Moustache
+ABBA|Suède
+AC/DC|Uniforme
+Coldplay|Coloré
+Linkin Park|Jeunesse
+Nirvana|Nineties
+Metallica|Noir
+Backstreet Boys|Hurler
+Spice Girls|Cinq
+One Direction|Ado
+BTS|Corée
+The Rolling Stones|Langue
+Red Hot Chili Peppers|Californie
+Pink Floyd|Lune
+Daft Punk|Casque
+Microphone|Scène
+Amplificateur|Câble
+Haut-parleur|Enceinte
+Vinyle|Rétro
+Cassette|Bande emmêlée
+CD|Disque
+Platine vinyle|Aiguille
+Clé de sol|Lignes
+Métronome|Tic-tac
+Diapason|Note
+Médiator|Perdre
+Chef d'orchestre|Baguette
+DJ|Platines
+Air entêtant|Agaçant
+Refrain|Chanter
+Couplet|Paroles
+Playlist|Partager
+Festival|Tente
+Rappel|Fin
+Pogo|Bousculer
+Première partie|Attendre
+Coulisses|Badge
+Autotune|Voix
+Air guitar|Gênant
+Remix|Nouveau
+Vidéo musicale|Clip
+Balances|Répétition
+Musicien de rue|Chapeau
+Concours Eurovision de la chanson|Points
+Singstar|Salon
+Fanfare|Défilé
+Beatbox|Bouche
+Gamme|S'exercer
+Pochette d'album|Image

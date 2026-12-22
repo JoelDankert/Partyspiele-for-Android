@@ -1,0 +1,141 @@
+# sport|Deportes|⚽
+Fútbol
+Balonmano
+Baloncesto
+Voleibol
+Vóley playa
+Tenis
+Ping-pong
+Bádminton
+Squash
+Pádel
+Golf
+Minigolf
+Hockey
+Hockey sobre hielo
+Fútbol americano
+Rugby
+Béisbol
+Críquet
+Waterpolo
+Natación
+Saltos de trampolín
+Natación sincronizada
+Buceo
+Surf
+Windsurf
+Kitesurf
+Paddle surf
+Remo
+Piragüismo
+Vela
+Esquí acuático
+Esquí
+Snowboard
+Esquí de fondo
+Saltos de esquí
+Biatlón
+Trineo
+Bobsleigh
+Curling
+Patinaje artístico sobre hielo
+Patinaje sobre hielo
+Patinaje en línea
+Skateboarding
+Carrera ciclista
+Ciclismo de montaña
+BMX
+Maratón
+Esprint
+Carrera de vallas
+Carrera de relevos
+Salto de longitud
+Salto de altura
+Salto con pértiga
+Lanzamiento de peso
+Lanzamiento de jabalina
+Lanzamiento de disco
+Lanzamiento de martillo
+Triatlón
+Gimnasia artística
+Gimnasia de suelo
+Cama elástica
+Barra fija
+Barra de equilibrio
+Barras paralelas
+Boxeo
+Kickboxing
+Judo
+Kárate
+Taekwondo
+Lucha
+Sumo
+Lucha libre
+Esgrima
+Tiro con arco
+Equitación
+Polo
+Fórmula 1
+Motocross
+Karting
+Escalada
+Búlder
+Paracaidismo
+Puenting
+Parapente
+Parkour
+Yoga
+Pilates
+Zumba
+CrossFit
+Spinning
+Culturismo
+Halterofilia
+Press de banca
+Sentadilla
+Flexiones
+Dominada
+Abdominales
+Plancha
+Saltar a la comba
+Saltos de tijera
+Ballet
+Breakdance
+Animación deportiva
+Dardos
+Billar
+Bolos
+Bolos alemanes
+Petanca
+Frisbee
+Tira y afloja
+Balón prisionero
+Brennball
+Bundesjugendspiele
+Juegos Olímpicos
+Mundial
+Champions League
+Árbitro
+Portero
+Penalti
+Fuera de juego
+Tarjeta roja
+Saque de esquina
+Saque de banda
+Gol en propia puerta
+Chilena
+VAR
+Descanso del partido
+Prórroga
+Camiseta de equipo
+Silbato
+Medalla de oro
+Entrega de medallas
+Grada de aficionados
+Hacer la ola
+Agujetas
+Flato
+Dopaje
+Entrenador
+Mancuerna
+Cinta de correr

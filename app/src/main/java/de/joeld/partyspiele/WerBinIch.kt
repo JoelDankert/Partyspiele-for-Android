@@ -81,7 +81,7 @@ fun WerBinIchGame(onExit: () -> Unit) {
         val d = deck
         when {
             p == HP.Decks || d == null -> Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-                TopBar("Wer bin ich", onExit) { settings = true }
+                TopBar(tr(R.string.g_wbi), onExit) { settings = true }
                 WbiSetup(acc) {
                     val chosen = Words.headsUp.filter { it.id in Prefs.wbiCats.value }
                     if (chosen.isNotEmpty()) {
@@ -108,8 +108,8 @@ fun WerBinIchGame(onExit: () -> Unit) {
         }
     }
     if (settings) {
-        SettingsSheet("Wer bin ich", { settings = false }) {
-            StepperRow("Rundenzeit", Prefs.wbiTime.value, 30, 180, 15, { "$it s" }) { Prefs.wbiTime.set(it) }
+        SettingsSheet(tr(R.string.g_wbi), { settings = false }) {
+            StepperRow(tr(R.string.round_time), Prefs.wbiTime.value, 30, 180, 15, { "$it s" }) { Prefs.wbiTime.set(it) }
         }
     }
 }
@@ -124,7 +124,7 @@ private fun WbiSetup(acc: Accent, onStart: () -> Unit) {
             CategoryChips(Words.headsUp.map { it.id to it.name }, sel, acc) { Prefs.wbiCats.set(it) }
             Spacer(Modifier.height(16.dp))
         }
-        BigButton(if (active.isEmpty()) "Kategorie wählen" else "Starten", acc, enabled = active.isNotEmpty(), onClick = onStart)
+        BigButton(if (active.isEmpty()) tr(R.string.pick_category) else tr(R.string.start), acc, enabled = active.isNotEmpty(), onClick = onStart)
         Spacer(Modifier.height(12.dp))
     }
 }
@@ -145,12 +145,12 @@ private fun HeadsReady(acc: Accent, onGo: () -> Unit) {
     }
     Box(Modifier.fillMaxSize().background(acc.fill), contentAlignment = Alignment.Center) {
         if (counting) {
-            CountOverlay("Los!", finalMs = 450, dim = false, onDone = onGo)
+            CountOverlay(tr(R.string.go), finalMs = 450, dim = false, onDone = onGo)
         } else {
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 ArtImage(acc.art, Ink, acc.fill, 110.dp)
                 Spacer(Modifier.height(16.dp))
-                Text("An die Stirn halten", color = Ink, fontSize = 48.sp, fontWeight = FontWeight.Black)
+                Text(tr(R.string.to_forehead), color = Ink, fontSize = 48.sp, fontWeight = FontWeight.Black)
             }
         }
     }
@@ -201,8 +201,8 @@ private fun HeadsPlay(deck: Deck, acc: Accent, onResult: (String, Boolean) -> Un
         label = "flash",
     )
     val shown = when (flash) {
-        1 -> "Richtig!"
-        -1 -> "Weiter"
+        1 -> tr(R.string.right)
+        -1 -> tr(R.string.skip)
         else -> word
     }
     val secs = ((rem + 999) / 1000).toInt()
@@ -213,7 +213,7 @@ private fun HeadsPlay(deck: Deck, acc: Accent, onResult: (String, Boolean) -> Un
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Box(Modifier.size(28.dp).clip(CircleShape).background(Ink), contentAlignment = Alignment.Center) {
-                Icon(AppIcons.Check, "Erraten", tint = acc.fill, modifier = Modifier.size(20.dp))
+                Icon(AppIcons.Check, tr(R.string.was_guessed), tint = acc.fill, modifier = Modifier.size(20.dp))
             }
             Spacer(Modifier.width(10.dp))
             Text("$score", color = Ink, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Black)
@@ -245,14 +245,14 @@ private fun HeadsResult(results: List<Pair<String, Boolean>>, acc: Accent, onAga
         anim.animateTo(score.toFloat(), tween(900))
     }
     Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-        TopBar("Ergebnis", onDecks)
+        TopBar(tr(R.string.result), onDecks)
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
                 "${anim.value.roundToInt()}",
                 style = MaterialTheme.typography.displayLarge.copy(color = acc.text, fontSize = 130.sp, lineHeight = 130.sp, fontWeight = FontWeight.Black),
             )
             Text(
-                if (score == 1) "Begriff erraten" else "Begriffe erraten",
+                if (score == 1) tr(R.string.one_guessed) else tr(R.string.many_guessed),
                 style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -277,7 +277,7 @@ private fun HeadsResult(results: List<Pair<String, Boolean>>, acc: Accent, onAga
                     ) {
                         Icon(
                             if (ok) AppIcons.Check else AppIcons.Close,
-                            if (ok) "Erraten" else "Übersprungen",
+                            if (ok) tr(R.string.was_guessed) else tr(R.string.was_skipped),
                             tint = Ink,
                             modifier = Modifier.size(18.dp),
                         )
@@ -292,8 +292,8 @@ private fun HeadsResult(results: List<Pair<String, Boolean>>, acc: Accent, onAga
             }
         }
         Row(Modifier.padding(20.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            SoftButton("Kategorien", Modifier.weight(1f), onClick = onDecks)
-            BigButton("Nochmal", acc, Modifier.weight(1f), onClick = onAgain)
+            SoftButton(tr(R.string.categories), Modifier.weight(1f), onClick = onDecks)
+            BigButton(tr(R.string.again), acc, Modifier.weight(1f), onClick = onAgain)
         }
     }
 }
@@ -310,5 +310,5 @@ private fun BoxScope.OverlayBack(onBack: () -> Unit) {
             .clip(CircleShape)
             .background(Ink.copy(alpha = 0.1f)),
         contentAlignment = Alignment.Center,
-    ) { Icon(AppIcons.Back, "Zurück", tint = Ink) }
+    ) { Icon(AppIcons.Back, tr(R.string.back), tint = Ink) }
 }

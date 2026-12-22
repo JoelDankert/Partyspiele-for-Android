@@ -1,0 +1,188 @@
+# orte|Lieux|📍|0
+Gare|Rails
+Aéroport|Valise
+Cinéma|Écran
+Piscine en plein air|Coup de soleil
+Hôpital|Urgences
+Supermarché|Caisse
+Boulangerie|Pain
+Bibliothèque|Silencieux
+Musée|Exposition
+Salle de sport|Haltères
+Plage|Sable
+Camping|Tente
+Parc d'attractions|File
+Zoo|Enclos
+Marché de Noël|Stand
+Festival|Boue
+Boîte de nuit|Videur
+Bistrot|Comptoir
+Biergarten|Marronniers
+Station-service|Snacks
+Magasin de bricolage|Vis
+Cimetière|Bougies
+Église|Cloches
+École|Récréation
+Université|Cantine
+Bar à cocktails|Paille
+Prison|Barreaux
+Mairie|Tampon
+Bureau de poste|Queue
+Laverie|Tambour
+Aire de jeux|Sable
+Bateau de croisière|Buffet
+Station de ski|Télésiège
+Refuge de montagne|Randonnée
+Ferme|Tracteur
+Autoroute|Bouchon
+Parking à étages|Ticket
+Hôtel|Réception
+Auberge de jeunesse|Lits superposés
+Escape game|Énigme
+Bowling|Chaussures
+Salle d'escalade|Corde
+Sauna|Transpirer
+Stade|Tribune
+Théâtre|Rideau
+Cabinet médical|Attente
+Forêt|Champignons
+Île|Palmiers
+Phare|Côte
+Marchand de glaces|Été
+Kebab|Nocturne
+Restaurant|Réservation
+Café|Gâteau
+Kiosque|Monnaie
+Pharmacie|Ordonnance
+Droguerie|Rayons
+Magasin de meubles|Flèches
+Marché aux puces|Marchander
+Centre commercial|Escalator
+Librairie|Fouiner
+Maternelle|Bottes
+Amphithéâtre|Strapontin
+Bureau|Imprimante
+Chantier|Bruit
+Usine|Chaîne
+Commissariat|Plainte
+Salle d'audience|Verdict
+Services municipaux|Patience
+Banque|Coffre-fort
+Parking souterrain|Barrière
+Arrêt de bus|Attendre
+Métro|Cohue
+Aire d'autoroute|Pause
+Port|Grues
+Pont|Passage
+Château fort|Chevalier
+Château|Faste
+Aquarium|Vitre
+Planétarium|Coupole
+Cirque|Piste
+Fête foraine|Tombola
+Casino|Chance
+Minigolf|Obstacle
+Parc de trampolines|Sauter
+Patinoire|Hiver
+École de danse|Pas
+Salon de coiffure|Cape
+Bar à ongles|Couleur
+Salon de tatouage|Douleur
+Désert|Vide
+Jungle|Lianes
+Grotte|Écho
+Volcan|Cendres
+Lac|Ponton
+Grenier|Poussière
+Salle de bain|Carrelage
+Cuisine|Odeur
+Chambre à coucher|Privé
+Cave|Toiles d'araignée
+Balcon|Vue
+Garage|Voiture
+Cage d'escalier|Voisins
+Ascenseur|Silence
+Colocation|Ménage
+Résidence étudiante|Cuisine commune
+Jardin ouvrier|Nain
+Serre|Tomates
+Cabane dans les arbres|Enfance
+Salle des profs|Café
+Gymnase|Tapis
+Vestiaire|Casier
+Cour de récré|Bande
+Resto U|Plateau
+Laboratoire|Blouse
+Open space|Appels
+Déchetterie|Benne
+Boucherie|Charcuterie
+Snack asiatique|Nouilles
+Pizzeria|Four
+Fast-food|Plateau
+Bar à chicha|Brouillard
+Marché|Légumes
+Oktoberfest|Costume
+Magasin de vêtements|Essayage
+Magasin de chaussures|Cartons
+Bijouterie|Scintiller
+Refuge pour animaux|Adoption
+Vignoble|Ceps
+Champ de maïs|Se perdre
+Garage automobile|Huile
+Station de lavage|Brosses
+Auto-école|Code
+Avion|Turbulences
+ICE|Retard
+Ferry|Traversée
+Sous-marin|Pression
+Station spatiale|Apesanteur
+Lune|Cratère
+Caserne de pompiers|Alarme
+Caserne|Appel
+Maison de retraite|Bingo
+Bunker|Béton
+Centre de don du sang|Aiguille
+Bureau d'état civil|Signature
+Ambassade|Visum
+Bundestag|Débat
+Mosquée|Tapis
+Monastère|Silence
+Temple|Colonnes
+Pyramide|Pharaon
+Ruine|Délabrement
+Monument|Socle
+Tour panoramique|Marches
+Place du marché|Fontaine
+Zone piétonne|Musicien
+Rond-point|Priorité
+Tunnel|Sombre
+Passage piéton|Égards
+Piste de danse|Boule à facettes
+Salle de concert|Rappel
+Opéra|Aria
+Studio de télévision|Projecteur
+Salle d'arcade|Bornes
+Parc aquatique|Toboggan
+Piste de karting|Pneus
+Terrain de golf|Gazon
+Skatepark|Roulettes
+Terrain de foot|Buts
+Accrobranche|Harnais
+Spa|Peignoir
+Solarium|Bronzage
+Safari|Jeep
+Pôle Nord|Boussole
+Cascade|Grondement
+Glacier|Fondre
+Marais|S'enfoncer
+Oasis|Chameau
+Falaise|Précipice
+Sommet|Croix
+Prairie|Pique-nique
+Fleuve|Courant
+Parc municipal|Canards
+Toilettes|Chasse d'eau
+Scène de crime|Cordon
+Magasin de souvenirs|Kitsch
+Boutique de photocopies|Mémoire
+Friperie|Vintage

@@ -1,0 +1,226 @@
+# filme|Pelis y series|🎬|0
+Harry Potter|Varita
+El señor de los anillos|Viaje
+Star Wars|Galaxia
+Titanic|Barco
+El rey león|África
+Buscando a Nemo|Océano
+Frozen: El reino del hielo|Nieve
+Shrek|Ciénaga
+Toy Story|Juguetes
+Piratas del Caribe|Ron
+Parque Jurásico|Isla
+Avatar|Azul
+Barbie|Rosa
+Oppenheimer|Bomba
+Fast & Furious|Familia
+James Bond|Martini
+Matrix|Pastilla
+Origen|Sueño
+Interstellar|Espacio
+El padrino|Mafia
+Pulp Fiction|Maletín
+Batman|Capa
+Spider-Man|Telaraña
+Los Vengadores|Equipo
+Los Minions|Amarillo
+Fack ju Göhte|Instituto
+Un conejo sin orejas|Romance
+El tesoro de Manitú|Western
+El juego del calamar|Corea
+Stranger Things|Ochenta
+La casa de papel|Máscaras
+Dark|Tiempo
+Breaking Bad|Autocaravana
+Juego de tronos|Dragones
+The Walking Dead|Zombis
+Friends|Cafetería
+Cómo conocí a vuestra madre|Bar
+Los Simpson|Amarillo
+Bob Esponja|Mar
+Los Bridgerton|Baile
+Miércoles|Internado
+Tatort|Domingo
+Germany's Next Topmodel|Pasarela
+Love Island|Villa
+Dschungelcamp|Telebasura
+Der Bachelor|Rosas
+Babylon Berlin|Veinte
+El submarino|Guerra
+Mamma Mia|ABBA
+Solo en casa|Ladrones
+El hobbit|Enanos
+Los juegos del hambre|Arena
+Crepúsculo|Pálido
+Forrest Gump|Banco
+Regreso al futuro|Coche
+Terminator|Máquina
+Rocky|Escaleras
+Indiana Jones|Sombrero
+E.T., el extraterrestre|Bicicleta
+Tiburón|Playa
+King Kong|Rascacielos
+Godzilla|Tokio
+Cazafantasmas|Moco
+Men in Black|Gafas
+Iron Man|Armadura
+Superman|Kryptonita
+Joker|Maquillaje
+Deadpool|Chistes
+Black Panther|África
+Gladiator|Roma
+Pretty Woman|Compras
+Dirty Dancing|Sandía
+Grease|Chupa
+La ciudad de las estrellas|Jazz
+Resacón en Las Vegas|Despedida
+Intocable|Silla
+Ratatouille|Cocina
+Cars|Carrera
+Up|Globos
+Ice Age: La edad de hielo|Mamut
+Madagascar|Zoo
+Cómo entrenar a tu dragón|Vikingos
+El libro de la selva|Oso
+La bella y la bestia|Rosa
+La sirenita|Voz
+Vaiana|Polinesia
+It|Alcantarilla
+Scream|Teléfono
+Saw|Trampas
+The Big Bang Theory|Física
+Dos hombres y medio|Malibu
+Anatomía de Grey|Hospital
+Peaky Blinders|Gorra
+Sherlock|Londres
+Padre de familia|Perro
+South Park|Capucha
+Pokémon|Atrapar
+Die Sendung mit der Maus|Naranja
+¿Quién quiere ser millonario?|Comodín
+Der Tatortreiniger|Limpiar
+Los Increíbles|Superpoderes
+Monstruos, S.A.|Puertas
+Del revés|Emociones
+Zootrópolis|Policía
+Enredados|Torre
+Aladdín|Deseo
+Mulán|Ejército
+Blancanieves|Manzana
+Cenicienta|Zapato
+La bella durmiente|Sueño
+Peter Pan|Volar
+Pinocho|Madera
+Bambi|Bosque
+Dumbo|Circo
+La dama y el vagabundo|Espaguetis
+101 dálmatas|Manchas
+Los Pitufos|Setas
+Wall-E|Basura
+Coco|Esqueleto
+Encanto|Colombia
+Kung Fu Panda|Fideos
+Gru, mi villano favorito|Malvado
+Paddington|Mermelada
+Charlie y la fábrica de chocolate|Billete
+Tres avellanas para Cenicienta|Invierno
+Tom y Jerry|Persecución
+Scooby-Doo|Fantasmas
+Phineas y Ferb|Vacaciones
+La abeja Maya|Prado
+Vicky el Vikingo|Nariz
+Pippi Calzaslargas|Caballo
+Heidi|Alpes
+Bibi Blocksberg|Escoba
+Las Fieras Fútbol Club|Balón
+Las gallinas locas|Pandilla
+Das Sandmännchen|Noche
+Barrio Sésamo|Marionetas
+Löwenzahn|Caravana
+Wetten, dass..?|Sofá
+Let's Dance|Parqué
+Deutschland sucht den Superstar|Casting
+The Voice of Germany|Silla
+The Masked Singer|Misterio
+Schlag den Raab|Resistencia
+Das perfekte Dinner|Anfitrión
+Die Höhle der Löwen|Inversión
+Bares für Rares|Anticuarios
+Shopping Queen|Presupuesto
+Bauer sucht Frau|Granja
+Frauentausch|Hogar
+Berlin – Tag & Nacht|Piso
+Gute Zeiten, schlechte Zeiten|Tarde
+Promi Big Brother|Cámaras
+Alerta Cobra|Autopista
+El último poli duro|Coma
+Stromberg|Oficina
+Pastewka|Vecina
+jerks.|Vergüenza
+Turco para principiantes|Familia
+Cómo vender drogas online (a toda pastilla)|Habitación
+Sin novedad en el frente|Trinchera
+Good Bye, Lenin!|Muro
+La ola|Experimento
+El perfume|Olor
+Ha vuelto|Sátira
+Honig im Kopf|Abuelo
+(T)Raumschiff Surprise|Espacio
+Bienvenido a Alemania|Invitado
+Emily in Paris|Marketing
+The Witcher|Monstruo
+Vikings|Hacha
+Prison Break|Tatuaje
+Perdidos|Accidente
+Dexter|Sangre
+Better Call Saul|Abogado
+House of Cards|Política
+The Last of Us|Hongo
+Die Discounter|Caja
+Gossip Girl|Rumores
+Sexo en Nueva York|Amigas
+Las chicas Gilmore|Pueblo
+Crónicas vampíricas|Hermanos
+Riverdale|Batido
+Pequeñas mentirosas|Mensajes
+Élite|Uniforme
+Sex Education|Terapia
+Euphoria|Purpurina
+Black Mirror|Tecnología
+Modern Family|Parentesco
+Brooklyn Nine-Nine|Comisaría
+Scrubs|Bata
+House|Bastón
+Malcolm|Caos
+Los vigilantes de la playa|Bañador
+Rick y Morty|Portal
+Naruto|Ninja
+One Piece|Tesoro
+Dragon Ball|Bolas
+Death Note|Libreta
+American Pie|Pastel
+El diablo viste de Prada|Moda
+Love Actually|Navidad
+El Grinch|Verde
+Bridget Jones|Diario
+Ocean's Eleven|Casino
+Misión: Imposible|Autodestrucción
+Top Gun|Piloto
+El lobo de Wall Street|Acciones
+El club de la lucha|Jabón
+Django desencadenado|Recompensa
+Kill Bill|Espada
+El silencio de los corderos|Entrevista
+El resplandor|Hotel
+El exorcista|Cura
+Shutter Island|Manicomio
+Marte (The Martian)|Patatas
+Dune|Arena
+El planeta de los simios|Rebelión
+Transformers|Transformación
+Jumanji|Dado
+Noche en el museo|Exposición
+Sister Act|Convento
+High School Musical|Baloncesto
+Mr. Bean|Peluche
+Puñales por la espalda|Herencia

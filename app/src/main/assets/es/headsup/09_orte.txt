@@ -1,0 +1,370 @@
+# orte|Lugares y países|🌍
+Alemania
+Austria
+Suiza
+Francia
+Italia
+España
+Portugal
+Grecia
+Turquía
+Países Bajos
+Inglaterra
+Irlanda
+Suecia
+Noruega
+Islandia
+Polonia
+Croacia
+Rusia
+Egipto
+Marruecos
+Sudáfrica
+Estados Unidos
+Canadá
+México
+Brasil
+Argentinien
+Japón
+China
+India
+Tailandia
+Australia
+Nueva Zelanda
+Berlín
+Hamburgo
+Múnich
+Colonia
+Fráncfort
+Stuttgart
+Dresde
+Leipzig
+Düsseldorf
+Constanza
+París
+Londres
+Roma
+Venecia
+Barcelona
+Mallorca
+Ibiza
+Ámsterdam
+Viena
+Praga
+Nueva York
+Las Vegas
+Los Ángeles
+Hawái
+Dubái
+Tokio
+Bali
+Maldivas
+Torre Eiffel
+Puerta de Brandeburgo
+Catedral de Colonia
+Castillo de Neuschwanstein
+Estatua de la Libertad
+Coliseo
+Torre de Pisa
+Pirámides de Guiza
+Gran Muralla china
+Big Ben
+Taj Mahal
+Everest
+Zugspitze
+Lago de Constanza
+Mar del Norte
+Oktoberfest
+Disneyland
+Sáhara
+Amazonas
+Polo Norte
+Dinamarca
+Finlandia
+Bélgica
+Luxemburgo
+Chequia
+Hungría
+Rumanía
+Ucrania
+Escocia
+Israel
+Túnez
+Kenia
+Madagascar
+Cuba
+Colombia
+Perú
+Corea del Sur
+Vietnam
+Indonesia
+Vaticano
+Núremberg
+Bremen
+Hannover
+Heidelberg
+Lisboa
+Atenas
+Estambul
+Budapest
+Copenhague
+Estocolmo
+Moscú
+Zúrich
+San Francisco
+Miami
+Río de Janeiro
+Sídney
+Sylt
+Rügen
+Mar Báltico
+Selva Negra
+Alpes
+Europa-Park
+Reeperbahn
+Gran Cañón
+Cataratas del Niágara
+Machu Picchu
+Hollywood
+Liechtenstein
+Mónaco
+Eslovenia
+Eslovaquia
+Serbia
+Albania
+Bulgaria
+Montenegro
+Estonia
+Letonia
+Lituania
+Bielorrusia
+Malta
+Chipre
+Georgia
+Irán
+Irak
+Siria
+Líbano
+Jordania
+Arabia Saudí
+Catar
+Afganistán
+Pakistán
+Nepal
+Sri Lanka
+Mongolia
+Corea del Norte
+Taiwán
+Filipinas
+Malasia
+Singapur
+Camboya
+Nigeria
+Ghana
+Camerún
+Etiopía
+Namibia
+Tanzania
+Zanzíbar
+Kongo
+Argelia
+Seychelles
+Mauricio
+Jamaica
+República Dominicana
+Costa Rica
+Panamá
+Chile
+Bolivia
+Venezuela
+Ecuador
+Groenlandia
+Dortmund
+Essen
+Bielefeld
+Münster
+Bonn
+Aquisgrán
+Maguncia
+Friburgo
+Karlsruhe
+Mannheim
+Augsburgo
+Ratisbona
+Ulm
+Kiel
+Lübeck
+Rostock
+Erfurt
+Weimar
+Magdeburgo
+Potsdam
+Kassel
+Gotinga
+Tubinga
+Salzburgo
+Innsbruck
+Basilea
+Berna
+Ginebra
+Estrasburgo
+Bruselas
+Róterdam
+La Haya
+Madrid
+Sevilla
+Valencia
+Oporto
+Milán
+Florencia
+Nápoles
+Verona
+Pompeya
+Niza
+Marsella
+Burdeos
+Dublín
+Edimburgo
+Liverpool
+Mánchester
+Oslo
+Helsinki
+Reikiavik
+Varsovia
+Cracovia
+Gdansk
+Bucarest
+Dubrovnik
+Santorini
+Creta
+Rodas
+Corfú
+Sicilia
+Cerdeña
+Córcega
+Tenerife
+Gran Canaria
+Madeira
+Azores
+Antalya
+El Cairo
+Marrakech
+Ciudad del Cabo
+Jerusalén
+Abu Dhabi
+Bangkok
+Hong Kong
+Shanghái
+Pekín
+Seúl
+Kioto
+Washington
+Chicago
+Boston
+Texas
+Florida
+California
+Alaska
+Toronto
+Buenos Aires
+Cancún
+Chernóbil
+Casa Blanca
+Palacio de Buckingham
+Puente de la Torre
+Stonehenge
+Louvre
+Arco de Triunfo
+Notre-Dame
+Palacio de Versalles
+Monte Saint-Michel
+Sagrada Família
+Acrópolis
+Fontana di Trevi
+Plaza de España de Roma
+Vesubio
+Etna
+Cervino
+Mont Blanc
+Kilimanjaro
+Monte Fuji
+Golden Gate Bridge
+Times Square
+Central Park
+Empire State Building
+Monte Rushmore
+Área 51
+Triángulo de las Bermudas
+Burj Khalifa
+Ópera de Sídney
+Gran Barrera de Coral
+Uluru
+Copacabana
+Isla de Pascua
+Islas Galápagos
+Lago Ness
+Atlántida
+Mar Muerto
+Mar Rojo
+Mar Mediterráneo
+Mar Negro
+Océano Atlántico
+Océano Pacífico
+Caribe
+Mares del Sur
+Canal de Suez
+Canal de Panamá
+Nilo
+Rin
+Danubio
+Elba
+Mosela
+Neckar
+Main
+Lago de Garda
+Chiemsee
+Königssee
+Cataratas del Rin
+Loreley
+Harz
+Brocken
+Jura de Suabia
+Allgäu
+Eifel
+Sauerland
+Cuenca del Ruhr
+Bosque de Turingia
+Bosque Bávaro
+Brezal de Luneburgo
+Spreewald
+Mar de Frisia
+Helgoland
+Usedom
+Norderney
+Fehmarn
+Toscana
+Costa Azul
+Ballermann
+Laponia
+Siberia
+Himalaya
+Reichstag
+Muro de Berlín
+Checkpoint Charlie
+Alexanderplatz
+Berghain
+Filarmónica del Elba
+Puerto de Hamburgo
+Miniatur Wunderland
+Allianz Arena
+Hofbräuhaus
+Marienplatz
+Semperoper
+Castillo de Wartburg
+Catedral de Ulm
+Isla de Mainau
+Phantasialand
+Nürburgring
+Hogwarts
+Luna
+Marte
