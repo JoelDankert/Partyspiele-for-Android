@@ -1,0 +1,72 @@
+package de.joeld.partyspiele
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.File
+
+class TiltDetectorTest {
+    private fun run(d: TiltDetector, vararg zs: Float) = zs.map { d.feed(it) }.filter { it != TiltDetector.NONE }
+
+    @Test fun startsUnarmedUntilNeutral() {
+        // Lying flat on a table (screen up) must not trigger anything.
+        assertEquals(emptyList<Int>(), run(TiltDetector(), *FloatArray(30) { 9.8f }))
+    }
+
+    @Test fun tiltDownIsCorrectOnce() {
+        val d = TiltDetector()
+        val stream = FloatArray(10) { 0.3f } + FloatArray(20) { -9f }
+        assertEquals(listOf(TiltDetector.DOWN), run(d, *stream))
+    }
+
+    @Test fun tiltUpIsSkipAndRearmsAfterNeutral() {
+        val d = TiltDetector()
+        val stream = FloatArray(10) { 0f } + FloatArray(15) { 9f } + FloatArray(15) { 0.5f } + FloatArray(15) { -9f }
+        assertEquals(listOf(TiltDetector.UP, TiltDetector.DOWN), run(d, *stream))
+    }
+
+    @Test fun smallWobbleDoesNothing() {
+        val d = TiltDetector()
+        val stream = FloatArray(60) { i -> if (i % 2 == 0) 3.5f else -3.5f }
+        assertEquals(emptyList<Int>(), run(d, *stream))
+    }
+}
+
+class ContentTest {
+    private val root = File("src/main/assets")
+
+    @Test fun imposterCategories() {
+        val cats = File(root, "imposter").listFiles()!!.sorted().map { WordParser.category(it.readText()) }
+        assertTrue("zu wenige Kategorien: ${cats.size}", cats.size >= 10)
+        assertTrue(cats.any { it.spicy })
+        assertEquals(cats.size, cats.map { it.id }.toSet().size)
+        cats.forEach { c ->
+            assertTrue("${c.id}: ${c.entries.size}", c.entries.size >= 25)
+            assertEquals("Duplikate in ${c.id}", c.entries.size, c.entries.map { it.first.lowercase() }.toSet().size)
+            c.entries.forEach { (w, h) ->
+                assertTrue("$w ohne Hinweis", h.isNotBlank())
+                val wl = w.lowercase()
+                val hl = h.lowercase()
+                assertFalse("Hinweis verrät $w ($h)", wl.contains(hl) || hl.contains(wl))
+            }
+        }
+    }
+
+    @Test fun pools() {
+        val pan = WordParser.lines(File(root, "pantomime.txt").readText())
+        assertTrue("pantomime ${pan.size}", pan.size >= 150)
+        assertEquals(pan.size, pan.map { it.lowercase() }.toSet().size)
+        val wwe = WordParser.lines(File(root, "wwe.txt").readText())
+        val spicy = WordParser.lines(File(root, "wwe_spicy.txt").readText())
+        assertTrue("wwe ${wwe.size}", wwe.size >= 120)
+        assertTrue("spicy ${spicy.size}", spicy.size >= 40)
+        (wwe + spicy).forEach { assertTrue("Frage ohne ?: $it", it.endsWith("?")) }
+        val decks = File(root, "headsup").listFiles()!!.sorted().map { WordParser.deck(it.readText()) }
+        assertTrue(decks.size >= 8)
+        decks.forEach { d ->
+            assertTrue("${d.id}: ${d.words.size}", d.words.size >= 40)
+            assertEquals("Duplikate in ${d.id}", d.words.size, d.words.map { it.lowercase() }.toSet().size)
+        }
+    }
+}

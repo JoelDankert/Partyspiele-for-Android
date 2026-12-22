@@ -1,0 +1,51 @@
+# filme|Filme & Serien|🎬|0
+Harry Potter|Zauberstab
+Der Herr der Ringe|Reise
+Star Wars|Galaxie
+Titanic|Schiff
+Der König der Löwen|Afrika
+Findet Nemo|Ozean
+Die Eiskönigin|Schnee
+Shrek|Sumpf
+Toy Story|Spielzeug
+Fluch der Karibik|Rum
+Jurassic Park|Insel
+Avatar|Blau
+Barbie|Pink
+Oppenheimer|Bombe
+Fast & Furious|Familie
+James Bond|Martini
+Matrix|Pille
+Inception|Traum
+Interstellar|Weltraum
+Der Pate|Mafia
+Pulp Fiction|Koffer
+Batman|Umhang
+Spider-Man|Netz
+Avengers|Team
+Minions|Gelb
+Fack ju Göhte|Schule
+Keinohrhasen|Romantik
+Der Schuh des Manitu|Western
+Squid Game|Korea
+Stranger Things|Achtziger
+Haus des Geldes|Masken
+Dark|Zeitreise
+Breaking Bad|Wohnmobil
+Game of Thrones|Drachen
+The Walking Dead|Zombies
+Friends|Café
+How I Met Your Mother|Bar
+Die Simpsons|Gelb
+SpongeBob|Meer
+Bridgerton|Ball
+Wednesday|Internat
+Tatort|Sonntagabend
+Germany's Next Topmodel|Laufsteg
+Love Island|Villa
+Dschungelcamp|Trash
+Der Bachelor|Rosen
+Babylon Berlin|Zwanziger
+Das Boot|Krieg
+Mamma Mia|ABBA
+Kevin – Allein zu Haus|Einbrecher

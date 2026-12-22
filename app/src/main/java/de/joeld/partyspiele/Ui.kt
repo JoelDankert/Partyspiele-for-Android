@@ -1,0 +1,416 @@
+package de.joeld.partyspiele
+
+import android.os.Build
+import android.os.SystemClock
+import android.os.VibrationEffect
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.AnimatedContentTransitionScope
+import androidx.compose.animation.ContentTransform
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsPressedAsState
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.Typography
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.dynamicDarkColorScheme
+import androidx.compose.material3.dynamicLightColorScheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameMillis
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.composed
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.addPathNodes
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.delay
+
+@Composable
+fun AppTheme(content: @Composable () -> Unit) {
+    val dark = isSystemInDarkTheme()
+    val ctx = LocalContext.current
+    val scheme = if (Build.VERSION.SDK_INT >= 31) {
+        if (dark) dynamicDarkColorScheme(ctx) else dynamicLightColorScheme(ctx)
+    } else if (dark) darkColorScheme() else lightColorScheme()
+    MaterialTheme(colorScheme = scheme, typography = Typography(), content = content)
+}
+
+class Accent(val a: Color, val b: Color) {
+    val brush: Brush = Brush.linearGradient(listOf(a, b))
+}
+
+object Accents {
+    val imposter = Accent(Color(0xFFFF3D6E), Color(0xFF8B3DFF))
+    val pantomime = Accent(Color(0xFFFFA62B), Color(0xFFFF3D7F))
+    val wwe = Accent(Color(0xFF00B8E6), Color(0xFF5B4CF5))
+    val wbi = Accent(Color(0xFF16C784), Color(0xFF0B8FB3))
+    val all = listOf(wbi, wwe, imposter, pantomime)
+}
+
+object AppIcons {
+    private fun icon(name: String, path: String) =
+        ImageVector.Builder(name, 24.dp, 24.dp, 24f, 24f)
+            .addPath(pathData = addPathNodes(path), fill = SolidColor(Color.Black))
+            .build()
+
+    val Back = icon("back", "M20,11H7.83l5.59,-5.59L12,4l-8,8 8,8 1.41,-1.41L7.83,13H20v-2z")
+    val Tune = icon("tune", "M3 17v2h6v-2H3zM3 5v2h10V5H3zm10 16v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3v2h4v2h2V9H7zm14 4v-2H11v2h10zm-6-4h2V7h4V5h-4V3h-2v6z")
+    val Refresh = icon("refresh", "M17.65,6.35C16.2,4.9 14.21,4 12,4c-4.42,0 -7.99,3.58 -7.99,8s3.57,8 7.99,8c3.73,0 6.84,-2.55 7.73,-6h-2.08c-0.82,2.33 -3.04,4 -5.65,4 -3.31,0 -6,-2.69 -6,-6s2.69,-6 6,-6c1.66,0 3.14,0.69 4.22,1.78L13,11h7V4l-2.35,2.35z")
+    val Play = icon("play", "M8,5v14l11,-7z")
+}
+
+/** Press feedback without ripple: springy scale, tap sound and haptic tick. */
+fun Modifier.bouncy(enabled: Boolean = true, sound: Boolean = true, onClick: () -> Unit): Modifier = composed {
+    val src = remember { MutableInteractionSource() }
+    val pressed by src.collectIsPressedAsState()
+    val s by animateFloatAsState(if (pressed && enabled) 0.94f else 1f, spring(0.45f, 700f), label = "bouncy")
+    this
+        .graphicsLayer { scaleX = s; scaleY = s }
+        .clickable(interactionSource = src, indication = null, enabled = enabled) {
+            if (sound) Sfx.tap()
+            onClick()
+        }
+}
+
+fun Modifier.noRippleClick(onClick: () -> Unit): Modifier = composed {
+    clickable(interactionSource = remember { MutableInteractionSource() }, indication = null, onClick = onClick)
+}
+
+fun Modifier.popIn(delayMs: Int = 0): Modifier = composed {
+    val a = remember { Animatable(0f) }
+    LaunchedEffect(Unit) {
+        delay(delayMs.toLong())
+        a.animateTo(1f, spring(0.55f, 320f))
+    }
+    graphicsLayer {
+        val v = a.value
+        alpha = v.coerceIn(0f, 1f)
+        scaleX = 0.7f + 0.3f * v
+        scaleY = 0.7f + 0.3f * v
+    }
+}
+
+fun <S> AnimatedContentTransitionScope<S>.phaseSwap(): ContentTransform =
+    (fadeIn(tween(240, 80)) + scaleIn(tween(260, 80), initialScale = 0.94f)) togetherWith fadeOut(tween(90))
+
+@Composable
+fun BigButton(text: String, acc: Accent, modifier: Modifier = Modifier, enabled: Boolean = true, onClick: () -> Unit) {
+    val bg = if (enabled) acc.brush else SolidColor(MaterialTheme.colorScheme.surfaceContainerHighest)
+    Box(
+        modifier
+            .fillMaxWidth()
+            .height(62.dp)
+            .bouncy(enabled = enabled, onClick = onClick)
+            .clip(RoundedCornerShape(31.dp))
+            .background(bg),
+        contentAlignment = Alignment.Center,
+    ) {
+        Text(
+            text,
+            color = if (enabled) Color.White else MaterialTheme.colorScheme.onSurfaceVariant,
+            style = MaterialTheme.typography.titleMedium,
+            fontWeight = FontWeight.Bold,
+        )
+    }
+}
+
+@Composable
+fun SoftButton(text: String, modifier: Modifier = Modifier, icon: ImageVector? = null, onClick: () -> Unit) {
+    Box(
+        modifier
+            .fillMaxWidth()
+            .height(62.dp)
+            .bouncy(onClick = onClick)
+            .clip(RoundedCornerShape(31.dp))
+            .background(MaterialTheme.colorScheme.surfaceContainerHigh),
+        contentAlignment = Alignment.Center,
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            if (icon != null) {
+                Icon(icon, null, tint = MaterialTheme.colorScheme.onSurface, modifier = Modifier.size(20.dp))
+                Spacer(Modifier.width(8.dp))
+            }
+            Text(text, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+        }
+    }
+}
+
+@Composable
+fun IconBtn(icon: ImageVector, desc: String, onClick: () -> Unit) {
+    Box(
+        Modifier.size(48.dp).clip(CircleShape).bouncy(onClick = onClick),
+        contentAlignment = Alignment.Center,
+    ) { Icon(icon, desc, tint = MaterialTheme.colorScheme.onSurface) }
+}
+
+@Composable
+fun TopBar(title: String, onBack: () -> Unit, onSettings: (() -> Unit)? = null) {
+    Row(
+        Modifier.fillMaxWidth().height(64.dp).padding(horizontal = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        IconBtn(AppIcons.Back, "Zurück", onBack)
+        Text(
+            title,
+            style = MaterialTheme.typography.titleLarge,
+            fontWeight = FontWeight.Bold,
+            modifier = Modifier.weight(1f).padding(start = 4.dp),
+        )
+        if (onSettings != null) IconBtn(AppIcons.Tune, "Einstellungen", onSettings)
+    }
+}
+
+@Composable
+fun Panel(content: @Composable ColumnScope.() -> Unit) {
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(24.dp))
+            .background(MaterialTheme.colorScheme.surfaceContainer)
+            .padding(horizontal = 18.dp, vertical = 4.dp),
+        content = content,
+    )
+}
+
+@Composable
+fun Chip(text: String, selected: Boolean, acc: Accent, onClick: () -> Unit) {
+    val bg = if (selected) acc.brush else SolidColor(MaterialTheme.colorScheme.surfaceContainerHigh)
+    Box(
+        Modifier
+            .bouncy(onClick = onClick)
+            .clip(RoundedCornerShape(50))
+            .background(bg)
+            .padding(horizontal = 16.dp, vertical = 11.dp),
+    ) {
+        Text(
+            text,
+            color = if (selected) Color.White else MaterialTheme.colorScheme.onSurface,
+            style = MaterialTheme.typography.labelLarge,
+            fontWeight = FontWeight.SemiBold,
+        )
+    }
+}
+
+@Composable
+private fun RoundBtn(symbol: String, enabled: Boolean, onClick: () -> Unit) {
+    Box(
+        Modifier
+            .size(42.dp)
+            .bouncy(enabled = enabled, onClick = onClick)
+            .clip(CircleShape)
+            .background(MaterialTheme.colorScheme.surfaceContainerHighest)
+            .graphicsLayer { alpha = if (enabled) 1f else 0.35f },
+        contentAlignment = Alignment.Center,
+    ) { Text(symbol, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold) }
+}
+
+@Composable
+fun StepperRow(
+    label: String,
+    value: Int,
+    min: Int,
+    max: Int,
+    step: Int = 1,
+    format: (Int) -> String = { "$it" },
+    onChange: (Int) -> Unit,
+) {
+    Row(Modifier.fillMaxWidth().padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        Text(label, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+        RoundBtn("−", value > min) { onChange((value - step).coerceAtLeast(min)) }
+        AnimatedContent(
+            value,
+            modifier = Modifier.width(86.dp),
+            contentAlignment = Alignment.Center,
+            transitionSpec = {
+                if (targetState > initialState) {
+                    (slideInVertically { it } + fadeIn()) togetherWith (slideOutVertically { -it } + fadeOut())
+                } else {
+                    (slideInVertically { -it } + fadeIn()) togetherWith (slideOutVertically { it } + fadeOut())
+                }
+            },
+            label = "stepper",
+        ) { v ->
+            Text(
+                format(v),
+                style = MaterialTheme.typography.titleLarge,
+                fontWeight = FontWeight.Bold,
+                textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth(),
+            )
+        }
+        RoundBtn("+", value < max) { onChange((value + step).coerceAtMost(max)) }
+    }
+}
+
+@Composable
+fun SwitchRow(label: String, checked: Boolean, onChange: (Boolean) -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().noRippleClick { Sfx.tap(); onChange(!checked) }.padding(vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(label, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+        Switch(checked = checked, onCheckedChange = { Sfx.tap(); onChange(it) })
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun SettingsSheet(title: String, onDismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit) {
+    ModalBottomSheet(onDismissRequest = onDismiss, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)) {
+        Column(
+            Modifier
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 24.dp)
+                .padding(bottom = 28.dp),
+        ) {
+            Text(title, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(8.dp))
+            content()
+            HorizontalDivider(Modifier.padding(vertical = 10.dp))
+            SwitchRow("Sound", Prefs.sound.value) { Prefs.sound.set(it) }
+            SwitchRow("Vibration", Prefs.vibe.value) { Prefs.vibe.set(it) }
+            SwitchRow("Spicy-Inhalte (18+)", Prefs.spicy.value) { Prefs.spicy.set(it) }
+        }
+    }
+}
+
+/** Frame-accurate countdown; returns remaining milliseconds. */
+@Composable
+fun countdown(
+    totalMs: Long,
+    running: Boolean,
+    key: Any?,
+    onSecond: (Int) -> Unit = {},
+    onFinish: () -> Unit,
+): Long {
+    var remaining by remember(key) { mutableLongStateOf(totalMs) }
+    val fin by rememberUpdatedState(onFinish)
+    val sec by rememberUpdatedState(onSecond)
+    LaunchedEffect(key, running) {
+        if (!running || remaining <= 0L) return@LaunchedEffect
+        val start = SystemClock.elapsedRealtime()
+        val base = remaining
+        var lastSec = ((base + 999) / 1000).toInt()
+        while (true) {
+            val r = (base - (SystemClock.elapsedRealtime() - start)).coerceAtLeast(0L)
+            remaining = r
+            val s = ((r + 999) / 1000).toInt()
+            if (s != lastSec) { lastSec = s; sec(s) }
+            if (r == 0L) { fin(); break }
+            withFrameMillis { }
+        }
+    }
+    return remaining
+}
+
+@Composable
+fun FlipCard(
+    flipped: Boolean,
+    modifier: Modifier,
+    front: @Composable BoxScope.() -> Unit,
+    back: @Composable BoxScope.() -> Unit,
+) {
+    val rot by animateFloatAsState(if (flipped) 180f else 0f, spring(0.72f, 420f), label = "flip")
+    val d = LocalDensity.current.density
+    Box(modifier.graphicsLayer { rotationY = rot; cameraDistance = 14f * d }) {
+        if (rot <= 90f) Box(Modifier.fillMaxSize(), content = front)
+        else Box(Modifier.fillMaxSize().graphicsLayer { rotationY = 180f }, content = back)
+    }
+}
+
+/** 3-2-1 overlay with a final call-out. */
+@Composable
+fun CountOverlay(finalText: String, finalMs: Long = 900, dim: Boolean = true, onDone: () -> Unit) {
+    var v by remember { mutableIntStateOf(3) }
+    val done by rememberUpdatedState(onDone)
+    LaunchedEffect(Unit) {
+        for (i in 3 downTo 1) {
+            v = i
+            Sfx.play(Sfx.S.TICK)
+            Sfx.haptic(VibrationEffect.EFFECT_TICK)
+            delay(700)
+        }
+        v = 0
+        Sfx.play(Sfx.S.GO)
+        Sfx.haptic(VibrationEffect.EFFECT_HEAVY_CLICK)
+        delay(finalMs)
+        done()
+    }
+    Box(
+        Modifier
+            .fillMaxSize()
+            .background(if (dim) Color.Black.copy(alpha = 0.6f) else Color.Transparent)
+            .noRippleClick { },
+        contentAlignment = Alignment.Center,
+    ) {
+        AnimatedContent(
+            v,
+            transitionSpec = {
+                (scaleIn(spring(0.5f, 400f), initialScale = 2.2f) + fadeIn()) togetherWith
+                    (scaleOut(targetScale = 0.4f) + fadeOut(tween(120)))
+            },
+            label = "count",
+        ) { x ->
+            Text(
+                if (x == 0) finalText else "$x",
+                fontSize = if (x == 0) 76.sp else 170.sp,
+                fontWeight = FontWeight.Black,
+                color = Color.White,
+            )
+        }
+    }
+}

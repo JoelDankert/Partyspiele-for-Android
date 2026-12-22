@@ -1,0 +1,51 @@
+# laender|Länder & Städte|🌍|0
+Italien|Pasta
+Frankreich|Baguette
+Spanien|Siesta
+Griechenland|Inseln
+Türkei|Bazar
+USA|Freiheit
+Kanada|Ahorn
+Mexiko|Sombrero
+Brasilien|Karneval
+Argentinien|Tango
+Japan|Kirschblüte
+China|Mauer
+Indien|Gewürze
+Thailand|Tempel
+Australien|Outback
+Ägypten|Pharao
+Schweden|Elch
+Norwegen|Fjorde
+Island|Vulkan
+Niederlande|Tulpen
+Schweiz|Berge
+Österreich|Skiurlaub
+Polen|Nachbar
+England|Tee
+Irland|Kobold
+Kuba|Zigarre
+Jamaika|Reggae
+Hawaii|Blumenkette
+Dubai|Wolkenkratzer
+Berlin|Techno
+Hamburg|Hafen
+München|Weißwurst
+Köln|Dom
+Paris|Romantik
+London|Doppeldecker
+New York|Taxi
+Rom|Antike
+Venedig|Gondel
+Barcelona|Strand
+Amsterdam|Grachten
+Las Vegas|Casino
+Los Angeles|Palmen
+Tokio|Neon
+Mallorca|Ballermann
+Ibiza|Party
+Wien|Walzer
+Frankfurt|Banken
+Sylt|Champagner
+Kroatien|Küste
+Portugal|Surfen

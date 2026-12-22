@@ -1,0 +1,51 @@
+# marken|Marken|🛍️|0
+Apple|Teuer
+Samsung|Korea
+Nike|Sneaker
+Adidas|Streifen
+Puma|Raubkatze
+IKEA|Möbel
+H&M|Klamotten
+Zara|Mode
+Coca-Cola|Rezept
+Red Bull|Flügel
+McDonald's|Clown
+Burger King|Krone
+Lidl|Discounter
+Aldi|Brüder
+Edeka|Regional
+dm|Drogerie
+Amazon|Paket
+Netflix|Abo
+Spotify|Playlist
+YouTube|Video
+Instagram|Filter
+TikTok|Tanz
+WhatsApp|Häkchen
+Google|Suche
+Microsoft|Büro
+PlayStation|Controller
+Nintendo|Klempner
+Lego|Steine
+Playmobil|Figuren
+BMW|Bayern
+Mercedes|Stern
+Volkswagen|Wolfsburg
+Porsche|Stuttgart
+Tesla|Elektro
+Ferrari|Rot
+Haribo|Bonn
+Milka|Lila
+Rolex|Uhr
+Gucci|Luxus
+Louis Vuitton|Handtasche
+Starbucks|Becher
+Deutsche Bahn|Verspätung
+Lufthansa|Fliegen
+Tempo|Schnupfen
+Nivea|Creme
+Ritter Sport|Quadrat
+Crocs|Löcher
+Birkenstock|Kork
+Jägermeister|Hirsch
+Disney|Schloss

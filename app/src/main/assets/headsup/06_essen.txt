@@ -1,0 +1,69 @@
+# essen|Essen & Trinken|🍔
+Pizza
+Döner
+Currywurst
+Pommes
+Burger
+Hotdog
+Schnitzel
+Spaghetti Bolognese
+Lasagne
+Sushi
+Tacos
+Burrito
+Käsespätzle
+Maultaschen
+Kartoffelsalat
+Bratwurst
+Brezel
+Leberkäse
+Weißwurst
+Sauerkraut
+Rouladen
+Gulasch
+Kaiserschmarrn
+Apfelstrudel
+Schwarzwälder Kirschtorte
+Käsekuchen
+Berliner
+Croissant
+Pfannkuchen
+Waffeln
+Nutella
+Müsli
+Rührei
+Spiegelei
+Toast Hawaii
+Raclette
+Fondue
+Avocado
+Banane
+Wassermelone
+Erdbeere
+Ananas
+Zitrone
+Gummibärchen
+Popcorn
+Chips
+Schokolade
+Eis am Stiel
+Zuckerwatte
+Kaffee
+Cappuccino
+Tee
+Kakao
+Apfelschorle
+Spezi
+Cola
+Bier
+Weißwein
+Sekt
+Aperol Spritz
+Glühwein
+Mojito
+Jägermeister
+Smoothie
+Energydrink
+Ramen
+Falafel
+Pad Thai
