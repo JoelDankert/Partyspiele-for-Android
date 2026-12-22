@@ -137,6 +137,7 @@ object Prefs {
     val trollNone = I("troll_none", 5)
     val trollExtra = I("troll_extra", 10)
     val panTime = I("pan_time", 60)
+    val panWords = I("pan_words", 3)
     val wweCount = B("wwe_count", true)
     val wbiTime = I("wbi_time", 60)
     val wbiCats = S("wbi_cats")
@@ -144,7 +145,7 @@ object Prefs {
     fun init(c: Context) {
         sp = c.applicationContext.getSharedPreferences("prefs", Context.MODE_PRIVATE)
         listOf(sound, vibe, spicy, impHint, wweCount, impTroll).forEach { it.load() }
-        listOf(impPlayers, impCount, impTimer, panTime, wbiTime, trollAll, trollNone, trollExtra).forEach { it.load() }
+        listOf(impPlayers, impCount, impTimer, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra).forEach { it.load() }
         impCats.load(Words.imposter.filter { !it.spicy }.map { it.id }.toSet())
         wbiCats.load(Words.headsUp.map { it.id }.toSet())
     }

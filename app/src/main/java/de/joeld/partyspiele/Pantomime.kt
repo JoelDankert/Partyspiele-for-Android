@@ -47,9 +47,10 @@ private enum class PP { Choose, Show, Timer, Done }
 
 private fun draw3(): List<String> {
     val pool = Words.pantomime
+    val n = Prefs.panWords.value.coerceIn(1, 5)
     val out = mutableListOf<String>()
     var guard = 0
-    while (out.size < 3 && out.size < pool.size && guard++ < 50) {
+    while (out.size < n && out.size < pool.size && guard++ < 50) {
         val w = Draw.pick("pan", pool)
         if (w !in out) out += w
     }
@@ -69,6 +70,8 @@ fun PantomimeGame(onExit: () -> Unit) {
         options = draw3()
         phase = PP.Choose
     }
+    val wordCount = Prefs.panWords.value
+    LaunchedEffect(wordCount) { if (phase == PP.Choose && options.size != wordCount) options = draw3() }
     BackHandler(phase != PP.Choose) { if (phase == PP.Show) phase = PP.Choose else reset() }
 
     AnimatedContent(phase, Modifier.fillMaxSize(), transitionSpec = { phaseSwap() }, label = "pan") { p ->
@@ -111,6 +114,7 @@ fun PantomimeGame(onExit: () -> Unit) {
     if (settings) {
         SettingsSheet("Pantomime", { settings = false }) {
             StepperRow("Zeit", Prefs.panTime.value, 15, 180, 15, { "$it s" }) { Prefs.panTime.set(it) }
+            StepperRow("Begriffe zur Auswahl", Prefs.panWords.value, 1, 5) { Prefs.panWords.set(it) }
         }
     }
 }
@@ -125,7 +129,7 @@ private fun PanChoose(
 ) {
     Column(modifier.fillMaxWidth().padding(horizontal = 20.dp)) {
         Text(
-            "Wähle einen Begriff",
+            if (options.size == 1) "Dein Begriff" else "Wähle einen Begriff",
             style = MaterialTheme.typography.headlineSmall,
             fontWeight = FontWeight.Bold,
             modifier = Modifier.padding(bottom = 14.dp),
