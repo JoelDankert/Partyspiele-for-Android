@@ -1,5 +1,9 @@
 package de.joeld.partyspiele
 
+import androidx.core.view.WindowCompat
+import androidx.core.graphics.drawable.toDrawable
+import androidx.compose.ui.graphics.toArgb
+import android.app.Activity
 import androidx.compose.ui.text.font.FontVariation
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.Font
@@ -183,15 +187,32 @@ private val Dark = darkColorScheme(
 )
 
 @Composable
+fun isDark(): Boolean = when (Prefs.theme.value) {
+    1 -> false
+    2 -> true
+    else -> isSystemInDarkTheme()
+}
+
+@Composable
 fun AppTheme(content: @Composable () -> Unit) {
-    MaterialTheme(colorScheme = if (isSystemInDarkTheme()) Dark else Light, typography = AppType, content = content)
+    val dark = isDark()
+    val act = LocalContext.current as? Activity
+    // The system bars and window follow the chosen design, not only the system setting.
+    if (act != null) SideEffect {
+        act.window.setBackgroundDrawable((if (dark) Dark else Light).background.toArgb().toDrawable())
+        WindowCompat.getInsetsController(act.window, act.window.decorView).run {
+            isAppearanceLightStatusBars = !dark
+            isAppearanceLightNavigationBars = !dark
+        }
+    }
+    MaterialTheme(colorScheme = if (dark) Dark else Light, typography = AppType, content = content)
 }
 
 /** One flat pastel per game. [deep] is the same hue, dark enough for text on paper. */
 class Accent(val fill: Color, val deep: Color, val art: Art) {
     /** Accent-coloured text on the app background. */
     val text: Color
-        @Composable get() = if (isSystemInDarkTheme()) fill else deep
+        @Composable get() = if (isDark()) fill else deep
 }
 
 object Accents {
@@ -457,6 +478,35 @@ fun SwitchRow(label: String, checked: Boolean, onChange: (Boolean) -> Unit) {
     }
 }
 
+@Composable
+private fun ThemeRow() {
+    val cs = MaterialTheme.colorScheme
+    Row(Modifier.fillMaxWidth().padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        Text("Design", style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+        Row(Modifier.clip(ButtonShape).background(cs.surfaceContainerHigh).padding(4.dp)) {
+            listOf("System", "Hell", "Dunkel").forEachIndexed { i, name ->
+                val on = Prefs.theme.value == i
+                Box(
+                    Modifier
+                        .height(40.dp)
+                        .clip(RoundedCornerShape(9.dp))
+                        .background(if (on) cs.primary else Color.Transparent)
+                        .noRippleClick { if (!on) { Sfx.toggle(i == 1); Prefs.theme.set(i) } }
+                        .padding(horizontal = 14.dp),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Text(
+                        name,
+                        color = if (on) cs.onPrimary else cs.onSurfaceVariant,
+                        style = MaterialTheme.typography.labelLarge,
+                        fontWeight = FontWeight.Bold,
+                    )
+                }
+            }
+        }
+    }
+}
+
 class SheetSpec(val title: String, val onDismiss: () -> Unit, val content: @Composable ColumnScope.() -> Unit)
 
 /** In-app sheet host: no separate dialog window, so closing never moves window focus (no IME flash). */
@@ -514,6 +564,7 @@ fun BoxScope.SheetOverlay() {
             HorizontalDivider(Modifier.padding(vertical = 10.dp))
             SwitchRow("Sound", Prefs.sound.value) { Prefs.sound.set(it) }
             SwitchRow("Vibration", Prefs.vibe.value) { Prefs.vibe.set(it) }
+            ThemeRow()
         }
     }
 }

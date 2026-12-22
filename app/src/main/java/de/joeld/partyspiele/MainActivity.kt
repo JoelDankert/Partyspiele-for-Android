@@ -28,11 +28,16 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.WindowInsetsSides
+import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.only
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -121,7 +126,13 @@ fun Home(onOpen: (Screen) -> Unit) {
         GameInfo(Screen.WerBinIch, "Wer bin ich", "Handy an die Stirn.", Accents.wbi),
         GameInfo(Screen.Bombe, "Bombe", "Weitergeben!", Accents.bombe),
     )
-    Column(Modifier.fillMaxSize().safeDrawingPadding().padding(horizontal = 20.dp)) {
+    val safe = WindowInsets.safeDrawing
+    val navBottom = safe.asPaddingValues().calculateBottomPadding()
+    Column(
+        Modifier.fillMaxSize()
+            .windowInsetsPadding(safe.only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal))
+            .padding(horizontal = 20.dp),
+    ) {
         Row(
             Modifier.fillMaxWidth().padding(top = 12.dp, bottom = 16.dp),
             verticalAlignment = Alignment.CenterVertically,
@@ -134,15 +145,15 @@ fun Home(onOpen: (Screen) -> Unit) {
             )
             IconBtn(AppIcons.Tune, "Einstellungen") { settings = true }
         }
-        // A hand of cards: each one covers the lower edge of the card before it.
-        BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().padding(bottom = 16.dp)) {
-            val peek = maxHeight / games.size
+        // A hand of cards: each one covers the one before; the last runs off the screen.
+        BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
+            val peek = (maxHeight - navBottom) / games.size
             val title = if (maxWidth < 350.dp) 29.sp else 36.sp
             games.forEachIndexed { i, g ->
                 GameCard(
                     g,
                     title,
-                    Modifier.offset(y = peek * i).height(if (i == games.lastIndex) peek else peek + 28.dp),
+                    Modifier.offset(y = peek * i).height(peek + 28.dp + if (i == games.lastIndex) navBottom else 0.dp),
                 ) { onOpen(g.screen) }
             }
         }

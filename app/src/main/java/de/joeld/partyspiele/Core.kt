@@ -159,6 +159,8 @@ object Prefs {
     val panSpicy = B("pan_spicy", false)
     val wweSpicy = B("wwe_spicy", false)
     val wweCount = B("wwe_count", true)
+    /** 0 = system, 1 = light, 2 = dark. */
+    val theme = I("theme", 0)
     val bombMin = I("bomb_min", 15)
     val bombMax = I("bomb_max", 50)
     val bombSpicy = B("bomb_spicy", false)
@@ -171,7 +173,7 @@ object Prefs {
         Draw.load = { seen.getStringSet(it, null).orEmpty() }
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
         listOf(sound, vibe, impHint, wweCount, impTroll, panSpicy, wweSpicy, bombSpicy).forEach { it.load() }
-        listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax).forEach { it.load() }
+        listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme).forEach { it.load() }
         impCats.load(Words.imposter.filter { !it.spicy }.map { it.id }.toSet())
         wbiCats.load(Words.headsUp.map { it.id }.filter { it != "spicy" }.toSet())
     }
