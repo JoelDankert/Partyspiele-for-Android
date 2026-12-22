@@ -163,7 +163,6 @@ Monopoly|Familienstreit
 UNO|Zwischenruf
 Scrabble|Wörterbuch
 Mau-Mau|Hausregel
-Kniffel|Streichresultat
 Activity|Sanduhr
 Werwolf|Augenblinzeln
 Sudoku|Radiergummi

@@ -8,7 +8,7 @@ Obstsorten
 Gemüsesorten
 Käsesorten
 Süßigkeiten
-Biermarken
+International bekannte Biermarken
 Cocktails
 Alkoholfreie Getränke
 Nudelgerichte
@@ -85,8 +85,8 @@ Schmuck und Accessoires
 Elektrogeräte
 Küchengeräte
 Musikinstrumente
-Automarken
-Modemarken
+International bekannte Automarken
+International bekannte Modemarken
 Fahrzeuge aller Art
 Handy-Apps
 Websites, die jeder kennt
@@ -106,12 +106,12 @@ Hobbys
 Körperteile
 Dinge im Gesicht
 Krankheiten und Wehwehchen
-Filme, die jeder kennt
+Weltweite Kinohits
 Disney-Filme
-Horrorfilme
-Serien
-Bösewichte aus Filmen
-Fernsehshows
+International bekannte Horrorfilme
+International bekannte Serien
+Bösewichte aus internationalen Kinohits
+International bekannte Fernsehshows
 Partyhits
 Liebeslieder
 Weihnachtslieder
@@ -217,7 +217,7 @@ Beeren und Nüsse
 Heißgetränke aller Art
 Teesorten
 Säfte und Limos
-Softdrink-Marken
+International bekannte Softdrink-Marken
 Zutaten zum Backen
 Zutaten für einen Burger
 Zutaten für einen Smoothie
@@ -236,8 +236,8 @@ Dinge am Buffet
 Dinge beim Picknick
 Dinge beim Bäcker
 Dinge auf dem Wochenmarkt
-Restaurants und Fast-Food-Ketten
-Supermärkte und Drogerien
+Internationale Restaurantketten
+Internationale Supermarktketten
 Tiere in Afrika
 Tiere in Australien
 Tiere mit Streifen oder Flecken
@@ -246,7 +246,7 @@ Tiere mit Hörnern oder Geweih
 Tiere, die schnell sind
 Tiere, die man essen kann
 Tiere, die nachts aktiv sind
-Tiere, die in Filmen vorkommen
+Tiere aus weltbekannten Filmen
 Tierische Geräusche
 Tiere mit S am Anfang
 Tiere mit K am Anfang
@@ -322,8 +322,8 @@ Schreib- und Bastelsachen
 Kosmetik und Pflegeprodukte
 Stoffe und Materialien
 Spielzeuge
-Waffen aus Filmen und Spielen
-Technikmarken
+Waffen aus weltbekannten Filmen und Spielen
+International bekannte Technikmarken
 Automodelle
 Airlines und Reiseanbieter
 Ämter und Behördenkram
@@ -340,12 +340,12 @@ Sportarten ohne Ball
 Tänze und Tanzstile
 Nationalmannschaften im Fußball
 Marvel- und DC-Filme
-Weihnachtsfilme
-Actionfilme
+International bekannte Weihnachtsfilme
+International bekannte Actionfilme
 Komödien
-Animationsfilme
+International bekannte Animationsfilme
 Sitcoms
-Kinderserien
+International bekannte Kinderserien
 Animes und Mangas
 Bücher, die jeder kennt
 Märchen
@@ -471,3 +471,6 @@ Verschwörungstheorien und Mythen
 Geräusche
 Hausregeln in der WG
 Tipps für Erstis
+Weltstars der Musik
+International bekannte Filmstars
+Weltberühmte Sportlerinnen und Sportler

@@ -34,10 +34,9 @@ object WordParser {
         return Category(h[0], h[1], h[2], h.getOrNull(3) == "1", entries)
     }
 
-    fun deck(text: String): Deck {
-        val h = header(text)
-        return Deck(h[0], h[1], h[2], lines(text))
-    }
+    fun deck(category: Category): Deck = Deck(
+        category.id, category.name, category.emoji, category.entries.map { it.first }
+    )
 }
 
 /** Deutsche Spielinhalte. */
@@ -58,7 +57,7 @@ object Words {
         val root = am.list("de").orEmpty().toSet()
         fun optional(p: String) = if (p in root) WordParser.lines(read(p)) else emptyList()
         imposter = am.list("de/imposter").orEmpty().sorted().map { WordParser.category(read("imposter/$it")) }
-        headsUp = am.list("de/headsup").orEmpty().sorted().map { WordParser.deck(read("headsup/$it")) }
+        headsUp = imposter.map(WordParser::deck)
         pantomime = WordParser.lines(read("pantomime.txt"))
         pantomimeSpicy = optional("pantomime_spicy.txt")
         wwe = WordParser.lines(read("wwe.txt"))

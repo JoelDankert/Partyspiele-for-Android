@@ -63,6 +63,10 @@ class ContentTest {
         assertTrue(cats.any { it.spicy })
         assertEquals(cats.size, cats.map { it.id }.toSet().size)
         cats.forEach { c ->
+            val deck = WordParser.deck(c)
+            assertEquals(c.id, deck.id)
+            assertEquals(c.name, deck.name)
+            assertEquals(c.entries.map { it.first }, deck.words)
             assertTrue("${c.id}: ${c.entries.size}", c.entries.size >= 25)
             assertEquals("Duplikate in ${c.id}", c.entries.size, c.entries.map { it.first.lowercase() }.toSet().size)
             c.entries.forEach { (w, h) ->
@@ -91,11 +95,11 @@ class ContentTest {
         assertEquals(bomb.size, bomb.map { it.lowercase() }.toSet().size)
         bomb.forEach { assertTrue("zu lang: $it", it.length <= 55) }
         assertEquals((wwe + spicy).size, (wwe + spicy).map { it.lowercase() }.toSet().size)
-        val decks = (File(root, "headsup").listFiles()!! + File(full, "headsup").listFiles()!!).sorted().map { WordParser.deck(it.readText()) }
-        assertTrue(decks.size >= 8)
-        decks.forEach { d ->
-            assertTrue("${d.id}: ${d.words.size}", d.words.size >= 40)
-            assertEquals("Duplikate in ${d.id}", d.words.size, d.words.map { it.lowercase() }.toSet().size)
+    }
+
+    @Test fun noSeparateHeadsUpPool() {
+        for (root in listOf(assets, File("src/full/assets"))) {
+            assertFalse("Doppelter Wortpool", File(root, "de/headsup").walk().any { it.isFile })
         }
     }
 
@@ -109,10 +113,26 @@ class ContentTest {
         }
     }
 
+    @Test fun internationalCelebrities() {
+        val imp = File(assets, "de/imposter").listFiles()!!.map { WordParser.category(it.readText()) }
+        assertTrue("Promis fehlen", imp.any { it.id == "promis" })
+        val targets = imp.single { it.id == "promis" }.entries.map { it.first }
+        assertTrue(targets.containsAll(listOf("Beyoncé", "Messi", "Zendaya")))
+    }
+
+    @Test fun avoidLocalTitlesAndBrandsAcrossGames() {
+        val local = setOf("Alarm für Cobra 11", "Sissi", "Kaufland", "Fielmann", "AOK", "Club-Mate", "Chio")
+        for (root in listOf(assets, File("src/full/assets"))) {
+            File(root, "de").walk().filter { it.isFile }.forEach { file ->
+                file.forEachLine { assertFalse("${file.name}: $it", it.substringBefore('|') in local) }
+            }
+        }
+    }
+
     @Test fun germanOnly() {
         for (dir in listOf(assets, File("src/full/assets"))) {
             assertEquals(listOf("de"), dir.listFiles()!!.filter { it.isDirectory }.map { it.name })
-            assertFalse(dir.walk().any { "promis" in it.name || "figuren" in it.name })
+            assertFalse(dir.walk().any { "figuren" in it.name })
         }
         val strings = File("src/main/res/values/strings.xml").readText()
         assertTrue("Einstellungen" in strings)

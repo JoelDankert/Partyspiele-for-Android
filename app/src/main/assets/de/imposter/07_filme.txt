@@ -11,7 +11,6 @@ Batman|Perlenkette
 Spider-Man|Lieferdienst
 Avengers|Schawarma
 Minions|Latzhose
-Dark|Regenjacke
 Friends|Sofatransport
 SpongeBob|Fahrschule
 Bridgerton|Klatschblatt
@@ -52,7 +51,6 @@ Coco|Blütenbrücke
 Encanto|Türknauf
 Paddington|Gepäckanhänger
 Scooby-Doo|Hundekeks
-Heidi|Brötchen
 Sesamstraße|Kekskrümel
 Vikings|Kompass
 Lost|Zahlenreihe
