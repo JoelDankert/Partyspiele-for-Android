@@ -44,7 +44,6 @@ Tiere mit Fell
 Länder in Europa
 Länder außerhalb Europas
 Hauptstädte
-Deutsche Städte
 Städte in den USA
 Inseln
 Flüsse
@@ -124,8 +123,6 @@ Schauspieler
 Sängerinnen
 Bands
 Rapper
-Deutsche Promis
-Deutsche YouTuber und Streamer
 Fernsehshows
 Partyhits
 Liebeslieder
@@ -277,8 +274,6 @@ Länder mit A am Anfang
 Städte am Meer
 Städte in Italien und Spanien
 Städte mit B am Anfang
-Deutsche Unistädte
-Bundesländer und ihre Hauptstädte
 Gebirge und Berge
 Seen und Meere
 Berliner Stadtteile und Orte
@@ -367,7 +362,6 @@ Weihnachtsfilme
 Actionfilme
 Komödien
 Animationsfilme
-Deutsche Filme und Serien
 Sitcoms
 Kinderserien
 Animes und Mangas
@@ -379,7 +373,6 @@ Lieder der 80er und 90er
 Songs zum Mitgrölen
 Karaoke-Klassiker
 Sommerhits
-Ballermann-Hits
 Musicals und Opern
 Künstler und Maler
 Politiker
@@ -394,7 +387,6 @@ Vornamen mit J
 Vornamen mit T
 Vornamen mit drei oder vier Buchstaben
 Typische Namen für Lehrer
-Deutsche Nachnamen
 Wörter mit V am Anfang
 Wörter mit doppeltem O, E oder A
 Wörter, die auf -keit enden

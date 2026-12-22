@@ -26,7 +26,6 @@ Tamburin|Schütteln
 Trommel|Rhythmus
 Synthesizer|Achtziger
 Techno|Berlin
-Schlager|Mallorca
 Hip-Hop|Straße
 Rock|Laut
 Heavy Metal|Haare

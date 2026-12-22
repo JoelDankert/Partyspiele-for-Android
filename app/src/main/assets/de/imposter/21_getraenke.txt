@@ -65,7 +65,6 @@ Pils|Zapfen
 Weizenbier|Hefe
 Radler|Fahrrad
 Alkoholfreies Bier|Fahrer
-Kölsch|Dom
 Altbier|Düsseldorf
 Helles|München
 Guinness|Irland
@@ -82,7 +81,6 @@ Sangria|Eimer
 Apfelwein|Frankfurt
 Cider|Äpfel
 Met|Wikinger
-Feuerzangenbowle|Zuckerhut
 Eierpunsch|Weihnachtsmarkt
 Erdbeerbowle|Früchte
 Kinderpunsch|Alkoholfrei
@@ -102,7 +100,6 @@ Baileys|Cremig
 Eierlikör|Oma
 Malibu|Kokos
 Limoncello|Gelb
-Pfeffi|Zahnpasta
 Berliner Luft|Minze
 Klopfer|Klein
 Ramazzotti|Kräuter

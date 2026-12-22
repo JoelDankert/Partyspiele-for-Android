@@ -20,5 +20,17 @@
         <item>Brak głosu. Czytaj na głos.</item>
         <item>Dalej</item>
         <item>Czytaj na głos</item>
+        <item>Amor się budzi. Wybierz dwoje zakochanych i potwierdź.</item>
+        <item>Amor zasypia.</item>
+        <item>Podajcie telefon każdemu. Sprawdźcie po cichu, czy jesteście zakochani, i zamknijcie oczy.</item>
+        <item>Zakochani wygrywają razem.</item>
+        <item>Amor</item>
+        <item>Połącz dwie osoby pierwszej nocy. Jeśli jedna zginie, druga też.</item>
+        <item>Twoja para</item>
+        <item>Bez pary</item>
+        <item>Potwierdź parę</item>
+        <item>Czytanie ręczne</item>
     </string-array>
+    <string name="wolf_role_cupid">Amor</string>
+    <string name="wolf_desc_cupid">Połącz dwie osoby pierwszej nocy. Jeśli jedna zginie, druga też.</string>
 </resources>

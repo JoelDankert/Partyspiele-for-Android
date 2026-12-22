@@ -168,7 +168,6 @@ UNO|Farben
 Mensch ärgere dich nicht|Rauswerfen
 Scrabble|Buchstaben
 Die Siedler von Catan|Rohstoffe
-Skat|Stich
 Mau-Mau|Sieben
 Kniffel|Würfeln
 Activity|Pantomime

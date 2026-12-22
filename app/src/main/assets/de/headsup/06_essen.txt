@@ -11,13 +11,9 @@ Lasagne
 Sushi
 Tacos
 Burrito
-Käsespätzle
-Maultaschen
 Kartoffelsalat
 Bratwurst
 Brezel
-Leberkäse
-Weißwurst
 Sauerkraut
 Rouladen
 Gulasch
@@ -33,7 +29,6 @@ Nutella
 Müsli
 Rührei
 Spiegelei
-Toast Hawaii
 Raclette
 Fondue
 Avocado
@@ -53,7 +48,6 @@ Cappuccino
 Tee
 Kakao
 Apfelschorle
-Spezi
 Cola
 Bier
 Weißwein
@@ -67,7 +61,6 @@ Energydrink
 Ramen
 Falafel
 Pad Thai
-Königsberger Klopse
 Frikadelle
 Spargel
 Grünkohl
@@ -95,7 +88,6 @@ Frühlingsrolle
 Curry
 Caesar Salad
 Ofenkäse
-Mettbrötchen
 Lebkuchen
 Christstollen
 Spekulatius
@@ -105,7 +97,6 @@ Muffin
 Milchreis
 Wackelpudding
 Lakritz
-Spaghettieis
 Gebrannte Mandeln
 Kokosnuss
 Knoblauch
@@ -140,7 +131,6 @@ Wiener Würstchen
 Speck
 Schweinebraten
 Schweinshaxe
-Sauerbraten
 Cordon bleu
 Hackbraten
 Chili con Carne
@@ -181,7 +171,6 @@ Reis
 Kartoffelgratin
 Ofenkartoffel
 Kroketten
-Schupfnudeln
 Kohlrouladen
 Rosenkohl
 Rotkohl
@@ -296,12 +285,10 @@ Schokofondue
 Zimtsterne
 Vanillekipferl
 Zimtschnecke
-Franzbrötchen
 Bienenstich
 Streuselkuchen
 Marmorkuchen
 Apfelkuchen
-Donauwelle
 Sachertorte
 Windbeutel
 Macarons
@@ -334,13 +321,10 @@ Mate
 Tomatensaft
 Weizenbier
 Alkoholfreies Bier
-Kölsch
-Feuerzangenbowle
 Eierlikör
 Wodka
 Whisky
 Rum
-Pfeffi
 Ouzo
 Sangria
 Champagner

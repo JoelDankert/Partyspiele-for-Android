@@ -66,7 +66,6 @@ Mittagspause|Kantine
 Teammeeting|Kalender
 Elternabend|Stühle
 Schulausflug|Bus
-Bundesjugendspiele|Urkunde
 Zeugnisvergabe|Noten
 Übernachtungsparty|Schlafsack
 Kaffeekränzchen|Klatsch
@@ -135,14 +134,11 @@ Plätzchenbacken|Teig
 Weihnachtsbaum schmücken|Kugeln
 Ostereiersuche|Garten
 Laternenumzug|Lieder
-Rosenmontag|Kamelle
 Altweiber|Krawatte
 Tanz in den Mai|Frühling
 Kirmes|Losbude
 Straßenfest|Nachbarschaft
-Schützenfest|Uniform
 Christopher Street Day|Regenbogen
-Tag der Deutschen Einheit|Oktober
 Aprilscherz|Reinlegen
 Freitag der 13.|Aberglaube
 Zeitumstellung|Stunde
@@ -166,14 +162,12 @@ Verkehrskontrolle|Papiere
 Falschparken|Knöllchen
 Tanken|Preis
 Parkplatzsuche|Runden
-TÜV-Termin|Plakette
 Schwarzfahren|Kontrolleur
 Verschlafen|Wecker
 Arztbesuch|Wartezimmer
 Impfung|Oberarm
 Krankschreibung|Attest
 Krankenhausbesuch|Trauben
-Bürgeramt|Nummer
 Umtausch|Kassenbon
 Möbelaufbau|Schrauben
 Renovierung|Farbe

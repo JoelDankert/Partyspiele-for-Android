@@ -20,5 +20,17 @@
         <item>Voice unavailable. Please read aloud.</item>
         <item>Next</item>
         <item>Switch to reading aloud</item>
+        <item>Cupid, wake up. Choose two lovers and confirm.</item>
+        <item>Cupid, go back to sleep.</item>
+        <item>Pass the phone to everyone. Secretly check whether you are in love, then close your eyes.</item>
+        <item>The lovers win together.</item>
+        <item>Cupid</item>
+        <item>Link two players on the first night. If one dies, so does the other.</item>
+        <item>In love with</item>
+        <item>Not in love</item>
+        <item>Confirm pair</item>
+        <item>Read aloud manually</item>
     </string-array>
+    <string name="wolf_role_cupid">Cupid</string>
+    <string name="wolf_desc_cupid">Link two players on the first night. If one dies, so does the other.</string>
 </resources>

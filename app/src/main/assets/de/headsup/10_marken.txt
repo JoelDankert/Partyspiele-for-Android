@@ -52,7 +52,6 @@ Porsche
 Audi
 Tesla
 Ferrari
-Deutsche Bahn
 Lufthansa
 DHL
 Barbie
@@ -124,7 +123,6 @@ UHU
 Ryanair
 FlixBus
 ADAC
-Sparkasse
 LinkedIn
 Pinterest
 Reddit
@@ -141,11 +139,6 @@ Shazam
 SoundCloud
 Audible
 Sky
-RTL
-ProSieben
-ARD
-ZDF
-KiKA
 Bild
 Der Spiegel
 Bravo
@@ -238,7 +231,6 @@ Dallmayr
 Lipton
 Club-Mate
 Fritz-Kola
-Paulaner Spezi
 Almdudler
 Gerolsteiner
 Volvic
@@ -414,8 +406,6 @@ N26
 Klarna
 Visa
 Mastercard
-Schufa
-TÜV
 Stiftung Warentest
 HelloFresh
 Wolt

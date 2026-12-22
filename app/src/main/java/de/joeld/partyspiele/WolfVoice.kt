@@ -1,19 +1,17 @@
 package de.joeld.partyspiele
 
 import android.content.Context
-import android.os.Handler
-import android.os.Looper
-import android.speech.tts.TextToSpeech
-import android.speech.tts.UtteranceProgressListener
+import android.media.MediaPlayer
 import java.util.Locale
 import kotlinx.coroutines.CompletableDeferred
-import kotlinx.coroutines.delay
 import kotlinx.coroutines.withTimeoutOrNull
 
 internal fun cues(previous: WolfPhase?, phase: WolfPhase): List<Int> = buildList {
     if (previous == WolfPhase.HEAL && phase == WolfPhase.POISON) return@buildList
     when (previous) {
         null, WolfPhase.NIGHT_READY -> add(0)
+        WolfPhase.MATCH -> add(21)
+        WolfPhase.PAIR -> add(0)
         WolfPhase.SEER -> add(2)
         WolfPhase.WOLVES -> add(4)
         WolfPhase.HEAL, WolfPhase.POISON -> add(6)
@@ -21,6 +19,8 @@ internal fun cues(previous: WolfPhase?, phase: WolfPhase): List<Int> = buildList
     }
     if (lastOrNull() in listOf(2,4,6) && phase in listOf(WolfPhase.DAWN,WolfPhase.HUNTER,WolfPhase.OVER)) add(7)
     when (phase) {
+        WolfPhase.MATCH -> add(20)
+        WolfPhase.PAIR -> add(22)
         WolfPhase.SEER -> add(1)
         WolfPhase.WOLVES -> add(3)
         WolfPhase.HEAL, WolfPhase.POISON -> add(5)
@@ -34,41 +34,30 @@ internal fun cues(previous: WolfPhase?, phase: WolfPhase): List<Int> = buildList
 }
 
 internal class WolfVoice(private val context: Context, private val locale: Locale) {
-    private var engine: TextToSpeech? = null
-    private var sequence = 0
-    private suspend fun connect(pkg: String?): Boolean {
-        val ready = CompletableDeferred<Boolean>()
-        val t = TextToSpeech(context, { ready.complete(it == TextToSpeech.SUCCESS) }, pkg)
-        engine = t
-        if (withTimeoutOrNull(6000) { ready.await() } != true || t.setLanguage(locale) < 0) return false
-        val local = t.voices.orEmpty().filter { it.locale.language == locale.language && !it.isNetworkConnectionRequired }
-        if (local.isNotEmpty()) {
-            val chosen = local.firstOrNull { it.name.contains("male", true) && !it.name.contains("female", true) } ?: local.firstOrNull { it == t.voice } ?: local.first()
-            t.voice = chosen
-        }
-        return t.voice?.isNetworkConnectionRequired != true
-    }
-    private suspend fun speak(text: String): Boolean {
-        val t = engine ?: return false
-        val id = (++sequence).toString()
+    private var player: MediaPlayer? = null
+    private var pending: CompletableDeferred<Boolean>? = null
+    suspend fun say(cue: Int): Boolean {
+        close()
         val done = CompletableDeferred<Boolean>()
-        t.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
-            override fun onStart(utteranceId: String?) = Unit
-            override fun onDone(utteranceId: String?) { if (utteranceId == id) done.complete(true) }
-            @Deprecated("Legacy TTS callback")
-            override fun onError(utteranceId: String?) { if (utteranceId == id) done.complete(false) }
-        })
-        if (t.speak(text, TextToSpeech.QUEUE_FLUSH, null, id) == TextToSpeech.ERROR) return false
-        return withTimeoutOrNull(25000) { done.await() } == true
+        pending = done
+        val p = MediaPlayer()
+        player = p
+        return try {
+            context.assets.openFd("narrator/${locale.language}/$cue.ogg").use {
+                p.setDataSource(it.fileDescriptor, it.startOffset, it.length)
+            }
+            p.setOnErrorListener { _, _, _ -> done.complete(false); true }
+            p.setOnCompletionListener { done.complete(true) }
+            p.setOnPreparedListener { if (player === it) it.start() }
+            p.prepareAsync()
+            withTimeoutOrNull(25000) { done.await() } == true
+        } catch (_: java.io.IOException) { false }
+        finally { if (player === p) close() }
     }
-    suspend fun say(text: String): Boolean {
-        val preferred = "io.github.joeldankert.phonontts"
-        if (engine == null && !connect(preferred)) close()
-        if (speak(text)) return true
-        close()
-        if (connect(null) && speak(text)) return true
-        close()
-        return false
+    fun close() {
+        pending?.complete(false)
+        pending = null
+        player?.release()
+        player = null
     }
-    fun close() { engine?.stop(); engine?.shutdown(); engine = null }
 }

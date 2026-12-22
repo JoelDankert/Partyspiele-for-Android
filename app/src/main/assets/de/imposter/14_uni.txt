@@ -11,7 +11,6 @@ Erstsemester|Neuling
 Orientierungswoche|Kennenlernen
 Semesterferien|Hausarbeit
 Studentenwohnheim|Gemeinschaftsküche
-BAföG|Antrag
 Semesterticket|Bus
 Klausur|Schwitzen
 Mündliche Prüfung|Nervös
@@ -97,7 +96,6 @@ Tintenkiller|Blau
 Zirkel|Kreis
 Geodreieck|Winkel
 Schulranzen|Rücken
-Schultüte|Süßigkeiten
 Elternsprechtag|Gespräch
 Klassenbuch|Eintrag
 Stundenplan|Tabelle
@@ -105,7 +103,6 @@ Hitzefrei|Freude
 Schulkiosk|Schlange
 Schülerzeitung|Artikel
 Abistreich|Chaos
-Bundesjugendspiele|Urkunde
 Seepferdchen|Abzeichen
 Gedichtinterpretation|Verse
 Kurvendiskussion|Ableitung

@@ -15,7 +15,6 @@ Croissant|Frühstück
 Pfannkuchen|Sonntag
 Waffeln|Herz
 Popcorn|Salzig
-Spätzle|Schwaben
 Kartoffelsalat|Grillen
 Tiramisu|Dessert
 Nutella|Glas
@@ -27,7 +26,6 @@ Bier|Kasten
 Wein|Korken
 Aperol Spritz|Sommer
 Glühwein|Tasse
-Spezi|Orange
 Energy Drink|Dose
 Smoothie|Mixer
 Eiscreme|Kugel
@@ -44,7 +42,6 @@ Zitrone|Sauer
 Knoblauch|Vampir
 Senf|Würstchen
 Gulasch|Ungarn
-Maultaschen|Brühe
 Lebkuchen|Advent
 Kaiserschmarrn|Alpen
 Bratwurst|Holzkohle
@@ -67,8 +64,6 @@ Bruschetta|Vorspeise
 Risotto|Rühren
 Gnocchi|Kartoffel
 Ravioli|Camping
-Leberkäse|Metzgerei
-Weißwurst|Vormittag
 Frikadelle|Kantine
 Hähnchennuggets|Soße
 Fischstäbchen|Tiefkühler
@@ -121,10 +116,8 @@ Zwiebelkuchen|Herbst
 Kartoffelpuffer|Apfelmus
 Bratkartoffeln|Pfanne
 Knödel|Rund
-Königsberger Klopse|Kapern
 Schweinebraten|Kruste
 Schweinshaxe|Oktoberfest
-Mettbrötchen|Roh
 Leberwurst|Aufstrich
 Salami|Scheiben
 Spiegelei|Eigelb
@@ -167,13 +160,11 @@ Zuckerwatte|Jahrmarkt
 Lolli|Stiel
 Kaugummi|Blase
 Marshmallow|Lagerfeuer
-Spaghettieis|Eisdiele
 Schokokuss|Schaum
 Spekulatius|Dezember
 Stollen|Puderzucker
 Vanillekipferl|Halbmond
 Bienenstich|Mandeln
-Donauwelle|Kirschen
 Rote Grütze|Beeren
 Panna Cotta|Italien
 Crème brûlée|Flamme

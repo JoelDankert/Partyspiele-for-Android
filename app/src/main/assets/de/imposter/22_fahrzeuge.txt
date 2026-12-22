@@ -120,7 +120,6 @@ Einparken|Rückwärts
 Tankstelle|Teuer
 Waschanlage|Bürsten
 Autowerkstatt|Rechnung
-TÜV|Plakette
 Bahnschranke|Geduld
 Bahnhof|Gleis
 Flughafen|Koffer
@@ -136,4 +135,3 @@ Auffahrunfall|Abstand
 Warndreieck|Aufstellen
 Tempolimit|Diskussion
 Umweltplakette|Grün
-Deutschlandticket|Monatlich

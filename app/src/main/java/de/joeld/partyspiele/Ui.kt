@@ -283,7 +283,7 @@ fun <S> AnimatedContentTransitionScope<S>.phaseSwap(): ContentTransform =
     (fadeIn(tween(240, 80)) + scaleIn(tween(260, 80), initialScale = 0.94f)) togetherWith fadeOut(tween(90))
 
 @Composable
-fun BigButton(text: String, acc: Accent, modifier: Modifier = Modifier, enabled: Boolean = true, sound: Boolean = true, onClick: () -> Unit) {
+fun BigButton(text: String, acc: Accent, modifier: Modifier = Modifier, enabled: Boolean = true, sound: Boolean = true, picked: Boolean? = null, onClick: () -> Unit) {
     val cs = MaterialTheme.colorScheme
     Box(
         modifier
@@ -291,12 +291,22 @@ fun BigButton(text: String, acc: Accent, modifier: Modifier = Modifier, enabled:
             .height(62.dp)
             .bouncy(enabled = enabled, sound = sound, instant = true, onClick = onClick)
             .clip(ButtonShape)
-            .background(if (enabled) cs.primary else cs.surfaceContainerHighest),
+            .background(when {
+                !enabled -> cs.surfaceContainerHighest
+                picked == true -> acc.text
+                picked == false -> acc.fill
+                else -> cs.primary
+            }),
         contentAlignment = Alignment.Center,
     ) {
         Text(
             text,
-            color = if (enabled) cs.onPrimary else cs.onSurfaceVariant,
+            color = when {
+                !enabled -> cs.onSurfaceVariant
+                picked == true -> Color.White
+                picked == false -> Ink
+                else -> cs.onPrimary
+            },
             style = MaterialTheme.typography.titleMedium,
             fontWeight = FontWeight.Bold,
         )

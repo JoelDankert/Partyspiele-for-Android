@@ -234,7 +234,6 @@ Blitzer
 Straßenbahn
 Bahnhof
 Schienenersatzverkehr
-Deutschlandticket
 Fahrkartenautomat
 Rolltreppe
 Bushaltestelle
@@ -295,8 +294,6 @@ Apotheke
 Krankschreibung
 Krankenkasse
 Friseurtermin
-Bürgeramt
-Rundfunkbeitrag
 Mietvertrag
 Kaution
 Nebenkostenabrechnung
@@ -333,7 +330,6 @@ Hausarbeit
 Bachelorarbeit
 Bibliothek
 Karteikarten
-BAföG
 Semesterferien
 Auslandssemester
 Erstiwoche

@@ -40,7 +40,6 @@ Rolex|Uhr
 Gucci|Luxus
 Louis Vuitton|Handtasche
 Starbucks|Becher
-Deutsche Bahn|Verspätung
 Lufthansa|Fliegen
 Tempo|Schnupfen
 Nivea|Creme
@@ -135,7 +134,6 @@ Hermes|Paketshop
 Telekom|Magenta
 Vodafone|Netz
 O2|Blasen
-Sparkasse|Rot
 Visa|Karte
 Klarna|Später
 N26|Konto
@@ -288,7 +286,6 @@ Twitter|Vogel
 Telegram|Papierflieger
 Sky|Bundesliga
 DAZN|Sport
-RTL|Reality
 Skoda|Tschechien
 Seat|Spanien
 Renault|Raute

@@ -1,9 +1,6 @@
 # figuren|Figuren|🦸
 Pumuckl
 Biene Maja
-Benjamin Blümchen
-Bibi Blocksberg
-Das Sandmännchen
 Die Maus
 Bob der Baumeister
 Pippi Langstrumpf
@@ -121,9 +118,7 @@ Popeye
 Robin Hood
 Frankensteins Monster
 King Kong
-Conni
 Caillou
-Bernd das Brot
 Der kleine Maulwurf
 Käpt'n Blaubär
 Hein Blöd
@@ -147,7 +142,6 @@ Das kleine Gespenst
 Regenbogenfisch
 Die drei ???
 TKKG
-Bibi und Tina
 Das hässliche Entlein
 Hänsel und Gretel
 Frau Holle

@@ -1,6 +1,7 @@
 package de.joeld.partyspiele
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -16,7 +17,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-private val specials = listOf(WolfRole.SEER, WolfRole.WITCH, WolfRole.HUNTER)
+private val specials = listOf(WolfRole.SEER, WolfRole.WITCH, WolfRole.HUNTER, WolfRole.CUPID)
 
 @Composable
 private fun roleName(role: WolfRole) = tr(when (role) {
@@ -24,6 +25,7 @@ private fun roleName(role: WolfRole) = tr(when (role) {
     WolfRole.WOLF -> R.string.wolf_role_wolf
     WolfRole.SEER -> R.string.wolf_role_seer
     WolfRole.WITCH -> R.string.wolf_role_witch
+    WolfRole.CUPID -> R.string.wolf_role_cupid
     WolfRole.HUNTER -> R.string.wolf_role_hunter
 })
 
@@ -33,6 +35,7 @@ private fun roleDescription(role: WolfRole) = tr(when (role) {
     WolfRole.WOLF -> R.string.wolf_desc_wolf
     WolfRole.SEER -> R.string.wolf_desc_seer
     WolfRole.WITCH -> R.string.wolf_desc_witch
+    WolfRole.CUPID -> R.string.wolf_desc_cupid
     WolfRole.HUNTER -> R.string.wolf_desc_hunter
 })
 
@@ -44,7 +47,9 @@ fun WerwolfGame(onExit: () -> Unit) {
     var enabled by rememberSaveable { mutableIntStateOf(7) }
     var runoff by rememberSaveable { mutableStateOf(false) }
     var parity by rememberSaveable { mutableStateOf(false) }
-    var spoken by rememberSaveable { mutableStateOf(true) }
+    var settings by remember { mutableStateOf(false) }
+    val prefs = androidx.compose.ui.platform.LocalContext.current.getSharedPreferences("wolf", 0)
+    var spoken by rememberSaveable { mutableStateOf(prefs.getBoolean("spoken", true)) }
     var started by remember { mutableStateOf(false) }
     var previous by remember { mutableStateOf<WolfPhase?>(null) }
     var complete by remember { mutableIntStateOf(-1) }
@@ -83,23 +88,21 @@ fun WerwolfGame(onExit: () -> Unit) {
         }
         revision++
     }
-    BackHandler { back() }
+    BackHandler { if (settings) settings = false else back() }
     Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-        TopBar(title, back)
+        TopBar(title, back, if (r == null) ({ settings = true }) else null)
         if (r == null) {
             Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                SwitchRow(lines[13], spoken) { spoken = it }
-                if (!spoken) Text(lines[14], style = MaterialTheme.typography.bodyMedium)
                 StepperRow(tr(R.string.wolf_players), players, 5, 20) {
                     players = it
                     wolves = wolves.coerceAtMost((players - 1) / 2)
-                    while (players <= wolves + Integer.bitCount(enabled)) enabled = enabled and (enabled - 1)
+                    while (players < wolves + Integer.bitCount(enabled)) enabled = enabled and (enabled - 1)
                 }
-                StepperRow(tr(R.string.wolf_wolves), wolves, 1, minOf((players - 1) / 2, players - Integer.bitCount(enabled) - 1)) { wolves = it }
+                StepperRow(tr(R.string.wolf_wolves), wolves, 1, minOf((players - 1) / 2, players - Integer.bitCount(enabled))) { wolves = it }
                 specials.forEachIndexed { i, role ->
                     val bit = 1 shl i
                     SwitchRow(roleName(role), enabled and bit != 0) { on ->
-                        if (!on || players > wolves + Integer.bitCount(enabled) + 1) enabled = if (on) enabled or bit else enabled and bit.inv()
+                        if (!on || players > wolves + Integer.bitCount(enabled)) enabled = if (on) enabled or bit else enabled and bit.inv()
                     }
                 }
                 SwitchRow(tr(R.string.wolf_runoff), runoff) { runoff = it }
@@ -107,7 +110,7 @@ fun WerwolfGame(onExit: () -> Unit) {
                 val villagers = players - wolves - Integer.bitCount(enabled)
                 Text(tr(R.string.wolf_villagers_remaining, villagers), style = MaterialTheme.typography.bodyMedium)
             }
-            Box(Modifier.padding(20.dp)) { BigButton(tr(R.string.start), acc, enabled = players > wolves + Integer.bitCount(enabled)) { start() } }
+            Box(Modifier.padding(20.dp)) { BigButton(tr(R.string.start), acc, enabled = players >= wolves + Integer.bitCount(enabled)) { start() } }
         } else if (dealt < r.roles.size) {
             SecretReveal(r.roles.size, dealt, acc, { if (dealt == it) dealt++ }) { i ->
                 FitText(roleName(r.roles[i]), Modifier.fillMaxWidth(), maxSize = 54.sp, color = acc.text)
@@ -127,7 +130,7 @@ fun WerwolfGame(onExit: () -> Unit) {
             }
         } else key(revision) {
             val phase = remember { r.phase }
-            val prompts = remember { cues(previous, phase) }
+            val prompts = remember { cues(previous, phase).map { if (it == 12 && r.winner == WolfWinner.LOVERS) 23 else it } }
             var step by remember { mutableIntStateOf(0) }
             val manual = !spoken || muted
             fun advance() {
@@ -139,7 +142,7 @@ fun WerwolfGame(onExit: () -> Unit) {
                 else if (exit) voice.close()
                 else if (!manual && step < prompts.size) {
                     val cue = prompts[step]
-                    if (voice.say(lines[cue])) {
+                    if (voice.say(cue)) {
                         kotlinx.coroutines.delay(if (cue == 0) 3000L else if (cue in listOf(2,4,6)) 1900L else 300L)
                         advance()
                     } else muted = true
@@ -148,13 +151,35 @@ fun WerwolfGame(onExit: () -> Unit) {
             var selected by remember { mutableStateOf<Int?>(null) }
             if (complete != revision && step < prompts.size) {
                 WolfPage {
-                    WolfCard(if (prompts[step] <= 6) tr(R.string.wolf_night, r.night) else title, lines[prompts[step]])
+                    WolfCard(if (prompts[step] <= 6 || prompts[step] in 20..22) tr(R.string.wolf_night, r.night) else title, lines[prompts[step]])
                     if (muted) Text(lines[17])
                     if (manual) BigButton(lines[18], acc, sound = false) { advance() }
-                    else TextButton(onClick = { voice.close(); muted = true }) { Text(lines[19]) }
+
+                }
+            } else if (phase == WolfPhase.PAIR) {
+                var index by remember { mutableIntStateOf(0) }
+                SecretReveal(r.roles.size, index, acc, { i ->
+                    if (i == index) {
+                        if (i == r.roles.lastIndex) { r.next(); changed() } else index++
+                    }
+                }) { i ->
+                    val partner = r.partner(i)
+                    FitText(if (partner == null) lines[27] else lines[26], Modifier.fillMaxWidth(), maxSize = 34.sp)
+                    if (partner != null) FitText(tr(R.string.player_n, partner + 1), Modifier.fillMaxWidth(), maxSize = 44.sp, color = acc.text)
                 }
             } else WolfPage {
                 when (phase) {
+                    WolfPhase.PAIR -> Unit
+                    WolfPhase.MATCH -> {
+                        var pair by remember { mutableStateOf(emptySet<Int>()) }
+                        Text(lines[20], style = MaterialTheme.typography.titleLarge)
+                        r.alive.forEach { i ->
+                            BigButton(tr(R.string.player_n, i + 1), acc, picked = i in pair) {
+                                pair = if (i in pair) pair - i else if (pair.size < 2) pair + i else setOf(pair.last(), i)
+                            }
+                        }
+                        BigButton(lines[28], acc, enabled = pair.size == 2) { r.link(pair.first(), pair.last()); changed() }
+                    }
                     WolfPhase.SEER, WolfPhase.WOLVES, WolfPhase.POISON, WolfPhase.HUNTER -> {
                         if (phase == WolfPhase.HUNTER) Deaths(r, deaths)
                         val prompt = when (phase) {
@@ -165,7 +190,7 @@ fun WerwolfGame(onExit: () -> Unit) {
                         }
                         Text(tr(prompt), style = MaterialTheme.typography.headlineSmall)
                         r.targets.forEach { i ->
-                            BigButton((if (selected == i) "✓  " else "") + tr(R.string.player_n, i + 1), acc) { selected = i }
+                            BigButton(tr(R.string.player_n, i + 1), acc, picked = selected == i) { selected = if (selected == i) null else i }
                         }
                         BigButton(tr(R.string.wolf_confirm_target), acc, enabled = selected != null) {
                             selected?.let { i ->
@@ -210,7 +235,7 @@ fun WerwolfGame(onExit: () -> Unit) {
                         BigButton(tr(R.string.wolf_next_night), acc) { deaths = emptyList(); r.next(); changed() }
                     }
                     WolfPhase.OVER -> {
-                        WolfCard(tr(when (r.winner) {
+                        WolfCard(if (r.winner == WolfWinner.LOVERS) lines[23] else tr(when (r.winner) {
                             WolfWinner.VILLAGE -> R.string.wolf_village_wins
                             WolfWinner.WOLVES -> R.string.wolf_wolves_win
                             else -> R.string.wolf_draw
@@ -221,6 +246,16 @@ fun WerwolfGame(onExit: () -> Unit) {
                 }
             }
         }
+    }
+    if (settings) SettingsSheet(title, { settings = false }) {
+        Row(Modifier.fillMaxWidth().toggleable(value = !spoken, role = androidx.compose.ui.semantics.Role.Switch) { manual ->
+            spoken = !manual
+            prefs.edit().putBoolean("spoken", !manual).apply()
+        }.padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(lines[29], Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+            androidx.compose.material3.Switch(checked = !spoken, onCheckedChange = null)
+        }
+        if (!spoken) Text(lines[14], style = MaterialTheme.typography.bodyMedium)
     }
     if (exit) AlertDialog(onDismissRequest = { exit = false }, title = { Text(tr(R.string.wolf_exit_title)) },
         confirmButton = { TextButton(onClick = onExit) { Text(tr(R.string.wolf_exit)) } },

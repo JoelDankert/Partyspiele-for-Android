@@ -46,7 +46,6 @@ Osterhase|Verstecken
 Weihnachtsmann|Rentiere
 Christkind|Locken
 Krampus|Rute
-Sandmännchen|Abend
 Robin Hood|Bogen
 König Artus|Tafelrunde
 Merlin|Weise
@@ -94,8 +93,6 @@ Das Sams|Samstag
 Räuber Hotzenplotz|Kaffeemühle
 Die kleine Hexe|Rabe
 Jim Knopf|Lokomotive
-Benjamin Blümchen|Zoo
-Bibi Blocksberg|Hörspiel
 Bob der Baumeister|Helm
 Feuerwehrmann Sam|Einsatz
 Die Schlümpfe|Blau
@@ -109,7 +106,6 @@ Der Grüffelo|Maus
 Die Raupe Nimmersatt|Obst
 Der kleine Prinz|Planet
 Käpt'n Blaubär|Seemannsgarn
-Bernd das Brot|Schlechtgelaunt
 Peppa Wutz|Schwein
 Paw Patrol|Hunde
 Sherlock Holmes|Pfeife

@@ -20,5 +20,17 @@
         <item>Keine Sprachausgabe. Bitte vorlesen.</item>
         <item>Weiter</item>
         <item>Zum Vorlesen wechseln</item>
+        <item>Amor erwacht. Wähle zwei Personen, die sich verlieben, und bestätige.</item>
+        <item>Amor schläft wieder ein.</item>
+        <item>Alle nehmen das Handy nacheinander und prüfen heimlich, ob sie verliebt sind. Danach schließen alle die Augen.</item>
+        <item>Die Verliebten gewinnen gemeinsam.</item>
+        <item>Amor</item>
+        <item>Verbinde in der ersten Nacht zwei Spieler. Stirbt einer, stirbt auch der andere.</item>
+        <item>Verliebt mit</item>
+        <item>Nicht verliebt</item>
+        <item>Beide bestätigen</item>
+        <item>Vorlesen ohne Sprachausgabe</item>
     </string-array>
+    <string name="wolf_role_cupid">Amor</string>
+    <string name="wolf_desc_cupid">Verbinde in der ersten Nacht zwei Spieler. Stirbt einer, stirbt auch der andere.</string>
 </resources>

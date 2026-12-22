@@ -24,9 +24,6 @@ Batman|Umhang
 Spider-Man|Netz
 Avengers|Team
 Minions|Gelb
-Fack ju Göhte|Schule
-Keinohrhasen|Romantik
-Der Schuh des Manitu|Western
 Squid Game|Korea
 Stranger Things|Achtziger
 Haus des Geldes|Masken
@@ -40,10 +37,7 @@ Die Simpsons|Gelb
 SpongeBob|Meer
 Bridgerton|Ball
 Wednesday|Internat
-Tatort|Sonntagabend
-Germany's Next Topmodel|Laufsteg
 Love Island|Villa
-Dschungelcamp|Trash
 Der Bachelor|Rosen
 Babylon Berlin|Zwanziger
 Das Boot|Krieg
@@ -96,9 +90,7 @@ Sherlock|London
 Family Guy|Hund
 South Park|Kapuze
 Pokémon|Fangen
-Die Sendung mit der Maus|Orange
 Wer wird Millionär?|Joker
-Der Tatortreiniger|Putzen
 Die Unglaublichen|Superkräfte
 Die Monster AG|Türen
 Alles steht Kopf|Gefühle
@@ -131,42 +123,15 @@ Biene Maja|Wiese
 Wickie und die starken Männer|Nase
 Pippi Langstrumpf|Pferd
 Heidi|Alpen
-Bibi Blocksberg|Besen
-Die wilden Kerle|Fußball
-Die Wilden Hühner|Bande
-Das Sandmännchen|Abend
 Sesamstraße|Puppen
-Löwenzahn|Bauwagen
-Wetten, dass..?|Couch
 Let's Dance|Parkett
-Deutschland sucht den Superstar|Casting
-The Voice of Germany|Stuhl
 The Masked Singer|Rätsel
-Schlag den Raab|Ausdauer
-Das perfekte Dinner|Gastgeber
-Die Höhle der Löwen|Investition
-Bares für Rares|Händler
-Shopping Queen|Budget
-Bauer sucht Frau|Hof
-Frauentausch|Haushalt
-Berlin – Tag & Nacht|WG
-Gute Zeiten, schlechte Zeiten|Vorabend
-Promi Big Brother|Kameras
 Alarm für Cobra 11|Autobahn
-Der letzte Bulle|Koma
-Stromberg|Büro
-Pastewka|Nachbarin
-jerks.|Fremdscham
-Türkisch für Anfänger|Patchwork
 How to Sell Drugs Online (Fast)|Kinderzimmer
 Im Westen nichts Neues|Schützengraben
 Good Bye, Lenin!|Mauerfall
 Die Welle|Experiment
 Das Parfum|Geruch
-Er ist wieder da|Satire
-Honig im Kopf|Großvater
-(T)Raumschiff Surprise|Weltall
-Willkommen bei den Hartmanns|Gast
 Emily in Paris|Marketing
 The Witcher|Monster
 Vikings|Axt
@@ -176,7 +141,6 @@ Dexter|Blut
 Better Call Saul|Anwalt
 House of Cards|Politik
 The Last of Us|Pilz
-Die Discounter|Kasse
 Gossip Girl|Gerüchte
 Sex and the City|Freundinnen
 Gilmore Girls|Kleinstadt

@@ -51,7 +51,6 @@ Gedichtanalyse
 Referat
 Gruppenarbeit
 Einschulung
-Schultüte
 Grundschule
 Gymnasium
 Abitur
@@ -93,7 +92,6 @@ Studentenausweis
 Semesterticket
 Semesterferien
 Semesterbeitrag
-BAföG
 Studentenwohnheim
 Fachschaft
 Bibliothek

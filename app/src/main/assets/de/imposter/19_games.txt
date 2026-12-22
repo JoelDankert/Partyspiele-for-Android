@@ -76,11 +76,8 @@ Scrabble|Wörter
 Tabu|Erklären
 Activity|Pantomime
 Uno|Farben
-Skat|Kneipe
 Mau-Mau|Sieben
-Schafkopf|Bayern
 Rommé|Oma
-Doppelkopf|Partner
 Schwimmen|Einunddreißig
 Wizard|Vorhersage
 Phase 10|Reihenfolge

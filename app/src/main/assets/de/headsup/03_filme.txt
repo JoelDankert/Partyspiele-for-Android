@@ -29,15 +29,11 @@ Inception
 Interstellar
 Joker
 Avengers
-Fack ju Göhte
-Keinohrhasen
-Der Schuh des Manitu
 Good Bye, Lenin!
 Lola rennt
 Das Boot
 Die Welle
 Im Westen nichts Neues
-Tatort
 Dark
 Babylon Berlin
 Game of Thrones
@@ -58,15 +54,9 @@ Prison Break
 Peaky Blinders
 Gilmore Girls
 Two and a Half Men
-Germany's Next Topmodel
-Dschungelcamp
-Bauer sucht Frau
 Love Island
 Wer wird Millionär?
-Die Sendung mit der Maus
 Sesamstraße
-GZSZ
-Berlin – Tag & Nacht
 Rocky
 Terminator
 E.T.
@@ -90,9 +80,6 @@ The Wolf of Wall Street
 Django Unchained
 Shutter Island
 Ziemlich beste Freunde
-Honig im Kopf
-Traumschiff Surprise
-Die wilden Kerle
 Das Leben der Anderen
 Der Untergang
 Casino Royale
@@ -122,7 +109,6 @@ Vikings
 The Last of Us
 Let's Dance
 The Masked Singer
-Schlag den Raab
 Inglourious Basterds
 Kill Bill
 Das Schweigen der Lämmer
@@ -210,60 +196,20 @@ Encanto
 Merida
 Mein Nachbar Totoro
 Die unendliche Geschichte
-Das fliegende Klassenzimmer
 Emil und die Detektive
-Die wilden Hühner
-Bibi & Tina
 Der Baader Meinhof Komplex
-Sonne und Beton
-Das perfekte Geheimnis
-Willkommen bei den Hartmanns
-Er ist wieder da
-Kokowääh
-Zweiohrküken
-Türkisch für Anfänger
 Das Parfum
-Bang Boom Bang
 Dinner for One
 Sissi
 Winnetou
 Bud Spencer und Terence Hill
-Stromberg
-Pastewka
-Der Tatortreiniger
-jerks.
 How to Sell Drugs Online
-Club der roten Bänder
 Alarm für Cobra 11
-Der Bergdoktor
-Das Traumschiff
-In aller Freundschaft
-Rote Rosen
-Sturm der Liebe
-Barbara Salesch
-Frauentausch
 Der Bachelor
-Das Sommerhaus der Stars
-Promi Big Brother
 Are You the One?
 Temptation Island
 Too Hot to Handle
-DSDS
-The Voice of Germany
-Das Supertalent
-Das perfekte Dinner
-Shopping Queen
-Die Höhle der Löwen
-Bares für Rares
-Wetten, dass..?
-Schlag den Star
-TV total
-heute-show
-Tagesschau
-Galileo
-7 vs. Wild
 LOL: Last One Laughing
-Wer stiehlt mir die Show?
 Takeshi's Castle
 Ninja Warrior
 Sex and the City
@@ -311,9 +257,6 @@ One Piece
 Naruto
 Attack on Titan
 Tom und Jerry
-Löwenzahn
-Wissen macht Ah!
-Schloss Einstein
 H2O – Plötzlich Meerjungfrau
 Hannah Montana
 iCarly

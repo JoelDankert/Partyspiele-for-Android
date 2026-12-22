@@ -20,5 +20,17 @@
         <item>Voce non disponibile. Leggi ad alta voce.</item>
         <item>Avanti</item>
         <item>Leggi ad alta voce</item>
+        <item>Cupido si sveglia. Scegli due innamorati e conferma.</item>
+        <item>Cupido si riaddormenta.</item>
+        <item>Passate il telefono a tutti. Controllate in segreto se siete innamorati, poi chiudete gli occhi.</item>
+        <item>Vincono gli innamorati.</item>
+        <item>Cupido</item>
+        <item>Unisci due giocatori la prima notte. Se uno muore, muore anche l’altro.</item>
+        <item>In coppia con</item>
+        <item>Nessun legame</item>
+        <item>Conferma coppia</item>
+        <item>Lettura manuale</item>
     </string-array>
+    <string name="wolf_role_cupid">Cupido</string>
+    <string name="wolf_desc_cupid">Unisci due giocatori la prima notte. Se uno muore, muore anche l’altro.</string>
 </resources>

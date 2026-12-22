@@ -51,8 +51,6 @@ Anstoßen
 Heilige Drei Könige
 Sternsinger
 Karneval
-Rosenmontag
-Weiberfastnacht
 Aschermittwoch
 Fastenzeit
 Kostüm
@@ -80,7 +78,6 @@ Tag der Arbeit
 Tanz in den Mai
 Maibaum
 Aprilscherz
-Tag der Deutschen Einheit
 Oktoberfest
 Maßkrug
 Bierzelt
@@ -143,7 +140,6 @@ Christopher Street Day
 Festival
 Straßenfest
 Weinfest
-Schützenfest
 Karaoke
 Buffet
 Türsteher

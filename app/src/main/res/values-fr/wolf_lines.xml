@@ -20,5 +20,17 @@
         <item>Voix indisponible. Lis à haute voix.</item>
         <item>Suivant</item>
         <item>Lire à haute voix</item>
+        <item>Cupidon se réveille. Choisis deux amoureux et confirme.</item>
+        <item>Cupidon se rendort.</item>
+        <item>Passez le téléphone à chacun. Vérifiez en secret si vous êtes amoureux puis fermez les yeux.</item>
+        <item>Les amoureux gagnent ensemble.</item>
+        <item>Cupidon</item>
+        <item>Lie deux joueurs la première nuit. Si l’un meurt, l’autre aussi.</item>
+        <item>En couple avec</item>
+        <item>Pas en couple</item>
+        <item>Confirmer le couple</item>
+        <item>Lecture manuelle</item>
     </string-array>
+    <string name="wolf_role_cupid">Cupidon</string>
+    <string name="wolf_desc_cupid">Lie deux joueurs la première nuit. Si l’un meurt, l’autre aussi.</string>
 </resources>

@@ -2,16 +2,24 @@ package de.joeld.partyspiele
 
 import de.joeld.partyspiele.WolfPhase.*
 
-enum class WolfRole { VILLAGER, WOLF, SEER, WITCH, HUNTER }
-enum class WolfPhase { SEER, WOLVES, HEAL, POISON, DAWN, DISCUSS, VOTE, HUNTER, NIGHT_READY, OVER }
-enum class WolfWinner { VILLAGE, WOLVES, DRAW }
+enum class WolfRole { VILLAGER, WOLF, SEER, WITCH, HUNTER, CUPID }
+enum class WolfPhase { MATCH, PAIR, SEER, WOLVES, HEAL, POISON, DAWN, DISCUSS, VOTE, HUNTER, NIGHT_READY, OVER }
+enum class WolfWinner { VILLAGE, WOLVES, LOVERS, DRAW }
 
 /** A round for one moderator; player IDs are zero-based indices into [roles]. */
 class WolfRound(roles: List<WolfRole>, private val runoff: Boolean = false, private val parity: Boolean = false) {
     val roles: List<WolfRole> = roles.toList()
     var alive: Set<Int> = this.roles.indices.toSet()
         private set
-    var phase: WolfPhase = nightOpening()
+    private var pair = emptySet<Int>()
+    fun partner(i: Int): Int? = if (i in pair) pair.firstOrNull { it != i } else null
+    fun link(a: Int, b: Int) {
+        check(phase == MATCH)
+        require(a != b && a in alive && b in alive)
+        pair = setOf(a,b)
+        phase = PAIR
+    }
+    var phase: WolfPhase = if (WolfRole.CUPID in roles) MATCH else nightOpening()
         private set
     var night: Int = 1
         private set
@@ -89,6 +97,7 @@ class WolfRound(roles: List<WolfRole>, private val runoff: Boolean = false, priv
 
     fun next() {
         phase = when (phase) {
+            PAIR -> nightOpening()
             DAWN -> DISCUSS
             DISCUSS -> VOTE
             NIGHT_READY -> {
@@ -126,9 +135,9 @@ class WolfRound(roles: List<WolfRole>, private val runoff: Boolean = false, priv
     }
 
     private fun resolve(deaths: List<Int>, continuation: WolfPhase) {
-        eliminated = deaths
-        alive = alive - deaths.toSet()
-        pendingHunters.addAll(deaths.filter { roles[it] == WolfRole.HUNTER })
+        eliminated = (deaths + deaths.mapNotNull { partner(it) }).distinct().filter { it in alive }
+        alive = alive - eliminated.toSet()
+        pendingHunters.addAll(eliminated.filter { roles[it] == WolfRole.HUNTER })
         if (alive.isNotEmpty() && pendingHunters.isNotEmpty()) {
             afterHunter = continuation
             phase = HUNTER
@@ -139,8 +148,9 @@ class WolfRound(roles: List<WolfRole>, private val runoff: Boolean = false, priv
         val villagers = alive.size - wolves
         winner = when {
             alive.isEmpty() -> WolfWinner.DRAW
+            alive == pair && wolves == 1 -> WolfWinner.LOVERS
             wolves == 0 -> WolfWinner.VILLAGE
-            villagers == 0 || (parity && wolves >= villagers) -> WolfWinner.WOLVES
+            villagers == 0 || (parity && wolves >= villagers && !(alive.containsAll(pair) && pair.count { roles[it] == WolfRole.WOLF } == 1)) -> WolfWinner.WOLVES
             else -> null
         }
         phase = if (winner == null) continuation else OVER
