@@ -24,6 +24,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -161,6 +162,8 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
     val kick = remember { Animatable(0f) }
     val wobble = remember { Animatable(0f) }
     val flash = remember { Animatable(0f) }
+    val spin = remember { Animatable(0f) }
+    val flip = remember { Animatable(0f) }
     val scope = rememberCoroutineScope()
 
     fun hit(s: Int, half: Boolean) {
@@ -201,6 +204,17 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
     }
     val frac = rem.toFloat() / total
     val secs = ((rem + 999) / 1000).toInt()
+    // Every tick the number flips in; in the last 10 seconds it does a full spin.
+    LaunchedEffect(secs, running) {
+        if (!running || finished) return@LaunchedEffect
+        if (secs <= 10) {
+            spin.snapTo(360f)
+            spin.animateTo(0f, spring(0.6f, 260f))
+        } else {
+            flip.snapTo(90f)
+            flip.animateTo(0f, spring(0.45f, 380f))
+        }
+    }
 
     Box(
         Modifier
@@ -255,6 +269,9 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
                     val k = 1f + 0.45f * kick.value
                     scaleX = k
                     scaleY = k
+                    cameraDistance = 16f * density
+                    rotationX = flip.value
+                    rotationY = spin.value
                     rotationZ = wobble.value
                     translationX = wobble.value * 3f
                 },

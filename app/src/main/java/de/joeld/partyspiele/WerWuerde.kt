@@ -4,6 +4,8 @@ import android.os.VibrationEffect
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.FastOutLinearInEasing
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInHorizontally
@@ -54,44 +56,50 @@ fun WerWuerdeGame(onExit: () -> Unit) {
     var counting by remember { mutableStateOf(false) }
     var settings by remember { mutableStateOf(false) }
     val drag = remember { Animatable(0f) }
+    val enter = remember { Animatable(1f) }
+    var busy by remember { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
 
-    fun next() {
-        if (counting) return
-        if (pos == history.lastIndex) history += Draw.pick("wwe", pool)
-        pos++
+    /** Card flies out (left = next, right = previous), the new one pops in from behind. */
+    fun go(dir: Int) {
+        if (busy || counting || (dir < 0 && pos == 0)) return
+        busy = true
         Sfx.play(Sfx.S.SWOOSH)
         Sfx.haptic(VibrationEffect.EFFECT_TICK)
+        scope.launch {
+            drag.animateTo(-dir * 1500f, tween(190, easing = FastOutLinearInEasing))
+            if (dir > 0) {
+                if (pos == history.lastIndex) history += Draw.pick("wwe", pool)
+                pos++
+            } else {
+                pos--
+            }
+            enter.snapTo(0f)
+            drag.snapTo(0f)
+            busy = false
+            enter.animateTo(1f, spring(0.55f, 450f))
+        }
     }
 
-    fun prev() {
-        if (counting || pos == 0) return
-        pos--
-        Sfx.play(Sfx.S.SWOOSH)
-        Sfx.haptic(VibrationEffect.EFFECT_TICK)
-    }
+    fun next() = go(1)
+    fun prev() = go(-1)
 
     Box(Modifier.fillMaxSize()) {
         Column(Modifier.fillMaxSize().safeDrawingPadding()) {
             TopBar("Wer würde eher", onExit) { settings = true }
-            AnimatedContent(
-                pos,
-                Modifier.weight(1f).fillMaxWidth().padding(horizontal = 20.dp, vertical = 8.dp),
-                transitionSpec = {
-                    val fwd = targetState > initialState
-                    (slideInHorizontally(spring(0.8f, 360f)) { if (fwd) it else -it } + fadeIn()) togetherWith
-                        (slideOutHorizontally(spring(0.8f, 360f)) { if (fwd) -it else it } + fadeOut())
-                },
-                label = "q",
-            ) { p ->
+            Box(Modifier.weight(1f).fillMaxWidth().padding(horizontal = 20.dp, vertical = 8.dp)) {
                 QuestionCard(
-                    history[p],
+                    history[pos],
                     acc,
                     Modifier
                         .fillMaxSize()
                         .graphicsLayer {
                             translationX = drag.value
-                            rotationZ = drag.value / 45f
+                            rotationZ = drag.value / 40f
+                            val s = 0.88f + 0.12f * enter.value
+                            scaleX = s
+                            scaleY = s
+                            alpha = enter.value.coerceIn(0f, 1f)
                         }
                         .pointerInput(pool) {
                             detectHorizontalDragGestures(
@@ -99,16 +107,16 @@ fun WerWuerdeGame(onExit: () -> Unit) {
                                     scope.launch {
                                         val d = drag.value
                                         when {
-                                            d < -150f -> { drag.snapTo(0f); next() }
-                                            d > 150f && pos > 0 -> { drag.snapTo(0f); prev() }
-                                            else -> drag.animateTo(0f, spring(0.6f, 400f))
+                                            d < -150f -> next()
+                                            d > 150f && pos > 0 -> prev()
+                                            else -> drag.animateTo(0f, spring(0.55f, 500f))
                                         }
                                     }
                                 },
                                 onDragCancel = { scope.launch { drag.animateTo(0f) } },
                             ) { ch, dx ->
                                 ch.consume()
-                                scope.launch { drag.snapTo(drag.value + dx) }
+                                if (!busy) scope.launch { drag.snapTo(drag.value + dx) }
                             }
                         }
                         .bouncy(sound = false) { next() },
