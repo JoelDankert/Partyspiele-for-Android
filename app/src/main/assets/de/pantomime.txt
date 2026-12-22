@@ -1,974 +1,463 @@
-Zähne putzen
+Zähneputzen
 Duschen
+Baden
 Schlafen
+Schnarchen
 Gähnen
 Niesen
-Fahrrad fahren
-Auto fahren
+Husten
+Aufwachen
+Fahrradfahren
+Autofahren
+Motorradfahren
 Schwimmen
 Tanzen
 Kochen
+Backen
 Telefonieren
-Selfie machen
+Selfie
 Staubsaugen
 Bügeln
 Abwaschen
-Fenster putzen
-Koffer packen
+Putzen
+Fegen
 Einkaufen
-Pizza essen
-Spaghetti essen
-Banane schälen
-Eis essen
-Kaffee trinken
-Bier zapfen
-Anstoßen
-Hund
-Katze
-Affe
-Elefant
-Pinguin
-Känguru
-Giraffe
-Krokodil
-Schlange
-Frosch
-Hase
-Huhn
-Pferd
-Löwe
-Gorilla
-Hai
-Schildkröte
-Schmetterling
-Bär
-Ente
-Fußball
-Tennis
-Boxen
-Basketball
-Golf
-Skifahren
-Joggen
-Gewichtheben
-Bowling
-Reiten
-Seilspringen
-Yoga
-Surfen
-Angeln
-Gitarre spielen
-Klavier spielen
-Schlagzeug spielen
-Singen
-Fotografieren
-Buch lesen
+Lesen
+Schreiben
 Malen
-Friseur
-Koch
-Polizist
-Feuerwehrmann
-Zahnarzt
-Lehrer
-Pilot
-Kellner
-Bauarbeiter
-Busfahrer
-Postbote
-Gärtner
-DJ
-Traurig
-Wütend
-Verliebt
-Müde
-Erschrocken
-Lachanfall
+Fotografieren
+Singen
+Lachen
 Weinen
+Schreien
+Flüstern
+Winken
+Klatschen
+Beten
+Küssen
+Umarmen
+Kuscheln
+Streiten
+Kitzeln
+Kratzen
+Stolpern
+Ausrutschen
+Hinfallen
+Schleichen
+Rennen
+Hüpfen
+Klettern
+Kriechen
+Werfen
+Fangen
+Schieben
+Ziehen
+Tragen
+Graben
+Sägen
+Hämmern
+Bohren
+Rasenmähen
+Gießen
+Händewaschen
+Rasieren
+Schminken
+Föhnen
+Kämmen
+Haarewaschen
+Anziehen
+Schaukeln
+Wippen
+Rutschen
+Jonglieren
+Zaubern
+Verstecken
+Suchen
+Trinken
+Anstoßen
+Kauen
+Pusten
+Pfeifen
+Schluckauf
+Rülpsen
+Pupsen
 Frieren
 Schwitzen
-Hunger haben
-Schluckauf
-Baby
-Roboter
-Zombie
-Pirat
-Superheld
-Clown
-Zauberer
-Gespenst
-Vampir
-Hexe
-Prinzessin
-Ritter
-Dinosaurier
-Rasen mähen
-Bett machen
-Müll rausbringen
-Haare föhnen
-Schminken
-Rasieren
-Schuhe binden
-Geschenk auspacken
-Luftballon aufblasen
-Kerzen auspusten
-Schneemann bauen
-Schneeballschlacht
-Achterbahn fahren
-Trampolin springen
-Karaoke
-Liegestütze
-Hula-Hoop
-Armdrücken
-Gassi gehen
-Sonnenbaden
-Zelt aufbauen
+Zittern
+Träumen
+Schlafwandeln
+Meditieren
 Grillen
-Popcorn essen
-In eine Zitrone beißen
-Einparken
-Krawatte binden
-Reifen wechseln
-Wäsche aufhängen
-Möbel aufbauen
-Im Stau stehen
-Bus verpassen
-Spinne fangen
-Schlüssel suchen
-Verschlafen
-Kontaktlinsen einsetzen
-Marmeladenglas öffnen
-Zwiebel schneiden
-Mit Stäbchen essen
-Kokosnuss öffnen
-Teig kneten
-Pfannkuchen wenden
-Zu scharf gegessen
-Kaugummiblase
-Bierpong
-Limbo tanzen
-Polonaise
-Moonwalk
-Breakdance
-Luftgitarre
-Crowdsurfen
-Headbangen
-Dirigent
-Jonglieren
-Bauchtanz
-Kuh melken
-Holz hacken
-Bogenschießen
-Fechten
-Eiskunstlauf
-Rudern
-Klettern
+Zelten
+Sonnenbaden
 Tauchen
+Schnorcheln
+Parken
+Trampen
+Nähen
+Stricken
+Kneten
+Rühren
+Schneiden
+Schälen
+Tippen
+Zocken
+Heulen
+Boxen
+Fußball
+Tennis
+Basketball
+Volleyball
+Handball
+Tischtennis
+Golf
+Bowling
+Billard
+Darts
+Baseball
+Eishockey
+Rugby
+Skifahren
+Snowboarden
+Schlittschuhlaufen
+Schlittenfahren
+Skateboarden
+Inlineskaten
+Surfen
+Segeln
+Rudern
+Angeln
+Reiten
+Joggen
+Gewichtheben
+Liegestütze
+Kniebeugen
+Klimmzug
+Seilspringen
+Yoga
+Turnen
+Ballett
+Karate
+Judo
+Fechten
+Bogenschießen
+Hochsprung
+Weitsprung
+Marathon
+Tauziehen
+Armdrücken
+Trampolin
 Fallschirmspringen
-Bungee-Jumping
-Sumo-Ringen
-Elfmeter schießen
+Handstand
+Purzelbaum
 Torwart
 Schiedsrichter
 Cheerleader
-Rettungsschwimmer
-Astronaut
-Chirurg
-Schornsteinfeger
-Fensterputzer
-Imker
-Türsteher
-Fluglotse
-Influencer
-Personal Trainer
-Tätowierer
-Flugbegleiter
-Flamingo
-Faultier
-Krake
-Eichhörnchen
-Kamel
-Igel
-Storch
-Seehund
-Specht
-Fledermaus
-Eule
-Krabbe
-Eifersüchtig
-Schüchtern
-Nervös
-Gelangweilt
-Beleidigt
-Verwirrt
-Ekel
-Stolz
-Betrunken
-Seekrank
-Handy ins Klo fallen lassen
-Auf Lego treten
-Gegen eine Glastür laufen
-Mückenstich
-Sonnenbrand
-Auf Bananenschale ausrutschen
-Stromausfall
-Akku leer
-Kein WLAN
-Sprachnachricht aufnehmen
-Erstes Date
-Heiratsantrag
-Brautstrauß werfen
-Taxi rufen
-Trampen
-Fahrkartenkontrolle
-Titanic-Pose am Bug
-Lichtschwertkampf
-Simba hochhalten
-Spider-Man
-Matrix-Ausweichmanöver
-Rocky beim Training
-Dirty-Dancing-Hebefigur
-Tarzan
-Hulk
-King Kong
-Jack Sparrow
-James Bond
-Darth Vader
-Gollum
-Dracula
-Mumie
-Werwolf
-Frankenstein
-Ghostbusters
-Rotes Licht, grünes Licht
-Harry Potter auf dem Besen
-Shrek
-Mr. Bean
-Lampenfieber
-Heimweh
-Fernweh
-Fremdschämen
-Liebeskummer
-Muskelkater
-Ohrwurm
-Déjà-vu
-Jetlag
-Geistesblitz
-Zeitreise
-Blind Date
-Midlife-Crisis
-Nadel im Heuhaufen
-Peinliche Stille
-Stehende Ovationen
-Schlafwandeln
-Prüfungsangst
-Ghosting
-Friendzone
-Prokrastinieren
-Kater am Morgen
-Auf dem Schlauch stehen
-Ins Fettnäpfchen treten
-Tomaten auf den Augen haben
-Den Kopf in den Sand stecken
-Mit dem Kopf durch die Wand
-Auf Wolke sieben
-Schmetterlinge im Bauch
-Die Nase voll haben
-Ein Auge zudrücken
-Sich zum Affen machen
-Das Eis brechen
-Jemanden auf den Arm nehmen
-Zwei Fliegen mit einer Klappe
-Kopfkino
-Schadenfreude
-Hypnose
-Bauchreden
-Seiltanz
-Marionette
-Lebende Statue
-In einer unsichtbaren Box
-Zeitlupe
-Fahrstuhl steckt fest
-Gruppenfoto
-Wespe am Esstisch
-Bettdecke beziehen
-Stolpern und cool tun
-Zahnseide benutzen
-Brille verlegt
-Im Regen ohne Schirm
-Hände waschen
-Nägel schneiden
-Nägel lackieren
-Haare kämmen
-Nase putzen
-Deo auftragen
-Sonnencreme auf den Rücken schmieren
-Pickel ausdrücken
-Auf die Waage steigen
-Fieber messen
-Pflaster aufkleben
-Spritze bekommen
-Bart wachsen lassen
-Augenbrauen zupfen
-Reißverschluss klemmt
-Zu enge Jeans anziehen
-Nudeln abgießen
-Ei aufschlagen
-Pizzateig in die Luft werfen
-Döner essen, der auseinanderfällt
-Burger essen
-Suppe ist zu heiß
-Fischgräte im Hals
-Milch ist sauer
-Sektkorken knallen lassen
-Cocktail mixen
-Weinprobe
-Käsefondue
-Sushi rollen
-Stockbrot am Lagerfeuer
-Marshmallow rösten
-Ketchup kommt nicht aus der Flasche
-Tablett fallen lassen
-Pfau
-Hahn
+Limbo
+Breakdance
+Moonwalk
+Walzer
+Hund
+Katze
+Maus
+Hase
+Pferd
 Kuh
 Schwein
 Schaf
 Ziege
 Esel
-Maus
+Huhn
+Hahn
+Ente
+Gans
+Schwan
+Pfau
+Affe
+Gorilla
+Elefant
+Giraffe
+Löwe
+Tiger
+Bär
+Panda
+Känguru
+Koala
+Pinguin
+Krokodil
+Schlange
+Frosch
+Schildkröte
 Schnecke
 Spinne
 Biene
-Wal
-Delfin
-Nashorn
-Nilpferd
-Strauß
-Papagei
-Waschbär
-Koala
-Gottesanbeterin
-Chamäleon
-Erdmännchen
-Maulwurf
-Skorpion
-Wildschwein
-Tischtennis
-Volleyball
-Handball
-Baseball
-Eishockey
-Curling
-Darts
-Billard
-Minigolf
-Judo
-Karate
-Speerwerfen
-Hochsprung
-Stabhochsprung
-Hürdenlauf
-Marathon
-Staffellauf
-Synchronschwimmen
-Kanu fahren
-Skateboard fahren
-Inlineskaten
-Snowboarden
-Schlitten fahren
-Schlittschuhlaufen zum ersten Mal
-Tauziehen
-Sackhüpfen
-Eierlauf
-Verstecken spielen
-Reise nach Jerusalem
-Twister spielen
-Tischkicker
-Schach spielen
-Jenga
-Videospiel zocken
-VR-Brille tragen
-Klettergerüst
-Schaukeln
-Wippen
-Drachen steigen lassen
-Papierflieger basteln
-Sandburg bauen
-Muscheln sammeln
-Geige spielen
-Trompete spielen
-Harfe spielen
-Triangel spielen
-Alphorn blasen
-Beatboxen
-Opernsänger
-Rapper
-Ballett
-Walzer tanzen
-Tango
-Macarena
-Ententanz
-Stepptanz
-Pogo tanzen
-Richter
-Detektiv
-Bankräuber
-Taschendieb
-Nachrichtensprecher
-Wettermann
-Bildhauer
-Töpfern
-Tierarzt
-Hundetrainer
-Müllmann
-Kranführer
-Barista
-Model auf dem Laufsteg
-Paparazzo
-Bodyguard
-Stuntman
-Cowboy
-Ninja
-Samurai
-Wikinger
-Höhlenmensch
-Meerjungfrau
-Engel
-Teufel
-Weihnachtsmann
-Osterhase
-Zahnfee
-Amor
-Freiheitsstatue
-Mona Lisa
-Batman
-Iron Man
-Wonder Woman
-Pikachu
-Super Mario
-Pac-Man
-Schneewittchen
-Rotkäppchen
-Rapunzel
-Pinocchio
-Aladdin auf dem Teppich
-Edward mit den Scherenhänden
-Der weiße Hai greift an
-Freddie Mercury
-In der Vorlesung einnicken
-Beim Spicken erwischt werden
-Referat vor dem Kurs halten
-Letzte Seite der Klausur entdeckt
-Mensa-Schlange
-Drucker hat Papierstau
-Laptop stürzt ab
-Passwort vergessen
-Im Videocall stummgeschaltet
-Umzugskartons schleppen
-Sofa durchs Treppenhaus tragen
-WG-Casting
-Nachbarn belauschen
-Klopapier ist alle
-Verstopftes Klo
-Dixi-Klo auf dem Festival
-Dringend aufs Klo müssen
-Kaugummi am Schuh
-In Hundehaufen treten
-Kopf am Schrank stoßen
-Kleinen Zeh anstoßen
-Wadenkrampf
-Eingeschlafenes Bein
-Hexenschuss
-Von einer Taube angekackt werden
-Türklinke fällt ab
-Einkaufstüte reißt
-Aufzug voller Fremder
-Gepäckband am Flughafen
-Sicherheitskontrolle am Flughafen
-Autopanne
-Führerscheinprüfung
-Kamelritt in der Wüste
-Lawine
-Erdbeben
-Orkan
-Schwerelosigkeit
-Schatz finden
-Lottogewinn
-Hochzeitstorte anschneiden
-Weihnachtsbaum schmücken
-Ostereier suchen
-Wunderkerze anzünden
-Silvesterrakete zünden
-Den Faden verlieren
-Auf glühenden Kohlen sitzen
-Jemandem die Daumen drücken
-Eine lange Nase machen
-Den Gürtel enger schnallen
-Die Katze im Sack kaufen
-Unter dem Pantoffel stehen
-Jemandem einen Bären aufbinden
-Den Nagel auf den Kopf treffen
-Den Wald vor lauter Bäumen nicht sehen
-Schwein haben
-Sich ein Bein ausreißen
-Jemandem Honig ums Maul schmieren
-Wecker ausschalten und weiterschlafen
-Socken stopfen
-Pullover verkehrt herum anziehen
-Wimperntusche auftragen
-Lippenstift nachziehen
-Sich im Schaufenster spiegeln
-Mundspülung gurgeln
-Parfüm aufsprühen
-Ohren putzen
-Rücken kratzen, wo man nicht hinkommt
-Popel heimlich entsorgen
-Haar in der Suppe finden
-Sahne schlagen
-Kartoffeln schälen
-Karotte raspeln
-Plätzchen ausstechen
-Heißes Blech ohne Handschuh anfassen
-Maiskolben abknabbern
-Wassermelone essen und Kerne spucken
-Spareribs abnagen
-Hummer knacken
-Artischocke essen
-Tacos essen, die zerbrechen
-Zuckerwatte essen
-Kaugummi aus den Haaren kriegen
-Brausepulver auf der Zunge
-Energydrink auf ex
-Glühwein trinken mit kalten Händen
-Teebeutel ausdrücken
-Dosenbier stechen
-Bierkasten in den fünften Stock tragen
-Flasche ohne Öffner aufmachen
-Weinkorken abgebrochen
-Pfandflaschen wegbringen
-Einkaufswagen mit blockierendem Rad
-An der Selbstbedienungskasse verzweifeln
-Kein Kleingeld für den Einkaufswagen
-Tüte im Supermarkt nicht aufbekommen
-Sich an der Kasse vordrängeln
-Vergessen, was man holen wollte
-Schaf scheren
-Hummel
 Mücke
 Ameise
-Marienkäfer
+Schmetterling
+Raupe
 Regenwurm
-Raupe wird zum Schmetterling
-Libelle
-Qualle
-Seestern
-Seepferdchen
-Kugelfisch
-Aal
-Orca
-Walross
-Otter
-Biber
-Dachs
+Hai
+Wal
+Delfin
+Fisch
+Krake
+Krabbe
+Seehund
+Kamel
+Nashorn
+Nilpferd
+Wolf
 Fuchs
-Wolf heult den Mond an
-Hirsch in der Brunft
-Elch
-Rentier
-Bison
-Stier in der Arena
-Lama spuckt
-Alpaka
-Panda frisst Bambus
-Tiger
-Gepard
-Hyäne
-Warzenschwein
-Ameisenbär
-Gürteltier
-Stinktier
-Leguan
-Truthahn
-Schwan
-Pelikan
-Möwe klaut Pommes
-Kolibri
-Geier
+Igel
+Eichhörnchen
+Hamster
+Fledermaus
+Eule
 Adler
-Tukan
-Hamster im Laufrad
-Meerschweinchen
-Wellensittich
-Goldfisch im Glas
-Hund schüttelt sich nass
-Katze wirft Glas vom Tisch
-Katze jagt Laserpointer
-Hund jagt eigenen Schwanz
-Kuckucksuhr
+Specht
+Papagei
+Flamingo
+Storch
+Taube
+Strauß
+Faultier
+Skorpion
+Dinosaurier
 Einhorn
 Drache
-Phönix aus der Asche
-Zentaur
-Medusa
-Yeti
-Monster von Loch Ness
-Badminton
-Squash
-Rugby
-American Football
-Lacrosse
-Wasserball
-Turmspringen mit Bauchklatscher
-Kugelstoßen
-Diskuswerfen
-Hammerwerfen
-Weitsprung
-Am Barren turnen
-Rhythmische Sportgymnastik mit Band
-Biathlon
-Skispringen
-Bobfahren
-Langlauf
-Im Schlepplift hinfallen
-Wildwasser-Rafting
-Stand-up-Paddling
-Segeln
-Kitesurfen
-Wasserski
-Apnoetauchen
-Bouldern an der Schlüsselstelle
-Parkour
-Kampf um die Hantelbank
-Laufband ist zu schnell
-Spinning-Kurs
-Zumba
-Klimmzug fast schaffen
-Planken bis zum Zittern
-Springreiten
-Stabile Seitenlage
-Formel-1-Boxenstopp
-Schwalbe im Strafraum
-VAR-Entscheidung
-Rote Karte zeigen
-Trikottausch
-Stadionwelle
-Siegerehrung auf dem Podest
-Gummitwist
-Himmel und Hölle hüpfen
-Blinde Kuh
-Schere, Stein, Papier
-Mikado
-Murmeln spielen
-Dosenwerfen
-Hau den Lukas
-Geisterbahn
-Autoscooter
-Kettenkarussell
-Greifautomat mit Kuscheltier
-Zauberwürfel lösen
-Puzzle, dem ein Teil fehlt
-Beim Monopoly ausrasten
-Jo-Jo
-Diabolo
-Seifenblasen machen
-Kuscheltier in der Waschmaschine
-Wasserbombenschlacht
-Wasserrutsche runter
-Sich nicht vom Dreimeterbrett trauen
-Kissenschlacht
-Dudelsack
-Akkordeon
-Kontrabass
-Saxofon
-Querflöte
-Blockflöte im Schulunterricht
-Panflöte
-Didgeridoo
-Becken im Orchester
+Gitarre
+Klavier
+Schlagzeug
+Geige
+Flöte
+Trompete
+Harfe
 Mundharmonika
-Schallplatte auflegen
-Schuhplattler
-Gangnam Style
-YMCA
-Flamenco
-Line Dance
-Salsa mit zwei linken Füßen
-Schwanensee
-Silent Disco
-Techno im Berliner Club
-Jodeln
-Straßenmusiker
-Goldgräber
-Leuchtturmwärter
-Totengräber
-Metzger
-Bäcker um vier Uhr morgens
-Schneider
-Schuster
-Schmied
-Dachdecker
-Maler und Lackierer
-Elektriker bekommt einen Schlag
-Klempner
-Glasbläser
-Archäologe
-Hebamme
-Optiker
-Physiotherapeut
-Politiker im Wahlkampf
-Papst
-Nonne
-Mönch
-König bei der Krönung
-Gondoliere
-Marktschreier
-Fahrradkurier im Regen
-Lkw-Fahrer
-Croupier
-Wahrsagerin mit Glaskugel
-Yogalehrer
-Synchronsprecher
-Souffleuse
-Kameramann
-Regisseur
+Triangel
+Luftgitarre
+Karaoke
+Dirigent
+DJ
+Friseur
+Koch
+Kellner
+Polizist
+Feuerwehrmann
+Zahnarzt
+Arzt
+Lehrer
+Pilot
+Busfahrer
+Bauarbeiter
+Postbote
+Gärtner
+Maler
+Bäcker
+Bauer
+Tierarzt
+Chirurg
+Astronaut
+Model
+Fotograf
+Detektiv
+Richter
+Soldat
+Seemann
+Rettungsschwimmer
+Boxer
+Tänzer
+Sänger
+Clown
+Zauberer
+König
+Königin
+Prinzessin
+Ritter
+Pirat
+Cowboy
+Ninja
+Räuber
+Dieb
 Spion
-Soldat der Königsgarde
-Matrose
-Kapitän verlässt das sinkende Schiff
-Meteorologe jagt Tornado
-Bombe entschärfen
-Laserschranken überwinden
-Tresor knacken
-Fingerabdrücke nehmen
-Lügendetektor
-Ausbruch aus dem Gefängnis
-Indiana Jones vor der rollenden Kugel
-E.T. nach Hause telefonieren
-Forrest Gump auf der Bank
-Katniss mit Pfeil und Bogen
-Terminator
-Kevin allein zu Haus
-Der Pate
-Sherlock Holmes
-Zorro
-Robin Hood
-Captain America
-Thor hebt seinen Hammer
-Wolverine
-Catwoman
-Joker
-Yoda
-Chewbacca
-Gandalf versperrt den Weg
-Frodo mit dem Ring
-Dobby bekommt eine Socke
-Voldemort
-Elsa lässt es schneien
-Olaf in der Sonne
-Baloo schubbert sich am Baum
-Nemo suchen
-Minions
-SpongeBob
-Homer Simpson
-Garfield
-Tom und Jerry
-Sonic
-Tetris
-Minecraft
-Donkey Kong
-Barbie
-Hänsel und Gretel
-Froschkönig
-Aschenputtel verliert den Schuh
-Rumpelstilzchen
-Dornröschen
-Der gestiefelte Kater
-Schwert aus dem Stein ziehen
-Kleopatra
-Napoleon
-Einstein
-Beethoven
-Neil Armstrong auf dem Mond
-Der Denker
-Der Schrei von Edvard Munch
-Schiefer Turm von Pisa stützen
-Manneken Pis
-Sphinx
-Trojanisches Pferd
-Newton und der Apfel
-Hausarbeit eine Stunde vor Abgabe
-Acht-Uhr-Vorlesung
-Textmarker für jede einzelne Zeile
-Professor schreibt unleserlich an
-Bibliotheksplatz mit Handtuch reservieren
-Lauter Husten in der Bibliothek
-Gruppenarbeit allein machen
-Beamer funktioniert nicht
-Kontostand am Monatsende
-Doktorhut in die Luft werfen
-Zu spät in den Hörsaal schleichen
-Autokorrektur macht Unsinn
-Aus Versehen altes Foto geliked
-Gesichtserkennung klappt nicht
-Handy fällt beim Liegen ins Gesicht
-Kopfhörerkabel entwirren
-USB-Stick dreimal umdrehen
-Captcha mit Ampeln lösen
-Endlos Reels schauen
-In der Videokonferenz ohne Hose
-TikTok-Tanz üben
-Zimmerpflanze ist vertrocknet
-Schimmel im Kühlschrank entdecken
-Mitbewohner isst deinen Joghurt
-Wasserhahn tropft
-Rauchmelder piept nachts
-Schubkarre schieben
-Loch in die Wand bohren
-Wasserwaage benutzen
-Mit dem Hammer auf den Daumen hauen
-Wand streichen und sich einsauen
-Tapete fällt wieder runter
-Spannbettlaken zusammenlegen
-Socke hat keinen Partner
-Pulli zu heiß gewaschen
-Schlafsack in die Hülle stopfen
-Luftmatratze verliert Luft
-Hängematte kippt um
-Klappstuhl bricht zusammen
-Liegestuhl aufbauen
-Regenschirm klappt im Sturm um
-Rolltreppe in die falsche Richtung
-Drehtür nicht erwischen
-Drücken, obwohl Ziehen dransteht
-Zurückwinken, obwohl man nicht gemeint war
-Entgegenkommendem in dieselbe Richtung ausweichen
-Auf Glatteis laufen
-Durch tiefen Schlamm waten
-Im Treibsand versinken
-Gegen den Sturm laufen
-Barfuß über heißen Sand
-In einen Kaktus greifen
-In Brennnesseln fallen
-Zecke entfernen
-Sand in der Badehose
-Vom Rasensprenger erwischt
-Eisscholle bricht
-Vulkanausbruch
-Schiffbrüchiger auf einsamer Insel
-Flaschenpost
-Kompass lesen
-Heißluftballon fahren
-Gleitschirmfliegen
-Tandem fahren
-Einrad fahren
-Segway-Tour
-E-Scooter zu zweit
-Rikscha ziehen
-Turbulenzen im Flugzeug
-Mittelsitz im Flugzeug
-Koffer geht nicht zu
-Nachtbus nach der Party
-Im vollen Zug keinen Sitzplatz haben
-Autoscheibe freikratzen
-Strafzettel an der Windschutzscheibe
-Tanken und auf den Preis schauen
-Motorrad fahren
-Trecker fahren
-Passfoto beim Amt
-Beim Arzt „Aaah“ sagen
-Zahnspange
-Gipsbein mit Krücken
-Beim Sehtest schummeln
-Blutabnahme
-Heuschnupfen
-Lachen unterdrücken
-Heimlich pupsen
-Rülpsen
-Nase juckt, Hände voll
-Bauch einziehen
-Gänsehaut
-Höhenangst
-Platzangst
-Schnarcher im Nebenbett
-Albtraum
-Meditieren, aber abgelenkt sein
-Pokerface
-Fangirl beim Konzert
-Zugabe fordern
-Moshpit
-Festivalbändchen anlegen
-Garderobenmarke verloren
-Vom Türsteher abgewiesen
-Bierdeckelturm bauen
-High Heels zum ersten Mal
-Überraschungsparty
-Geschenk gefällt nicht, aber lächeln
-Geschenk einpacken mit zu wenig Papier
-Sternschnuppe sehen
-Kleeblatt finden
-Bleigießen
-Adventskalender plündern
-Mistelzweig
-Krippenspiel
-Kürbis schnitzen
-Süßes oder Saures
-Sternsinger
-Maibaum aufstellen
-Hochzeitstanz
-Braut über die Schwelle tragen
-Baby wickeln
-Kind im Supermarkt will Süßigkeiten
-Oma kneift in die Wange
-Die Kirche im Dorf lassen
-Die Flinte ins Korn werfen
-Zwischen den Stühlen sitzen
-Jemandem auf der Nase herumtanzen
-Jemandem das Wasser reichen
-Das Handtuch werfen
-Den Teufel an die Wand malen
-Die Beine in die Hand nehmen
-Auf großem Fuß leben
-Perlen vor die Säue werfen
-Alles unter einen Hut bringen
-Die Kuh vom Eis holen
-Eine Leiche im Keller haben
-Aus der Haut fahren
-Lange Finger machen
-Den Ast absägen, auf dem man sitzt
-Ins Gras beißen
-Mit offenen Karten spielen
-Öl ins Feuer gießen
-Um den heißen Brei herumreden
-Ein Brett vor dem Kopf haben
-Schwarzfahren
-Jemandem den Rücken stärken
-Kalte Füße bekommen
-Haare auf den Zähnen haben
-Mit den Wimpern klimpern
-Jemanden um den Finger wickeln
-Sich die Klinke in die Hand geben
-Domino Day
-Zwillinge
-Unsichtbar sein
-Doppelgänger treffen
+Roboter
+Zombie
+Gespenst
+Vampir
+Mumie
+Werwolf
+Hexe
+Engel
+Teufel
+Meerjungfrau
+Riese
+Zwerg
+Superheld
+Weihnachtsmann
+Osterhase
+Baby
+Opa
+Oma
+Batman
+Superman
+Spiderman
+Hulk
+Tarzan
+Dracula
+Pinocchio
+Rapunzel
+Rotkäppchen
+Müde
+Wütend
+Traurig
+Fröhlich
+Verliebt
+Erschrocken
+Ängstlich
+Nervös
+Schüchtern
+Stolz
+Eifersüchtig
+Gelangweilt
+Beleidigt
+Verwirrt
+Betrunken
+Hungrig
+Durstig
+Krank
+Schwanger
+Überrascht
+Angeekelt
+Seekrank
+Kopfschmerzen
+Bauchschmerzen
+Zahnschmerzen
+Muskelkater
+Sonnenbrand
+Mückenstich
+Spritze
+Pflaster
+Krücken
+Rollstuhl
+Banane
+Pizza
+Spaghetti
+Burger
+Eis
+Suppe
+Popcorn
+Zitrone
+Zwiebel
+Apfel
+Kokosnuss
+Wassermelone
+Maiskolben
+Lolli
+Kaugummi
+Zuckerwatte
+Kaffee
+Tee
+Stäbchen
+Zahnbürste
+Regenschirm
+Brille
+Hut
+Krawatte
+Schal
+Handschuhe
+Socken
+Schuhe
+Schnürsenkel
+Reißverschluss
+Gürtel
+Rucksack
+Koffer
+Schlüssel
+Handy
+Kopfhörer
+Fernbedienung
+Wecker
+Uhr
+Spiegel
+Schere
+Hammer
+Säge
+Schraubenzieher
+Leiter
+Besen
+Eimer
+Kerze
+Feuerzeug
+Luftballon
+Seifenblasen
+Geschenk
+Ball
+Puzzle
+Schach
+Würfel
+Kamera
+Fernglas
+Lupe
+Taschenlampe
+Ampel
+Fahrstuhl
+Rolltreppe
+Drehtür
+Tür
+Fenster
+Toilette
+Dusche
+Badewanne
+Bett
+Stuhl
+Waschmaschine
+Mikrowelle
+Toaster
+Mixer
+Ventilator
+Kinderwagen
+Schubkarre
+Flugzeug
+Hubschrauber
+Zug
+Schiff
+Bus
+Traktor
+Rakete
+Achterbahn
+Karussell
+Autoscooter
+Regen
+Schnee
+Gewitter
+Blitz
+Sturm
+Wind
+Sonne
+Erdbeben
+Vulkan
+Schneemann
+Schneeball
+Sandburg
+Welle
+Baum
+Blume
+Kaktus
+Feuer
+Hochzeit
+Heiratsantrag
+Geburtstag
+Halloween
+Weihnachten
+Silvester
+Feuerwerk
+Kissenschlacht
+Gruppenfoto
+Massage
+Marionette
+Statue
+Vogelscheuche
 Spiegelbild
 Schatten
-Echo
-Schwarzes Loch
-Ebbe und Flut
-Sanduhr
-Toaster
-Waschmaschine im Schleudergang
-Saugroboter
-Scheibenwischer
-Kaffeemaschine
-Mikrowelle
-Wackeldackel
-Lavalampe
-Popcorn im Topf
-Spiegelei in der Pfanne
-Luftschlauch-Männchen vor dem Autohaus
-Vogelscheuche
-Windmühle
-Schaufensterpuppe
-Gartenzwerg
+Zeitlupe
+Stau
+Applaus

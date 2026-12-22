@@ -136,6 +136,14 @@ class ContentTest {
         assertEquals((wwe + spicy).size, (wwe + spicy).map { it.lowercase() }.toSet().size)
     }
 
+    @Test fun pantomimeUsesSingleWords() {
+        for (f in listOf(File(assets, "de/pantomime.txt"), File("src/full/assets/de/pantomime_spicy.txt"))) {
+            val words = WordParser.lines(f.readText())
+            assertEquals(words.size, words.toSet().size)
+            words.forEach { w -> assertTrue("${f.name}: $w", w.all { it.isLetter() }) }
+        }
+    }
+
     @Test fun noSeparateHeadsUpPool() {
         for (root in listOf(assets, File("src/full/assets"))) {
             assertFalse("Doppelter Wortpool", File(root, "de/headsup").walk().any { it.isFile })
