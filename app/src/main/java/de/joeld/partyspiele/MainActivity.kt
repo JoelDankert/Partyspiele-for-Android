@@ -1,5 +1,6 @@
 package de.joeld.partyspiele
 
+import androidx.compose.foundation.layout.BoxWithConstraints
 import android.content.pm.ActivityInfo
 import android.hardware.Sensor
 import android.hardware.SensorEvent
@@ -53,6 +54,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.view.WindowCompat
@@ -107,17 +109,17 @@ fun App() {
     }
 }
 
-private class GameInfo(val screen: Screen, val name: String, val tag: String, val emoji: String, val acc: Accent)
+private class GameInfo(val screen: Screen, val name: String, val tag: String, val acc: Accent)
 
 @Composable
 fun Home(onOpen: (Screen) -> Unit) {
     var settings by remember { mutableStateOf(false) }
     val games = listOf(
-        GameInfo(Screen.Imposter, "Imposter", "Einer blufft.", "🕵️", Accents.imposter),
-        GameInfo(Screen.Pantomime, "Pantomime", "Ohne ein Wort.", "🎭", Accents.pantomime),
-        GameInfo(Screen.WerWuerde, "Wer würde eher", "Alle zeigen.", "👉", Accents.wwe),
-        GameInfo(Screen.WerBinIch, "Wer bin ich", "Handy an die Stirn.", "🤔", Accents.wbi),
-        GameInfo(Screen.Bombe, "Bombe", "Weitergeben, bis es knallt.", "💣", Accents.bombe),
+        GameInfo(Screen.Imposter, "Imposter", "Einer blufft.", Accents.imposter),
+        GameInfo(Screen.Pantomime, "Pantomime", "Ohne ein Wort.", Accents.pantomime),
+        GameInfo(Screen.WerWuerde, "Wer würde eher", "Alle zeigen.", Accents.wwe),
+        GameInfo(Screen.WerBinIch, "Wer bin ich", "Handy an die Stirn.", Accents.wbi),
+        GameInfo(Screen.Bombe, "Bombe", "Weitergeben!", Accents.bombe),
     )
     Column(Modifier.fillMaxSize().safeDrawingPadding().padding(horizontal = 20.dp)) {
         Row(
@@ -132,40 +134,38 @@ fun Home(onOpen: (Screen) -> Unit) {
             )
             IconBtn(AppIcons.Tune, "Einstellungen") { settings = true }
         }
-        games.forEachIndexed { i, g ->
-            GameTile(g, Modifier.weight(1f).popIn(i * 70)) { onOpen(g.screen) }
-            Spacer(Modifier.height(14.dp))
+        // A hand of cards: each one covers the lower edge of the card before it.
+        BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().padding(bottom = 16.dp)) {
+            val peek = maxHeight / games.size
+            val title = if (maxWidth < 350.dp) 29.sp else 36.sp
+            games.forEachIndexed { i, g ->
+                GameCard(
+                    g,
+                    title,
+                    Modifier.offset(y = peek * i).height(if (i == games.lastIndex) peek else peek + 28.dp),
+                ) { onOpen(g.screen) }
+            }
         }
     }
     if (settings) SettingsSheet("Einstellungen", { settings = false }) {}
 }
 
 @Composable
-private fun GameTile(g: GameInfo, modifier: Modifier, onClick: () -> Unit) {
+private fun GameCard(g: GameInfo, title: TextUnit, modifier: Modifier, onClick: () -> Unit) {
     Box(
         modifier
             .fillMaxWidth()
             .bouncy(instant = true, onClick = onClick)
-            .clip(RoundedCornerShape(30.dp))
-            .background(g.acc.brush),
+            .background(MaterialTheme.colorScheme.background, CardShape)
+            .padding(top = 3.dp)
+            .playCard(g.acc.fill, Ink)
+            .padding(horizontal = 24.dp, vertical = 20.dp),
     ) {
-        Box(
-            Modifier
-                .size(190.dp)
-                .align(Alignment.TopEnd)
-                .offset(70.dp, (-80).dp)
-                .clip(CircleShape)
-                .background(Color.White.copy(alpha = 0.13f)),
-        )
-        Text(
-            g.emoji,
-            fontSize = 50.sp,
-            modifier = Modifier.align(Alignment.TopEnd).padding(18.dp).graphicsLayer { rotationZ = 10f },
-        )
-        Column(Modifier.align(Alignment.BottomStart).padding(22.dp)) {
-            Text(g.name, color = Color.White, fontSize = 28.sp, fontWeight = FontWeight.Black)
-            Text(g.tag, color = Color.White.copy(alpha = 0.85f), style = MaterialTheme.typography.bodyLarge)
+        Column(Modifier.align(Alignment.TopStart).padding(end = 76.dp)) {
+            Text(g.name, color = Ink, fontSize = title, lineHeight = title * 1.06f, fontWeight = FontWeight.Black, maxLines = 1)
+            Text(g.tag, color = Ink.copy(alpha = 0.8f), style = MaterialTheme.typography.bodyLarge, maxLines = 1)
         }
+        ArtImage(g.acc.art, Ink, g.acc.fill, 62.dp, Modifier.align(Alignment.TopEnd))
     }
 }
 

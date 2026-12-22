@@ -1,5 +1,6 @@
 package de.joeld.partyspiele
 
+import androidx.compose.ui.graphics.graphicsLayer
 import android.os.SystemClock
 import android.os.VibrationEffect
 import androidx.activity.compose.BackHandler
@@ -160,7 +161,7 @@ private fun ImpSetup(acc: Accent, onStart: () -> Unit) {
                 StepperRow("Imposter", Prefs.impCount.value, 1, maxImposters(Prefs.impPlayers.value)) { Prefs.impCount.set(it) }
             }
             Spacer(Modifier.height(24.dp))
-            CategoryChips(cats.map { it.id to "${it.emoji}  ${it.name}" }, sel, acc) { Prefs.impCats.set(it) }
+            CategoryChips(cats.map { it.id to it.name }, sel, acc) { Prefs.impCats.set(it) }
             Spacer(Modifier.height(16.dp))
         }
         BigButton(if (active.isEmpty()) "Kategorie wählen" else "Starten", acc, enabled = active.isNotEmpty(), onClick = onStart)
@@ -182,7 +183,7 @@ fun CategoryChips(items: List<Pair<String, String>>, sel: Set<String>, acc: Acce
         )
         Text(
             if (all) "Keine" else "Alle",
-            color = acc.a,
+            color = acc.text,
             fontWeight = FontWeight.Bold,
             modifier = Modifier.bouncy {
                 onChange(if (all) sel - items.map { it.first }.toSet() else sel + items.map { it.first })
@@ -208,9 +209,18 @@ private fun Dots(n: Int, cur: Int, acc: Accent) {
                 Modifier
                     .size(if (j == cur) 10.dp else 7.dp)
                     .clip(CircleShape)
-                    .background(if (j <= cur) acc.a else MaterialTheme.colorScheme.surfaceContainerHighest),
+                    .background(if (j <= cur) acc.text else MaterialTheme.colorScheme.surfaceContainerHighest),
             )
         }
+    }
+}
+
+/** Printed corner like on a playing card: player number above the game's symbol. */
+@Composable
+private fun CardIndex(n: Int, acc: Accent, modifier: Modifier) {
+    Column(modifier, horizontalAlignment = Alignment.CenterHorizontally) {
+        Text("$n", fontSize = 36.sp, lineHeight = 36.sp, fontWeight = FontWeight.Black, color = acc.text)
+        ArtImage(acc.art, acc.text, MaterialTheme.colorScheme.surfaceContainerLowest, 28.dp)
     }
 }
 
@@ -251,15 +261,15 @@ private fun ImpReveal(r: ImpRound, idx: Int, acc: Accent, onNext: (Int) -> Unit)
                 },
                 front = {
                     Box(
-                        Modifier.fillMaxSize().clip(RoundedCornerShape(32.dp)).background(acc.brush),
+                        Modifier.fillMaxSize().playCard(acc.fill, Ink),
                         contentAlignment = Alignment.Center,
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            Text(if (seen) "🙈" else "👆", fontSize = 72.sp)
-                            Spacer(Modifier.height(12.dp))
+                            ArtImage(acc.art, Ink, acc.fill, 150.dp)
+                            Spacer(Modifier.height(24.dp))
                             Text(
-                                "Gedrückt halten",
-                                color = Color.White,
+                                if (seen) "Nochmal ansehen" else "Gedrückt halten",
+                                color = Ink,
                                 style = MaterialTheme.typography.headlineSmall,
                                 fontWeight = FontWeight.Bold,
                             )
@@ -270,15 +280,16 @@ private fun ImpReveal(r: ImpRound, idx: Int, acc: Accent, onNext: (Int) -> Unit)
                     Box(
                         Modifier
                             .fillMaxSize()
-                            .clip(RoundedCornerShape(32.dp))
-                            .background(MaterialTheme.colorScheme.surfaceContainerHighest)
+                            .playCard(MaterialTheme.colorScheme.surfaceContainerLowest, acc.text)
                             .padding(24.dp),
                         contentAlignment = Alignment.Center,
                     ) {
+                        CardIndex(i + 1, acc, Modifier.align(Alignment.TopStart))
+                        CardIndex(i + 1, acc, Modifier.align(Alignment.BottomEnd).graphicsLayer { rotationZ = 180f })
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
                             if (imp) {
                                 Text("Du bist", style = MaterialTheme.typography.titleLarge)
-                                Text("IMPOSTER", fontSize = 46.sp, fontWeight = FontWeight.Black, color = acc.a)
+                                Text("IMPOSTER", fontSize = 60.sp, fontWeight = FontWeight.Black, color = acc.text)
                                 Spacer(Modifier.height(24.dp))
                                 if (r.showHint) {
                                     Text("Hinweis", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -289,7 +300,7 @@ private fun ImpReveal(r: ImpRound, idx: Int, acc: Accent, onNext: (Int) -> Unit)
                             } else {
                                 Text(r.cat, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 Spacer(Modifier.height(8.dp))
-                                FitText(r.word, Modifier.fillMaxWidth(), maxSize = 40.sp)
+                                FitText(r.word, Modifier.fillMaxWidth(), maxSize = 60.sp)
                             }
                         }
                     }
@@ -314,13 +325,13 @@ private fun ImpPlay(r: ImpRound, acc: Accent, onReveal: () -> Unit) {
     }
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Spacer(Modifier.weight(1f))
-        Text("Spieler", style = MaterialTheme.typography.headlineSmall, modifier = Modifier.popIn(0))
+        Text("Spieler", style = MaterialTheme.typography.headlineSmall)
         Text(
             "${r.starter + 1}",
-            style = MaterialTheme.typography.displayLarge.copy(brush = acc.brush, fontSize = 150.sp, fontWeight = FontWeight.Black),
-            modifier = Modifier.popIn(120),
+            style = MaterialTheme.typography.displayLarge.copy(color = acc.text, fontSize = 190.sp, lineHeight = 190.sp, fontWeight = FontWeight.Black),
+            modifier = Modifier.popIn(),
         )
-        Text("beginnt", style = MaterialTheme.typography.headlineSmall, modifier = Modifier.popIn(240))
+        Text("beginnt", style = MaterialTheme.typography.headlineSmall)
         Spacer(Modifier.weight(1f))
         BigButton("Imposter aufdecken", acc, sound = false, onClick = onReveal)
         Spacer(Modifier.height(12.dp))
@@ -339,9 +350,9 @@ private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: ()
         if (r.troll != TROLL_NONE) {
             Text(
                 "ÜBERRASCHUNG",
-                color = Color.White,
+                color = Ink,
                 fontWeight = FontWeight.Black,
-                modifier = Modifier.popIn(Sfx.DRAMA_HIT_MS).clip(RoundedCornerShape(50)).background(acc.brush)
+                modifier = Modifier.popIn(Sfx.DRAMA_HIT_MS).clip(RoundedCornerShape(6.dp)).background(acc.fill)
                     .padding(horizontal = 16.dp, vertical = 6.dp),
             )
             Spacer(Modifier.height(16.dp))
@@ -354,7 +365,6 @@ private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: ()
                 else -> "Der Imposter war"
             },
             style = MaterialTheme.typography.titleLarge,
-            modifier = Modifier.popIn(0),
         )
         Spacer(Modifier.height(6.dp))
         Text(
@@ -363,7 +373,7 @@ private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: ()
                 r.imposters.isEmpty() -> "keinen Imposter!"
                 else -> r.imposters.sorted().joinToString(" & ") { "Spieler ${it + 1}" }
             },
-            style = MaterialTheme.typography.displaySmall.copy(brush = acc.brush, fontWeight = FontWeight.Black),
+            style = MaterialTheme.typography.displayMedium.copy(color = acc.text, fontWeight = FontWeight.Black),
             textAlign = TextAlign.Center,
             modifier = Modifier.popIn(Sfx.DRAMA_HIT_MS),
         )
@@ -372,9 +382,8 @@ private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: ()
             "Das Wort",
             style = MaterialTheme.typography.labelLarge,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.popIn(900),
         )
-        FitText(r.word, Modifier.fillMaxWidth().popIn(950), maxSize = 34.sp, weight = FontWeight.Bold)
+        FitText(r.word, Modifier.fillMaxWidth(), maxSize = 34.sp, weight = FontWeight.Bold)
         Spacer(Modifier.weight(1f))
         BigButton("Neue Runde", acc, onClick = onAgain)
         Spacer(Modifier.height(10.dp))

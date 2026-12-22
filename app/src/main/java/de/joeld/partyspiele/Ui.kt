@@ -1,5 +1,10 @@
 package de.joeld.partyspiele
 
+import androidx.compose.ui.text.font.FontVariation
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.text.ExperimentalTextApi
+import androidx.compose.foundation.border
 import android.os.Build
 import android.os.SystemClock
 import android.os.VibrationEffect
@@ -133,27 +138,68 @@ fun FitText(
     }
 }
 
-@Composable
-fun AppTheme(content: @Composable () -> Unit) {
-    val dark = isSystemInDarkTheme()
-    val ctx = LocalContext.current
-    val scheme = if (Build.VERSION.SDK_INT >= 31) {
-        if (dark) dynamicDarkColorScheme(ctx) else dynamicLightColorScheme(ctx)
-    } else if (dark) darkColorScheme() else lightColorScheme()
-    MaterialTheme(colorScheme = scheme, typography = Typography(), content = content)
+@OptIn(ExperimentalTextApi::class)
+private fun cut(w: Int, width: Float, optical: Float) = Font(
+    R.font.bricolage,
+    FontWeight(w),
+    variationSettings = FontVariation.Settings(
+        FontVariation.weight(w.coerceAtMost(800)),
+        FontVariation.width(width),
+        FontVariation.Setting("opsz", optical),
+    ),
+)
+
+/** Normal width for reading, condensed poster cut for everything ExtraBold and up. */
+private val Bricolage = FontFamily(
+    cut(400, 100f, 14f), cut(500, 100f, 14f), cut(600, 100f, 14f), cut(700, 100f, 18f),
+    cut(800, 75f, 48f), cut(900, 75f, 48f),
+)
+
+private val AppType = Typography().run {
+    fun TextStyle.f() = copy(fontFamily = Bricolage)
+    copy(
+        displayLarge.f(), displayMedium.f(), displaySmall.f(),
+        headlineLarge.f(), headlineMedium.f(), headlineSmall.f(),
+        titleLarge.f(), titleMedium.f(), titleSmall.f(),
+        bodyLarge.f(), bodyMedium.f(), bodySmall.f(),
+        labelLarge.f(), labelMedium.f(), labelSmall.f(),
+    )
 }
 
-class Accent(val a: Color, val b: Color) {
-    val brush: Brush = Brush.linearGradient(listOf(a, b))
+private val Light = lightColorScheme(
+    primary = Ink, onPrimary = Paper,
+    background = Paper, onBackground = Ink, surface = Paper, onSurface = Ink, onSurfaceVariant = Color(0xFF6B6257),
+    surfaceVariant = Color(0xFFEBE1CF), outline = Color(0xFF8C8172), outlineVariant = Color(0xFFDDD1BC),
+    surfaceContainerLowest = Color(0xFFFFFCF5), surfaceContainerLow = Color(0xFFFFFAF0), surfaceContainer = Color(0xFFF2E9D8),
+    surfaceContainerHigh = Color(0xFFEDE3D0), surfaceContainerHighest = Color(0xFFE6DBC6),
+)
+
+private val Dark = darkColorScheme(
+    primary = Color(0xFFF1E7D6), onPrimary = Ink,
+    background = Color(0xFF1D1A17), onBackground = Color(0xFFF1E7D6), surface = Color(0xFF1D1A17), onSurface = Color(0xFFF1E7D6),
+    onSurfaceVariant = Color(0xFFB8AC9A), surfaceVariant = Color(0xFF3A342E), outline = Color(0xFF8F8475), outlineVariant = Color(0xFF453E36),
+    surfaceContainerLowest = Color(0xFF2C2722), surfaceContainerLow = Color(0xFF27231F), surfaceContainer = Color(0xFF2A2621),
+    surfaceContainerHigh = Color(0xFF342F29), surfaceContainerHighest = Color(0xFF403A33),
+)
+
+@Composable
+fun AppTheme(content: @Composable () -> Unit) {
+    MaterialTheme(colorScheme = if (isSystemInDarkTheme()) Dark else Light, typography = AppType, content = content)
+}
+
+/** One flat pastel per game. [deep] is the same hue, dark enough for text on paper. */
+class Accent(val fill: Color, val deep: Color, val art: Art) {
+    /** Accent-coloured text on the app background. */
+    val text: Color
+        @Composable get() = if (isSystemInDarkTheme()) fill else deep
 }
 
 object Accents {
-    val imposter = Accent(Color(0xFFFF3D6E), Color(0xFF8B3DFF))
-    val pantomime = Accent(Color(0xFFFFA62B), Color(0xFFFF3D7F))
-    val wwe = Accent(Color(0xFF00B8E6), Color(0xFF5B4CF5))
-    val wbi = Accent(Color(0xFF16C784), Color(0xFF0B8FB3))
-    val bombe = Accent(Color(0xFFFF5A36), Color(0xFFB3123F))
-    val all = listOf(bombe, wbi, wwe, imposter, pantomime)
+    val imposter = Accent(Color(0xFFF5B8B1), Color(0xFFA63C35), Art.Imposter)
+    val pantomime = Accent(Color(0xFFF7DE9E), Color(0xFF7D5A0A), Art.Pantomime)
+    val wwe = Accent(Color(0xFFB5D4EE), Color(0xFF2B5F8C), Art.WerWuerde)
+    val wbi = Accent(Color(0xFFBDDFC0), Color(0xFF2E6A45), Art.WerBinIch)
+    val bombe = Accent(Color(0xFFD2C4EC), Color(0xFF5C4692), Art.Bombe)
 }
 
 object AppIcons {
@@ -212,19 +258,19 @@ fun <S> AnimatedContentTransitionScope<S>.phaseSwap(): ContentTransform =
 
 @Composable
 fun BigButton(text: String, acc: Accent, modifier: Modifier = Modifier, enabled: Boolean = true, sound: Boolean = true, onClick: () -> Unit) {
-    val bg = if (enabled) acc.brush else SolidColor(MaterialTheme.colorScheme.surfaceContainerHighest)
+    val cs = MaterialTheme.colorScheme
     Box(
         modifier
             .fillMaxWidth()
             .height(62.dp)
             .bouncy(enabled = enabled, sound = sound, instant = true, onClick = onClick)
-            .clip(RoundedCornerShape(31.dp))
-            .background(bg),
+            .clip(ButtonShape)
+            .background(if (enabled) cs.primary else cs.surfaceContainerHighest),
         contentAlignment = Alignment.Center,
     ) {
         Text(
             text,
-            color = if (enabled) Color.White else MaterialTheme.colorScheme.onSurfaceVariant,
+            color = if (enabled) cs.onPrimary else cs.onSurfaceVariant,
             style = MaterialTheme.typography.titleMedium,
             fontWeight = FontWeight.Bold,
         )
@@ -238,7 +284,7 @@ fun SoftButton(text: String, modifier: Modifier = Modifier, icon: ImageVector? =
             .fillMaxWidth()
             .height(62.dp)
             .bouncy(instant = true, onClick = onClick)
-            .clip(RoundedCornerShape(31.dp))
+            .clip(ButtonShape)
             .background(MaterialTheme.colorScheme.surfaceContainerHigh),
         contentAlignment = Alignment.Center,
     ) {
@@ -270,7 +316,7 @@ fun TopBar(title: String, onBack: () -> Unit, onSettings: (() -> Unit)? = null) 
         Text(
             title,
             style = MaterialTheme.typography.titleLarge,
-            fontWeight = FontWeight.Bold,
+            fontWeight = FontWeight.ExtraBold,
             modifier = Modifier.weight(1f).padding(start = 4.dp),
         )
         if (onSettings != null) IconBtn(AppIcons.Tune, "Einstellungen", onSettings)
@@ -282,7 +328,7 @@ fun Panel(content: @Composable ColumnScope.() -> Unit) {
     Column(
         Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(24.dp))
+            .clip(CardShape)
             .background(MaterialTheme.colorScheme.surfaceContainer)
             .padding(horizontal = 18.dp, vertical = 4.dp),
         content = content,
@@ -291,17 +337,18 @@ fun Panel(content: @Composable ColumnScope.() -> Unit) {
 
 @Composable
 fun Chip(text: String, selected: Boolean, acc: Accent, modifier: Modifier = Modifier, onClick: () -> Unit) {
-    val bg = if (selected) acc.brush else SolidColor(MaterialTheme.colorScheme.surfaceContainerHigh)
+    val cs = MaterialTheme.colorScheme
     Box(
         modifier
             .bouncy(onClick = onClick)
-            .clip(RoundedCornerShape(50))
-            .background(bg)
+            .clip(RoundedCornerShape(10.dp))
+            .background(if (selected) acc.fill else Color.Transparent)
+            .border(1.5.dp, if (selected) acc.fill else cs.outlineVariant, RoundedCornerShape(10.dp))
             .padding(horizontal = 16.dp, vertical = 11.dp),
     ) {
         Text(
             text,
-            color = if (selected) Color.White else MaterialTheme.colorScheme.onSurface,
+            color = if (selected) Ink else cs.onSurfaceVariant,
             style = MaterialTheme.typography.labelLarge,
             fontWeight = FontWeight.SemiBold,
         )
@@ -445,7 +492,7 @@ fun BoxScope.SheetOverlay() {
             Modifier
                 .fillMaxWidth()
                 .heightIn(max = 640.dp)
-                .clip(RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp))
+                .clip(RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp))
                 .background(MaterialTheme.colorScheme.surfaceContainerLow)
                 .noRippleClick { }
                 .navigationBarsPadding()
@@ -552,7 +599,7 @@ fun CountOverlay(finalText: String, finalMs: Long = 900, dim: Boolean = true, on
                 if (x == 0) finalText else "$x",
                 fontSize = if (x == 0) 76.sp else 170.sp,
                 fontWeight = FontWeight.Black,
-                color = Color.White,
+                color = if (dim) Color.White else Ink,
             )
         }
     }

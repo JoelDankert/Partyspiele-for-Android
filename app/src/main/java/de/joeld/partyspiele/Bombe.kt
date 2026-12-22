@@ -102,14 +102,14 @@ fun BombeGame(onExit: () -> Unit) {
 private fun BombReady(acc: Accent, onStart: () -> Unit) {
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Spacer(Modifier.weight(1f))
-        Text("💣", fontSize = 130.sp, modifier = Modifier.popIn())
+        ArtImage(acc.art, acc.text, MaterialTheme.colorScheme.background, 170.dp)
         Spacer(Modifier.height(24.dp))
         Text(
-            "Nenne etwas zur Kategorie und gib das Handy weiter, bevor es knallt.",
+            "Nenne etwas zur Kategorie und gib das Handy weiter.",
             style = MaterialTheme.typography.titleLarge,
             fontWeight = FontWeight.Bold,
             textAlign = TextAlign.Center,
-            modifier = Modifier.padding(horizontal = 12.dp).popIn(90),
+            modifier = Modifier.padding(horizontal = 12.dp),
         )
         Spacer(Modifier.weight(1f))
         BigButton("Zünden", acc, sound = false, onClick = onStart)
@@ -147,14 +147,16 @@ private fun BombRun(category: String, fuse: Long, acc: Accent, onBoom: () -> Uni
     }
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Box(
-            Modifier.weight(1f).fillMaxWidth().clip(RoundedCornerShape(34.dp)).background(acc.brush).padding(24.dp),
+            Modifier.weight(1f).fillMaxWidth().playCard(acc.fill, Ink).padding(24.dp),
         ) {
-            FitText(category, Modifier.fillMaxSize(), maxSize = 46.sp, color = Color.White)
+            FitText(category, Modifier.fillMaxSize(), maxSize = 64.sp, color = Ink)
         }
-        Text(
-            "💣",
-            fontSize = 110.sp,
-            modifier = Modifier.padding(vertical = 28.dp).graphicsLayer {
+        ArtImage(
+            acc.art,
+            acc.text,
+            MaterialTheme.colorScheme.background,
+            130.dp,
+            Modifier.padding(vertical = 28.dp).graphicsLayer {
                 val k = 1f + 0.22f * kick.value
                 scaleX = k
                 scaleY = k
@@ -181,10 +183,11 @@ private fun BombBoom(category: String, acc: Accent, onNext: () -> Unit) {
     Box(Modifier.fillMaxSize().graphicsLayer { translationX = shake.value * 26.dp.toPx() }) {
         Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Spacer(Modifier.weight(1f))
-            Text("💥", fontSize = 130.sp, modifier = Modifier.popIn())
+            ArtImage(Art.Boom, acc.text, Color.Transparent, 170.dp, Modifier.popIn())
+            Spacer(Modifier.height(12.dp))
             Text(
                 "BUMM!",
-                style = MaterialTheme.typography.displayLarge.copy(brush = acc.brush, fontWeight = FontWeight.Black),
+                style = MaterialTheme.typography.displayLarge.copy(color = acc.text, fontSize = 84.sp, lineHeight = 88.sp, fontWeight = FontWeight.Black),
                 modifier = Modifier.popIn(60),
             )
             Spacer(Modifier.height(8.dp))
@@ -193,7 +196,6 @@ private fun BombBoom(category: String, acc: Accent, onNext: () -> Unit) {
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
                 textAlign = TextAlign.Center,
-                modifier = Modifier.popIn(200),
             )
             Spacer(Modifier.height(24.dp))
             Text(
@@ -201,7 +203,6 @@ private fun BombBoom(category: String, acc: Accent, onNext: () -> Unit) {
                 style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 textAlign = TextAlign.Center,
-                modifier = Modifier.popIn(300),
             )
             Spacer(Modifier.weight(1f))
             BigButton("Nächste Runde", acc, enabled = ready, sound = false, onClick = onNext)

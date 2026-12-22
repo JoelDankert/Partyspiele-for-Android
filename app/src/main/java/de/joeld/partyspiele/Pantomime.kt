@@ -93,9 +93,8 @@ fun PantomimeGame(onExit: () -> Unit) {
                         "Dein Begriff",
                         style = MaterialTheme.typography.titleMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.popIn(),
                     )
-                    FitText(chosen, Modifier.weight(1f).fillMaxWidth().popIn(80), maxSize = 64.sp, minSize = 22.sp)
+                    FitText(chosen, Modifier.weight(1f).fillMaxWidth(), maxSize = 84.sp, minSize = 22.sp)
                     BigButton("Weiter zum Timer", acc) { phase = PP.Timer }
                     Spacer(Modifier.height(12.dp))
                 }
@@ -141,14 +140,12 @@ private fun PanChoose(
                     Modifier
                         .weight(1f)
                         .fillMaxWidth()
-                        .popIn(i * 90)
                         .bouncy { onPick(w) }
-                        .clip(RoundedCornerShape(28.dp))
-                        .background(acc.brush)
+                        .playCard(acc.fill, Ink)
                         .padding(20.dp),
                     contentAlignment = Alignment.Center,
                 ) {
-                    FitText(w, Modifier.fillMaxSize(), maxSize = 30.sp, color = Color.White)
+                    FitText(w, Modifier.fillMaxSize(), maxSize = 40.sp, color = Ink)
                 }
             }
             Spacer(Modifier.height(12.dp))
@@ -224,7 +221,7 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
     Box(
         Modifier
             .fillMaxSize()
-            .background(Color(0xFF17111C))
+            .background(Paper)
             .noRippleClick {
                 if (finished) return@noRippleClick
                 if (!running) {
@@ -244,31 +241,31 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
                 .fillMaxWidth()
                 .fillMaxHeight(if (running) frac else 1f)
                 .align(Alignment.BottomCenter)
-                .background(acc.brush),
+                .background(acc.fill),
         )
         Box(Modifier.fillMaxSize().background(Color(0xFFFF1744).copy(alpha = flash.value)))
         if (!running) {
             Column(Modifier.align(Alignment.Center).padding(32.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                 Box(
-                    Modifier.size(150.dp).popIn().clip(CircleShape).background(Color.White.copy(alpha = 0.25f)),
+                    Modifier.size(150.dp).clip(CircleShape).background(Ink),
                     contentAlignment = Alignment.Center,
-                ) { Icon(AppIcons.Play, "Start", tint = Color.White, modifier = Modifier.size(84.dp)) }
+                ) { Icon(AppIcons.Play, "Start", tint = acc.fill, modifier = Modifier.size(84.dp)) }
                 Spacer(Modifier.height(24.dp))
                 Text(
                     "Tippe irgendwo, um den Timer zu starten",
-                    color = Color.White,
+                    color = Ink,
                     style = MaterialTheme.typography.headlineSmall,
                     fontWeight = FontWeight.Black,
                     textAlign = TextAlign.Center,
                 )
                 Spacer(Modifier.height(8.dp))
-                Text("$secs Sekunden", color = Color.White.copy(alpha = 0.8f), style = MaterialTheme.typography.titleMedium)
+                Text("$secs Sekunden", color = Ink.copy(alpha = 0.8f), style = MaterialTheme.typography.titleMedium)
             }
         } else {
             Text(
                 "$secs",
-                color = Color.White,
-                fontSize = 170.sp,
+                color = Ink,
+                fontSize = 220.sp,
                 fontWeight = FontWeight.Black,
                 modifier = Modifier.align(Alignment.Center).graphicsLayer {
                     val k = 1f + 0.45f * kick.value
@@ -283,7 +280,7 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
             )
             Text(
                 "Tippen = erraten",
-                color = Color.White.copy(alpha = 0.85f),
+                color = Ink.copy(alpha = 0.85f),
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.Bold,
                 modifier = Modifier.align(Alignment.BottomCenter).safeDrawingPadding().padding(bottom = 28.dp),
@@ -296,18 +293,16 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
 private fun PanDone(modifier: Modifier, guessed: Boolean, usedMs: Long, word: String, acc: Accent, onNext: () -> Unit) {
     Column(modifier.fillMaxWidth().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Spacer(Modifier.weight(1f))
-        Text(if (guessed) "🎉" else "⏰", fontSize = 88.sp, modifier = Modifier.popIn())
         Text(
             if (guessed) "Erraten!" else "Zeit um!",
-            style = MaterialTheme.typography.displayMedium.copy(brush = acc.brush, fontWeight = FontWeight.Black),
-            modifier = Modifier.popIn(100),
+            style = MaterialTheme.typography.displayLarge.copy(color = acc.text, fontSize = 76.sp, lineHeight = 80.sp, fontWeight = FontWeight.Black),
+            modifier = Modifier.popIn(),
         )
         if (guessed) {
             Text(
                 "in ${(usedMs + 500) / 1000} Sekunden",
                 style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.popIn(180),
             )
         }
         Spacer(Modifier.height(28.dp))
@@ -315,9 +310,8 @@ private fun PanDone(modifier: Modifier, guessed: Boolean, usedMs: Long, word: St
             "Begriff",
             style = MaterialTheme.typography.labelLarge,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.popIn(260),
         )
-        FitText(word, Modifier.fillMaxWidth().popIn(300), maxSize = 32.sp, weight = FontWeight.Bold)
+        FitText(word, Modifier.fillMaxWidth(), maxSize = 32.sp, weight = FontWeight.Bold)
         Spacer(Modifier.weight(1f))
         BigButton("Nächste Runde", acc, onClick = onNext)
         Spacer(Modifier.height(12.dp))

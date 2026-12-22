@@ -64,8 +64,8 @@ import kotlin.math.roundToInt
 
 private enum class HP { Decks, Ready, Play, Result }
 
-private val Green = Color(0xFF12B76A)
-private val Orange = Color(0xFFF79009)
+private val Green = Color(0xFF7CCB95)
+private val Orange = Color(0xFFF5B56E)
 
 @Composable
 fun WerBinIchGame(onExit: () -> Unit) {
@@ -121,7 +121,7 @@ private fun WbiSetup(acc: Accent, onStart: () -> Unit) {
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp)) {
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState())) {
             Spacer(Modifier.height(8.dp))
-            CategoryChips(Words.headsUp.map { it.id to "${it.emoji}  ${it.name}" }, sel, acc) { Prefs.wbiCats.set(it) }
+            CategoryChips(Words.headsUp.map { it.id to it.name }, sel, acc) { Prefs.wbiCats.set(it) }
             Spacer(Modifier.height(16.dp))
         }
         BigButton(if (active.isEmpty()) "Kategorie wählen" else "Starten", acc, enabled = active.isNotEmpty(), onClick = onStart)
@@ -143,14 +143,14 @@ private fun HeadsReady(acc: Accent, onGo: () -> Unit) {
             }
         }
     }
-    Box(Modifier.fillMaxSize().background(acc.brush), contentAlignment = Alignment.Center) {
+    Box(Modifier.fillMaxSize().background(acc.fill), contentAlignment = Alignment.Center) {
         if (counting) {
             CountOverlay("Los!", finalMs = 450, dim = false, onDone = onGo)
         } else {
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                Text("📱", fontSize = 64.sp)
-                Spacer(Modifier.height(12.dp))
-                Text("An die Stirn halten", color = Color.White, fontSize = 36.sp, fontWeight = FontWeight.Black)
+                ArtImage(acc.art, Ink, acc.fill, 110.dp)
+                Spacer(Modifier.height(16.dp))
+                Text("An die Stirn halten", color = Ink, fontSize = 48.sp, fontWeight = FontWeight.Black)
             }
         }
     }
@@ -206,21 +206,21 @@ private fun HeadsPlay(deck: Deck, acc: Accent, onResult: (String, Boolean) -> Un
         else -> word
     }
     val secs = ((rem + 999) / 1000).toInt()
-    Box(Modifier.fillMaxSize().background(acc.brush)) {
+    Box(Modifier.fillMaxSize().background(acc.fill)) {
         Box(Modifier.fillMaxSize().background(overlay))
         Row(
             Modifier.align(Alignment.TopStart).padding(start = 80.dp, top = 16.dp).height(48.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Box(Modifier.size(28.dp).clip(CircleShape).background(Color.White), contentAlignment = Alignment.Center) {
-                Icon(AppIcons.Check, "Erraten", tint = Green, modifier = Modifier.size(20.dp))
+            Box(Modifier.size(28.dp).clip(CircleShape).background(Ink), contentAlignment = Alignment.Center) {
+                Icon(AppIcons.Check, "Erraten", tint = acc.fill, modifier = Modifier.size(20.dp))
             }
             Spacer(Modifier.width(10.dp))
-            Text("$score", color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Black)
+            Text("$score", color = Ink, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Black)
         }
         Text(
             "$secs",
-            color = if (secs <= 5) Color(0xFFFFE066) else Color.White,
+            color = if (secs <= 5) Color(0xFFA32A22) else Ink,
             style = MaterialTheme.typography.headlineMedium,
             fontWeight = FontWeight.Black,
             modifier = Modifier.align(Alignment.TopEnd).padding(28.dp),
@@ -231,7 +231,7 @@ private fun HeadsPlay(deck: Deck, acc: Accent, onResult: (String, Boolean) -> Un
             transitionSpec = { (scaleIn(spring(0.5f, 500f), initialScale = 0.6f) + fadeIn()) togetherWith fadeOut(tween(80)) },
             label = "word",
         ) { s ->
-            FitText(s, Modifier.fillMaxSize(), maxSize = 84.sp, minSize = 24.sp, color = Color.White)
+            FitText(s, Modifier.fillMaxSize(), maxSize = 120.sp, minSize = 24.sp, color = Ink)
         }
     }
 }
@@ -249,7 +249,7 @@ private fun HeadsResult(results: List<Pair<String, Boolean>>, acc: Accent, onAga
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
                 "${anim.value.roundToInt()}",
-                style = MaterialTheme.typography.displayLarge.copy(brush = acc.brush, fontSize = 120.sp, fontWeight = FontWeight.Black),
+                style = MaterialTheme.typography.displayLarge.copy(color = acc.text, fontSize = 130.sp, lineHeight = 130.sp, fontWeight = FontWeight.Black),
             )
             Text(
                 if (score == 1) "Begriff erraten" else "Begriffe erraten",
@@ -266,7 +266,7 @@ private fun HeadsResult(results: List<Pair<String, Boolean>>, acc: Accent, onAga
                 Row(
                     Modifier
                         .fillMaxWidth()
-                        .clip(RoundedCornerShape(16.dp))
+                        .clip(ButtonShape)
                         .background(MaterialTheme.colorScheme.surfaceContainer)
                         .padding(horizontal = 16.dp, vertical = 12.dp),
                     verticalAlignment = Alignment.CenterVertically,
@@ -278,7 +278,7 @@ private fun HeadsResult(results: List<Pair<String, Boolean>>, acc: Accent, onAga
                         Icon(
                             if (ok) AppIcons.Check else AppIcons.Close,
                             if (ok) "Erraten" else "Übersprungen",
-                            tint = Color.White,
+                            tint = Ink,
                             modifier = Modifier.size(18.dp),
                         )
                     }
@@ -298,7 +298,7 @@ private fun HeadsResult(results: List<Pair<String, Boolean>>, acc: Accent, onAga
     }
 }
 
-/** White back arrow over the full-screen landscape game. */
+/** Back arrow over the full-screen landscape game. */
 @Composable
 private fun BoxScope.OverlayBack(onBack: () -> Unit) {
     Box(
@@ -308,7 +308,7 @@ private fun BoxScope.OverlayBack(onBack: () -> Unit) {
             .size(48.dp)
             .bouncy(onClick = onBack)
             .clip(CircleShape)
-            .background(Color.White.copy(alpha = 0.22f)),
+            .background(Ink.copy(alpha = 0.1f)),
         contentAlignment = Alignment.Center,
-    ) { Icon(AppIcons.Back, "Zurück", tint = Color.White) }
+    ) { Icon(AppIcons.Back, "Zurück", tint = Ink) }
 }

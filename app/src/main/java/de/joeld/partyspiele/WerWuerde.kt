@@ -133,7 +133,7 @@ fun WerWuerdeGame(onExit: () -> Unit) {
                     Modifier
                         .size(62.dp)
                         .bouncy(enabled = pos > 0, sound = false) { prev() }
-                        .clip(CircleShape)
+                        .clip(ButtonShape)
                         .background(MaterialTheme.colorScheme.surfaceContainerHigh)
                         .graphicsLayer { alpha = if (pos > 0) 1f else 0.35f },
                     contentAlignment = Alignment.Center,
@@ -154,14 +154,14 @@ fun WerWuerdeGame(onExit: () -> Unit) {
 
 @Composable
 private fun QuestionCard(q: String, acc: Accent, modifier: Modifier) {
-    Box(modifier.clip(RoundedCornerShape(34.dp)).background(acc.brush).padding(28.dp)) {
+    Box(modifier.playCard(acc.fill, Ink).padding(28.dp)) {
         Text(
             "Wer würde eher …",
-            color = Color.White.copy(alpha = 0.8f),
+            color = Ink.copy(alpha = 0.8f),
             style = MaterialTheme.typography.titleMedium,
             fontWeight = FontWeight.SemiBold,
             modifier = Modifier.align(Alignment.TopStart),
         )
-        FitText(q, Modifier.fillMaxSize().padding(top = 36.dp), maxSize = 31.sp, color = Color.White, weight = FontWeight.ExtraBold)
+        FitText(q, Modifier.fillMaxSize().padding(top = 36.dp), maxSize = 44.sp, color = Ink, weight = FontWeight.ExtraBold)
     }
 }
