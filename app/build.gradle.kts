@@ -16,8 +16,8 @@ android {
         applicationId = "de.joeld.partyspiele"
         minSdk = 29
         targetSdk = 36
-        versionCode = 20
-        versionName = "2.3"
+        versionCode = 21
+        versionName = "2.4"
     }
     signingConfigs {
         create("release") {
@@ -31,7 +31,8 @@ android {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
-            signingConfig = signingConfigs.getByName("release")
+            // Without the private key (e.g. a fresh clone) the release APK is built unsigned.
+            if (signPass.exists()) signingConfig = signingConfigs.getByName("release")
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }

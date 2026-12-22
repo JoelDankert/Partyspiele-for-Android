@@ -78,7 +78,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-enum class Screen { Home, Imposter, Pantomime, WerWuerde, WerBinIch, Bombe }
+enum class Screen { Home, Imposter, Pantomime, WerWuerde, WerBinIch, Bombe, Support }
 
 @Composable
 fun App() {
@@ -107,6 +107,7 @@ fun App() {
                 Screen.WerWuerde -> WerWuerdeGame(home)
                 Screen.WerBinIch -> WerBinIchGame(home)
                 Screen.Bombe -> BombeGame(home)
+                Screen.Support -> SupportScreen(home)
             }
         }
         SheetOverlay()
@@ -143,6 +144,7 @@ fun Home(onOpen: (Screen) -> Unit) {
                 fontWeight = FontWeight.Black,
                 modifier = Modifier.weight(1f),
             )
+            IconBtn(AppIcons.Heart, "Unterstützen", Accents.imposter.text) { onOpen(Screen.Support) }
             IconBtn(AppIcons.Tune, "Einstellungen") { settings = true }
         }
         // A hand of cards: each one covers the one before; the last runs off the screen.

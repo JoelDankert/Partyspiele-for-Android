@@ -234,6 +234,7 @@ object AppIcons {
     val Refresh = icon("refresh", "M17.65,6.35C16.2,4.9 14.21,4 12,4c-4.42,0 -7.99,3.58 -7.99,8s3.57,8 7.99,8c3.73,0 6.84,-2.55 7.73,-6h-2.08c-0.82,2.33 -3.04,4 -5.65,4 -3.31,0 -6,-2.69 -6,-6s2.69,-6 6,-6c1.66,0 3.14,0.69 4.22,1.78L13,11h7V4l-2.35,2.35z")
     val Check = icon("check", "M9 16.17L5.53 12.7c-.39-.39-1.02-.39-1.41 0-.39.39-.39 1.02 0 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71c.39-.39.39-1.02 0-1.41-.39-.39-1.02-.39-1.41 0L9 16.17z")
     val Close = icon("close", "M18.3 5.71c-.39-.39-1.02-.39-1.41 0L12 10.59 7.11 5.7c-.39-.39-1.02-.39-1.41 0-.39.39-.39 1.02 0 1.41L10.59 12 5.7 16.89c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0L12 13.41l4.89 4.89c.39.39 1.02.39 1.41 0 .39-.39.39-1.02 0-1.41L13.41 12l4.89-4.89c.38-.38.38-1.02 0-1.4z")
+    val Heart = icon("heart", "M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z")
     val Play = icon("play", "M8,5v14l11,-7z")
 }
 
@@ -320,11 +321,11 @@ fun SoftButton(text: String, modifier: Modifier = Modifier, icon: ImageVector? =
 }
 
 @Composable
-fun IconBtn(icon: ImageVector, desc: String, onClick: () -> Unit) {
+fun IconBtn(icon: ImageVector, desc: String, tint: Color = MaterialTheme.colorScheme.onSurface, onClick: () -> Unit) {
     Box(
         Modifier.size(48.dp).clip(CircleShape).bouncy(instant = true, onClick = onClick),
         contentAlignment = Alignment.Center,
-    ) { Icon(icon, desc, tint = MaterialTheme.colorScheme.onSurface) }
+    ) { Icon(icon, desc, tint = tint) }
 }
 
 @Composable
@@ -333,14 +334,14 @@ fun TopBar(title: String, onBack: () -> Unit, onSettings: (() -> Unit)? = null) 
         Modifier.fillMaxWidth().height(64.dp).padding(horizontal = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        IconBtn(AppIcons.Back, "Zurück", onBack)
+        IconBtn(AppIcons.Back, "Zurück", onClick = onBack)
         Text(
             title,
             style = MaterialTheme.typography.titleLarge,
             fontWeight = FontWeight.ExtraBold,
             modifier = Modifier.weight(1f).padding(start = 4.dp),
         )
-        if (onSettings != null) IconBtn(AppIcons.Tune, "Einstellungen", onSettings)
+        if (onSettings != null) IconBtn(AppIcons.Tune, "Einstellungen", onClick = onSettings)
     }
 }
 
