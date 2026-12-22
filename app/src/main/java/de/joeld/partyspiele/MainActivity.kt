@@ -79,7 +79,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-enum class Screen { Home, Imposter, Pantomime, WerWuerde, WerBinIch, Bombe, Support }
+enum class Screen { Home, Imposter, Pantomime, WerWuerde, WerBinIch, Bombe, Werwolf, Support }
 
 @Composable
 fun App() {
@@ -108,6 +108,7 @@ fun App() {
                 Screen.WerWuerde -> WerWuerdeGame(home)
                 Screen.WerBinIch -> WerBinIchGame(home)
                 Screen.Bombe -> BombeGame(home)
+                Screen.Werwolf -> WerwolfGame(home)
                 Screen.Support -> SupportScreen(home)
             }
         }
@@ -127,6 +128,7 @@ fun Home(onOpen: (Screen) -> Unit) {
         GameInfo(Screen.WerWuerde, tr(R.string.g_wwe), tr(R.string.tag_wwe), Accents.wwe),
         GameInfo(Screen.WerBinIch, tr(R.string.g_wbi), tr(R.string.tag_wbi), Accents.wbi),
         GameInfo(Screen.Bombe, tr(R.string.g_bomb), tr(R.string.tag_bomb), Accents.bombe),
+        GameInfo(Screen.Werwolf, tr(R.string.wolf_title), tr(R.string.wolf_tagline), Accents.wolf),
     )
     val safe = WindowInsets.safeDrawing
     val navBottom = safe.asPaddingValues().calculateBottomPadding()
