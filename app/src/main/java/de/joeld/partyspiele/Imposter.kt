@@ -228,30 +228,6 @@ private fun CardIndex(n: Int, acc: Accent, modifier: Modifier) {
 
 @Composable
 private fun ImpReveal(r: ImpRound, idx: Int, acc: Accent, onNext: (Int) -> Unit) {
-    SecretReveal(r.players, idx, acc, onNext) { i ->
-        val imp = i in r.imposters
-        if (imp) {
-            Text(tr(R.string.you_are), style = MaterialTheme.typography.titleLarge)
-            FitText(tr(R.string.imposter_caps), Modifier.fillMaxWidth(), maxSize = 60.sp, color = acc.text)
-            Spacer(Modifier.height(24.dp))
-            if (r.showHint) {
-                Text(tr(R.string.hint), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                FitText(r.hint, Modifier.fillMaxWidth(), maxSize = 30.sp, weight = FontWeight.Bold)
-            } else {
-                Text(tr(R.string.no_hint), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            }
-        } else {
-            if (Prefs.impShowCat.value) {
-                Text(r.cat, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                Spacer(Modifier.height(8.dp))
-            }
-            FitText(r.word, Modifier.fillMaxWidth(), maxSize = 60.sp)
-        }
-    }
-}
-
-@Composable
-fun SecretReveal(players: Int, idx: Int, acc: Accent, onNext: (Int) -> Unit, secret: @Composable (Int) -> Unit) {
     AnimatedContent(
         idx,
         transitionSpec = {
@@ -262,10 +238,11 @@ fun SecretReveal(players: Int, idx: Int, acc: Accent, onNext: (Int) -> Unit, sec
     ) { i ->
         var seen by remember { mutableStateOf(false) }
         var held by remember { mutableStateOf(false) }
+        val imp = i in r.imposters
         Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Text(tr(R.string.player_n, i + 1), style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Black)
             Spacer(Modifier.height(10.dp))
-            Dots(players, i, acc)
+            Dots(r.players, i, acc)
             Spacer(Modifier.height(20.dp))
             FlipCard(
                 held,
@@ -313,14 +290,30 @@ fun SecretReveal(players: Int, idx: Int, acc: Accent, onNext: (Int) -> Unit, sec
                         CardIndex(i + 1, acc, Modifier.align(Alignment.TopStart))
                         CardIndex(i + 1, acc, Modifier.align(Alignment.BottomEnd).graphicsLayer { rotationZ = 180f })
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            secret(i)
+                            if (imp) {
+                                Text(tr(R.string.you_are), style = MaterialTheme.typography.titleLarge)
+                                FitText(tr(R.string.imposter_caps), Modifier.fillMaxWidth(), maxSize = 60.sp, color = acc.text)
+                                Spacer(Modifier.height(24.dp))
+                                if (r.showHint) {
+                                    Text(tr(R.string.hint), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                    FitText(r.hint, Modifier.fillMaxWidth(), maxSize = 30.sp, weight = FontWeight.Bold)
+                                } else {
+                                    Text(tr(R.string.no_hint), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                }
+                            } else {
+                                if (Prefs.impShowCat.value) {
+                                    Text(r.cat, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                    Spacer(Modifier.height(8.dp))
+                                }
+                                FitText(r.word, Modifier.fillMaxWidth(), maxSize = 60.sp)
+                            }
                         }
                     }
                 },
             )
             Spacer(Modifier.height(20.dp))
             BigButton(
-                if (i < players - 1) tr(R.string.to_player, i + 2) else tr(R.string.all_ready),
+                if (i < r.players - 1) tr(R.string.to_player, i + 2) else tr(R.string.all_ready),
                 acc,
                 enabled = seen && !held,
             ) { onNext(i) }

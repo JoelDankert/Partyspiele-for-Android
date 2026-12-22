@@ -223,7 +223,6 @@ object Accents {
     val pantomime = Accent(Color(0xFFF7DE9E), Color(0xFF7D5A0A), Art.Pantomime)
     val wwe = Accent(Color(0xFFB5D4EE), Color(0xFF2B5F8C), Art.WerWuerde)
     val wbi = Accent(Color(0xFFBDDFC0), Color(0xFF2E6A45), Art.WerBinIch)
-    val wolf = Accent(Color(0xFFBDDDD3), Color(0xFF235C4E), Art.Wolf)
     val bombe = Accent(Color(0xFFD2C4EC), Color(0xFF5C4692), Art.Bombe)
 }
 
@@ -283,7 +282,7 @@ fun <S> AnimatedContentTransitionScope<S>.phaseSwap(): ContentTransform =
     (fadeIn(tween(240, 80)) + scaleIn(tween(260, 80), initialScale = 0.94f)) togetherWith fadeOut(tween(90))
 
 @Composable
-fun BigButton(text: String, acc: Accent, modifier: Modifier = Modifier, enabled: Boolean = true, sound: Boolean = true, picked: Boolean? = null, onClick: () -> Unit) {
+fun BigButton(text: String, acc: Accent, modifier: Modifier = Modifier, enabled: Boolean = true, sound: Boolean = true, onClick: () -> Unit) {
     val cs = MaterialTheme.colorScheme
     Box(
         modifier
@@ -291,22 +290,12 @@ fun BigButton(text: String, acc: Accent, modifier: Modifier = Modifier, enabled:
             .height(62.dp)
             .bouncy(enabled = enabled, sound = sound, instant = true, onClick = onClick)
             .clip(ButtonShape)
-            .background(when {
-                !enabled -> cs.surfaceContainerHighest
-                picked == true -> acc.text
-                picked == false -> acc.fill
-                else -> cs.primary
-            }),
+            .background(if (enabled) cs.primary else cs.surfaceContainerHighest),
         contentAlignment = Alignment.Center,
     ) {
         Text(
             text,
-            color = when {
-                !enabled -> cs.onSurfaceVariant
-                picked == true -> Color.White
-                picked == false -> Ink
-                else -> cs.onPrimary
-            },
+            color = if (enabled) cs.onPrimary else cs.onSurfaceVariant,
             style = MaterialTheme.typography.titleMedium,
             fontWeight = FontWeight.Bold,
         )

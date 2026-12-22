@@ -16,8 +16,8 @@ android {
         applicationId = "de.joeld.partyspiele"
         minSdk = 29
         targetSdk = 36
-        versionCode = 26
-        versionName = "2.9"
+        versionCode = 27
+        versionName = "2.10"
     }
     signingConfigs {
         create("release") {

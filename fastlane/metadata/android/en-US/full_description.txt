@@ -1,11 +1,10 @@
-Partyspiele puts six party games on one phone. Nobody else needs to install anything, you just pass the phone around. The app and all of its words are available in English, German, Spanish, French, Italian, Polish and Brazilian Portuguese.
+Partyspiele puts five party games on one phone. Nobody else needs to install anything, you just pass the phone around. The app and all of its words are available in English, German, Spanish, French, Italian, Polish and Brazilian Portuguese.
 
 * Imposter: everyone sees the word, except the imposter, who has to bluff. With an optional hint word, several imposters and surprise rounds.
 * Charades: pick a term, act it out and beat the timer.
 * Most Likely To: "who would be more likely to ..." questions with an optional 3-2-1 countdown.
 * Who Am I: hold the phone to your forehead, tilt it down for correct and up to skip.
 * Bomb: name something that fits the category and pass the phone on before it blows up.
-* Werewolf: secret roles, night actions, discussion and voting without a timer.
 
 Thousands of words in selectable categories. Terms do not repeat until all of them have been used, even after a restart.
 
