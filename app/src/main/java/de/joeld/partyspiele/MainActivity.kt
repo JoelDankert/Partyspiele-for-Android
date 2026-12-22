@@ -169,12 +169,12 @@ private fun GameTile(g: GameInfo, modifier: Modifier, onClick: () -> Unit) {
     }
 }
 
-/** Forces landscape and hides system bars while composed. */
+/** Locks one fixed landscape direction (no sensor flipping) and hides system bars while composed. */
 @Composable
 fun LandscapeImmersive() {
     val act = LocalActivity.current ?: return
     DisposableEffect(Unit) {
-        act.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+        act.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE
         val c = WindowCompat.getInsetsController(act.window, act.window.decorView)
         c.systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
         c.hide(WindowInsetsCompat.Type.systemBars())
