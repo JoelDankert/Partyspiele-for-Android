@@ -56,15 +56,10 @@
     <string name="the_word">Das Wort</string>
     <string name="new_round">Neue Runde</string>
     <string name="to_setup">Zur Auswahl</string>
-    <string name="your_term">Dein Begriff</string>
-    <string name="pick_term">Wähle einen Begriff</string>
-    <string name="to_timer">Weiter zum Timer</string>
     <string name="time">Zeit</string>
     <string name="spicy_terms">18+ Begriffe</string>
-    <string name="term_count">Begriffe zur Auswahl</string>
-    <string name="new_terms">Neue Begriffe</string>
-    <string name="tap_to_start">Tippe irgendwo, um den Timer zu starten</string>
-    <string name="n_seconds">%d Sekunden</string>
+    <string name="new_terms">Anderes Wort</string>
+    <string name="tap_to_start">Tippen startet den Timer</string>
     <string name="tap_guessed">Tippen = erraten</string>
     <string name="guessed">Erraten!</string>
     <string name="time_up">Zeit um!</string>

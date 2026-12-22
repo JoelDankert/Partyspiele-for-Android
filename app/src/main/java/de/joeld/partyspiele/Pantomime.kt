@@ -23,16 +23,11 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -40,7 +35,6 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.font.FontWeight
@@ -50,63 +44,48 @@ import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
-private enum class PP { Choose, Show, Timer, Done }
+private enum class PP { Word, Timer, Done }
 
-private fun draw3(): List<String> {
-    val pool = if (Prefs.panSpicy.value) Words.pantomime + Words.pantomimeSpicy else Words.pantomime
-    val n = Prefs.panWords.value.coerceIn(1, 5)
-    val out = mutableListOf<String>()
-    var guard = 0
-    while (out.size < n && out.size < pool.size && guard++ < 50) {
-        val w = Draw.pick("pan", pool)
-        if (w !in out) out += w
-    }
-    return out
-}
+private fun drawWord(): String =
+    Draw.pick("pan", if (Prefs.panSpicy.value) Words.pantomime + Words.pantomimeSpicy else Words.pantomime)
 
 @Composable
 fun PantomimeGame(onExit: () -> Unit) {
     val acc = Accents.pantomime
-    var phase by remember { mutableStateOf(PP.Choose) }
-    var options by remember { mutableStateOf(draw3()) }
-    var chosen by remember { mutableStateOf("") }
+    var phase by remember { mutableStateOf(PP.Word) }
+    var word by remember { mutableStateOf(drawWord()) }
     var guessed by remember { mutableStateOf(false) }
     var usedMs by remember { mutableLongStateOf(0L) }
     var settings by remember { mutableStateOf(false) }
     fun reset() {
-        options = draw3()
-        phase = PP.Choose
+        word = drawWord()
+        phase = PP.Word
     }
-    val wordCount = Prefs.panWords.value
-    LaunchedEffect(wordCount) { if (phase == PP.Choose && options.size != wordCount) options = draw3() }
-    BackHandler(phase != PP.Choose) { if (phase == PP.Show) phase = PP.Choose else reset() }
+    BackHandler(phase != PP.Word) { if (phase == PP.Timer) phase = PP.Word else reset() }
 
     AnimatedContent(phase, Modifier.fillMaxSize(), transitionSpec = { phaseSwap() }, label = "pan") { p ->
         when (p) {
-            PP.Choose -> Column(Modifier.fillMaxSize().safeDrawingPadding()) {
+            PP.Word -> Column(
+                Modifier.fillMaxSize().noRippleClick {
+                    if (phase != PP.Word) return@noRippleClick
+                    Sfx.play(Sfx.S.GO)
+                    Sfx.haptic(VibrationEffect.EFFECT_HEAVY_CLICK)
+                    phase = PP.Timer
+                }.safeDrawingPadding(),
+            ) {
                 TopBar(tr(R.string.g_pantomime), onExit) { settings = true }
-                PanChoose(
-                    options,
-                    acc,
-                    Modifier.weight(1f),
-                    onPick = { chosen = it; phase = PP.Show },
-                    onReroll = { options = draw3() },
-                )
-            }
-            PP.Show -> Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-                TopBar(tr(R.string.g_pantomime), { phase = PP.Choose })
                 Column(Modifier.weight(1f).padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text(
-                        tr(R.string.your_term),
-                        style = MaterialTheme.typography.titleMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                    Spacer(Modifier.height(12.dp))
                     Box(Modifier.weight(1f).fillMaxWidth().playCard(acc.fill, Ink).padding(24.dp)) {
-                        FitText(chosen, Modifier.fillMaxSize(), maxSize = 84.sp, minSize = 22.sp, color = Ink)
+                        FitText(word, Modifier.fillMaxSize(), maxSize = 84.sp, minSize = 22.sp, color = Ink)
                     }
-                    Spacer(Modifier.height(20.dp))
-                    BigButton(tr(R.string.to_timer), acc) { phase = PP.Timer }
+                    Text(
+                        tr(R.string.tap_to_start),
+                        Modifier.padding(vertical = 18.dp),
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.Bold,
+                        textAlign = TextAlign.Center,
+                    )
+                    SoftButton(tr(R.string.new_terms), icon = AppIcons.Refresh, onClick = { word = drawWord() })
                     Spacer(Modifier.height(12.dp))
                 }
             }
@@ -117,7 +96,7 @@ fun PantomimeGame(onExit: () -> Unit) {
             }
             PP.Done -> Column(Modifier.fillMaxSize().safeDrawingPadding()) {
                 TopBar(tr(R.string.g_pantomime), onExit) { settings = true }
-                PanDone(Modifier.weight(1f), guessed, usedMs, chosen, acc) { reset() }
+                PanDone(Modifier.weight(1f), guessed, usedMs, word, acc) { reset() }
             }
         }
     }
@@ -125,44 +104,7 @@ fun PantomimeGame(onExit: () -> Unit) {
         SettingsSheet(tr(R.string.g_pantomime), { settings = false }) {
             StepperRow(tr(R.string.time), Prefs.panTime.value, 15, 180, 15, { "$it s" }) { Prefs.panTime.set(it) }
             if (Words.pantomimeSpicy.isNotEmpty()) SwitchRow(tr(R.string.spicy_terms), Prefs.panSpicy.value) { Prefs.panSpicy.set(it) }
-            StepperRow(tr(R.string.term_count), Prefs.panWords.value, 1, 5) { Prefs.panWords.set(it) }
         }
-    }
-}
-
-@Composable
-private fun PanChoose(
-    options: List<String>,
-    acc: Accent,
-    modifier: Modifier,
-    onPick: (String) -> Unit,
-    onReroll: () -> Unit,
-) {
-    Column(modifier.fillMaxWidth().padding(horizontal = 20.dp)) {
-        Text(
-            if (options.size == 1) tr(R.string.your_term) else tr(R.string.pick_term),
-            style = MaterialTheme.typography.headlineSmall,
-            fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(bottom = 14.dp),
-        )
-        options.forEachIndexed { i, w ->
-            key(w) {
-                Box(
-                    Modifier
-                        .weight(1f)
-                        .fillMaxWidth()
-                        .bouncy { onPick(w) }
-                        .playCard(acc.fill, Ink)
-                        .padding(20.dp),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    FitText(w, Modifier.fillMaxSize(), maxSize = 40.sp, color = Ink)
-                }
-            }
-            Spacer(Modifier.height(12.dp))
-        }
-        SoftButton(tr(R.string.new_terms), icon = AppIcons.Refresh, onClick = onReroll)
-        Spacer(Modifier.height(12.dp))
     }
 }
 
@@ -170,7 +112,6 @@ private fun PanChoose(
 @Composable
 private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
     val total = Prefs.panTime.value * 1000L
-    var running by remember { mutableStateOf(false) }
     var finished by remember { mutableStateOf(false) }
     val kick = remember { Animatable(0f) }
     val wobble = remember { Animatable(0f) }
@@ -201,7 +142,7 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
 
     val rem = countdown(
         total,
-        running && !finished,
+        !finished,
         Unit,
         onSecond = { s ->
             if (s in 1..10) {
@@ -218,8 +159,8 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
     val frac = rem.toFloat() / total
     val secs = ((rem + 999) / 1000).toInt()
     // Every tick the number flips in; in the last 10 seconds it does a full spin.
-    LaunchedEffect(secs, running) {
-        if (!running || finished) return@LaunchedEffect
+    LaunchedEffect(secs) {
+        if (finished) return@LaunchedEffect
         if (secs <= 10) {
             spin.snapTo(360f)
             spin.animateTo(0f, spring(0.6f, 260f))
@@ -234,70 +175,46 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
             .noRippleClick {
-                if (finished) return@noRippleClick
-                if (!running) {
-                    running = true
-                    Sfx.play(Sfx.S.GO)
-                    Sfx.haptic(VibrationEffect.EFFECT_HEAVY_CLICK)
-                } else {
-                    finished = true
-                    Sfx.play(Sfx.S.WIN)
-                    Sfx.haptic(VibrationEffect.EFFECT_HEAVY_CLICK)
-                    onEnd(true, total - rem)
-                }
+                // The start tap may be a double tap; that is not a guess yet.
+                if (finished || total - rem < 700) return@noRippleClick
+                finished = true
+                Sfx.play(Sfx.S.WIN)
+                Sfx.haptic(VibrationEffect.EFFECT_HEAVY_CLICK)
+                onEnd(true, total - rem)
             },
     ) {
         Box(
             Modifier
                 .fillMaxWidth()
-                .fillMaxHeight(if (running) frac else 1f)
+                .fillMaxHeight(frac)
                 .align(Alignment.BottomCenter)
                 .background(acc.fill),
         )
         Box(Modifier.fillMaxSize().background(Color(0xFFFF1744).copy(alpha = flash.value)))
-        if (!running) {
-            Column(Modifier.align(Alignment.Center).padding(32.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                Box(
-                    Modifier.size(150.dp).clip(CircleShape).background(Ink),
-                    contentAlignment = Alignment.Center,
-                ) { Icon(AppIcons.Play, tr(R.string.start), tint = acc.fill, modifier = Modifier.size(84.dp)) }
-                Spacer(Modifier.height(24.dp))
-                Text(
-                    tr(R.string.tap_to_start),
-                    color = Ink,
-                    style = MaterialTheme.typography.headlineSmall,
-                    fontWeight = FontWeight.Black,
-                    textAlign = TextAlign.Center,
-                )
-                Spacer(Modifier.height(8.dp))
-                Text(tr(R.string.n_seconds, secs), color = Ink.copy(alpha = 0.8f), style = MaterialTheme.typography.titleMedium)
-            }
-        } else {
-            // Same ink everywhere; the outline in the timer colour carries it over the empty part.
-            OutlinedText(
-                "$secs",
-                acc.fill,
-                28.dp,
-                TextStyle(fontSize = 220.sp, fontWeight = FontWeight.Black),
-                Modifier.align(Alignment.Center).graphicsLayer {
-                    val k = 1f + 0.45f * kick.value
-                    scaleX = k
-                    scaleY = k
-                    cameraDistance = 16f * density
-                    rotationX = flip.value
-                    rotationY = spin.value
-                    rotationZ = wobble.value
-                    translationX = wobble.value * 3f
-                },
-            )
-            OutlinedText(
-                tr(R.string.tap_guessed),
-                acc.fill,
-                10.dp,
-                MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
-                Modifier.align(Alignment.BottomCenter).safeDrawingPadding().padding(bottom = 28.dp),
-            )
-        }
+        // Same ink everywhere; the outline in the timer colour carries it over the empty part.
+        OutlinedText(
+            "$secs",
+            acc.fill,
+            28.dp,
+            TextStyle(fontSize = 220.sp, fontWeight = FontWeight.Black),
+            Modifier.align(Alignment.Center).graphicsLayer {
+                val k = 1f + 0.45f * kick.value
+                scaleX = k
+                scaleY = k
+                cameraDistance = 16f * density
+                rotationX = flip.value
+                rotationY = spin.value
+                rotationZ = wobble.value
+                translationX = wobble.value * 3f
+            },
+        )
+        OutlinedText(
+            tr(R.string.tap_guessed),
+            acc.fill,
+            10.dp,
+            MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+            Modifier.align(Alignment.BottomCenter).safeDrawingPadding().padding(bottom = 28.dp),
+        )
     }
 }
 
