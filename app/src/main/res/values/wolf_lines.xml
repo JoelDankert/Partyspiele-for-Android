@@ -9,7 +9,7 @@
         <item>Die Hexe schläft wieder ein.</item>
         <item>Es wird Morgen. Alle öffnen die Augen.</item>
         <item>Besprecht, wer verdächtig ist. Wenn ihr fertig seid, startet die Abstimmung.</item>
-        <item>Stimmt jetzt gleichzeitig ab. Tragt die Stimmen ein und bestätigt das Ergebnis.</item>
+        <item>Stimmt jetzt gleichzeitig ab. Tippt dann an, wer ausscheidet, oder überspringt.</item>
         <item>Der Jäger scheidet aus. Wähle eine Person, die du mitnimmst.</item>
         <item>Die Abstimmung ist vorbei. Wenn ihr bereit seid, startet die nächste Nacht.</item>
         <item>Das Spiel ist vorbei. Schaut euch das Ergebnis an.</item>
@@ -22,7 +22,7 @@
         <item>Zum Vorlesen wechseln</item>
         <item>Amor erwacht. Wähle zwei Personen, die sich verlieben, und bestätige.</item>
         <item>Amor schläft wieder ein.</item>
-        <item>Alle nehmen das Handy nacheinander und prüfen heimlich, ob sie verliebt sind. Danach schließen alle die Augen.</item>
+        <item>Wer angetippt wurde, wacht jetzt auf. Schaut euch an, ihr seid verliebt.</item>
         <item>Die Verliebten gewinnen gemeinsam.</item>
         <item>Amor</item>
         <item>Verbinde in der ersten Nacht zwei Spieler. Stirbt einer, stirbt auch der andere.</item>
@@ -30,6 +30,8 @@
         <item>Nicht verliebt</item>
         <item>Beide bestätigen</item>
         <item>Vorlesen ohne Sprachausgabe</item>
+        <item>Amor, geh leise herum und tippe die beiden Verliebten an.</item>
+        <item>Die Verliebten schlafen wieder ein.</item>
     </string-array>
     <string name="wolf_role_cupid">Amor</string>
     <string name="wolf_desc_cupid">Verbinde in der ersten Nacht zwei Spieler. Stirbt einer, stirbt auch der andere.</string>

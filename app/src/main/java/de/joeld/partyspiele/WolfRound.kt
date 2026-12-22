@@ -7,7 +7,7 @@ enum class WolfPhase { MATCH, PAIR, SEER, WOLVES, HEAL, POISON, DAWN, DISCUSS, V
 enum class WolfWinner { VILLAGE, WOLVES, LOVERS, DRAW }
 
 /** A round for one moderator; player IDs are zero-based indices into [roles]. */
-class WolfRound(roles: List<WolfRole>, private val runoff: Boolean = false, private val parity: Boolean = false) {
+class WolfRound(roles: List<WolfRole>, private val parity: Boolean = false) {
     val roles: List<WolfRole> = roles.toList()
     var alive: Set<Int> = this.roles.indices.toSet()
         private set
@@ -34,7 +34,6 @@ class WolfRound(roles: List<WolfRole>, private val runoff: Boolean = false, priv
     var poisonAvailable: Boolean = WolfRole.WITCH in this.roles
         private set
     private var healed = false
-    private var runoffTargets: List<Int>? = null
     private val pendingHunters = ArrayDeque<Int>()
     private var afterHunter = DAWN
     val hunter: Int? get() = pendingHunters.firstOrNull()
@@ -50,8 +49,7 @@ class WolfRound(roles: List<WolfRole>, private val runoff: Boolean = false, priv
             SEER -> alive.filter { roles[it] != WolfRole.SEER }
             WOLVES -> alive.filter { roles[it] != WolfRole.WOLF }
             HEAL -> listOfNotNull(victim)
-            VOTE -> runoffTargets?.toList() ?: alive.toList()
-            POISON, HUNTER -> alive.toList()
+            VOTE, POISON, HUNTER -> alive.toList()
             else -> emptyList()
         }
 
@@ -110,18 +108,11 @@ class WolfRound(roles: List<WolfRole>, private val runoff: Boolean = false, priv
         }
     }
 
-    fun vote(tally: Map<Int, Int>) {
+    /** The group votes in person; [target] is the result, null if nobody leaves. */
+    fun vote(target: Int?) {
         check(phase == VOTE)
-        val candidates = targets
-        require(tally.all { (target, count) -> target in candidates && count >= 0 })
-        val highest = tally.values.maxOrNull() ?: 0
-        val leaders = if (highest > 0) candidates.filter { tally[it] == highest } else emptyList()
-        if (runoff && runoffTargets == null && leaders.size > 1) {
-            runoffTargets = leaders
-            return
-        }
-        runoffTargets = null
-        resolve(if (leaders.size == 1) leaders else emptyList(), NIGHT_READY)
+        require(target == null || target in targets)
+        resolve(listOfNotNull(target), NIGHT_READY)
     }
 
     private fun nightOpening(): WolfPhase = if (hasLiving(WolfRole.SEER)) SEER else WOLVES

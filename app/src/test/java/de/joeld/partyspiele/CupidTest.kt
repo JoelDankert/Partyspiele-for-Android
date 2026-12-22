@@ -11,18 +11,34 @@ class CupidTest {
         assertThrows(IllegalArgumentException::class.java) { r.link(0,0) }
         r.link(0,2)
         assertEquals(2,r.partner(0)); assertNull(r.partner(1))
-        r.next(); r.attack(4); r.next(); r.next(); r.vote(emptyMap()); r.next()
+        r.next(); r.attack(4); r.next(); r.next(); r.vote(null); r.next()
         assertEquals(WOLVES,r.phase)
         r.attack(0); assertEquals(setOf(0,2),r.eliminated.toSet())
     }
     @Test fun mixedPairWinsAlone() {
         val r = WolfRound(listOf(CUPID, WOLF, VILLAGER, VILLAGER), parity = true)
-        r.link(0,1); r.next(); r.attack(2); r.next(); r.next(); r.vote(mapOf(3 to 3))
+        r.link(0,1); r.next(); r.attack(2); r.next(); r.next(); r.vote(3)
         assertEquals(WolfWinner.LOVERS,r.winner)
     }
     @Test fun simultaneousDeathDoesNotDoubleCount() {
         val r = WolfRound(listOf(CUPID,WOLF,WITCH,VILLAGER,VILLAGER))
         r.link(0,4); r.next(); r.attack(4); r.heal(false); r.poison(0)
         assertEquals(2,r.eliminated.size)
+    }
+    @Test fun nightDeathsAreAnnounced() {
+        assertEquals(listOf(6, 7, NOBODY_DIED), cues(POISON, DAWN))
+        assertEquals(listOf(4, 7, 103, 205), cues(WOLVES, DAWN, listOf(2, 4)))
+        assertEquals(listOf(4, 7, 101, 10), cues(WOLVES, WolfPhase.HUNTER, listOf(0)))
+        assertEquals(listOf(208), cues(WolfPhase.HUNTER, DAWN, listOf(7)))
+        for (n in listOf(NOBODY_DIED) + (1..20).flatMap { listOf(DIED_NIGHT + it, DIED_ALSO + it) })
+            assertTrue("$n", java.io.File("src/main/assets/de/narrator/$n.ogg").length() > 5000)
+    }
+
+    @Test fun loversAreTappedThenWakeWhileCupidSleeps() {
+        assertEquals(listOf(0, 20), cues(null, MATCH))
+        assertEquals(listOf(30, 21, 22, 31), cues(MATCH, PAIR))
+        assertEquals(listOf(1), cues(PAIR, WolfPhase.SEER))
+        assertEquals(listOf(3), cues(PAIR, WOLVES))
+        for (cue in cues(MATCH, PAIR)) assertTrue(java.io.File("src/main/assets/de/narrator/$cue.ogg").isFile)
     }
 }

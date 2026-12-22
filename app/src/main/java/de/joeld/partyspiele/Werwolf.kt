@@ -56,7 +56,6 @@ fun WerwolfGame(onExit: () -> Unit) {
     var players by rememberSaveable { mutableIntStateOf(8) }
     var wolves by rememberSaveable { mutableIntStateOf(2) }
     var enabled by rememberSaveable { mutableIntStateOf(7) }
-    var runoff by rememberSaveable { mutableStateOf(false) }
     var parity by rememberSaveable { mutableStateOf(false) }
     var settings by remember { mutableStateOf(false) }
     val prefs = androidx.compose.ui.platform.LocalContext.current.getSharedPreferences("wolf", 0)
@@ -82,7 +81,7 @@ fun WerwolfGame(onExit: () -> Unit) {
         val selected = specials.filterIndexed { i, _ -> enabled and (1 shl i) != 0 }
         val deck = List(wolves) { WolfRole.WOLF } + selected +
             List(players - wolves - selected.size) { WolfRole.VILLAGER }
-        round = WolfRound(deck.shuffled(), runoff, parity)
+        round = WolfRound(deck.shuffled(), parity)
         dealt = 0
         started = false
         previous = null
@@ -120,7 +119,6 @@ fun WerwolfGame(onExit: () -> Unit) {
                         Text(roleName(specials[i]), color = color, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                     }
                 }
-                SwitchRow(tr(R.string.wolf_runoff), runoff) { runoff = it }
                 SwitchRow(tr(R.string.wolf_parity), parity) { parity = it }
                 val villagers = players - wolves - Integer.bitCount(enabled)
                 Text(tr(R.string.wolf_villagers_remaining, villagers), style = MaterialTheme.typography.bodyMedium)
@@ -143,10 +141,12 @@ fun WerwolfGame(onExit: () -> Unit) {
             }
         } else key(revision) {
             val phase = remember { r.phase }
-            val prompts = remember { cues(previous, phase).map { if (it == 12 && r.winner == WolfWinner.LOVERS) 23 else it } }
+            val prompts = remember { cues(previous, phase, r.eliminated).map { if (it == 12 && r.winner == WolfWinner.LOVERS) 23 else it } }
             var step by remember { mutableIntStateOf(0) }
             val manual = !spoken || muted
-            fun advance() {
+            // A tap and the end of a clip can coincide; only the first one counts.
+            fun advance(from: Int) {
+                if (step != from) return
                 step++
                 if (step >= prompts.size) { complete = revision; previous = phase }
             }
@@ -156,28 +156,32 @@ fun WerwolfGame(onExit: () -> Unit) {
                 else if (!manual && step < prompts.size) {
                     val cue = prompts[step]
                     if (voice.say(cue)) {
-                        kotlinx.coroutines.delay(if (cue == 0) 3000L else if (cue in listOf(2,4,6)) 1900L else 300L)
-                        advance()
+                        kotlinx.coroutines.delay(pauseAfter(cue))
+                        advance(step)
                     } else muted = true
                 }
             }
             var selected by remember { mutableStateOf<Int?>(null) }
             if (complete != revision && step < prompts.size) {
-                WolfPage({ if (manual) BigButton(lines[18], acc, sound = false) { advance() } }) {
-                    WolfCard(if (prompts[step] <= 6 || prompts[step] in 20..22) tr(R.string.wolf_night, r.night) else title, lines[prompts[step]])
+                val now = step
+                val cue = prompts[now]
+                WolfPage({
+                    if (manual) BigButton(lines[18], acc, sound = false) { advance(now) }
+                    else Text(tr(R.string.wolf_tap_skip), Modifier.fillMaxWidth().padding(bottom = 12.dp), textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }, onTap = { advance(now) }) {
+                    WolfCard(
+                        if (cue <= 6 || cue in 20..22 || cue in 30..31) tr(R.string.wolf_night, r.night) else if (cue >= NOBODY_DIED) tr(R.string.wolf_day, r.night) else title,
+                        when {
+                            cue > DIED_ALSO -> tr(R.string.wolf_died_also, cue - DIED_ALSO)
+                            cue > DIED_NIGHT -> tr(R.string.wolf_died_night, cue - DIED_NIGHT)
+                            cue == NOBODY_DIED -> tr(R.string.wolf_no_death)
+                            else -> lines[cue]
+                        },
+                    )
                     if (muted) Text(lines[17])
                 }
             } else if (phase == WolfPhase.PAIR) {
-                var index by remember { mutableIntStateOf(0) }
-                SecretReveal(r.roles.size, index, acc, { i ->
-                    if (i == index) {
-                        if (i == r.roles.lastIndex) { r.next(); changed() } else index++
-                    }
-                }) { i ->
-                    val partner = r.partner(i)
-                    FitText(if (partner == null) lines[27] else lines[26], Modifier.fillMaxWidth(), maxSize = 34.sp)
-                    if (partner != null) FitText(tr(R.string.player_n, partner + 1), Modifier.fillMaxWidth(), maxSize = 44.sp, color = acc.text)
-                }
+                LaunchedEffect(Unit) { r.next(); changed() }
             } else when (phase) {
                 WolfPhase.PAIR -> Unit
                 WolfPhase.MATCH -> {
@@ -224,17 +228,12 @@ fun WerwolfGame(onExit: () -> Unit) {
                 WolfPhase.DISCUSS -> WolfPage({ BigButton(tr(R.string.wolf_to_vote), acc) { r.next(); changed() } }) {
                     WolfCard(tr(R.string.wolf_discuss), tr(R.string.wolf_discuss_hint))
                 }
-                WolfPhase.VOTE -> {
-                    val tally = remember { mutableStateMapOf<Int, Int>() }
-                    val remaining = r.alive.size - tally.values.sum()
-                    WolfPage({ BigButton(tr(R.string.wolf_confirm_vote), acc, enabled = remaining == 0) { r.vote(tally.toMap()); changed() } }) {
-                        Prompt(tr(if (r.targets.size < r.alive.size) R.string.wolf_runoff_title else R.string.wolf_votes))
-                        Text(tr(R.string.wolf_vote_hint), textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                        r.targets.forEach { i ->
-                            val votes = tally[i] ?: 0
-                            StepperRow(tr(R.string.player_n, i + 1), votes, 0, votes + remaining) { tally[i] = it }
-                        }
-                    }
+                WolfPhase.VOTE -> WolfPage({
+                    BigButton(tr(R.string.wolf_confirm_target), acc, enabled = selected != null) { r.vote(selected); changed() }
+                    SoftButton(tr(R.string.wolf_skip)) { r.vote(null); changed() }
+                }) {
+                    Prompt(tr(R.string.wolf_votes))
+                    PlayerPicker(r.targets, setOfNotNull(selected)) { selected = if (selected == it) null else it }
                 }
                 WolfPhase.NIGHT_READY -> WolfPage({ BigButton(tr(R.string.wolf_next_night), acc) { deaths = emptyList(); r.next(); changed() } }) {
                     WolfCard(tr(R.string.wolf_day, r.night), "")
@@ -268,8 +267,8 @@ fun WerwolfGame(onExit: () -> Unit) {
 
 /** Scrolling content with the actions fixed at the bottom, like in the other games. */
 @Composable
-private fun WolfPage(actions: @Composable ColumnScope.() -> Unit, content: @Composable ColumnScope.() -> Unit) {
-    Column(Modifier.fillMaxSize().padding(horizontal = 20.dp)) {
+private fun WolfPage(actions: @Composable ColumnScope.() -> Unit, onTap: (() -> Unit)? = null, content: @Composable ColumnScope.() -> Unit) {
+    Column(Modifier.fillMaxSize().then(if (onTap != null) Modifier.noRippleClick(onTap) else Modifier).padding(horizontal = 20.dp)) {
         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp), horizontalAlignment = Alignment.CenterHorizontally, content = content)
         Column(Modifier.padding(top = 8.dp, bottom = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp), content = actions)
