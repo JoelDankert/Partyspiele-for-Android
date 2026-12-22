@@ -109,7 +109,11 @@ fun PantomimeGame(onExit: () -> Unit) {
                     Spacer(Modifier.height(12.dp))
                 }
             }
-            PP.Timer -> if (Prefs.panStopwatch.value) PanStopwatch(acc, words) { ms ->
+            PP.Timer -> if (Prefs.panSmall.value) PanSmall(acc, words) { g, ms ->
+                guessed = g
+                usedMs = ms
+                phase = PP.Done
+            } else if (Prefs.panStopwatch.value) PanStopwatch(acc, words) { ms ->
                 guessed = true
                 usedMs = ms
                 phase = PP.Done
@@ -127,6 +131,7 @@ fun PantomimeGame(onExit: () -> Unit) {
     if (settings) {
         SettingsSheet(tr(R.string.g_pantomime), { settings = false }) {
             ChoiceRow(tr(R.string.difficulty), listOf(tr(R.string.easy), tr(R.string.medium), tr(R.string.hard)), Prefs.panLevel.value) { Prefs.panLevel.set(it) }
+            SwitchRow(tr(R.string.small_timer), Prefs.panSmall.value) { Prefs.panSmall.set(it) }
             SwitchRow(tr(R.string.stopwatch), Prefs.panStopwatch.value) { Prefs.panStopwatch.set(it) }
             if (!Prefs.panStopwatch.value) StepperRow(tr(R.string.time), Prefs.panTime.value, 15, 180, 15, { "$it s" }) { Prefs.panTime.set(it) }
             if (Words.pantomimeSpicy.isNotEmpty()) SwitchRow(tr(R.string.spicy_terms), Prefs.panSpicy.value) { Prefs.panSpicy.set(it) }
@@ -240,10 +245,78 @@ private fun PanTimer(acc: Accent, words: List<String>, onEnd: (Boolean, Long) ->
             tr(R.string.tap_guessed),
             acc.fill,
             10.dp,
-            MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+            MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold, textAlign = TextAlign.Center),
             Modifier.align(Alignment.BottomCenter).safeDrawingPadding().padding(bottom = 28.dp),
         )
         if (peek) Peek(words, acc)
+    }
+}
+
+private fun clock(secs: Int): String =
+    if (secs < 60) "$secs" else "${secs / 60}:${(secs % 60).toString().padStart(2, '0')}"
+
+/** The terms stay visible; the clock (timer or stopwatch) is a card of its own below them. */
+@Composable
+private fun PanSmall(acc: Accent, words: List<String>, onEnd: (Boolean, Long) -> Unit) {
+    val watch = remember { Prefs.panStopwatch.value }
+    val total = remember { Prefs.panTime.value * 1000L }
+    val start = remember { SystemClock.elapsedRealtime() }
+    var finished by remember { mutableStateOf(false) }
+    var up by remember { mutableStateOf(0) }
+    val kick = remember { Animatable(0f) }
+    val scope = rememberCoroutineScope()
+    val rem = countdown(total, !watch && !finished, Unit, onSecond = { s ->
+        if (s in 1..10) {
+            Sfx.play(Sfx.S.TICK, 1f, 1f + (10 - s) * 0.08f)
+            Sfx.haptic(if (s <= 3) VibrationEffect.EFFECT_HEAVY_CLICK else VibrationEffect.EFFECT_TICK)
+            scope.launch { kick.snapTo(1f); kick.animateTo(0f, spring(0.3f, 320f)) }
+        }
+    }) {
+        finished = true
+        Sfx.play(Sfx.S.END)
+        Sfx.long()
+        onEnd(false, total)
+    }
+    if (watch) LaunchedEffect(finished) {
+        while (!finished) {
+            val ms = SystemClock.elapsedRealtime() - start
+            up = (ms / 1000).toInt()
+            delay(1000 - ms % 1000)
+        }
+    }
+    Column(
+        Modifier.fillMaxSize().noRippleClick {
+            val ms = SystemClock.elapsedRealtime() - start
+            // The start tap may be a double tap; that is not a guess yet.
+            if (finished || ms < 700) return@noRippleClick
+            finished = true
+            Sfx.play(Sfx.S.WIN)
+            Sfx.haptic(VibrationEffect.EFFECT_HEAVY_CLICK)
+            onEnd(true, ms.coerceAtMost(if (watch) ms else total))
+        }.safeDrawingPadding().padding(horizontal = 20.dp, vertical = 12.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        WordCards(words, acc, Modifier.weight(1f))
+        Spacer(Modifier.height(12.dp))
+        val cs = MaterialTheme.colorScheme
+        Box(Modifier.fillMaxWidth().height(120.dp).playCard(cs.surfaceContainerHigh, cs.onSurface), contentAlignment = Alignment.Center) {
+            Text(
+                clock(if (watch) up else ((rem + 999) / 1000).toInt()),
+                Modifier.graphicsLayer { val k = 1f + 0.25f * kick.value; scaleX = k; scaleY = k },
+                color = cs.onSurface,
+                fontSize = 68.sp,
+                lineHeight = 72.sp,
+                fontWeight = FontWeight.Black,
+                maxLines = 1,
+            )
+        }
+        Text(
+            tr(R.string.tap_guessed_small),
+            Modifier.padding(vertical = 14.dp),
+            style = MaterialTheme.typography.titleMedium,
+            fontWeight = FontWeight.Bold,
+            textAlign = TextAlign.Center,
+        )
     }
 }
 
@@ -279,7 +352,7 @@ private fun PanStopwatch(acc: Accent, words: List<String>, onEnd: (Long) -> Unit
         },
     ) {
         Text(
-            if (secs < 60) "$secs" else "${secs / 60}:${(secs % 60).toString().padStart(2, '0')}",
+            clock(secs),
             Modifier.align(Alignment.Center).graphicsLayer { cameraDistance = 16f * density; rotationX = flip.value },
             color = Ink,
             fontSize = if (secs < 60) 220.sp else if (secs < 600) 150.sp else 115.sp,
@@ -293,6 +366,7 @@ private fun PanStopwatch(acc: Accent, words: List<String>, onEnd: (Long) -> Unit
             color = Ink,
             style = MaterialTheme.typography.titleMedium,
             fontWeight = FontWeight.Bold,
+            textAlign = TextAlign.Center,
         )
         if (peek) Peek(words, acc)
     }

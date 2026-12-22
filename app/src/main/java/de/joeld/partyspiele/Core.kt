@@ -227,6 +227,7 @@ object Prefs {
     val trollExtra = I("troll_extra", 10)
     val panTime = I("pan_time", 60)
     val panWords = I("pan_words", 3)
+    val panSmall = B("pan_small", false)
     val panStopwatch = B("pan_stopwatch", false)
     /** 0 = easy, 1 = medium, 2 = hard; each level includes the ones below. */
     val panLevel = I("pan_level", 0)
@@ -251,7 +252,7 @@ object Prefs {
         val seen = c.applicationContext.getSharedPreferences("seen", Context.MODE_PRIVATE)
         Draw.load = { seen.getStringSet(it, null).orEmpty() }
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
-        listOf(sound, vibe, impHint, wweCount, impTroll, panStopwatch, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
+        listOf(sound, vibe, impHint, wweCount, impTroll, panSmall, panStopwatch, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
         listOf(impPlayers, impCount, panTime, panWords, panLevel, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme, wolfPlayers, wolfCount, wolfRoles).forEach { it.load() }
     }
 

@@ -102,4 +102,6 @@
     <string name="easy">Leicht</string>
     <string name="medium">Mittel</string>
     <string name="hard">Schwer</string>
+    <string name="small_timer">Kleiner Timer</string>
+    <string name="tap_guessed_small">Tippen = erraten</string>
 </resources>
