@@ -83,6 +83,13 @@ import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.TextUnit
 import kotlinx.coroutines.delay
+import androidx.activity.compose.BackHandler
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
 
 /**
  * Centered text that shrinks until every single word fits on one line (no mid-word breaks)
@@ -368,20 +375,60 @@ fun SwitchRow(label: String, checked: Boolean, onChange: (Boolean) -> Unit) {
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
+class SheetSpec(val title: String, val onDismiss: () -> Unit, val content: @Composable ColumnScope.() -> Unit)
+
+/** In-app sheet host: no separate dialog window, so closing never moves window focus (no IME flash). */
+object SheetHost {
+    var spec by mutableStateOf<SheetSpec?>(null)
+}
+
 @Composable
 fun SettingsSheet(title: String, onDismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit) {
-    ModalBottomSheet(onDismissRequest = onDismiss, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)) {
+    val s = SheetSpec(title, onDismiss, content)
+    SideEffect { SheetHost.spec = s }
+    DisposableEffect(Unit) { onDispose { SheetHost.spec = null } }
+}
+
+@Composable
+fun BoxScope.SheetOverlay() {
+    val spec = SheetHost.spec
+    val last = remember { arrayOfNulls<SheetSpec>(1) }
+    if (spec != null) last[0] = spec
+    val visible = spec != null
+    BackHandler(visible) { spec?.onDismiss?.invoke() }
+    AnimatedVisibility(visible, Modifier.matchParentSize(), enter = fadeIn(tween(180)), exit = fadeOut(tween(180))) {
+        Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.45f)).noRippleClick { SheetHost.spec?.onDismiss?.invoke() })
+    }
+    AnimatedVisibility(
+        visible,
+        Modifier.align(Alignment.BottomCenter),
+        enter = slideInVertically(spring(0.85f, 500f)) { it },
+        exit = slideOutVertically(tween(200)) { it },
+    ) {
+        val sh = last[0] ?: return@AnimatedVisibility
         Column(
             Modifier
                 .fillMaxWidth()
+                .heightIn(max = 640.dp)
+                .clip(RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp))
+                .background(MaterialTheme.colorScheme.surfaceContainerLow)
+                .noRippleClick { }
+                .navigationBarsPadding()
                 .verticalScroll(rememberScrollState())
                 .padding(horizontal = 24.dp)
-                .padding(bottom = 28.dp),
+                .padding(top = 12.dp, bottom = 20.dp),
         ) {
-            Text(title, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+            Box(
+                Modifier
+                    .align(Alignment.CenterHorizontally)
+                    .size(width = 36.dp, height = 4.dp)
+                    .clip(CircleShape)
+                    .background(MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.4f)),
+            )
+            Spacer(Modifier.height(16.dp))
+            Text(sh.title, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(8.dp))
-            content()
+            sh.content(this)
             HorizontalDivider(Modifier.padding(vertical = 10.dp))
             SwitchRow("Sound", Prefs.sound.value) { Prefs.sound.set(it) }
             SwitchRow("Vibration", Prefs.vibe.value) { Prefs.vibe.set(it) }

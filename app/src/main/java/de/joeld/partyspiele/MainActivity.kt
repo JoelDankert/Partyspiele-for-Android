@@ -78,6 +78,7 @@ fun App() {
     var screen by rememberSaveable { mutableStateOf(Screen.Home) }
     BackHandler(screen != Screen.Home) { screen = Screen.Home }
     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+      Box(Modifier.fillMaxSize()) {
         AnimatedContent(
             screen,
             transitionSpec = {
@@ -100,6 +101,8 @@ fun App() {
                 Screen.WerBinIch -> WerBinIchGame(home)
             }
         }
+        SheetOverlay()
+      }
     }
 }
 
