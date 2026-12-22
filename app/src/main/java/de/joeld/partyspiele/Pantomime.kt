@@ -1,5 +1,8 @@
 package de.joeld.partyspiele
 
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.graphics.drawscope.clipRect
+import androidx.compose.ui.draw.drawWithContent
 import android.os.VibrationEffect
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
@@ -221,7 +224,7 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
     Box(
         Modifier
             .fillMaxSize()
-            .background(Paper)
+            .background(MaterialTheme.colorScheme.background)
             .noRippleClick {
                 if (finished) return@noRippleClick
                 if (!running) {
@@ -262,29 +265,41 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
                 Text("$secs Sekunden", color = Ink.copy(alpha = 0.8f), style = MaterialTheme.typography.titleMedium)
             }
         } else {
-            Text(
-                "$secs",
-                color = Ink,
-                fontSize = 220.sp,
-                fontWeight = FontWeight.Black,
-                modifier = Modifier.align(Alignment.Center).graphicsLayer {
-                    val k = 1f + 0.45f * kick.value
-                    scaleX = k
-                    scaleY = k
-                    cameraDistance = 16f * density
-                    rotationX = flip.value
-                    rotationY = spin.value
-                    rotationZ = wobble.value
-                    translationX = wobble.value * 3f
-                },
-            )
-            Text(
-                "Tippen = erraten",
-                color = Ink.copy(alpha = 0.85f),
-                style = MaterialTheme.typography.titleMedium,
-                fontWeight = FontWeight.Bold,
-                modifier = Modifier.align(Alignment.BottomCenter).safeDrawingPadding().padding(bottom = 28.dp),
-            )
+            // Drawn twice and split at the fill edge: ink on the pastel, normal text colour above it.
+            listOf(true to Ink, false to MaterialTheme.colorScheme.onBackground).forEach { (onFill, color) ->
+                Box(
+                    Modifier.fillMaxSize().drawWithContent {
+                        val edge = size.height * (1f - frac)
+                        clipRect(top = if (onFill) edge else 0f, bottom = if (onFill) size.height else edge) {
+                            this@drawWithContent.drawContent()
+                        }
+                    }.then(if (onFill) Modifier else Modifier.clearAndSetSemantics { }),
+                ) {
+                    Text(
+                        "$secs",
+                        color = color,
+                        fontSize = 220.sp,
+                        fontWeight = FontWeight.Black,
+                        modifier = Modifier.align(Alignment.Center).graphicsLayer {
+                            val k = 1f + 0.45f * kick.value
+                            scaleX = k
+                            scaleY = k
+                            cameraDistance = 16f * density
+                            rotationX = flip.value
+                            rotationY = spin.value
+                            rotationZ = wobble.value
+                            translationX = wobble.value * 3f
+                        },
+                    )
+                    Text(
+                        "Tippen = erraten",
+                        color = color.copy(alpha = 0.85f),
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.Bold,
+                        modifier = Modifier.align(Alignment.BottomCenter).safeDrawingPadding().padding(bottom = 28.dp),
+                    )
+                }
+            }
         }
     }
 }
