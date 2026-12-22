@@ -124,7 +124,7 @@ fun PantomimeGame(onExit: () -> Unit) {
     if (settings) {
         SettingsSheet("Pantomime", { settings = false }) {
             StepperRow("Zeit", Prefs.panTime.value, 15, 180, 15, { "$it s" }) { Prefs.panTime.set(it) }
-            SwitchRow("18+ Begriffe", Prefs.panSpicy.value) { Prefs.panSpicy.set(it) }
+            if (Words.pantomimeSpicy.isNotEmpty()) SwitchRow("18+ Begriffe", Prefs.panSpicy.value) { Prefs.panSpicy.set(it) }
             StepperRow("Begriffe zur Auswahl", Prefs.panWords.value, 1, 5) { Prefs.panWords.set(it) }
         }
     }

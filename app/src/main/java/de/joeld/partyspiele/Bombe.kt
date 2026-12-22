@@ -93,7 +93,7 @@ fun BombeGame(onExit: () -> Unit) {
                 Prefs.bombMax.set(it)
                 if (Prefs.bombMin.value > it) Prefs.bombMin.set(it)
             }
-            SwitchRow("18+ Kategorien", Prefs.bombSpicy.value) { Prefs.bombSpicy.set(it) }
+            if (Words.bombeSpicy.isNotEmpty()) SwitchRow("18+ Kategorien", Prefs.bombSpicy.value) { Prefs.bombSpicy.set(it) }
         }
     }
 }

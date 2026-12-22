@@ -146,7 +146,6 @@ Lockenstab|Hitze
 Wimperntusche|Wasserfest
 Nagelfeile|Rau
 Fieberthermometer|Krank
-Kondom|Schutz
 Tampon|Monatlich
 Tablette|Schlucken
 Krücken|Gips

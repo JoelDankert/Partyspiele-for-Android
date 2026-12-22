@@ -146,7 +146,7 @@ fun WerWuerdeGame(onExit: () -> Unit) {
     }
     if (settings) {
         SettingsSheet("Wer würde eher", { settings = false }) {
-            SwitchRow("18+ Fragen", Prefs.wweSpicy.value) { Prefs.wweSpicy.set(it) }
+            if (Words.wweSpicy.isNotEmpty()) SwitchRow("18+ Fragen", Prefs.wweSpicy.value) { Prefs.wweSpicy.set(it) }
             SwitchRow("3-2-1-Countdown", Prefs.wweCount.value) { Prefs.wweCount.set(it) }
         }
     }

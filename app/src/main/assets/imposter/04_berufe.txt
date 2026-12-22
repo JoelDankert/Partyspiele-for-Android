@@ -157,7 +157,6 @@ Dirigent|Stab
 Balletttänzerin|Disziplin
 Clown|Nase
 Bildhauer|Stein
-Stripper|Junggesellenabschied
 Hochzeitsplaner|Perfektion
 Wahrsagerin|Kugel
 Reiseleiter|Gruppe

@@ -16,8 +16,8 @@ android {
         applicationId = "de.joeld.partyspiele"
         minSdk = 29
         targetSdk = 36
-        versionCode = 21
-        versionName = "2.4"
+        versionCode = 22
+        versionName = "2.5"
     }
     signingConfigs {
         create("release") {
@@ -30,11 +30,23 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = true
+            vcsInfo.include = false
             isShrinkResources = true
             // Without the private key (e.g. a fresh clone) the release APK is built unsigned.
             if (signPass.exists()) signingConfig = signingConfigs.getByName("release")
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
+    }
+    // "fdroid" leaves out the optional 18+ lists; everything else is identical.
+    flavorDimensions += "content"
+    productFlavors {
+        create("full") { dimension = "content" }
+        create("fdroid") { dimension = "content" }
+    }
+    // Reproducible builds: no encrypted dependency blob, no VCS stamp.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
     }
     buildFeatures { compose = true }
     compileOptions {

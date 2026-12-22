@@ -55,14 +55,17 @@ object Words {
         if (imposter.isNotEmpty()) return
         val am = c.assets
         fun read(p: String) = am.open(p).bufferedReader().use { it.readText() }
+        // The 18+ lists are only part of the "full" flavor.
+        val root = am.list("").orEmpty().toSet()
+        fun optional(p: String) = if (p in root) WordParser.lines(read(p)) else emptyList()
         imposter = am.list("imposter").orEmpty().sorted().map { WordParser.category(read("imposter/$it")) }
         headsUp = am.list("headsup").orEmpty().sorted().map { WordParser.deck(read("headsup/$it")) }
         pantomime = WordParser.lines(read("pantomime.txt"))
-        pantomimeSpicy = WordParser.lines(read("pantomime_spicy.txt"))
+        pantomimeSpicy = optional("pantomime_spicy.txt")
         wwe = WordParser.lines(read("wwe.txt"))
-        wweSpicy = WordParser.lines(read("wwe_spicy.txt"))
+        wweSpicy = optional("wwe_spicy.txt")
         bombe = WordParser.lines(read("bombe.txt"))
-        bombeSpicy = WordParser.lines(read("bombe_spicy.txt"))
+        bombeSpicy = optional("bombe_spicy.txt")
     }
 }
 

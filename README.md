@@ -17,7 +17,7 @@ Five party games for one phone, passed around the room. Native Android app, full
 - **Wer bin ich** – hold the phone to your forehead, tilt down for correct and up to skip.
 - **Bombe** – name something that fits the category and pass the phone on before it blows up.
 
-There are more than 11,000 words, questions and categories. Adult (18+) content is separate and off by default.
+There are more than 11,000 words, questions and categories. Adult (18+) content is separate, off by default and not part of the F-Droid build.
 
 ## Install
 
@@ -30,8 +30,10 @@ No network permission, ads, analytics or accounts.
 Requires JDK 17 and the Android SDK (platform 37).
 
 ```sh
-./gradlew testDebugUnitTest assembleDebug
+./gradlew testFullDebugUnitTest assembleFullDebug
 ```
+
+There are two flavors: `full` and `fdroid`, which leaves out the 18+ lists in `app/src/full/assets`.
 
 Game content is plain text in [`app/src/main/assets`](app/src/main/assets), one entry per line. Unit tests check it for duplicates and format errors.
 

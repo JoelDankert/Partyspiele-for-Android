@@ -49,9 +49,14 @@ class TrollModeTest {
 
 class ContentTest {
     private val root = File("src/main/assets")
+    private val full = File("src/full/assets")
+
+    @Test fun adultListsStayOutOfTheSharedAssets() {
+        assertTrue(root.walk().none { "spicy" in it.name })
+    }
 
     @Test fun imposterCategories() {
-        val cats = File(root, "imposter").listFiles()!!.sorted().map { WordParser.category(it.readText()) }
+        val cats = (File(root, "imposter").listFiles()!! + File(full, "imposter").listFiles()!!).sorted().map { WordParser.category(it.readText()) }
         assertTrue("zu wenige Kategorien: ${cats.size}", cats.size >= 10)
         assertTrue(cats.any { it.spicy })
         assertEquals(cats.size, cats.map { it.id }.toSet().size)
@@ -72,16 +77,16 @@ class ContentTest {
         assertTrue("pantomime ${pan.size}", pan.size >= 150)
         assertEquals(pan.size, pan.map { it.lowercase() }.toSet().size)
         val wwe = WordParser.lines(File(root, "wwe.txt").readText())
-        val spicy = WordParser.lines(File(root, "wwe_spicy.txt").readText())
+        val spicy = WordParser.lines(File(full, "wwe_spicy.txt").readText())
         assertTrue("wwe ${wwe.size}", wwe.size >= 120)
         assertTrue("spicy ${spicy.size}", spicy.size >= 40)
         (wwe + spicy).forEach { assertTrue("Frage ohne ?: $it", it.endsWith("?")) }
-        val bomb = listOf("bombe.txt", "bombe_spicy.txt").flatMap { WordParser.lines(File(root, it).readText()) }
+        val bomb = listOf(File(root, "bombe.txt"), File(full, "bombe_spicy.txt")).flatMap { WordParser.lines(it.readText()) }
         assertTrue("bombe ${bomb.size}", bomb.size >= 230)
         assertEquals(bomb.size, bomb.map { it.lowercase() }.toSet().size)
         bomb.forEach { assertTrue("zu lang: $it", it.length <= 45) }
         assertEquals((wwe + spicy).size, (wwe + spicy).map { it.lowercase() }.toSet().size)
-        val decks = File(root, "headsup").listFiles()!!.sorted().map { WordParser.deck(it.readText()) }
+        val decks = (File(root, "headsup").listFiles()!! + File(full, "headsup").listFiles()!!).sorted().map { WordParser.deck(it.readText()) }
         assertTrue(decks.size >= 8)
         decks.forEach { d ->
             assertTrue("${d.id}: ${d.words.size}", d.words.size >= 40)

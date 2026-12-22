@@ -1,0 +1,11 @@
+Partyspiele puts five party games on one phone. Nobody else needs to install anything, you just pass the phone around. The app and all of its words and questions are in German.
+
+* Imposter: everyone sees the word, except the imposter, who has to bluff. With an optional hint word, several imposters and surprise rounds.
+* Pantomime: pick a term, act it out and beat the timer.
+* Wer würde eher: "who would be more likely to ..." questions with an optional 3-2-1 countdown.
+* Wer bin ich: hold the phone to your forehead, tilt it down for correct and up to skip.
+* Bombe: name something that fits the category and pass the phone on before it blows up.
+
+Thousands of words in selectable categories. Terms do not repeat until all of them have been used, even after a restart.
+
+Light and dark design. No network permission, no ads, no tracking and no account.
