@@ -49,3 +49,53 @@ Crocs|Löcher
 Birkenstock|Kork
 Jägermeister|Hirsch
 Disney|Schloss
+Audi|Ringe
+Opel|Rüsselsheim
+Ford|Fließband
+Toyota|Zuverlässig
+Lamborghini|Stier
+Harley-Davidson|Leder
+Vespa|Italien
+Michelin|Männchen
+Shell|Muschel
+ADAC|Panne
+Pepsi|Konkurrenz
+Fanta|Orange
+Capri-Sun|Strohhalm
+Nespresso|Kapsel
+Monster Energy|Kralle
+Subway|Belegen
+KFC|Eimer
+Domino's|Lieferung
+Dr. Oetker|Backen
+Maggi|Würze
+Knorr|Tüte
+Kinder Riegel|Milch
+Oreo|Tunken
+Toblerone|Flughafen
+Pringles|Stapel
+Duplo|Praline
+Rewe|Kasse
+Kaufland|Großeinkauf
+Rossmann|Shampoo
+MediaMarkt|Elektronik
+Zalando|Retoure
+eBay|Auktion
+PayPal|Freunde
+Airbnb|Unterkunft
+Uber|Fahrt
+Snapchat|Flammen
+Facebook|Eltern
+Sony|Japan
+Canon|Objektiv
+Bosch|Werkzeug
+Miele|Haushalt
+Tupperware|Reste
+Pampers|Baby
+Labello|Winter
+Ray-Ban|Sonne
+Levi's|Nieten
+Converse|Stoff
+The North Face|Jacke
+Lacoste|Tennis
+Chanel|Duft

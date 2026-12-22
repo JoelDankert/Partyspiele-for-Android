@@ -152,7 +152,8 @@ object Accents {
     val pantomime = Accent(Color(0xFFFFA62B), Color(0xFFFF3D7F))
     val wwe = Accent(Color(0xFF00B8E6), Color(0xFF5B4CF5))
     val wbi = Accent(Color(0xFF16C784), Color(0xFF0B8FB3))
-    val all = listOf(wbi, wwe, imposter, pantomime)
+    val bombe = Accent(Color(0xFFFF5A36), Color(0xFFB3123F))
+    val all = listOf(bombe, wbi, wwe, imposter, pantomime)
 }
 
 object AppIcons {

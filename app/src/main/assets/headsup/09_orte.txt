@@ -79,3 +79,50 @@ Disneyland
 Sahara
 Amazonas
 Nordpol
+Dänemark
+Finnland
+Belgien
+Luxemburg
+Tschechien
+Ungarn
+Rumänien
+Ukraine
+Schottland
+Israel
+Tunesien
+Kenia
+Madagaskar
+Kuba
+Kolumbien
+Peru
+Südkorea
+Vietnam
+Indonesien
+Vatikan
+Nürnberg
+Bremen
+Hannover
+Heidelberg
+Lissabon
+Athen
+Istanbul
+Budapest
+Kopenhagen
+Stockholm
+Moskau
+Zürich
+San Francisco
+Miami
+Rio de Janeiro
+Sydney
+Sylt
+Rügen
+Ostsee
+Schwarzwald
+Alpen
+Europa-Park
+Reeperbahn
+Grand Canyon
+Niagarafälle
+Machu Picchu
+Hollywood

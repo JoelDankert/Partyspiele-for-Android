@@ -67,3 +67,52 @@ Energydrink
 Ramen
 Falafel
 Pad Thai
+Königsberger Klopse
+Frikadelle
+Spargel
+Grünkohl
+Kartoffelpuffer
+Bratkartoffeln
+Kartoffelpüree
+Knödel
+Linsensuppe
+Hühnersuppe
+Fischstäbchen
+Fischbrötchen
+Steak
+Spareribs
+Chicken Nuggets
+Mac and Cheese
+Risotto
+Gnocchi
+Pesto
+Carbonara
+Tiramisu
+Paella
+Gyros
+Hummus
+Frühlingsrolle
+Curry
+Caesar Salad
+Ofenkäse
+Mettbrötchen
+Lebkuchen
+Christstollen
+Spekulatius
+Donut
+Brownie
+Muffin
+Milchreis
+Wackelpudding
+Lakritz
+Spaghettieis
+Gebrannte Mandeln
+Kokosnuss
+Knoblauch
+Zwiebel
+Ketchup
+Orangensaft
+Rotwein
+Tequila
+Gin Tonic
+Radler

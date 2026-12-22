@@ -60,3 +60,68 @@ Monopoly
 Duplo
 Jägermeister
 Uber
+Facebook
+PayPal
+eBay
+Zalando
+Shein
+Temu
+Vinted
+Kleinanzeigen
+Lieferando
+Airbnb
+Disney+
+Netto
+Kaufland
+Penny
+MediaMarkt
+Saturn
+Decathlon
+Deichmann
+C&A
+Primark
+Pepsi
+Fanta
+Sprite
+Capri-Sun
+Monster Energy
+Oreo
+Snickers
+KitKat
+Toblerone
+Lindt
+Ferrero Rocher
+Maggi
+Dr. Oetker
+Knorr
+Heinz
+Ben & Jerry's
+Opel
+Ford
+Toyota
+Lamborghini
+Fiat
+Vespa
+Converse
+Vans
+The North Face
+Jack Wolfskin
+Birkenstock
+Crocs
+Levi's
+Chanel
+Prada
+Bosch
+Siemens
+Miele
+Dyson
+Thermomix
+Sony
+Xbox
+Canon
+Labello
+UHU
+Ryanair
+FlixBus
+ADAC
+Sparkasse

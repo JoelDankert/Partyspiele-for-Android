@@ -76,6 +76,11 @@ class ContentTest {
         assertTrue("wwe ${wwe.size}", wwe.size >= 120)
         assertTrue("spicy ${spicy.size}", spicy.size >= 40)
         (wwe + spicy).forEach { assertTrue("Frage ohne ?: $it", it.endsWith("?")) }
+        val bomb = listOf("bombe.txt", "bombe_spicy.txt").flatMap { WordParser.lines(File(root, it).readText()) }
+        assertTrue("bombe ${bomb.size}", bomb.size >= 230)
+        assertEquals(bomb.size, bomb.map { it.lowercase() }.toSet().size)
+        bomb.forEach { assertTrue("zu lang: $it", it.length <= 45) }
+        assertEquals((wwe + spicy).size, (wwe + spicy).map { it.lowercase() }.toSet().size)
         val decks = File(root, "headsup").listFiles()!!.sorted().map { WordParser.deck(it.readText()) }
         assertTrue(decks.size >= 8)
         decks.forEach { d ->
@@ -103,5 +108,20 @@ class DrawTest {
         Draw.load = { emptySet() }
         Draw.save = { _, _ -> }
         Draw.forget()
+    }
+}
+
+class BombeTest {
+    @Test fun fuseStaysInRange() {
+        repeat(500) { assertTrue(fuseMs(15, 50) in 15_000L..50_000L) }
+        repeat(50) { assertTrue(fuseMs(40, 20) in 20_000L..40_000L) }
+        assertEquals(30_000L, fuseMs(30, 30))
+    }
+
+    @Test fun ticksGetFaster() {
+        val gaps = (0..10).map { tickGap(it / 10f) }
+        assertEquals(gaps.sortedDescending(), gaps)
+        assertEquals(900L, gaps.first())
+        assertEquals(220L, gaps.last())
     }
 }

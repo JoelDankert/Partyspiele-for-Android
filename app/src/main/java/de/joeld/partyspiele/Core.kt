@@ -48,6 +48,9 @@ object Words {
     var wwe: List<String> = emptyList(); private set
     var wweSpicy: List<String> = emptyList(); private set
 
+    var bombe: List<String> = emptyList(); private set
+    var bombeSpicy: List<String> = emptyList(); private set
+
     fun load(c: Context) {
         if (imposter.isNotEmpty()) return
         val am = c.assets
@@ -58,6 +61,8 @@ object Words {
         pantomimeSpicy = WordParser.lines(read("pantomime_spicy.txt"))
         wwe = WordParser.lines(read("wwe.txt"))
         wweSpicy = WordParser.lines(read("wwe_spicy.txt"))
+        bombe = WordParser.lines(read("bombe.txt"))
+        bombeSpicy = WordParser.lines(read("bombe_spicy.txt"))
     }
 }
 
@@ -154,6 +159,9 @@ object Prefs {
     val panSpicy = B("pan_spicy", false)
     val wweSpicy = B("wwe_spicy", false)
     val wweCount = B("wwe_count", true)
+    val bombMin = I("bomb_min", 15)
+    val bombMax = I("bomb_max", 50)
+    val bombSpicy = B("bomb_spicy", false)
     val wbiTime = I("wbi_time", 60)
     val wbiCats = S("wbi_cats")
 
@@ -162,8 +170,8 @@ object Prefs {
         val seen = c.applicationContext.getSharedPreferences("seen", Context.MODE_PRIVATE)
         Draw.load = { seen.getStringSet(it, null).orEmpty() }
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
-        listOf(sound, vibe, impHint, wweCount, impTroll, panSpicy, wweSpicy).forEach { it.load() }
-        listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra).forEach { it.load() }
+        listOf(sound, vibe, impHint, wweCount, impTroll, panSpicy, wweSpicy, bombSpicy).forEach { it.load() }
+        listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax).forEach { it.load() }
         impCats.load(Words.imposter.filter { !it.spicy }.map { it.id }.toSet())
         wbiCats.load(Words.headsUp.map { it.id }.filter { it != "spicy" }.toSet())
     }
@@ -174,7 +182,7 @@ object Sfx {
     enum class S(val res: Int) {
         TAP1(R.raw.tap1), TAP2(R.raw.tap2), TAP3(R.raw.tap3), TOGGLE(R.raw.toggle), STEP(R.raw.step),
         FLIP(R.raw.flip), UNFLIP(R.raw.unflip), SWOOSH(R.raw.swoosh), CORRECT(R.raw.correct), SKIP(R.raw.skip),
-        TICK(R.raw.tick), GO(R.raw.go), END(R.raw.end), WIN(R.raw.win), DRAMA(R.raw.drama),
+        TICK(R.raw.tick), GO(R.raw.go), END(R.raw.end), WIN(R.raw.win), DRAMA(R.raw.drama), BOOM(R.raw.boom),
     }
 
     /** Position of the impact inside the drama sound; the reveal is timed to it. */

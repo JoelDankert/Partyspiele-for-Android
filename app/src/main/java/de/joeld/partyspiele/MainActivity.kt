@@ -71,7 +71,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-enum class Screen { Home, Imposter, Pantomime, WerWuerde, WerBinIch }
+enum class Screen { Home, Imposter, Pantomime, WerWuerde, WerBinIch, Bombe }
 
 @Composable
 fun App() {
@@ -99,6 +99,7 @@ fun App() {
                 Screen.Pantomime -> PantomimeGame(home)
                 Screen.WerWuerde -> WerWuerdeGame(home)
                 Screen.WerBinIch -> WerBinIchGame(home)
+                Screen.Bombe -> BombeGame(home)
             }
         }
         SheetOverlay()
@@ -116,6 +117,7 @@ fun Home(onOpen: (Screen) -> Unit) {
         GameInfo(Screen.Pantomime, "Pantomime", "Ohne ein Wort.", "🎭", Accents.pantomime),
         GameInfo(Screen.WerWuerde, "Wer würde eher", "Alle zeigen.", "👉", Accents.wwe),
         GameInfo(Screen.WerBinIch, "Wer bin ich", "Handy an die Stirn.", "🤔", Accents.wbi),
+        GameInfo(Screen.Bombe, "Bombe", "Weitergeben, bis es knallt.", "💣", Accents.bombe),
     )
     Column(Modifier.fillMaxSize().safeDrawingPadding().padding(horizontal = 20.dp)) {
         Row(

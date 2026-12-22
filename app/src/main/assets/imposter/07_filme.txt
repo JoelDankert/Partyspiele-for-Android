@@ -49,3 +49,53 @@ Babylon Berlin|Zwanziger
 Das Boot|Krieg
 Mamma Mia|ABBA
 Kevin – Allein zu Haus|Einbrecher
+Der Hobbit|Zwerge
+Die Tribute von Panem|Arena
+Twilight|Blass
+Forrest Gump|Bank
+Zurück in die Zukunft|Auto
+Terminator|Maschine
+Rocky|Treppe
+Indiana Jones|Hut
+E.T.|Fahrrad
+Der weiße Hai|Strand
+King Kong|Hochhaus
+Godzilla|Tokio
+Ghostbusters|Schleim
+Men in Black|Sonnenbrille
+Iron Man|Rüstung
+Superman|Kryptonit
+Joker|Schminke
+Deadpool|Sprüche
+Black Panther|Afrika
+Gladiator|Rom
+Pretty Woman|Shopping
+Dirty Dancing|Melone
+Grease|Lederjacke
+La La Land|Jazz
+Hangover|Junggesellen
+Ziemlich beste Freunde|Rollstuhl
+Ratatouille|Küche
+Cars|Rennen
+Oben|Ballons
+Ice Age|Mammut
+Madagascar|Zoo
+Drachenzähmen leicht gemacht|Wikinger
+Das Dschungelbuch|Bär
+Die Schöne und das Biest|Rose
+Arielle, die Meerjungfrau|Stimme
+Vaiana|Südsee
+Es|Kanalisation
+Scream|Telefon
+Saw|Fallen
+The Big Bang Theory|Physik
+Two and a Half Men|Malibu
+Grey's Anatomy|Krankenhaus
+Peaky Blinders|Mütze
+Sherlock|London
+Family Guy|Hund
+South Park|Kapuze
+Pokémon|Fangen
+Die Sendung mit der Maus|Orange
+Wer wird Millionär?|Joker
+Der Tatortreiniger|Putzen

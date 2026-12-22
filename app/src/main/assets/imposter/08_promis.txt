@@ -49,3 +49,53 @@ Kleopatra|Pyramiden
 Michael Jackson|Pop
 Barbara Schöneberger|Moderation
 Günther Jauch|Millionär
+Friedrich Merz|CDU
+Robert Habeck|Grüne
+Markus Söder|Franken
+Karl Lauterbach|Pandemie
+Wladimir Putin|Kreml
+Wolodymyr Selenskyj|Kyjiw
+Emmanuel Macron|Paris
+Papst Leo XIV.|Amerika
+King Charles III.|Warten
+Prinz Harry|Kalifornien
+Lady Diana|London
+Bill Gates|Software
+Jeff Bezos|Pakete
+Greta Thunberg|Freitag
+Jürgen Klopp|Trainer
+Lukas Podolski|Köln
+Bastian Schweinsteiger|Mittelfeld
+Jamal Musiala|Dribbling
+Florian Wirtz|Leverkusen
+Kylian Mbappé|Frankreich
+Neymar|Brasilien
+David Beckham|Freistoß
+Sebastian Vettel|Helm
+Lewis Hamilton|England
+Usain Bolt|Blitz
+Muhammad Ali|Ring
+Roger Federer|Schweiz
+Steffi Graf|Vorhand
+Lady Gaga|Fleisch
+Ariana Grande|Zopf
+Adele|Balladen
+Eminem|Detroit
+Drake|Kanada
+Harry Styles|Boygroup
+Bruno Mars|Hawaii
+Elvis Presley|Hüfte
+Freddie Mercury|Schnurrbart
+Herbert Grönemeyer|Bochum
+Udo Lindenberg|Hut
+Sido|Maske
+Mark Forster|Kappe
+Johnny Depp|Pirat
+Tom Cruise|Stunts
+Will Smith|Ohrfeige
+Dwayne Johnson|Muskeln
+Arnold Schwarzenegger|Österreich
+Emma Watson|Buch
+Marilyn Monroe|Blond
+Thomas Gottschalk|Locken
+Klaas Heufer-Umlauf|Wette
