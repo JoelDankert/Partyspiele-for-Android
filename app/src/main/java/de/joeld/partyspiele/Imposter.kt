@@ -240,11 +240,12 @@ private fun ImpReveal(r: ImpRound, idx: Int, acc: Accent, onNext: (Int) -> Unit)
                 Modifier.weight(1f).fillMaxWidth().pointerInput(Unit) {
                     detectTapGestures(onPress = {
                         held = true
-                        seen = true
                         Sfx.play(Sfx.S.FLIP)
                         Sfx.haptic(VibrationEffect.EFFECT_CLICK)
                         tryAwaitRelease()
                         held = false
+                        // Only switch the front emoji once the card was actually shown.
+                        seen = true
                     })
                 },
                 front = {
