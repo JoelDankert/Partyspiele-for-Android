@@ -49,7 +49,7 @@ import kotlinx.coroutines.launch
 @Composable
 fun WerWuerdeGame(onExit: () -> Unit) {
     val acc = Accents.wwe
-    val spicy = Prefs.spicy.value
+    val spicy = Prefs.wweSpicy.value
     val pool = remember(spicy) { if (spicy) Words.wwe + Words.wweSpicy else Words.wwe }
     val history = remember(spicy) { mutableStateListOf(Draw.pick("wwe", pool)) }
     var pos by remember(spicy) { mutableIntStateOf(0) }
@@ -144,6 +144,7 @@ fun WerWuerdeGame(onExit: () -> Unit) {
     }
     if (settings) {
         SettingsSheet("Wer würde eher", { settings = false }) {
+            SwitchRow("18+ Fragen", Prefs.wweSpicy.value) { Prefs.wweSpicy.set(it) }
             SwitchRow("3-2-1-Countdown", Prefs.wweCount.value) { Prefs.wweCount.set(it) }
         }
     }

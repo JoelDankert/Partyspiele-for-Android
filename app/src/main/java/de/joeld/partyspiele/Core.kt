@@ -41,6 +41,7 @@ object Words {
     var imposter: List<Category> = emptyList(); private set
     var headsUp: List<Deck> = emptyList(); private set
     var pantomime: List<String> = emptyList(); private set
+    var pantomimeSpicy: List<String> = emptyList(); private set
     var wwe: List<String> = emptyList(); private set
     var wweSpicy: List<String> = emptyList(); private set
 
@@ -51,6 +52,7 @@ object Words {
         imposter = am.list("imposter").orEmpty().sorted().map { WordParser.category(read("imposter/$it")) }
         headsUp = am.list("headsup").orEmpty().sorted().map { WordParser.deck(read("headsup/$it")) }
         pantomime = WordParser.lines(read("pantomime.txt"))
+        pantomimeSpicy = WordParser.lines(read("pantomime_spicy.txt"))
         wwe = WordParser.lines(read("wwe.txt"))
         wweSpicy = WordParser.lines(read("wwe_spicy.txt"))
     }
@@ -126,11 +128,9 @@ object Prefs {
 
     val sound = B("sound", true)
     val vibe = B("vibe", true)
-    val spicy = B("spicy", false)
     val impPlayers = I("imp_players", 5)
     val impCount = I("imp_count", 1)
     val impHint = B("imp_hint", true)
-    val impTimer = I("imp_timer", 0)
     val impCats = S("imp_cats")
     val impTroll = B("imp_troll", true)
     val trollAll = I("troll_all", 5)
@@ -138,16 +138,18 @@ object Prefs {
     val trollExtra = I("troll_extra", 10)
     val panTime = I("pan_time", 60)
     val panWords = I("pan_words", 3)
+    val panSpicy = B("pan_spicy", false)
+    val wweSpicy = B("wwe_spicy", false)
     val wweCount = B("wwe_count", true)
     val wbiTime = I("wbi_time", 60)
     val wbiCats = S("wbi_cats")
 
     fun init(c: Context) {
         sp = c.applicationContext.getSharedPreferences("prefs", Context.MODE_PRIVATE)
-        listOf(sound, vibe, spicy, impHint, wweCount, impTroll).forEach { it.load() }
-        listOf(impPlayers, impCount, impTimer, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra).forEach { it.load() }
+        listOf(sound, vibe, impHint, wweCount, impTroll, panSpicy, wweSpicy).forEach { it.load() }
+        listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra).forEach { it.load() }
         impCats.load(Words.imposter.filter { !it.spicy }.map { it.id }.toSet())
-        wbiCats.load(Words.headsUp.map { it.id }.toSet())
+        wbiCats.load(Words.headsUp.map { it.id }.filter { it != "spicy" }.toSet())
     }
 }
 

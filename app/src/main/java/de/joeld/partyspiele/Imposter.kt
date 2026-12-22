@@ -87,7 +87,7 @@ fun ImposterGame(onExit: () -> Unit) {
     BackHandler(phase != IP.Setup) { phase = IP.Setup }
 
     fun start() {
-        val cats = Words.imposter.filter { it.id in Prefs.impCats.value && (!it.spicy || Prefs.spicy.value) }
+        val cats = Words.imposter.filter { it.id in Prefs.impCats.value }
         if (cats.isEmpty()) return
         val pool = cats.flatMap { c -> c.entries.map { Triple(it.first, it.second, c.name) } }
         val e = Draw.pick("imp", pool)
@@ -131,9 +131,6 @@ fun ImposterGame(onExit: () -> Unit) {
     if (settings) {
         SettingsSheet("Imposter", { settings = false }) {
             SwitchRow("Hinweiswort für Imposter", Prefs.impHint.value) { Prefs.impHint.set(it) }
-            StepperRow("Diskussionstimer", Prefs.impTimer.value, 0, 10, format = { if (it == 0) "Aus" else "$it min" }) {
-                Prefs.impTimer.set(it)
-            }
             SwitchRow("Überraschungsrunden", Prefs.impTroll.value) { Prefs.impTroll.set(it) }
             if (Prefs.impTroll.value) {
                 StepperRow("Alle sind Imposter", Prefs.trollAll.value, 0, 30, 1, { "$it %" }, compact = true) { Prefs.trollAll.set(it) }
@@ -147,7 +144,7 @@ fun ImposterGame(onExit: () -> Unit) {
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun ImpSetup(acc: Accent, onStart: () -> Unit) {
-    val cats = Words.imposter.filter { !it.spicy || Prefs.spicy.value }
+    val cats = Words.imposter
     val sel = Prefs.impCats.value
     val active = cats.filter { it.id in sel }
     val all = active.size == cats.size
@@ -309,8 +306,6 @@ private fun ImpPlay(r: ImpRound, acc: Accent, onReveal: () -> Unit) {
         Sfx.play(Sfx.S.GO)
         Sfx.haptic(VibrationEffect.EFFECT_HEAVY_CLICK)
     }
-    val total = Prefs.impTimer.value * 60_000L
-    var over by remember { mutableStateOf(false) }
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Spacer(Modifier.weight(1f))
         Text("Spieler", style = MaterialTheme.typography.headlineSmall, modifier = Modifier.popIn(0))
@@ -320,28 +315,6 @@ private fun ImpPlay(r: ImpRound, acc: Accent, onReveal: () -> Unit) {
             modifier = Modifier.popIn(120),
         )
         Text("beginnt", style = MaterialTheme.typography.headlineSmall, modifier = Modifier.popIn(240))
-        if (total > 0) {
-            val rem = countdown(total, !over, Unit, onSecond = { if (it in 1..5) Sfx.play(Sfx.S.TICK) }) {
-                over = true
-                Sfx.play(Sfx.S.END)
-                Sfx.long()
-            }
-            val s = (rem + 999) / 1000
-            Spacer(Modifier.height(32.dp))
-            Text(
-                if (over) "Zeit um!" else "%d:%02d".format(s / 60, s % 60),
-                style = MaterialTheme.typography.headlineMedium,
-                fontWeight = FontWeight.Bold,
-                color = if (over) acc.a else MaterialTheme.colorScheme.onSurface,
-            )
-            Spacer(Modifier.height(10.dp))
-            LinearProgressIndicator(
-                progress = { rem.toFloat() / total },
-                modifier = Modifier.fillMaxWidth(0.6f).height(8.dp).clip(RoundedCornerShape(4.dp)),
-                color = acc.a,
-                trackColor = MaterialTheme.colorScheme.surfaceContainerHighest,
-            )
-        }
         Spacer(Modifier.weight(1f))
         BigButton("Imposter aufdecken", acc, onClick = onReveal)
         Spacer(Modifier.height(12.dp))

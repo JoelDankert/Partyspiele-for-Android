@@ -385,7 +385,6 @@ fun SettingsSheet(title: String, onDismiss: () -> Unit, content: @Composable Col
             HorizontalDivider(Modifier.padding(vertical = 10.dp))
             SwitchRow("Sound", Prefs.sound.value) { Prefs.sound.set(it) }
             SwitchRow("Vibration", Prefs.vibe.value) { Prefs.vibe.set(it) }
-            SwitchRow("Spicy-Inhalte (18+)", Prefs.spicy.value) { Prefs.spicy.set(it) }
         }
     }
 }
