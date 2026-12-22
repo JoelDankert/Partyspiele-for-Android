@@ -33,6 +33,20 @@ class TiltDetectorTest {
     }
 }
 
+class TrollModeTest {
+    @Test fun distribution() {
+        val modes = (0 until 100).map { trollMode(true, it, 5, 5, 10) }
+        assertEquals(5, modes.count { it == TROLL_ALL })
+        assertEquals(5, modes.count { it == TROLL_ZERO })
+        assertEquals(10, modes.count { it == TROLL_EXTRA })
+        assertEquals(80, modes.count { it == TROLL_NONE })
+    }
+
+    @Test fun disabledNeverTrolls() {
+        assertTrue((0 until 100).all { trollMode(false, it, 30, 30, 30) == TROLL_NONE })
+    }
+}
+
 class ContentTest {
     private val root = File("src/main/assets")
 

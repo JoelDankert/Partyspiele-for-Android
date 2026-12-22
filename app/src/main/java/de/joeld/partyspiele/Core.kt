@@ -132,14 +132,18 @@ object Prefs {
     val impHint = B("imp_hint", true)
     val impTimer = I("imp_timer", 0)
     val impCats = S("imp_cats")
+    val impTroll = B("imp_troll", true)
+    val trollAll = I("troll_all", 5)
+    val trollNone = I("troll_none", 5)
+    val trollExtra = I("troll_extra", 10)
     val panTime = I("pan_time", 60)
     val wweCount = B("wwe_count", true)
     val wbiTime = I("wbi_time", 60)
 
     fun init(c: Context) {
         sp = c.applicationContext.getSharedPreferences("prefs", Context.MODE_PRIVATE)
-        listOf(sound, vibe, spicy, impHint, wweCount).forEach { it.load() }
-        listOf(impPlayers, impCount, impTimer, panTime, wbiTime).forEach { it.load() }
+        listOf(sound, vibe, spicy, impHint, wweCount, impTroll).forEach { it.load() }
+        listOf(impPlayers, impCount, impTimer, panTime, wbiTime, trollAll, trollNone, trollExtra).forEach { it.load() }
         impCats.load(Words.imposter.filter { !it.spicy }.map { it.id }.toSet())
     }
 }
@@ -171,8 +175,8 @@ object Sfx {
         vib = app.getSystemService(Vibrator::class.java)
     }
 
-    fun play(s: S, vol: Float = 1f) {
-        if (Prefs.sound.value) pool?.play(ids[s.ordinal], vol, vol, 1, 0, 1f)
+    fun play(s: S, vol: Float = 1f, rate: Float = 1f) {
+        if (Prefs.sound.value) pool?.play(ids[s.ordinal], vol, vol, 1, 0, rate.coerceIn(0.5f, 2f))
     }
 
     fun tap() { play(S.TAP, 0.7f); haptic(VibrationEffect.EFFECT_TICK) }

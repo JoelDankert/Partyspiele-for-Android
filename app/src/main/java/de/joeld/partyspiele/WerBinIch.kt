@@ -223,24 +223,11 @@ private fun HeadsPlay(deck: Deck, acc: Accent, onResult: (String, Boolean) -> Un
         )
         AnimatedContent(
             shown,
-            Modifier.align(Alignment.Center).padding(horizontal = 48.dp),
+            Modifier.fillMaxSize().padding(horizontal = 48.dp, vertical = 76.dp),
             transitionSpec = { (scaleIn(spring(0.5f, 500f), initialScale = 0.6f) + fadeIn()) togetherWith fadeOut(tween(80)) },
             label = "word",
         ) { s ->
-            val fs = when {
-                s.length <= 10 -> 80.sp
-                s.length <= 16 -> 62.sp
-                s.length <= 24 -> 48.sp
-                else -> 38.sp
-            }
-            Text(
-                s,
-                color = Color.White,
-                fontSize = fs,
-                lineHeight = fs * 1.1f,
-                fontWeight = FontWeight.Black,
-                textAlign = TextAlign.Center,
-            )
+            FitText(s, Modifier.fillMaxSize(), maxSize = 84.sp, minSize = 24.sp, color = Color.White)
         }
     }
 }

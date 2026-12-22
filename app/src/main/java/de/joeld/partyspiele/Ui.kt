@@ -76,7 +76,54 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.material3.LocalTextStyle
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.rememberTextMeasurer
+import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.TextUnit
 import kotlinx.coroutines.delay
+
+/**
+ * Centered text that shrinks until every single word fits on one line (no mid-word breaks)
+ * and the whole text fits the available height.
+ */
+@Composable
+fun FitText(
+    text: String,
+    modifier: Modifier = Modifier,
+    maxSize: TextUnit,
+    minSize: TextUnit = 14.sp,
+    color: Color = Color.Unspecified,
+    weight: FontWeight = FontWeight.Black,
+) {
+    val measurer = rememberTextMeasurer()
+    val base = LocalTextStyle.current
+    BoxWithConstraints(modifier, contentAlignment = Alignment.Center) {
+        val maxW = constraints.maxWidth
+        val maxH = if (constraints.hasBoundedHeight) constraints.maxHeight else Int.MAX_VALUE
+        val size = remember(text, maxW, maxH, maxSize) {
+            var s = maxSize.value
+            val words = text.split(' ', '\n').filter { it.isNotEmpty() }
+            while (s > minSize.value) {
+                val st = base.merge(TextStyle(fontSize = s.sp, lineHeight = (s * 1.12f).sp, fontWeight = weight))
+                val longest = words.maxOfOrNull { measurer.measure(it, st, softWrap = false, maxLines = 1).size.width } ?: 0
+                val full = measurer.measure(text, st, constraints = Constraints(maxWidth = maxW))
+                if (longest <= maxW && full.size.height <= maxH) break
+                s -= 2f
+            }
+            s.coerceAtLeast(minSize.value)
+        }
+        Text(
+            text,
+            color = color,
+            fontSize = size.sp,
+            lineHeight = (size * 1.12f).sp,
+            fontWeight = weight,
+            textAlign = TextAlign.Center,
+        )
+    }
+}
 
 @Composable
 fun AppTheme(content: @Composable () -> Unit) {

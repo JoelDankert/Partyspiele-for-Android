@@ -19,11 +19,16 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -35,18 +40,17 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.launch
-import kotlin.math.abs
 
 @Composable
 fun WerWuerdeGame(onExit: () -> Unit) {
     val acc = Accents.wwe
     val spicy = Prefs.spicy.value
     val pool = remember(spicy) { if (spicy) Words.wwe + Words.wweSpicy else Words.wwe }
-    var card by remember(spicy) { mutableStateOf(0 to Draw.pick("wwe", pool)) }
+    val history = remember(spicy) { mutableStateListOf(Draw.pick("wwe", pool)) }
+    var pos by remember(spicy) { mutableIntStateOf(0) }
     var counting by remember { mutableStateOf(false) }
     var settings by remember { mutableStateOf(false) }
     val drag = remember { Animatable(0f) }
@@ -54,7 +58,15 @@ fun WerWuerdeGame(onExit: () -> Unit) {
 
     fun next() {
         if (counting) return
-        card = (card.first + 1) to Draw.pick("wwe", pool)
+        if (pos == history.lastIndex) history += Draw.pick("wwe", pool)
+        pos++
+        Sfx.play(Sfx.S.SWOOSH)
+        Sfx.haptic(VibrationEffect.EFFECT_TICK)
+    }
+
+    fun prev() {
+        if (counting || pos == 0) return
+        pos--
         Sfx.play(Sfx.S.SWOOSH)
         Sfx.haptic(VibrationEffect.EFFECT_TICK)
     }
@@ -63,16 +75,17 @@ fun WerWuerdeGame(onExit: () -> Unit) {
         Column(Modifier.fillMaxSize().safeDrawingPadding()) {
             TopBar("Wer würde eher", onExit) { settings = true }
             AnimatedContent(
-                card,
+                pos,
                 Modifier.weight(1f).fillMaxWidth().padding(horizontal = 20.dp, vertical = 8.dp),
                 transitionSpec = {
-                    (slideInHorizontally(spring(0.8f, 360f)) { it } + fadeIn()) togetherWith
-                        (slideOutHorizontally(spring(0.8f, 360f)) { -it } + fadeOut())
+                    val fwd = targetState > initialState
+                    (slideInHorizontally(spring(0.8f, 360f)) { if (fwd) it else -it } + fadeIn()) togetherWith
+                        (slideOutHorizontally(spring(0.8f, 360f)) { if (fwd) -it else it } + fadeOut())
                 },
                 label = "q",
-            ) { (_, q) ->
+            ) { p ->
                 QuestionCard(
-                    q,
+                    history[p],
                     acc,
                     Modifier
                         .fillMaxSize()
@@ -84,11 +97,11 @@ fun WerWuerdeGame(onExit: () -> Unit) {
                             detectHorizontalDragGestures(
                                 onDragEnd = {
                                     scope.launch {
-                                        if (abs(drag.value) > 150f) {
-                                            drag.snapTo(0f)
-                                            next()
-                                        } else {
-                                            drag.animateTo(0f, spring(0.6f, 400f))
+                                        val d = drag.value
+                                        when {
+                                            d < -150f -> { drag.snapTo(0f); next() }
+                                            d > 150f && pos > 0 -> { drag.snapTo(0f); prev() }
+                                            else -> drag.animateTo(0f, spring(0.6f, 400f))
                                         }
                                     }
                                 },
@@ -101,7 +114,20 @@ fun WerWuerdeGame(onExit: () -> Unit) {
                         .bouncy(sound = false) { next() },
                 )
             }
-            Row(Modifier.padding(20.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            Row(
+                Modifier.padding(20.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Box(
+                    Modifier
+                        .size(62.dp)
+                        .bouncy(enabled = pos > 0) { prev() }
+                        .clip(CircleShape)
+                        .background(MaterialTheme.colorScheme.surfaceContainerHigh)
+                        .graphicsLayer { alpha = if (pos > 0) 1f else 0.35f },
+                    contentAlignment = Alignment.Center,
+                ) { Icon(AppIcons.Back, "Vorherige Frage", tint = MaterialTheme.colorScheme.onSurface) }
                 if (Prefs.wweCount.value) SoftButton("3 · 2 · 1", Modifier.weight(1f)) { counting = true }
                 BigButton("Nächste", acc, Modifier.weight(1f)) { next() }
             }
@@ -125,14 +151,6 @@ private fun QuestionCard(q: String, acc: Accent, modifier: Modifier) {
             fontWeight = FontWeight.SemiBold,
             modifier = Modifier.align(Alignment.TopStart),
         )
-        Text(
-            q,
-            color = Color.White,
-            fontSize = 31.sp,
-            lineHeight = 38.sp,
-            fontWeight = FontWeight.ExtraBold,
-            textAlign = TextAlign.Center,
-            modifier = Modifier.align(Alignment.Center),
-        )
+        FitText(q, Modifier.fillMaxSize().padding(top = 36.dp), maxSize = 31.sp, color = Color.White, weight = FontWeight.ExtraBold)
     }
 }

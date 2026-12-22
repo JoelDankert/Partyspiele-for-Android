@@ -58,9 +58,24 @@ private class ImpRound(
     val starter: Int,
     val players: Int,
     val showHint: Boolean,
+    val troll: Int,
 )
 
 fun maxImposters(n: Int) = maxOf(1, (n - 1) / 2)
+
+const val TROLL_NONE = 0
+const val TROLL_ALL = 1
+const val TROLL_ZERO = 2
+const val TROLL_EXTRA = 3
+
+/** Picks a special round from percentages; roll is 0..99. */
+fun trollMode(enabled: Boolean, roll: Int, all: Int, zero: Int, extra: Int): Int = when {
+    !enabled -> TROLL_NONE
+    roll < all -> TROLL_ALL
+    roll < all + zero -> TROLL_ZERO
+    roll < all + zero + extra -> TROLL_EXTRA
+    else -> TROLL_NONE
+}
 
 @Composable
 fun ImposterGame(onExit: () -> Unit) {
@@ -77,12 +92,22 @@ fun ImposterGame(onExit: () -> Unit) {
         val pool = cats.flatMap { c -> c.entries.map { Triple(it.first, it.second, c.name) } }
         val e = Draw.pick("imp", pool)
         val n = Prefs.impPlayers.value
-        val k = Prefs.impCount.value.coerceIn(1, maxImposters(n))
+        val base = Prefs.impCount.value.coerceIn(1, maxImposters(n))
+        val troll = trollMode(
+            Prefs.impTroll.value, (0 until 100).random(),
+            Prefs.trollAll.value, Prefs.trollNone.value, Prefs.trollExtra.value,
+        )
+        val k = when (troll) {
+            TROLL_ALL -> n
+            TROLL_ZERO -> 0
+            TROLL_EXTRA -> (base + 1).coerceAtMost(n - 1)
+            else -> base
+        }
         val imps = (0 until n).shuffled().take(k).toSet()
         val hint = Prefs.impHint.value
         // Without a hint, an imposter opening the round is nearly hopeless.
-        val starters = (0 until n).filter { hint || it !in imps }
-        round = ImpRound(e.first, e.second, e.third, imps, starters.random(), n, hint)
+        val starters = (0 until n).filter { hint || it !in imps }.ifEmpty { (0 until n).toList() }
+        round = ImpRound(e.first, e.second, e.third, imps, starters.random(), n, hint, troll)
         idx = 0
         phase = IP.Reveal
     }
@@ -108,6 +133,14 @@ fun ImposterGame(onExit: () -> Unit) {
             SwitchRow("Hinweiswort für Imposter", Prefs.impHint.value) { Prefs.impHint.set(it) }
             StepperRow("Diskussionstimer", Prefs.impTimer.value, 0, 10, format = { if (it == 0) "Aus" else "$it min" }) {
                 Prefs.impTimer.set(it)
+            }
+            SwitchRow("Trollrunden", Prefs.impTroll.value) { Prefs.impTroll.set(it) }
+            if (Prefs.impTroll.value) {
+                Panel {
+                    StepperRow("Alle sind Imposter", Prefs.trollAll.value, 0, 30, 5, { "$it %" }) { Prefs.trollAll.set(it) }
+                    StepperRow("Kein Imposter", Prefs.trollNone.value, 0, 30, 5, { "$it %" }) { Prefs.trollNone.set(it) }
+                    StepperRow("Extra-Imposter", Prefs.trollExtra.value, 0, 30, 5, { "$it %" }) { Prefs.trollExtra.set(it) }
+                }
             }
         }
     }
@@ -241,24 +274,14 @@ private fun ImpReveal(r: ImpRound, idx: Int, acc: Accent, onNext: (Int) -> Unit)
                                 Spacer(Modifier.height(24.dp))
                                 if (r.showHint) {
                                     Text("Hinweis", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                                    Text(
-                                        r.hint,
-                                        style = MaterialTheme.typography.headlineMedium,
-                                        fontWeight = FontWeight.Bold,
-                                        textAlign = TextAlign.Center,
-                                    )
+                                    FitText(r.hint, Modifier.fillMaxWidth(), maxSize = 30.sp, weight = FontWeight.Bold)
                                 } else {
                                     Text("Kein Hinweis", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 }
                             } else {
                                 Text(r.cat, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 Spacer(Modifier.height(8.dp))
-                                Text(
-                                    r.word,
-                                    style = MaterialTheme.typography.displaySmall,
-                                    fontWeight = FontWeight.Black,
-                                    textAlign = TextAlign.Center,
-                                )
+                                FitText(r.word, Modifier.fillMaxWidth(), maxSize = 40.sp)
                             }
                         }
                     }
@@ -328,14 +351,33 @@ private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: ()
     }
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Spacer(Modifier.weight(1f))
+        if (r.troll != TROLL_NONE) {
+            Text(
+                "TROLLRUNDE",
+                color = Color.White,
+                fontWeight = FontWeight.Black,
+                modifier = Modifier.popIn(0).clip(RoundedCornerShape(50)).background(acc.brush)
+                    .padding(horizontal = 16.dp, vertical = 6.dp),
+            )
+            Spacer(Modifier.height(16.dp))
+        }
         Text(
-            if (r.imposters.size > 1) "Die Imposter waren" else "Der Imposter war",
+            when {
+                r.troll == TROLL_ALL -> "Alle waren"
+                r.imposters.isEmpty() -> "Es gab"
+                r.imposters.size > 1 -> "Die Imposter waren"
+                else -> "Der Imposter war"
+            },
             style = MaterialTheme.typography.titleLarge,
             modifier = Modifier.popIn(0),
         )
         Spacer(Modifier.height(6.dp))
         Text(
-            r.imposters.sorted().joinToString(" & ") { "Spieler ${it + 1}" },
+            when {
+                r.troll == TROLL_ALL -> "Imposter!"
+                r.imposters.isEmpty() -> "keinen Imposter!"
+                else -> r.imposters.sorted().joinToString(" & ") { "Spieler ${it + 1}" }
+            },
             style = MaterialTheme.typography.displaySmall.copy(brush = acc.brush, fontWeight = FontWeight.Black),
             textAlign = TextAlign.Center,
             modifier = Modifier.popIn(450),
@@ -347,13 +389,7 @@ private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: ()
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.popIn(900),
         )
-        Text(
-            r.word,
-            style = MaterialTheme.typography.headlineLarge,
-            fontWeight = FontWeight.Bold,
-            textAlign = TextAlign.Center,
-            modifier = Modifier.popIn(950),
-        )
+        FitText(r.word, Modifier.fillMaxWidth().popIn(950), maxSize = 34.sp, weight = FontWeight.Bold)
         Spacer(Modifier.weight(1f))
         BigButton("Neue Runde", acc, onClick = onAgain)
         Spacer(Modifier.height(10.dp))
