@@ -165,7 +165,12 @@ private fun HeadsPlay(deck: Deck, acc: Accent, onResult: (String, Boolean) -> Un
     var over by remember { mutableStateOf(false) }
     var score by remember { mutableIntStateOf(0) }
     val scope = rememberCoroutineScope()
-    val rem = countdown(total, !over, Unit, onSecond = { if (it in 1..5) Sfx.play(Sfx.S.TICK) }) {
+    val rem = countdown(total, !over, Unit, onSecond = {
+        if (it in 1..5) {
+            Sfx.play(Sfx.S.TICK, rate = 1f + (5 - it) * 0.1f)
+            Sfx.haptic(VibrationEffect.EFFECT_TICK)
+        }
+    }) {
         over = true
         Sfx.play(Sfx.S.END)
         Sfx.long()

@@ -143,7 +143,7 @@ private fun GameTile(g: GameInfo, modifier: Modifier, onClick: () -> Unit) {
     Box(
         modifier
             .fillMaxWidth()
-            .bouncy(onClick = onClick)
+            .bouncy(instant = true, onClick = onClick)
             .clip(RoundedCornerShape(30.dp))
             .background(g.acc.brush),
     ) {

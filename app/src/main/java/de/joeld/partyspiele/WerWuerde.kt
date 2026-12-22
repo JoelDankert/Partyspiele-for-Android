@@ -64,8 +64,8 @@ fun WerWuerdeGame(onExit: () -> Unit) {
     fun go(dir: Int) {
         if (busy || counting || (dir < 0 && pos == 0)) return
         busy = true
-        Sfx.play(Sfx.S.SWOOSH)
-        Sfx.haptic(VibrationEffect.EFFECT_TICK)
+        Sfx.play(Sfx.S.SWOOSH, rate = if (dir > 0) 1f else 0.88f)
+        Sfx.haptic(VibrationEffect.EFFECT_CLICK)
         scope.launch {
             drag.animateTo(-dir * 1500f, tween(190, easing = FastOutLinearInEasing))
             if (dir > 0) {
@@ -116,7 +116,9 @@ fun WerWuerdeGame(onExit: () -> Unit) {
                                 onDragCancel = { scope.launch { drag.animateTo(0f) } },
                             ) { ch, dx ->
                                 ch.consume()
-                                if (!busy) scope.launch { drag.snapTo(drag.value + dx) }
+                                // No previous card: pull right only against resistance.
+                                val k = if (pos == 0 && drag.value + dx > 0f) 0.25f else 1f
+                                if (!busy) scope.launch { drag.snapTo(drag.value + dx * k) }
                             }
                         }
                         .bouncy(sound = false) { next() },
@@ -130,14 +132,14 @@ fun WerWuerdeGame(onExit: () -> Unit) {
                 Box(
                     Modifier
                         .size(62.dp)
-                        .bouncy(enabled = pos > 0) { prev() }
+                        .bouncy(enabled = pos > 0, sound = false) { prev() }
                         .clip(CircleShape)
                         .background(MaterialTheme.colorScheme.surfaceContainerHigh)
                         .graphicsLayer { alpha = if (pos > 0) 1f else 0.35f },
                     contentAlignment = Alignment.Center,
                 ) { Icon(AppIcons.Back, "Vorherige Frage", tint = MaterialTheme.colorScheme.onSurface) }
                 if (Prefs.wweCount.value) SoftButton("3 · 2 · 1", Modifier.weight(1f)) { counting = true }
-                BigButton("Nächste", acc, Modifier.weight(1f)) { next() }
+                BigButton("Nächste", acc, Modifier.weight(1f), sound = false) { next() }
             }
         }
         if (counting) CountOverlay("Zeigt!") { counting = false }

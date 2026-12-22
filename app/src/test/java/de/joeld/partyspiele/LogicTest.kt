@@ -84,3 +84,24 @@ class ContentTest {
         }
     }
 }
+
+class DrawTest {
+    @Test fun historySurvivesRestartAndResetsOnlyItsPool() {
+        val disk = HashMap<String, Set<String>>()
+        Draw.load = { disk[it].orEmpty() }
+        Draw.save = { k, v -> disk[k] = v }
+        Draw.forget()
+        val a = listOf("a", "b", "c", "d")
+        val first = List(2) { Draw.pick("t", a) }
+        Draw.forget() // app restart
+        val second = List(2) { Draw.pick("t", a) }
+        assertEquals(a.toSet(), (first + second).toSet())
+        Draw.pick("t", listOf("x", "y"))
+        Draw.pick("t", a) // exhausted: starts over
+        assertEquals(1, disk.getValue("t").count { it in a })
+        assertEquals(1, disk.getValue("t").count { it in setOf("x", "y") })
+        Draw.load = { emptySet() }
+        Draw.save = { _, _ -> }
+        Draw.forget()
+    }
+}

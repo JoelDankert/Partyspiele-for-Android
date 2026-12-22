@@ -4,12 +4,15 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.media.AudioAttributes
 import android.media.SoundPool
+import android.os.Build
 import android.os.VibrationEffect
 import android.os.Vibrator
+import androidx.annotation.RequiresApi
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import kotlin.math.abs
+import kotlin.random.Random
 
 class Category(val id: String, val name: String, val emoji: String, val spicy: Boolean, val entries: List<Pair<String, String>>)
 class Deck(val id: String, val name: String, val emoji: String, val words: List<String>)
@@ -58,17 +61,27 @@ object Words {
     }
 }
 
-/** Draws without repetition per key until the pool is exhausted. */
+/** Draws without repetition per key until the pool is exhausted; remembered across app starts. */
 object Draw {
     private val used = HashMap<String, MutableSet<String>>()
+    internal var load: (String) -> Set<String> = { emptySet() }
+    internal var save: (String, Set<String>) -> Unit = { _, _ -> }
+
     fun <T> pick(key: String, pool: List<T>): T {
-        val u = used.getOrPut(key) { HashSet() }
+        val u = used.getOrPut(key) { load(key).toMutableSet() }
         var free = pool.filter { it.toString() !in u }
-        if (free.isEmpty()) { u.clear(); free = pool }
+        if (free.isEmpty()) {
+            // Only this pool starts over; other categories keep their history.
+            u.removeAll(pool.map { it.toString() }.toSet())
+            free = pool
+        }
         val x = free.random()
         u += x.toString()
+        save(key, u.toSet())
         return x
     }
+
+    internal fun forget() = used.clear()
 }
 
 /**
@@ -146,6 +159,9 @@ object Prefs {
 
     fun init(c: Context) {
         sp = c.applicationContext.getSharedPreferences("prefs", Context.MODE_PRIVATE)
+        val seen = c.applicationContext.getSharedPreferences("seen", Context.MODE_PRIVATE)
+        Draw.load = { seen.getStringSet(it, null).orEmpty() }
+        Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
         listOf(sound, vibe, impHint, wweCount, impTroll, panSpicy, wweSpicy).forEach { it.load() }
         listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra).forEach { it.load() }
         impCats.load(Words.imposter.filter { !it.spicy }.map { it.id }.toSet())
@@ -153,15 +169,22 @@ object Prefs {
     }
 }
 
+/** Real CC0 recordings (wood, cards, switches), see NOTICE. */
 object Sfx {
     enum class S(val res: Int) {
-        TAP(R.raw.tap), FLIP(R.raw.flip), SWOOSH(R.raw.swoosh), CORRECT(R.raw.correct), SKIP(R.raw.skip),
+        TAP1(R.raw.tap1), TAP2(R.raw.tap2), TAP3(R.raw.tap3), TOGGLE(R.raw.toggle), STEP(R.raw.step),
+        FLIP(R.raw.flip), UNFLIP(R.raw.unflip), SWOOSH(R.raw.swoosh), CORRECT(R.raw.correct), SKIP(R.raw.skip),
         TICK(R.raw.tick), GO(R.raw.go), END(R.raw.end), WIN(R.raw.win), DRAMA(R.raw.drama),
     }
+
+    /** Position of the impact inside the drama sound; the reveal is timed to it. */
+    const val DRAMA_HIT_MS = 450
 
     private var pool: SoundPool? = null
     private val ids = IntArray(S.entries.size)
     private var vib: Vibrator? = null
+    private var rich = false
+    private var lastTap = 0
 
     fun init(c: Context) {
         if (pool != null) return
@@ -178,16 +201,51 @@ object Sfx {
         S.entries.forEach { ids[it.ordinal] = p.load(app, it.res, 1) }
         pool = p
         vib = app.getSystemService(Vibrator::class.java)
+        rich = Build.VERSION.SDK_INT >= 30 && vib?.areAllPrimitivesSupported(
+            VibrationEffect.Composition.PRIMITIVE_CLICK,
+            VibrationEffect.Composition.PRIMITIVE_TICK,
+        ) == true
     }
 
     fun play(s: S, vol: Float = 1f, rate: Float = 1f) {
         if (Prefs.sound.value) pool?.play(ids[s.ordinal], vol, vol, 1, 0, rate.coerceIn(0.5f, 2f))
     }
 
-    fun tap() { play(S.TAP, 0.7f); haptic(VibrationEffect.EFFECT_TICK) }
+    /** Alternating takes with slight pitch drift, like a real key: never the same sample twice in a row. */
+    fun tap() {
+        lastTap = (lastTap + (1..2).random()) % 3
+        play(S.entries[lastTap], 0.8f + Random.nextFloat() * 0.2f, 0.96f + Random.nextFloat() * 0.08f)
+        haptic(VibrationEffect.EFFECT_CLICK)
+    }
+
+    fun toggle(on: Boolean) {
+        play(S.TOGGLE, 1f, if (on) 1.08f else 0.9f)
+        haptic(if (on) VibrationEffect.EFFECT_CLICK else VibrationEffect.EFFECT_TICK)
+    }
+
+    fun step(up: Boolean) {
+        play(S.STEP, 1f, if (up) 1.08f else 0.92f)
+        haptic(VibrationEffect.EFFECT_TICK)
+    }
 
     fun haptic(effect: Int) {
-        if (Prefs.vibe.value) runCatching { vib?.vibrate(VibrationEffect.createPredefined(effect)) }
+        if (!Prefs.vibe.value) return
+        runCatching {
+            vib?.vibrate((if (rich && Build.VERSION.SDK_INT >= 30) composed(effect) else null) ?: VibrationEffect.createPredefined(effect))
+        }
+    }
+
+    @RequiresApi(30)
+    private fun composed(effect: Int): VibrationEffect? {
+        val click = VibrationEffect.Composition.PRIMITIVE_CLICK
+        val tick = VibrationEffect.Composition.PRIMITIVE_TICK
+        val c = VibrationEffect.startComposition()
+        return when (effect) {
+            VibrationEffect.EFFECT_TICK -> c.addPrimitive(tick, 0.6f)
+            VibrationEffect.EFFECT_CLICK -> c.addPrimitive(click, 0.6f)
+            VibrationEffect.EFFECT_HEAVY_CLICK -> c.addPrimitive(click, 1f).addPrimitive(tick, 0.5f, 35)
+            else -> return null
+        }.compose()
     }
 
     fun long() {

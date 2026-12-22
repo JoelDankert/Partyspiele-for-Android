@@ -1,5 +1,6 @@
 package de.joeld.partyspiele
 
+import android.os.SystemClock
 import android.os.VibrationEffect
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
@@ -47,6 +48,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.delay
 
 private enum class IP { Setup, Reveal, Play, Result }
 
@@ -237,8 +239,12 @@ private fun ImpReveal(r: ImpRound, idx: Int, acc: Accent, onNext: (Int) -> Unit)
                         held = true
                         Sfx.play(Sfx.S.FLIP)
                         Sfx.haptic(VibrationEffect.EFFECT_CLICK)
+                        val t0 = SystemClock.elapsedRealtime()
                         tryAwaitRelease()
                         held = false
+                        Sfx.play(Sfx.S.UNFLIP)
+                        // A short accidental touch never turned the card far enough to read it.
+                        if (SystemClock.elapsedRealtime() - t0 < 300) return@detectTapGestures
                         // Only switch the front emoji once the card was actually shown.
                         seen = true
                     })
@@ -316,7 +322,7 @@ private fun ImpPlay(r: ImpRound, acc: Accent, onReveal: () -> Unit) {
         )
         Text("beginnt", style = MaterialTheme.typography.headlineSmall, modifier = Modifier.popIn(240))
         Spacer(Modifier.weight(1f))
-        BigButton("Imposter aufdecken", acc, onClick = onReveal)
+        BigButton("Imposter aufdecken", acc, sound = false, onClick = onReveal)
         Spacer(Modifier.height(12.dp))
     }
 }
@@ -325,6 +331,7 @@ private fun ImpPlay(r: ImpRound, acc: Accent, onReveal: () -> Unit) {
 private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: () -> Unit) {
     LaunchedEffect(Unit) {
         Sfx.play(Sfx.S.DRAMA)
+        delay(Sfx.DRAMA_HIT_MS.toLong())
         Sfx.haptic(VibrationEffect.EFFECT_HEAVY_CLICK)
     }
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
@@ -334,7 +341,7 @@ private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: ()
                 "ÜBERRASCHUNG",
                 color = Color.White,
                 fontWeight = FontWeight.Black,
-                modifier = Modifier.popIn(0).clip(RoundedCornerShape(50)).background(acc.brush)
+                modifier = Modifier.popIn(Sfx.DRAMA_HIT_MS).clip(RoundedCornerShape(50)).background(acc.brush)
                     .padding(horizontal = 16.dp, vertical = 6.dp),
             )
             Spacer(Modifier.height(16.dp))
@@ -358,7 +365,7 @@ private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: ()
             },
             style = MaterialTheme.typography.displaySmall.copy(brush = acc.brush, fontWeight = FontWeight.Black),
             textAlign = TextAlign.Center,
-            modifier = Modifier.popIn(450),
+            modifier = Modifier.popIn(Sfx.DRAMA_HIT_MS),
         )
         Spacer(Modifier.height(32.dp))
         Text(

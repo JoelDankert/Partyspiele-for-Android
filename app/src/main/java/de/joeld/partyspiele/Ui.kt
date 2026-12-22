@@ -20,6 +20,7 @@ import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.PressInteraction
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Box
@@ -166,15 +167,21 @@ object AppIcons {
     val Play = icon("play", "M8,5v14l11,-7z")
 }
 
-/** Press feedback without ripple: springy scale, tap sound and haptic tick. */
-fun Modifier.bouncy(enabled: Boolean = true, sound: Boolean = true, onClick: () -> Unit): Modifier = composed {
+/**
+ * Press feedback without ripple: springy scale, tap sound and haptic.
+ * [instant] fires sound and haptic on touch-down like a real key; keep it off inside scrolling lists.
+ */
+fun Modifier.bouncy(enabled: Boolean = true, sound: Boolean = true, instant: Boolean = false, onClick: () -> Unit): Modifier = composed {
     val src = remember { MutableInteractionSource() }
     val pressed by src.collectIsPressedAsState()
     val s by animateFloatAsState(if (pressed && enabled) 0.94f else 1f, spring(0.45f, 700f), label = "bouncy")
+    if (sound && instant) {
+        LaunchedEffect(src) { src.interactions.collect { if (it is PressInteraction.Press) Sfx.tap() } }
+    }
     this
         .graphicsLayer { scaleX = s; scaleY = s }
         .clickable(interactionSource = src, indication = null, enabled = enabled) {
-            if (sound) Sfx.tap()
+            if (sound && !instant) Sfx.tap()
             onClick()
         }
 }
@@ -201,13 +208,13 @@ fun <S> AnimatedContentTransitionScope<S>.phaseSwap(): ContentTransform =
     (fadeIn(tween(240, 80)) + scaleIn(tween(260, 80), initialScale = 0.94f)) togetherWith fadeOut(tween(90))
 
 @Composable
-fun BigButton(text: String, acc: Accent, modifier: Modifier = Modifier, enabled: Boolean = true, onClick: () -> Unit) {
+fun BigButton(text: String, acc: Accent, modifier: Modifier = Modifier, enabled: Boolean = true, sound: Boolean = true, onClick: () -> Unit) {
     val bg = if (enabled) acc.brush else SolidColor(MaterialTheme.colorScheme.surfaceContainerHighest)
     Box(
         modifier
             .fillMaxWidth()
             .height(62.dp)
-            .bouncy(enabled = enabled, onClick = onClick)
+            .bouncy(enabled = enabled, sound = sound, instant = true, onClick = onClick)
             .clip(RoundedCornerShape(31.dp))
             .background(bg),
         contentAlignment = Alignment.Center,
@@ -227,7 +234,7 @@ fun SoftButton(text: String, modifier: Modifier = Modifier, icon: ImageVector? =
         modifier
             .fillMaxWidth()
             .height(62.dp)
-            .bouncy(onClick = onClick)
+            .bouncy(instant = true, onClick = onClick)
             .clip(RoundedCornerShape(31.dp))
             .background(MaterialTheme.colorScheme.surfaceContainerHigh),
         contentAlignment = Alignment.Center,
@@ -245,7 +252,7 @@ fun SoftButton(text: String, modifier: Modifier = Modifier, icon: ImageVector? =
 @Composable
 fun IconBtn(icon: ImageVector, desc: String, onClick: () -> Unit) {
     Box(
-        Modifier.size(48.dp).clip(CircleShape).bouncy(onClick = onClick),
+        Modifier.size(48.dp).clip(CircleShape).bouncy(instant = true, onClick = onClick),
         contentAlignment = Alignment.Center,
     ) { Icon(icon, desc, tint = MaterialTheme.colorScheme.onSurface) }
 }
@@ -298,12 +305,37 @@ fun Chip(text: String, selected: Boolean, acc: Accent, modifier: Modifier = Modi
     }
 }
 
+/** Stepper button; holding it keeps counting. */
 @Composable
-private fun RoundBtn(symbol: String, enabled: Boolean, small: Boolean = false, onClick: () -> Unit) {
+private fun RoundBtn(symbol: String, enabled: Boolean, up: Boolean, small: Boolean = false, onClick: () -> Unit) {
+    val src = remember { MutableInteractionSource() }
+    val pressed by src.collectIsPressedAsState()
+    val active by rememberUpdatedState(enabled)
+    val act by rememberUpdatedState(onClick)
+    var repeated by remember { mutableStateOf(false) }
+    val s by animateFloatAsState(if (pressed && enabled) 0.88f else 1f, spring(0.45f, 700f), label = "step")
+    LaunchedEffect(pressed) {
+        if (!pressed) return@LaunchedEffect
+        repeated = false
+        delay(420)
+        while (active) {
+            repeated = true
+            Sfx.step(up)
+            act()
+            delay(85)
+        }
+    }
     Box(
         Modifier
             .size(if (small) 32.dp else 42.dp)
-            .bouncy(enabled = enabled, onClick = onClick)
+            .graphicsLayer { scaleX = s; scaleY = s }
+            .clickable(interactionSource = src, indication = null, enabled = enabled) {
+                if (!repeated) {
+                    Sfx.step(up)
+                    onClick()
+                }
+                repeated = false
+            }
             .clip(CircleShape)
             .background(MaterialTheme.colorScheme.surfaceContainerHighest)
             .graphicsLayer { alpha = if (enabled) 1f else 0.35f },
@@ -338,7 +370,7 @@ fun StepperRow(
             color = if (compact) MaterialTheme.colorScheme.onSurfaceVariant else Color.Unspecified,
             modifier = Modifier.weight(1f).padding(start = if (compact) 12.dp else 0.dp),
         )
-        RoundBtn("−", value > min, compact) { onChange((value - step).coerceAtLeast(min)) }
+        RoundBtn("−", value > min, false, compact) { onChange((value - step).coerceAtLeast(min)) }
         AnimatedContent(
             value,
             modifier = Modifier.width(if (compact) 60.dp else 86.dp),
@@ -360,18 +392,18 @@ fun StepperRow(
                 modifier = Modifier.fillMaxWidth(),
             )
         }
-        RoundBtn("+", value < max, compact) { onChange((value + step).coerceAtMost(max)) }
+        RoundBtn("+", value < max, true, compact) { onChange((value + step).coerceAtMost(max)) }
     }
 }
 
 @Composable
 fun SwitchRow(label: String, checked: Boolean, onChange: (Boolean) -> Unit) {
     Row(
-        Modifier.fillMaxWidth().noRippleClick { Sfx.tap(); onChange(!checked) }.padding(vertical = 10.dp),
+        Modifier.fillMaxWidth().noRippleClick { Sfx.toggle(!checked); onChange(!checked) }.padding(vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Text(label, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-        Switch(checked = checked, onCheckedChange = { Sfx.tap(); onChange(it) })
+        Switch(checked = checked, onCheckedChange = { Sfx.toggle(it); onChange(it) })
     }
 }
 
@@ -488,7 +520,7 @@ fun CountOverlay(finalText: String, finalMs: Long = 900, dim: Boolean = true, on
     LaunchedEffect(Unit) {
         for (i in 3 downTo 1) {
             v = i
-            Sfx.play(Sfx.S.TICK)
+            Sfx.play(Sfx.S.TICK, rate = 1f + (3 - i) * 0.12f)
             Sfx.haptic(VibrationEffect.EFFECT_TICK)
             delay(700)
         }
