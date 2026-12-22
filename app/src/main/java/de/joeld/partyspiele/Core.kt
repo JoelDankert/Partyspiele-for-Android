@@ -222,6 +222,8 @@ object Prefs {
     val trollNone = I("troll_none", 5)
     val trollExtra = I("troll_extra", 10)
     val panTime = I("pan_time", 60)
+    val panWords = I("pan_words", 3)
+    val panStopwatch = B("pan_stopwatch", false)
     val panSpicy = B("pan_spicy", false)
     val wweSpicy = B("wwe_spicy", false)
     val wweCount = B("wwe_count", true)
@@ -243,8 +245,8 @@ object Prefs {
         val seen = c.applicationContext.getSharedPreferences("seen", Context.MODE_PRIVATE)
         Draw.load = { seen.getStringSet(it, null).orEmpty() }
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
-        listOf(sound, vibe, impHint, wweCount, impTroll, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
-        listOf(impPlayers, impCount, panTime, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme, wolfPlayers, wolfCount, wolfRoles).forEach { it.load() }
+        listOf(sound, vibe, impHint, wweCount, impTroll, panStopwatch, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
+        listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme, wolfPlayers, wolfCount, wolfRoles).forEach { it.load() }
     }
 
     /** Needs the loaded word lists. */

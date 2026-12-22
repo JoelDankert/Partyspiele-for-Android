@@ -58,7 +58,7 @@
     <string name="to_setup">Zur Auswahl</string>
     <string name="time">Zeit</string>
     <string name="spicy_terms">18+ Begriffe</string>
-    <string name="new_terms">Anderes Wort</string>
+    <string name="new_terms">Neue Begriffe</string>
     <string name="tap_to_start">Tippen startet den Timer</string>
     <string name="tap_guessed">Tippen = erraten</string>
     <string name="guessed">Erraten!</string>
@@ -94,4 +94,8 @@
     <string name="coffee_body">Die App ist kostenlos, Open Source und läuft komplett offline. Keine Werbung, kein Tracking, keine In-App-Käufe. Wenn sie euch einen guten Abend gebracht hat, freue ich mich über einen Kaffee.</string>
     <string name="no_browser">Kein Browser gefunden. Adresse: %s</string>
     <string name="buy_coffee">Spendier mir einen Kaffee</string>
+    <string name="terms">Begriffe</string>
+    <string name="term_count">Anzahl Begriffe</string>
+    <string name="stopwatch">Stoppuhr statt Timer</string>
+    <string name="tap_to_start_watch">Tippen startet die Stoppuhr</string>
 </resources>
