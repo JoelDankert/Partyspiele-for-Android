@@ -13,7 +13,6 @@
     <string name="wolf_desc_seer">Erfahre jede Nacht die Rolle eines Spielers.</string>
     <string name="wolf_desc_witch">Du darfst pro Spiel einmal das Opfer der Werwölfe retten und einmal einen Spieler vergiften.</string>
     <string name="wolf_desc_hunter">Wenn du ausscheidest, wähle einen Spieler, den du mitnimmst.</string>
-    <string name="wolf_parity">Werwölfe gewinnen bei Gleichzahl</string>
     <string name="wolf_night">Nacht %d</string>
     <string name="wolf_day">Tag %d</string>
     <string name="wolf_pass">Weitergeben an Spieler %d</string>

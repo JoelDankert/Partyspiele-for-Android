@@ -56,14 +56,14 @@ class WolfRoundTest {
     }
 
     @Test fun unhealedAttackAndPoisonResolveSimultaneously() {
-        val round = WolfRound(listOf(wolf, witch, villager, villager))
+        val round = WolfRound(listOf(wolf, witch, villager, villager, villager))
         round.attack(2)
         round.heal(false)
         assertTrue(round.healAvailable)
         assertTrue(2 in round.alive)
         round.poison(1)
         assertEquals(listOf(2, 1), round.eliminated)
-        assertEquals(setOf(0, 3), round.alive)
+        assertEquals(setOf(0, 3, 4), round.alive)
         assertNull(round.winner)
     }
 
@@ -91,13 +91,13 @@ class WolfRoundTest {
     }
 
     @Test fun poisonedHunterGetsOnlySurvivingTargetsAndReturnsToDawn() {
-        val round = WolfRound(listOf(wolf, wolf, witch, hunter, villager))
+        val round = WolfRound(listOf(wolf, wolf, witch, hunter, villager, villager))
         round.attack(4)
         round.heal(false)
         round.poison(3)
         assertEquals(WolfPhase.HUNTER, round.phase)
         assertEquals(listOf(4, 3), round.eliminated)
-        assertEquals(listOf(0, 1, 2), round.targets)
+        assertEquals(listOf(0, 1, 2, 5), round.targets)
         round.shoot(1)
         assertEquals(WolfPhase.DAWN, round.phase)
         assertEquals(listOf(1), round.eliminated)
@@ -123,22 +123,29 @@ class WolfRoundTest {
         assertEquals(WolfWinner.VILLAGE, round.winner)
     }
 
-    @Test fun standardWolvesNeedAllVillagersGoneButParityVariantDoesNot() {
-        val roles = listOf(wolf, villager, villager)
-        val standard = WolfRound(roles)
-        standard.attack(1)
-        assertNull(standard.winner)
-        openVote(standard)
-        standard.vote(2)
-        assertEquals(WolfWinner.WOLVES, standard.winner)
-        val variant = WolfRound(roles, parity = true)
-        variant.attack(1)
-        assertEquals(WolfWinner.WOLVES, variant.winner)
-        assertEquals(WolfPhase.OVER, variant.phase)
+    @Test fun wolvesWinAtParity() {
+        val round = WolfRound(listOf(wolf, villager, villager))
+        round.attack(1)
+        assertEquals(WolfWinner.WOLVES, round.winner)
+        assertEquals(WolfPhase.OVER, round.phase)
+    }
+
+    @Test fun livingHunterKeepsTheGameOpenAtParity() {
+        val round = WolfRound(listOf(wolf, hunter, villager))
+        round.attack(2)
+        assertNull(round.winner)
+        assertEquals(WolfPhase.DAWN, round.phase)
+        openVote(round)
+        round.vote(0)
+        assertEquals(WolfWinner.VILLAGE, round.winner)
+        val lost = WolfRound(listOf(wolf, wolf, hunter, villager, villager))
+        lost.attack(2)
+        lost.shoot(3)
+        assertEquals(WolfWinner.WOLVES, lost.winner)
     }
 
     @Test fun parityDoesNotPreemptHunterRetaliation() {
-        val round = WolfRound(listOf(wolf, hunter, villager), parity = true)
+        val round = WolfRound(listOf(wolf, hunter, villager))
         round.attack(1)
         assertEquals(WolfPhase.HUNTER, round.phase)
         assertNull(round.winner)

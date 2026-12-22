@@ -193,6 +193,8 @@ object Prefs {
             private set
         internal fun load() { value = sp.getInt(key, value) }
         fun set(v: Int) { value = v; sp.edit().putInt(key, v).apply() }
+        operator fun getValue(owner: Any?, property: kotlin.reflect.KProperty<*>): Int = value
+        operator fun setValue(owner: Any?, property: kotlin.reflect.KProperty<*>, v: Int) = set(v)
     }
 
     class S(private val key: String) {
@@ -232,6 +234,10 @@ object Prefs {
     val impShowCat = B("imp_show_cat", false)
     val wbiTime = I("wbi_time", 60)
     val wbiCats = S("wbi_cats")
+    val wolfPlayers = I("wolf_players", 8)
+    val wolfCount = I("wolf_count", 2)
+    /** Bit mask of the enabled special roles. */
+    val wolfRoles = I("wolf_roles", 7)
 
     fun init(c: Context) {
         sp = c.applicationContext.getSharedPreferences("prefs", Context.MODE_PRIVATE)
@@ -239,7 +245,7 @@ object Prefs {
         Draw.load = { seen.getStringSet(it, null).orEmpty() }
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
         listOf(sound, vibe, impHint, wweCount, impTroll, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
-        listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme).forEach { it.load() }
+        listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme, wolfPlayers, wolfCount, wolfRoles).forEach { it.load() }
     }
 
     /** Needs the loaded word lists. */

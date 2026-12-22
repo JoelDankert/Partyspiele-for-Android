@@ -53,10 +53,9 @@ private fun roleDescription(role: WolfRole) = tr(when (role) {
 @Composable
 fun WerwolfGame(onExit: () -> Unit) {
     val acc = Accents.wolf
-    var players by rememberSaveable { mutableIntStateOf(8) }
-    var wolves by rememberSaveable { mutableIntStateOf(2) }
-    var enabled by rememberSaveable { mutableIntStateOf(7) }
-    var parity by rememberSaveable { mutableStateOf(false) }
+    var players by Prefs.wolfPlayers
+    var wolves by Prefs.wolfCount
+    var enabled by Prefs.wolfRoles
     var settings by remember { mutableStateOf(false) }
     val prefs = androidx.compose.ui.platform.LocalContext.current.getSharedPreferences("wolf", 0)
     var spoken by rememberSaveable { mutableStateOf(prefs.getBoolean("spoken", true)) }
@@ -81,7 +80,7 @@ fun WerwolfGame(onExit: () -> Unit) {
         val selected = specials.filterIndexed { i, _ -> enabled and (1 shl i) != 0 }
         val deck = List(wolves) { WolfRole.WOLF } + selected +
             List(players - wolves - selected.size) { WolfRole.VILLAGER }
-        round = WolfRound(deck.shuffled(), parity)
+        round = WolfRound(deck.shuffled())
         dealt = 0
         started = false
         previous = null
@@ -104,10 +103,10 @@ fun WerwolfGame(onExit: () -> Unit) {
             Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 StepperRow(tr(R.string.wolf_players), players, 5, 20) {
                     players = it
-                    wolves = wolves.coerceAtMost((players - 1) / 2)
+                    wolves = wolves.coerceAtMost((players - 2) / 2)
                     while (players < wolves + Integer.bitCount(enabled)) enabled = enabled and (enabled - 1)
                 }
-                StepperRow(tr(R.string.wolf_wolves), wolves, 1, minOf((players - 1) / 2, players - Integer.bitCount(enabled))) { wolves = it }
+                StepperRow(tr(R.string.wolf_wolves), wolves, 1, minOf((players - 2) / 2, players - Integer.bitCount(enabled))) { wolves = it }
                 Text(tr(R.string.wolf_special_roles), style = MaterialTheme.typography.bodyLarge)
                 CardGrid(specials.indices.toList(), 2) { i, m ->
                     val bit = 1 shl i
@@ -119,7 +118,6 @@ fun WerwolfGame(onExit: () -> Unit) {
                         Text(roleName(specials[i]), color = color, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                     }
                 }
-                SwitchRow(tr(R.string.wolf_parity), parity) { parity = it }
                 val villagers = players - wolves - Integer.bitCount(enabled)
                 Text(tr(R.string.wolf_villagers_remaining, villagers), style = MaterialTheme.typography.bodyMedium)
             }

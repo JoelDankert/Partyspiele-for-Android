@@ -16,9 +16,16 @@ class CupidTest {
         r.attack(0); assertEquals(setOf(0,2),r.eliminated.toSet())
     }
     @Test fun mixedPairWinsAlone() {
-        val r = WolfRound(listOf(CUPID, WOLF, VILLAGER, VILLAGER), parity = true)
+        val r = WolfRound(listOf(CUPID, WOLF, VILLAGER, VILLAGER))
         r.link(0,1); r.next(); r.attack(2); r.next(); r.next(); r.vote(3)
         assertEquals(WolfWinner.LOVERS,r.winner)
+    }
+    @Test fun sameTeamLoversDoNotBlockParity() {
+        val r = WolfRound(listOf(CUPID, WOLF, VILLAGER, VILLAGER))
+        r.link(0,2); r.next(); r.attack(3); r.next(); r.next()
+        assertNull(r.winner)
+        r.vote(null); r.next(); r.attack(0)
+        assertEquals(WolfWinner.WOLVES, r.winner)
     }
     @Test fun simultaneousDeathDoesNotDoubleCount() {
         val r = WolfRound(listOf(CUPID,WOLF,WITCH,VILLAGER,VILLAGER))

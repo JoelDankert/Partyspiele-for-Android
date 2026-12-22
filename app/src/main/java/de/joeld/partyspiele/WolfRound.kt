@@ -7,7 +7,7 @@ enum class WolfPhase { MATCH, PAIR, SEER, WOLVES, HEAL, POISON, DAWN, DISCUSS, V
 enum class WolfWinner { VILLAGE, WOLVES, LOVERS, DRAW }
 
 /** A round for one moderator; player IDs are zero-based indices into [roles]. */
-class WolfRound(roles: List<WolfRole>, private val parity: Boolean = false) {
+class WolfRound(roles: List<WolfRole>) {
     val roles: List<WolfRole> = roles.toList()
     var alive: Set<Int> = this.roles.indices.toSet()
         private set
@@ -137,11 +137,15 @@ class WolfRound(roles: List<WolfRole>, private val parity: Boolean = false) {
         pendingHunters.clear()
         val wolves = alive.count { roles[it] == WolfRole.WOLF }
         val villagers = alive.size - wolves
+        // Wolves win at parity, unless a living hunter can still take one along
+        // or a wolf and a villager in love play against everyone else.
+        val mixedLovers = pair.isNotEmpty() && alive.containsAll(pair) && pair.count { roles[it] == WolfRole.WOLF } == 1
+        val parity = wolves >= villagers && !mixedLovers && !hasLiving(WolfRole.HUNTER)
         winner = when {
             alive.isEmpty() -> WolfWinner.DRAW
             alive == pair && wolves == 1 -> WolfWinner.LOVERS
             wolves == 0 -> WolfWinner.VILLAGE
-            villagers == 0 || (parity && wolves >= villagers && !(alive.containsAll(pair) && pair.count { roles[it] == WolfRole.WOLF } == 1)) -> WolfWinner.WOLVES
+            villagers == 0 || parity -> WolfWinner.WOLVES
             else -> null
         }
         phase = if (winner == null) continuation else OVER
