@@ -60,7 +60,7 @@
     <string name="spicy_terms">18+ Begriffe</string>
     <string name="new_terms">Neue Begriffe</string>
     <string name="tap_to_start">Tippen startet den Timer</string>
-    <string name="tap_guessed">Tippen = erraten</string>
+    <string name="tap_guessed">Tippen = erraten\nHalten = Begriffe ansehen</string>
     <string name="guessed">Erraten!</string>
     <string name="time_up">Zeit um!</string>
     <string name="in_seconds">in %d Sekunden</string>
@@ -98,4 +98,8 @@
     <string name="term_count">Anzahl Begriffe</string>
     <string name="stopwatch">Stoppuhr statt Timer</string>
     <string name="tap_to_start_watch">Tippen startet die Stoppuhr</string>
+    <string name="difficulty">Schwierigkeit</string>
+    <string name="easy">Leicht</string>
+    <string name="medium">Mittel</string>
+    <string name="hard">Schwer</string>
 </resources>

@@ -484,19 +484,19 @@ fun SwitchRow(label: String, checked: Boolean, onChange: (Boolean) -> Unit) {
 }
 
 @Composable
-private fun ThemeRow() {
+fun ChoiceRow(label: String, options: List<String>, selected: Int, onChange: (Int) -> Unit) {
     val cs = MaterialTheme.colorScheme
     Row(Modifier.fillMaxWidth().padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text(tr(R.string.design), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+        Text(label, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
         Row(Modifier.clip(ButtonShape).background(cs.surfaceContainerHigh).padding(4.dp)) {
-            listOf(tr(R.string.system), tr(R.string.light), tr(R.string.dark)).forEachIndexed { i, name ->
-                val on = Prefs.theme.value == i
+            options.forEachIndexed { i, name ->
+                val on = selected == i
                 Box(
                     Modifier
                         .height(40.dp)
                         .clip(RoundedCornerShape(9.dp))
                         .background(if (on) cs.primary else Color.Transparent)
-                        .noRippleClick { if (!on) { Sfx.toggle(i == 1); Prefs.theme.set(i) } }
+                        .noRippleClick { if (!on) { Sfx.toggle(i == 1); onChange(i) } }
                         .padding(horizontal = 14.dp),
                     contentAlignment = Alignment.Center,
                 ) {
@@ -511,6 +511,10 @@ private fun ThemeRow() {
         }
     }
 }
+
+@Composable
+private fun ThemeRow() =
+    ChoiceRow(tr(R.string.design), listOf(tr(R.string.system), tr(R.string.light), tr(R.string.dark)), Prefs.theme.value) { Prefs.theme.set(it) }
 
 class SheetSpec(val title: String, val global: Boolean, val onDismiss: () -> Unit, val content: @Composable ColumnScope.() -> Unit)
 

@@ -7,6 +7,12 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.material3.LocalTextStyle
 import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.ui.composed
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.semantics.onClick
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.runtime.rememberUpdatedState
 import android.os.SystemClock
 import android.os.VibrationEffect
 import androidx.activity.compose.BackHandler
@@ -48,11 +54,13 @@ import kotlinx.coroutines.launch
 private enum class PP { Word, Timer, Done }
 
 private fun drawWords(): List<String> {
-    val pool = if (Prefs.panSpicy.value) Words.pantomime + Words.pantomimeSpicy else Words.pantomime
+    val easy = if (Prefs.panSpicy.value) Words.pantomime + Words.pantomimeSpicy else Words.pantomime
+    // Every included level is equally likely, so harder terms really show up.
+    val levels = listOf(easy, Words.pantomimeMedium, Words.pantomimeHard).take(Prefs.panLevel.value.coerceIn(0, 2) + 1)
     val n = Prefs.panWords.value.coerceIn(1, 5)
     val out = linkedSetOf<String>()
     var guard = 0
-    while (out.size < n && guard++ < 50) out += Draw.pick("pan", pool)
+    while (out.size < n && guard++ < 50) out += Draw.pick("pan", levels.random())
     return out.toList()
 }
 
@@ -69,7 +77,12 @@ fun PantomimeGame(onExit: () -> Unit) {
         phase = PP.Word
     }
     val wordCount = Prefs.panWords.value
-    LaunchedEffect(wordCount) { if (phase == PP.Word && words.size != wordCount) words = drawWords() }
+    val level = Prefs.panLevel.value
+    var drawnFor by remember { mutableStateOf(wordCount to level) }
+    LaunchedEffect(wordCount, level) {
+        if (phase == PP.Word && drawnFor != wordCount to level) words = drawWords()
+        drawnFor = wordCount to level
+    }
     BackHandler(phase != PP.Word) { if (phase == PP.Timer) phase = PP.Word else reset() }
 
     AnimatedContent(phase, Modifier.fillMaxSize(), transitionSpec = { phaseSwap() }, label = "pan") { p ->
@@ -84,12 +97,7 @@ fun PantomimeGame(onExit: () -> Unit) {
             ) {
                 TopBar(tr(R.string.g_pantomime), onExit) { settings = true }
                 Column(Modifier.weight(1f).padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                    words.forEachIndexed { i, w ->
-                        if (i > 0) Spacer(Modifier.height(12.dp))
-                        Box(Modifier.weight(1f).fillMaxWidth().playCard(acc.fill, Ink).padding(20.dp)) {
-                            FitText(w, Modifier.fillMaxSize(), maxSize = if (words.size == 1) 84.sp else 44.sp, minSize = 20.sp, color = Ink)
-                        }
-                    }
+                    WordCards(words, acc, Modifier.weight(1f))
                     Text(
                         tr(if (Prefs.panStopwatch.value) R.string.tap_to_start_watch else R.string.tap_to_start),
                         Modifier.padding(vertical = 18.dp),
@@ -101,11 +109,11 @@ fun PantomimeGame(onExit: () -> Unit) {
                     Spacer(Modifier.height(12.dp))
                 }
             }
-            PP.Timer -> if (Prefs.panStopwatch.value) PanStopwatch(acc) { ms ->
+            PP.Timer -> if (Prefs.panStopwatch.value) PanStopwatch(acc, words) { ms ->
                 guessed = true
                 usedMs = ms
                 phase = PP.Done
-            } else PanTimer(acc) { g, ms ->
+            } else PanTimer(acc, words) { g, ms ->
                 guessed = g
                 usedMs = ms
                 phase = PP.Done
@@ -118,6 +126,7 @@ fun PantomimeGame(onExit: () -> Unit) {
     }
     if (settings) {
         SettingsSheet(tr(R.string.g_pantomime), { settings = false }) {
+            ChoiceRow(tr(R.string.difficulty), listOf(tr(R.string.easy), tr(R.string.medium), tr(R.string.hard)), Prefs.panLevel.value) { Prefs.panLevel.set(it) }
             SwitchRow(tr(R.string.stopwatch), Prefs.panStopwatch.value) { Prefs.panStopwatch.set(it) }
             if (!Prefs.panStopwatch.value) StepperRow(tr(R.string.time), Prefs.panTime.value, 15, 180, 15, { "$it s" }) { Prefs.panTime.set(it) }
             if (Words.pantomimeSpicy.isNotEmpty()) SwitchRow(tr(R.string.spicy_terms), Prefs.panSpicy.value) { Prefs.panSpicy.set(it) }
@@ -128,9 +137,10 @@ fun PantomimeGame(onExit: () -> Unit) {
 
 /** Full-screen timer button. No term is shown here. Gets loud and wild in the last 10 seconds. */
 @Composable
-private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
+private fun PanTimer(acc: Accent, words: List<String>, onEnd: (Boolean, Long) -> Unit) {
     val total = Prefs.panTime.value * 1000L
     var finished by remember { mutableStateOf(false) }
+    var peek by remember { mutableStateOf(false) }
     val kick = remember { Animatable(0f) }
     val wobble = remember { Animatable(0f) }
     val flash = remember { Animatable(0f) }
@@ -192,9 +202,9 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
         Modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
-            .noRippleClick {
+            .tapOrHold({ peek = it }) {
                 // The start tap may be a double tap; that is not a guess yet.
-                if (finished || total - rem < 700) return@noRippleClick
+                if (finished || total - rem < 700) return@tapOrHold
                 finished = true
                 Sfx.play(Sfx.S.WIN)
                 Sfx.haptic(VibrationEffect.EFFECT_HEAVY_CLICK)
@@ -233,15 +243,17 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
             MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
             Modifier.align(Alignment.BottomCenter).safeDrawingPadding().padding(bottom = 28.dp),
         )
+        if (peek) Peek(words, acc)
     }
 }
 
 /** Counts up without a limit until someone taps. */
 @Composable
-private fun PanStopwatch(acc: Accent, onEnd: (Long) -> Unit) {
+private fun PanStopwatch(acc: Accent, words: List<String>, onEnd: (Long) -> Unit) {
     val start = remember { SystemClock.elapsedRealtime() }
     var secs by remember { mutableStateOf(0) }
     var finished by remember { mutableStateOf(false) }
+    var peek by remember { mutableStateOf(false) }
     val flip = remember { Animatable(0f) }
     LaunchedEffect(finished) {
         while (!finished) {
@@ -256,10 +268,10 @@ private fun PanStopwatch(acc: Accent, onEnd: (Long) -> Unit) {
         flip.animateTo(0f, spring(0.45f, 380f))
     }
     Box(
-        Modifier.fillMaxSize().background(acc.fill).noRippleClick {
+        Modifier.fillMaxSize().background(acc.fill).tapOrHold({ peek = it }) {
             val ms = SystemClock.elapsedRealtime() - start
             // The start tap may be a double tap; that is not a guess yet.
-            if (finished || ms < 700) return@noRippleClick
+            if (finished || ms < 700) return@tapOrHold
             finished = true
             Sfx.play(Sfx.S.WIN)
             Sfx.haptic(VibrationEffect.EFFECT_HEAVY_CLICK)
@@ -282,6 +294,40 @@ private fun PanStopwatch(acc: Accent, onEnd: (Long) -> Unit) {
             style = MaterialTheme.typography.titleMedium,
             fontWeight = FontWeight.Bold,
         )
+        if (peek) Peek(words, acc)
+    }
+}
+
+/** Tap, or hold to peek. Letting go after a hold is not a tap. */
+private fun Modifier.tapOrHold(onHold: (Boolean) -> Unit, onTap: () -> Unit): Modifier = composed {
+    val tap by rememberUpdatedState(onTap)
+    val hold by rememberUpdatedState(onHold)
+    pointerInput(Unit) {
+        detectTapGestures(
+            onPress = { try { tryAwaitRelease() } finally { hold(false) } },
+            onLongPress = { hold(true) },
+            onTap = { tap() },
+        )
+    }.semantics { onClick { tap(); true } }
+}
+
+@Composable
+private fun WordCards(words: List<String>, acc: Accent, modifier: Modifier) {
+    Column(modifier.fillMaxWidth()) {
+        words.forEachIndexed { i, w ->
+            if (i > 0) Spacer(Modifier.height(12.dp))
+            Box(Modifier.weight(1f).fillMaxWidth().playCard(acc.fill, Ink).padding(20.dp)) {
+                FitText(w, Modifier.fillMaxSize(), maxSize = if (words.size == 1) 84.sp else 44.sp, minSize = 20.sp, color = Ink)
+            }
+        }
+    }
+}
+
+/** Covers the running clock with the terms. */
+@Composable
+private fun Peek(words: List<String>, acc: Accent) {
+    Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).safeDrawingPadding().padding(20.dp)) {
+        WordCards(words, acc, Modifier.fillMaxSize())
     }
 }
 

@@ -44,6 +44,8 @@ object Words {
     var imposter: List<Category> by mutableStateOf(emptyList()); private set
     var headsUp: List<Deck> by mutableStateOf(emptyList()); private set
     var pantomime: List<String> by mutableStateOf(emptyList()); private set
+    var pantomimeMedium: List<String> by mutableStateOf(emptyList()); private set
+    var pantomimeHard: List<String> by mutableStateOf(emptyList()); private set
     var pantomimeSpicy: List<String> by mutableStateOf(emptyList()); private set
     var wwe: List<String> by mutableStateOf(emptyList()); private set
     var wweSpicy: List<String> by mutableStateOf(emptyList()); private set
@@ -59,6 +61,8 @@ object Words {
         imposter = am.list("de/imposter").orEmpty().sorted().map { WordParser.category(read("imposter/$it")) }
         headsUp = imposter.map(WordParser::deck)
         pantomime = WordParser.lines(read("pantomime.txt"))
+        pantomimeMedium = WordParser.lines(read("pantomime_medium.txt"))
+        pantomimeHard = WordParser.lines(read("pantomime_hard.txt"))
         pantomimeSpicy = optional("pantomime_spicy.txt")
         wwe = WordParser.lines(read("wwe.txt"))
         wweSpicy = optional("wwe_spicy.txt")
@@ -224,6 +228,8 @@ object Prefs {
     val panTime = I("pan_time", 60)
     val panWords = I("pan_words", 3)
     val panStopwatch = B("pan_stopwatch", false)
+    /** 0 = easy, 1 = medium, 2 = hard; each level includes the ones below. */
+    val panLevel = I("pan_level", 0)
     val panSpicy = B("pan_spicy", false)
     val wweSpicy = B("wwe_spicy", false)
     val wweCount = B("wwe_count", true)
@@ -246,7 +252,7 @@ object Prefs {
         Draw.load = { seen.getStringSet(it, null).orEmpty() }
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
         listOf(sound, vibe, impHint, wweCount, impTroll, panStopwatch, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
-        listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme, wolfPlayers, wolfCount, wolfRoles).forEach { it.load() }
+        listOf(impPlayers, impCount, panTime, panWords, panLevel, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme, wolfPlayers, wolfCount, wolfRoles).forEach { it.load() }
     }
 
     /** Needs the loaded word lists. */

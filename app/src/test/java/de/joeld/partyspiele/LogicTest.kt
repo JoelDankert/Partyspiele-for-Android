@@ -137,9 +137,10 @@ class ContentTest {
     }
 
     @Test fun pantomimeUsesSingleWords() {
-        for (f in listOf(File(assets, "de/pantomime.txt"), File("src/full/assets/de/pantomime_spicy.txt"))) {
+        val all = mutableSetOf<String>()
+        for (f in listOf(File(assets, "de/pantomime.txt"), File(assets, "de/pantomime_medium.txt"), File(assets, "de/pantomime_hard.txt"), File("src/full/assets/de/pantomime_spicy.txt"))) {
             val words = WordParser.lines(f.readText())
-            assertEquals(words.size, words.toSet().size)
+            words.forEach { w -> assertTrue("doppelt: $w", all.add(w.lowercase())) }
             words.forEach { w -> assertTrue("${f.name}: $w", w.all { it.isLetter() }) }
         }
     }
