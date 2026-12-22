@@ -2,7 +2,6 @@
 Lego
 Playmobil
 Barbie
-Bobbycar
 Tamagotchi
 Furby
 Baby Born
@@ -54,7 +53,6 @@ Planschbecken
 Schwimmflügel
 Gummitwist
 Himmel und Hölle
-Topfschlagen
 Verstecken
 Fangen
 Der Boden ist Lava
@@ -73,9 +71,7 @@ Zahnspange
 Kindergarten
 SpongeBob Schwammkopf
 Wickie
-Biene Maja
 Pippi Langstrumpf
-Die drei ???
 Hörspielkassette
 Hannah Montana
 iCarly
@@ -113,15 +109,12 @@ Lakritzschnecke
 Gummibärchen
 Schaumküsse
 Kinder Pingui
-Fruchtzwerge
 Wassereis
 Calippo
-Milchschnitte
 Dino-Nuggets
 Fischstäbchen
 Buchstabensuppe
 Schlumpfeis
-Bunte Tüte
 Happy Meal
 Nintendo DS
 MP3-Player
@@ -139,5 +132,4 @@ Arschgeweih
 Tattoo-Kaugummi
 Taschengeld
 Hausarrest
-Laternenumzug
 Kindergeburtstag

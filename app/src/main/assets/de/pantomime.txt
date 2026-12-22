@@ -380,7 +380,6 @@ Schlittschuhlaufen zum ersten Mal
 Tauziehen
 Sackhüpfen
 Eierlauf
-Topfschlagen
 Verstecken spielen
 Reise nach Jerusalem
 Twister spielen
@@ -410,7 +409,6 @@ Tango
 Macarena
 Ententanz
 Stepptanz
-Discofox
 Pogo tanzen
 Richter
 Detektiv
@@ -456,9 +454,7 @@ Pinocchio
 Aladdin auf dem Teppich
 Edward mit den Scherenhänden
 Der weiße Hai greift an
-Michael Jackson
 Freddie Mercury
-Charlie Chaplin
 In der Vorlesung einnicken
 Beim Spicken erwischt werden
 Referat vor dem Kurs halten
@@ -793,7 +789,6 @@ Napoleon
 Einstein
 Beethoven
 Neil Armstrong auf dem Mond
-Elvis Presley
 Der Denker
 Der Schrei von Edvard Munch
 Schiefer Turm von Pisa stützen
@@ -919,7 +914,6 @@ Kürbis schnitzen
 Süßes oder Saures
 Sternsinger
 Maibaum aufstellen
-Fasching
 Hochzeitstanz
 Braut über die Schwelle tragen
 Baby wickeln

@@ -1,190 +1,69 @@
 # filme|Filme & Serien|🎬|0
-Harry Potter|Zauberstab
-Der Herr der Ringe|Reise
-Star Wars|Galaxie
-Titanic|Schiff
-Der König der Löwen|Afrika
-Findet Nemo|Ozean
-Die Eiskönigin|Schnee
-Shrek|Sumpf
-Toy Story|Spielzeug
-Fluch der Karibik|Rum
-Jurassic Park|Insel
-Avatar|Blau
-Barbie|Pink
-Oppenheimer|Bombe
-Fast & Furious|Familie
-James Bond|Martini
-Matrix|Pille
-Inception|Traum
-Interstellar|Weltraum
-Der Pate|Mafia
-Pulp Fiction|Koffer
-Batman|Umhang
-Spider-Man|Netz
-Avengers|Team
-Minions|Gelb
-Squid Game|Korea
-Stranger Things|Achtziger
-Haus des Geldes|Masken
-Dark|Zeitreise
-Breaking Bad|Wohnmobil
-Game of Thrones|Drachen
-The Walking Dead|Zombies
-Friends|Café
-How I Met Your Mother|Bar
-Die Simpsons|Gelb
-SpongeBob|Meer
-Bridgerton|Ball
-Wednesday|Internat
-Love Island|Villa
-Der Bachelor|Rosen
-Babylon Berlin|Zwanziger
-Das Boot|Krieg
-Mamma Mia|ABBA
-Kevin – Allein zu Haus|Einbrecher
-Der Hobbit|Zwerge
-Die Tribute von Panem|Arena
-Twilight|Blass
-Forrest Gump|Bank
-Zurück in die Zukunft|Auto
-Terminator|Maschine
-Rocky|Treppe
-Indiana Jones|Hut
-E.T.|Fahrrad
-Der weiße Hai|Strand
-King Kong|Hochhaus
-Godzilla|Tokio
-Ghostbusters|Schleim
-Men in Black|Sonnenbrille
-Iron Man|Rüstung
-Superman|Kryptonit
-Joker|Schminke
-Deadpool|Sprüche
-Black Panther|Afrika
-Gladiator|Rom
-Pretty Woman|Shopping
-Dirty Dancing|Melone
-Grease|Lederjacke
-La La Land|Jazz
-Hangover|Junggesellen
-Ziemlich beste Freunde|Rollstuhl
-Ratatouille|Küche
-Cars|Rennen
-Oben|Ballons
-Ice Age|Mammut
-Madagascar|Zoo
-Drachenzähmen leicht gemacht|Wikinger
-Das Dschungelbuch|Bär
-Die Schöne und das Biest|Rose
-Arielle, die Meerjungfrau|Stimme
-Vaiana|Südsee
-Es|Kanalisation
-Scream|Telefon
-Saw|Fallen
-The Big Bang Theory|Physik
-Two and a Half Men|Malibu
-Grey's Anatomy|Krankenhaus
-Peaky Blinders|Mütze
-Sherlock|London
-Family Guy|Hund
-South Park|Kapuze
-Pokémon|Fangen
-Wer wird Millionär?|Joker
-Die Unglaublichen|Superkräfte
-Die Monster AG|Türen
-Alles steht Kopf|Gefühle
-Zoomania|Polizei
-Rapunzel – Neu verföhnt|Turm
-Aladdin|Wunsch
-Mulan|Armee
-Schneewittchen|Apfel
-Cinderella|Schuh
-Dornröschen|Schlaf
-Peter Pan|Fliegen
-Pinocchio|Holz
-Bambi|Wald
-Dumbo|Zirkus
-Susi und Strolch|Spaghetti
-101 Dalmatiner|Punkte
-Die Schlümpfe|Pilze
-Wall-E|Müll
-Coco|Skelett
-Encanto|Kolumbien
-Kung Fu Panda|Nudelsuppe
-Ich – Einfach unverbesserlich|Schurke
-Paddington|Marmelade
-Charlie und die Schokoladenfabrik|Ticket
-Drei Haselnüsse für Aschenbrödel|Winter
-Tom und Jerry|Verfolgung
-Scooby-Doo|Geister
-Phineas und Ferb|Sommerferien
-Biene Maja|Wiese
-Wickie und die starken Männer|Nase
-Pippi Langstrumpf|Pferd
-Heidi|Alpen
-Sesamstraße|Puppen
-Let's Dance|Parkett
-The Masked Singer|Rätsel
-Alarm für Cobra 11|Autobahn
-How to Sell Drugs Online (Fast)|Kinderzimmer
-Im Westen nichts Neues|Schützengraben
-Good Bye, Lenin!|Mauerfall
-Die Welle|Experiment
-Das Parfum|Geruch
-Emily in Paris|Marketing
-The Witcher|Monster
-Vikings|Axt
-Prison Break|Tattoo
-Lost|Absturz
-Dexter|Blut
-Better Call Saul|Anwalt
-House of Cards|Politik
-The Last of Us|Pilz
-Gossip Girl|Gerüchte
-Sex and the City|Freundinnen
-Gilmore Girls|Kleinstadt
-Vampire Diaries|Brüder
-Riverdale|Milchshake
-Pretty Little Liars|Nachrichten
-Elite|Schuluniform
-Sex Education|Therapie
-Euphoria|Glitzer
-Black Mirror|Technik
-Modern Family|Verwandtschaft
-Brooklyn Nine-Nine|Revier
-Scrubs|Kittel
-Dr. House|Gehstock
-Malcolm mittendrin|Chaos
-Baywatch|Badeanzug
-Rick and Morty|Portal
-Naruto|Ninja
-One Piece|Schatz
-Dragon Ball|Kugeln
-Death Note|Notizbuch
-American Pie|Gebäck
-Der Teufel trägt Prada|Mode
-Tatsächlich ... Liebe|Weihnachten
-Der Grinch|Grün
-Bridget Jones|Tagebuch
-Ocean's Eleven|Casino
-Mission: Impossible|Selbstzerstörung
-Top Gun|Pilot
-The Wolf of Wall Street|Aktien
-Fight Club|Seife
-Django Unchained|Kopfgeld
-Kill Bill|Schwert
-Das Schweigen der Lämmer|Interview
-Shining|Hotel
-Der Exorzist|Priester
-Shutter Island|Anstalt
-Der Marsianer|Kartoffeln
-Dune|Sand
-Planet der Affen|Aufstand
-Transformers|Verwandlung
-Jumanji|Würfel
-Nachts im Museum|Ausstellung
-Sister Act|Kloster
-High School Musical|Basketball
-Mr. Bean|Teddy
-Knives Out|Erbe
+Titanic|Handabdruck
+Shrek|Zwiebel
+Avatar|Zopf
+Barbie|Fußgewölbe
+Oppenheimer|Schutzbrille
+Matrix|Festnetz
+Inception|Hotelflur
+Interstellar|Bücherregal
+Batman|Perlenkette
+Spider-Man|Lieferdienst
+Avengers|Schawarma
+Minions|Latzhose
+Dark|Regenjacke
+Friends|Sofatransport
+SpongeBob|Fahrschule
+Bridgerton|Klatschblatt
+Wednesday|Cello
+Twilight|Baseball
+Terminator|Lederstiefel
+Rocky|Eierglas
+E.T.|Bonbonspur
+Godzilla|Strahlungsmesser
+Ghostbusters|Bibliothek
+Superman|Telefonzelle
+Joker|Talkshow
+Deadpool|Kinderhand
+Gladiator|Weizenfeld
+Grease|Rummelplatz
+Hangover|Zahnlücke
+Ratatouille|Erinnerungsblitz
+Cars|Asphalt
+Oben|Fotoalbum
+Madagascar|Pinguine
+Vaiana|Huhn
+Es|Papierboot
+Scream|Popcorn
+Saw|Diktiergerät
+Sherlock|Geigenkasten
+Pokémon|Fahrrad
+Zoomania|Strafzettel
+Aladdin|Brotlaib
+Mulan|Teetasse
+Schneewittchen|Gedecke
+Cinderella|Kürbis
+Dornröschen|Tauffest
+Pinocchio|Grille
+Bambi|Eisfläche
+Dumbo|Feder
+Wall-E|Stiefel
+Coco|Blütenbrücke
+Encanto|Türknauf
+Paddington|Gepäckanhänger
+Scooby-Doo|Hundekeks
+Heidi|Brötchen
+Sesamstraße|Kekskrümel
+Vikings|Kompass
+Lost|Zahlenreihe
+Dexter|Plastikfolie
+Riverdale|Schülerzeitung
+Elite|Stipendium
+Euphoria|Schminkspiegel
+Scrubs|Hausmeister
+Baywatch|Zeitlupe
+Naruto|Nudelsuppe
+Shining|Dreirad
+Dune|Nasenschlauch
+Transformers|Autoradio
+Jumanji|Trommeln

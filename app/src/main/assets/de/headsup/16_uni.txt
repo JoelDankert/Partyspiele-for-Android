@@ -20,13 +20,11 @@ Collegeblock
 Karteikarten
 Schulbuch
 Atlas
-Duden
 Stundenplan
 Pausenbrot
 Pausenhof
 Schulglocke
 Große Pause
-Hitzefrei
 Freistunde
 Vertretungsstunde
 Elternabend
@@ -53,9 +51,6 @@ Gruppenarbeit
 Einschulung
 Grundschule
 Gymnasium
-Abitur
-Abiball
-Abistreich
 Mottowoche
 Abizeitung
 Numerus clausus
@@ -89,7 +84,6 @@ Seminar
 Ersti-Woche
 Kneipentour
 Studentenausweis
-Semesterticket
 Semesterferien
 Semesterbeitrag
 Studentenwohnheim

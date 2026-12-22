@@ -18,7 +18,6 @@ Pulp Fiction
 Forrest Gump
 Der Pate
 Kevin – Allein zu Haus
-Drei Nüsse für Aschenbrödel
 Dirty Dancing
 Pretty Woman
 Grease
@@ -29,13 +28,8 @@ Inception
 Interstellar
 Joker
 Avengers
-Good Bye, Lenin!
-Lola rennt
-Das Boot
-Die Welle
 Im Westen nichts Neues
 Dark
-Babylon Berlin
 Game of Thrones
 Breaking Bad
 Stranger Things
@@ -80,8 +74,6 @@ The Wolf of Wall Street
 Django Unchained
 Shutter Island
 Ziemlich beste Freunde
-Das Leben der Anderen
-Der Untergang
 Casino Royale
 Spider-Man
 The Dark Knight

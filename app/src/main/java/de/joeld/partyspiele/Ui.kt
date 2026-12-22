@@ -482,20 +482,6 @@ fun SwitchRow(label: String, checked: Boolean, onChange: (Boolean) -> Unit) {
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
-@Composable
-private fun LanguageRow() {
-    val ctx = LocalContext.current.applicationContext
-    Text(tr(R.string.language), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(top = 10.dp, bottom = 10.dp))
-    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Chip(tr(R.string.system), Prefs.lang.value.isEmpty(), Accents.wwe) { Lang.choose(ctx, "") }
-        Lang.names.forEach { (code, name) ->
-            Chip(name, Prefs.lang.value == code, Accents.wwe) { Lang.choose(ctx, code) }
-        }
-    }
-    Spacer(Modifier.height(10.dp))
-}
-
 @Composable
 private fun ThemeRow() {
     val cs = MaterialTheme.colorScheme
@@ -580,7 +566,6 @@ fun BoxScope.SheetOverlay() {
             Spacer(Modifier.height(8.dp))
             sh.content(this)
             if (!sh.global) HorizontalDivider(Modifier.padding(vertical = 10.dp))
-            if (sh.global) LanguageRow()
             SwitchRow(tr(R.string.sound), Prefs.sound.value) { Prefs.sound.set(it) }
             SwitchRow(tr(R.string.vibration), Prefs.vibe.value) { Prefs.vibe.set(it) }
             ThemeRow()

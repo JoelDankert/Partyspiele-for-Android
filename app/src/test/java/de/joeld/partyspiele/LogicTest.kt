@@ -49,13 +49,13 @@ class TrollModeTest {
 
 class ContentTest {
     private val assets = File("src/main/assets")
-    private val langs = Lang.names.map { it.first }
+    private val lang = "de"
 
     @Test fun adultListsStayOutOfTheSharedAssets() {
         assertTrue(assets.walk().none { "spicy" in it.name })
     }
 
-    @Test fun imposterCategories() = langs.forEach { lang ->
+    @Test fun imposterCategories() {
         val root = File(assets, lang)
         val full = File("src/full/assets", lang)
         val cats = (File(root, "imposter").listFiles()!! + File(full, "imposter").listFiles()!!).sorted().map { WordParser.category(it.readText()) }
@@ -66,7 +66,8 @@ class ContentTest {
             assertTrue("${c.id}: ${c.entries.size}", c.entries.size >= 25)
             assertEquals("Duplikate in ${c.id}", c.entries.size, c.entries.map { it.first.lowercase() }.toSet().size)
             c.entries.forEach { (w, h) ->
-                assertTrue("$w ohne Hinweis", h.isNotBlank())
+                assertTrue("$lang/${c.id}: $w", w.none { it.isWhitespace() || it == '/' })
+                assertTrue("$w ohne Hinweis", h.isNotBlank() && h.none { it.isWhitespace() })
                 val wl = w.lowercase()
                 val hl = h.lowercase()
                 assertFalse("Hinweis verrät $w ($h)", wl.contains(hl) || hl.contains(wl))
@@ -74,7 +75,7 @@ class ContentTest {
         }
     }
 
-    @Test fun pools() = langs.forEach { lang ->
+    @Test fun pools() {
         val root = File(assets, lang)
         val full = File("src/full/assets", lang)
         val pan = WordParser.lines(File(root, "pantomime.txt").readText())
@@ -98,13 +99,6 @@ class ContentTest {
         }
     }
 
-    @Test fun everyLanguageHasTheSameCategories() {
-        fun ids(lang: String) = listOf("src/main/assets", "src/full/assets").flatMap { b ->
-            listOf("imposter", "headsup").flatMap { d -> File("$b/$lang/$d").list()!!.map { "$d/$it" } }
-        }.toSet()
-        langs.forEach { assertEquals(it, ids("de"), ids(it)) }
-    }
-
     @Test fun pitchDriftVariesWithinRange() {
         val rnd = kotlin.random.Random(1)
         var last = 0f
@@ -115,24 +109,14 @@ class ContentTest {
         }
     }
 
-    @Test fun languageFallback() {
-        assertEquals("fr", Lang.resolve("fr", listOf("de")))
-        assertEquals("de", Lang.resolve("", listOf("de", "en")))
-        assertEquals("pl", Lang.resolve("", listOf("cs", "pl")))
-        assertEquals("en", Lang.resolve("", listOf("ja")))
-        assertEquals("en", Lang.resolve("xx", emptyList()))
-    }
-
-    @Test fun textsAreComplete() {
-        fun strings(dir: String) = Regex("<string name=\"(\\w+)\"[^>]*>(.*?)</string>")
-            .findAll(File("src/main/res/$dir/strings.xml").readText()).associate { it.groupValues[1] to it.groupValues[2] }
-        val base = strings("values") - "app_name"
-        val arg = Regex("%[ds]")
-        langs.filter { it != "en" }.forEach { l ->
-            val t = strings("values-$l")
-            assertEquals(l, base.keys, t.keys)
-            base.forEach { (k, v) -> assertEquals("$l/$k", arg.findAll(v).count(), arg.findAll(t.getValue(k)).count()) }
+    @Test fun germanOnly() {
+        for (dir in listOf(assets, File("src/full/assets"))) {
+            assertEquals(listOf("de"), dir.listFiles()!!.filter { it.isDirectory }.map { it.name })
+            assertFalse(dir.walk().any { "promis" in it.name || "figuren" in it.name })
         }
+        val strings = File("src/main/res/values/strings.xml").readText()
+        assertTrue("Einstellungen" in strings)
+        assertFalse("name=\"language\"" in strings)
     }
 }
 

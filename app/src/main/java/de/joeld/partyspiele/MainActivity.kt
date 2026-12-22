@@ -72,7 +72,8 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         Prefs.init(this)
-        Lang.init(this)
+        Words.load(this)
+        Prefs.loadCategories()
         Sfx.init(this)
         setContent { AppTheme { App() } }
     }

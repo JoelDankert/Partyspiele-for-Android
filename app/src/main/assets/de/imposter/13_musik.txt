@@ -1,110 +1,79 @@
 # musik|Musik|🎵|0
-Gitarre|Lagerfeuer
-Klavier|Tasten
-Schlagzeug|Nachbarn
-Geige|Orchester
-Blockflöte|Grundschule
-Trompete|Blech
-Saxophon|Jazz
-Akkordeon|Volksfest
-Harfe|Engel
-Mundharmonika|Western
-E-Bass|Tief
-Triangel|Klein
-Cello|Sitzen
-Ukulele|Hawaii
-Dudelsack|Schottland
-Xylophon|Kinderzimmer
-Orgel|Kirche
-Posaune|Ziehen
-Tuba|Schwer
-Panflöte|Fußgängerzone
-Alphorn|Schweiz
-Didgeridoo|Australien
-Keyboard|Strom
-Tamburin|Schütteln
-Trommel|Rhythmus
-Synthesizer|Achtziger
-Techno|Berlin
-Hip-Hop|Straße
-Rock|Laut
-Heavy Metal|Haare
-Klassik|Konzerthaus
-Reggae|Jamaika
-Punk|Rebellion
-Country|Cowboy
-K-Pop|Tanzgruppe
-Drum and Bass|Schnell
-House|Club
-Blues|Traurig
-Oper|Drama
-Musical|Hamburg
-Volksmusik|Tracht
-Gospel|Chor
-Dubstep|Wackeln
-Rap|Reime
-Weihnachtslied|Dezember
-Nationalhymne|Stadion
-Schlaflied|Baby
-Rammstein|Feuer
-Die Ärzte|Humor
-Die Toten Hosen|Düsseldorf
-Tokio Hotel|Zwillinge
-Seeed|Bläser
-Kraftklub|Chemnitz
-AnnenMayKantereit|Köln
-Die Fantastischen Vier|Stuttgart
-Wir sind Helden|Zweitausender
-Sportfreunde Stiller|WM
-Scorpions|Pfeifen
-Modern Talking|Duo
-The Beatles|England
-Queen|Schnurrbart
-ABBA|Schweden
-AC/DC|Schuluniform
-Coldplay|Bunt
-Linkin Park|Jugend
-Nirvana|Neunziger
-Metallica|Schwarz
-Backstreet Boys|Kreischen
-Spice Girls|Fünf
-One Direction|Teenager
-BTS|Korea
-The Rolling Stones|Zunge
-Red Hot Chili Peppers|Kalifornien
-Pink Floyd|Mond
-Daft Punk|Helm
-Mikrofon|Bühne
-Verstärker|Kabel
-Lautsprecher|Box
-Schallplatte|Retro
-Kassette|Bandsalat
-CD|Scheibe
-Plattenspieler|Nadel
-Notenschlüssel|Linien
-Metronom|Ticken
-Stimmgabel|Ton
-Plektrum|Verlieren
-Dirigent|Stab
-DJ|Pult
-Ohrwurm|Nervig
-Refrain|Mitsingen
-Strophe|Text
-Playlist|Teilen
-Festival|Zelt
-Zugabe|Ende
-Moshpit|Schubsen
-Vorband|Warten
-Backstage|Ausweis
-Autotune|Stimme
-Luftgitarre|Peinlich
-Remix|Neu
-Musikvideo|Clip
-Soundcheck|Probe
-Straßenmusiker|Hut
-Eurovision Song Contest|Punkte
-Singstar|Wohnzimmer
-Marschkapelle|Umzug
-Beatboxen|Mund
-Tonleiter|Üben
-Albumcover|Bild
+Gitarre|Hornhaut
+Klavier|Möbelpacker
+Schlagzeug|Eierkartons
+Geige|Kinnabdruck
+Blockflöte|Adventsfeier
+Trompete|Weckruf
+Saxophon|Straßenlaterne
+Akkordeon|Hafenstadt
+Harfe|Traumblende
+Mundharmonika|Hosentasche
+E-Bass|Magengegend
+Triangel|Wartezeit
+Cello|Flugticket
+Ukulele|Blumenkranz
+Dudelsack|Parade
+Xylophon|Regenbogen
+Orgel|Empore
+Posaune|Sicherheitsabstand
+Tuba|Elefant
+Panflöte|Bergwind
+Alphorn|Echo
+Didgeridoo|Termiten
+Keyboard|Alleinunterhalter
+Tamburin|Handballen
+Trommel|Karneval
+Synthesizer|Raumfahrt
+Techno|Sonnenaufgang
+Hip-Hop|Pappkarton
+Rock|Nackenschmerzen
+Klassik|Hustenpause
+Reggae|Hängematte
+Punk|Sicherheitsnadel
+Country|Scheune
+K-Pop|Leuchtstab
+House|Dachterrasse
+Blues|Kreuzung
+Oper|Fernglas
+Musical|Kostümwechsel
+Volksmusik|Schunkeln
+Gospel|Sonntagsanzug
+Dubstep|Erdbeben
+Rap|Atemnot
+Weihnachtslied|Supermarkt
+Nationalhymne|Aufstehen
+Schlaflied|Türspalt
+Mikrofon|Speichel
+Verstärker|Brummen
+Lautsprecher|Ruhestörung
+Schallplatte|Fingerabdruck
+Kassette|Bleistift
+CD|Rückspiegel
+Plattenspieler|Staubkorn
+Notenschlüssel|Schönschrift
+Metronom|Scheibenwischer
+Stimmgabel|Knie
+Plektrum|Waschmaschine
+Dirigent|Frack
+DJ|Kopfnicken
+Ohrwurm|Abwasch
+Refrain|Publikum
+Strophe|Spickzettel
+Playlist|Autofahrt
+Festival|Schlamm
+Zugabe|Trampeln
+Moshpit|Schnürsenkel
+Vorband|Halbdunkel
+Backstage|Obstkorb
+Autotune|Roboter
+Luftgitarre|Kniefall
+Remix|Tanzfläche
+Musikvideo|Drehort
+Soundcheck|Zählprobe
+Straßenmusiker|Kleingeld
+Singstar|Heiserkeit
+Marschkapelle|Straßensperre
+Beatboxen|Spritzschutz
+Tonleiter|Treppenstufe
+Albumcover|Zebrastreifen

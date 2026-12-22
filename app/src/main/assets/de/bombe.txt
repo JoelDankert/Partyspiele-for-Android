@@ -23,7 +23,6 @@ Essen, das man mit den Händen isst
 Dinge, die scharf sind
 Dinge, die süß schmecken
 Fast-Food-Gerichte
-Typisch deutsches Essen
 Italienische Wörter, die jeder kennt
 Snacks für den Filmabend
 Zutaten für einen Salat
@@ -76,7 +75,6 @@ Dinge im Wald
 Dinge im Weltall
 Dinge auf einem Festival
 Dinge auf einer Hochzeit
-Dinge auf dem Oktoberfest
 Dinge in einer WG-Küche
 Dinge unter dem Sofa
 Möbelstücke
@@ -101,8 +99,6 @@ Sportarten
 Sportarten mit Ball
 Olympische Disziplinen
 Fußballvereine
-Fußballspieler
-Berühmte Sportler
 Brettspiele und Kartenspiele
 Videospiele
 Trinkspiele und Partyspiele
@@ -114,15 +110,7 @@ Filme, die jeder kennt
 Disney-Filme
 Horrorfilme
 Serien
-Zeichentrickfiguren
-Superhelden
-Harry-Potter-Figuren
-Figuren aus Märchen
 Bösewichte aus Filmen
-Schauspieler
-Sängerinnen
-Bands
-Rapper
 Fernsehshows
 Partyhits
 Liebeslieder
@@ -144,7 +132,6 @@ Wörter, die auf -ung enden
 Wörter, die auf -heit enden
 Zusammengesetzte Wörter mit Wasser
 Zusammengesetzte Wörter mit Hand
-Englische Wörter im Deutschen
 Jugendwörter und Slang
 Harmlose Schimpfwörter
 Kosenamen für den Schatz
@@ -193,7 +180,6 @@ Dinge mit Knöpfen
 Dinge mit Akku
 Dinge, vor denen Leute Angst haben
 Dinge, die Omas lieben
-Dinge, die typisch deutsch sind
 Dinge, die Touristen machen
 Dinge, die man im Winter braucht
 Dinge, die es früher nicht gab
@@ -353,10 +339,6 @@ Sportarten ohne Ball
 Übungen im Fitnessstudio
 Tänze und Tanzstile
 Nationalmannschaften im Fußball
-Computerspielfiguren
-Star-Wars-Figuren
-Disney-Figuren
-Simpsons-Figuren
 Marvel- und DC-Filme
 Weihnachtsfilme
 Actionfilme
@@ -367,19 +349,13 @@ Kinderserien
 Animes und Mangas
 Bücher, die jeder kennt
 Märchen
-Sänger
-Boybands und Girlgroups
 Lieder der 80er und 90er
 Songs zum Mitgrölen
 Karaoke-Klassiker
 Sommerhits
 Musicals und Opern
-Künstler und Maler
-Politiker
-Historische Persönlichkeiten
 Erfindungen
 Berühmte Tiere
-Berühmte Paare
 Götter und Sagengestalten
 Fabelwesen
 Planeten, Sterne und Sternzeichen
@@ -400,7 +376,6 @@ Zusammengesetzte Wörter mit Schnee
 Reimwörter auf Hose
 Reimwörter auf Bein
 Spanische Wörter, die jeder kennt
-Französische Wörter im Deutschen
 Abkürzungen
 Verben für Fortbewegung
 Wörter für Geld

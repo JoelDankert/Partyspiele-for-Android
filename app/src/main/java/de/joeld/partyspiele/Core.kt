@@ -40,7 +40,7 @@ object WordParser {
     }
 }
 
-/** Content of the active language. State, so the UI follows a language change. */
+/** Deutsche Spielinhalte. */
 object Words {
     var imposter: List<Category> by mutableStateOf(emptyList()); private set
     var headsUp: List<Deck> by mutableStateOf(emptyList()); private set
@@ -51,14 +51,14 @@ object Words {
     var bombe: List<String> by mutableStateOf(emptyList()); private set
     var bombeSpicy: List<String> by mutableStateOf(emptyList()); private set
 
-    fun load(c: Context, lang: String) {
+    fun load(c: Context) {
         val am = c.assets
-        fun read(p: String) = am.open("$lang/$p").bufferedReader().use { it.readText() }
+        fun read(p: String) = am.open("de/$p").bufferedReader().use { it.readText() }
         // The 18+ lists are only part of the "full" flavor.
-        val root = am.list(lang).orEmpty().toSet()
+        val root = am.list("de").orEmpty().toSet()
         fun optional(p: String) = if (p in root) WordParser.lines(read(p)) else emptyList()
-        imposter = am.list("$lang/imposter").orEmpty().sorted().map { WordParser.category(read("imposter/$it")) }
-        headsUp = am.list("$lang/headsup").orEmpty().sorted().map { WordParser.deck(read("headsup/$it")) }
+        imposter = am.list("de/imposter").orEmpty().sorted().map { WordParser.category(read("imposter/$it")) }
+        headsUp = am.list("de/headsup").orEmpty().sorted().map { WordParser.deck(read("headsup/$it")) }
         pantomime = WordParser.lines(read("pantomime.txt"))
         pantomimeSpicy = optional("pantomime_spicy.txt")
         wwe = WordParser.lines(read("wwe.txt"))
@@ -74,11 +74,8 @@ object Draw {
     internal var load: (String) -> Set<String> = { emptySet() }
     internal var save: (String, Set<String>) -> Unit = { _, _ -> }
 
-    /** Separate history per language; German keeps its original keys. */
-    var scope = ""
-
     fun <T> pick(name: String, pool: List<T>): T {
-        val key = scope + name
+        val key = name
         val u = used.getOrPut(key) { load(key).toMutableSet() }
         var free = pool.filter { it.toString() !in u }
         if (free.isEmpty()) {
@@ -159,19 +156,13 @@ object Prefs {
             private set
         internal fun load(def: Set<String>, firstKnown: Set<String>) {
             val known = sp.getStringSet(key + "_known", null)?.toSet() ?: firstKnown
-            value = withNewCategories(sp.getStringSet(key, null)?.toSet(), known, def)
+            val old = sp.getStringSet(key, null)?.toSet()
+            val available = def + "spicy"
+            val kept = withNewCategories(old, known, def).intersect(available)
+            value = if (!old.isNullOrEmpty() && kept.isEmpty()) def else kept
             sp.edit().putStringSet(key + "_known", def).putStringSet(key, value).apply()
         }
         fun set(v: Set<String>) { value = v; sp.edit().putStringSet(key, v).apply() }
-    }
-
-    /** Chosen language code, empty = follow the system. */
-    var lang = mutableStateOf("")
-        private set
-
-    fun setLang(code: String) {
-        lang.value = code
-        sp.edit().putString("lang", code).apply()
     }
 
     val sound = B("sound", true)
@@ -205,7 +196,6 @@ object Prefs {
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
         listOf(sound, vibe, impHint, wweCount, impTroll, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
         listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme).forEach { it.load() }
-        lang.value = sp.getString("lang", "").orEmpty()
     }
 
     /** Needs the loaded word lists. */

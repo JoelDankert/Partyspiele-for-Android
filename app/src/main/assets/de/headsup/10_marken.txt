@@ -28,10 +28,7 @@ KFC
 Subway
 Lidl
 Aldi
-Edeka
-Rewe
 dm
-Rossmann
 IKEA
 H&M
 Zara
@@ -66,13 +63,9 @@ Zalando
 Shein
 Temu
 Vinted
-Kleinanzeigen
-Lieferando
 Airbnb
 Disney+
-Netto
 Kaufland
-Penny
 MediaMarkt
 Saturn
 Decathlon
@@ -122,7 +115,6 @@ Labello
 UHU
 Ryanair
 FlixBus
-ADAC
 LinkedIn
 Pinterest
 Reddit
@@ -176,8 +168,6 @@ Steiff
 Panini
 Kinder Bueno
 Kinder Riegel
-Hanuta
-Knoppers
 Twix
 Mars
 Bounty
@@ -194,12 +184,9 @@ Mentos
 Tic Tac
 Chupa Chups
 Wrigley's
-Ahoj-Brause
-Nimm2
 Werther's Original
 Ricola
 Leibniz
-Prinzenrolle
 Lay's
 Chio Chips
 funny-frisch
@@ -210,7 +197,6 @@ Danone
 Alpro
 Oatly
 Actimel
-FruchtZwerge
 Philadelphia
 Babybel
 Rama
@@ -222,12 +208,9 @@ Häagen-Dazs
 Barilla
 Miracoli
 Tabasco
-Rügenwalder Mühle
 Nescafé
 Nespresso
-Tchibo
 Jacobs
-Dallmayr
 Lipton
 Club-Mate
 Fritz-Kola
@@ -237,10 +220,8 @@ Volvic
 Hohes C
 Schweppes
 Becks
-Krombacher
 Heineken
 Corona
-Augustiner
 Warsteiner
 Oettinger
 Bacardi
@@ -256,23 +237,15 @@ Pizza Hut
 Domino's
 Dunkin' Donuts
 Nordsee
-BackWerk
 Hans im Glück
 Five Guys
 Dean & David
-Müller Drogerie
-Alnatura
-Hugendubel
-Thalia
 Douglas
 Sephora
 Rituals
 Lush
 OBI
-Bauhaus
-Hornbach
 toom
-XXXLutz
 Poco
 Tedi
 Action
@@ -389,10 +362,8 @@ Sixt
 BlaBlaCar
 TUI
 Booking.com
-Check24
 Eurowings
 Emirates
-Deutsche Post
 Telekom
 Vodafone
 O2
@@ -400,7 +371,6 @@ Allianz
 AOK
 Techniker Krankenkasse
 Commerzbank
-Deutsche Bank
 Volksbank
 N26
 Klarna
@@ -423,7 +393,5 @@ BASF
 Bayer
 SAP
 FIFA
-FC Bayern München
-Borussia Dortmund
 Rotes Kreuz
 Greenpeace

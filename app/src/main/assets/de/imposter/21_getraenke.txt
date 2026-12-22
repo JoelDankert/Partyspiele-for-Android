@@ -1,128 +1,95 @@
 # getraenke|Getränke|🍹|0
-Leitungswasser|Kostenlos
-Sprudel|Bläschen
-Stilles Wasser|Langweilig
-Apfelschorle|Wandern
-Apfelsaft|Kinder
-Orangensaft|Frühstück
-Multivitaminsaft|Bunt
-Tomatensaft|Flugzeug
-Kirschsaft|Flecken
-Traubensaft|Abendmahl
-Johannisbeersaft|Beeren
-KiBa|Zweifarbig
-Karottensaft|Orange
-Ananassaft|Tropisch
-Limonade|Sommer
-Cola|Koffein
-Cola light|Diät
-Sprite|Klar
-Mezzo Mix|Mischung
-Almdudler|Österreich
-Club-Mate|Hacker
-Bionade|Holunder
-Ginger Ale|Ingwer
-Tonic Water|Bitter
-Bitter Lemon|Zitrus
-Eiskaffee|Vanille
-Espresso|Klein
-Cappuccino|Schaum
-Latte macchiato|Schichten
-Flat White|Hipster
-Americano|Verdünnt
-Filterkaffee|Kanne
-Espresso Macchiato|Fleck
-Iced Latte|Eiswürfel
-Türkischer Mokka|Satz
-Pumpkin Spice Latte|Herbst
-Instantkaffee|Pulver
-Hafermilch|Vegan
-Kuhmilch|Bauernhof
-Sojamilch|Alternative
-Bananenmilch|Gelb
-Erdbeermilch|Rosa
-Buttermilch|Säuerlich
-Heiße Schokolade|Sahne
-Milchshake|Diner
-Molke|Eiweiß
-Ayran|Döner
-Mango Lassi|Indien
-Schwarzer Tee|England
-Grüner Tee|Asien
-Pfefferminztee|Blätter
-Kamillentee|Krank
-Früchtetee|Rot
-Chai Latte|Gewürze
-Matcha|Pulver
-Ingwertee|Scharf
-Rooibostee|Südafrika
-Kombucha|Fermentiert
-Proteinshake|Muskeln
-Kokoswasser|Isotonisch
-Isodrink|Sportler
-Holundersirup|Blüten
-Pils|Zapfen
-Weizenbier|Hefe
-Radler|Fahrrad
-Alkoholfreies Bier|Fahrer
-Altbier|Düsseldorf
-Helles|München
-Guinness|Irland
-Craft Beer|Teuer
-Maßkrug|Schwer
-Rotwein|Abendessen
-Weißwein|Fisch
-Rosé|Terrasse
-Weinschorle|Pfalz
-Prosecco|Italien
-Champagner|Luxus
-Federweißer|Zwiebelkuchen
-Sangria|Eimer
-Apfelwein|Frankfurt
-Cider|Äpfel
-Met|Wikinger
-Eierpunsch|Weihnachtsmarkt
-Erdbeerbowle|Früchte
-Kinderpunsch|Alkoholfrei
-Hugo|Holunder
-Lillet Wild Berry|Mädelsabend
-Gin Tonic|Gurke
-Cuba Libre|Limette
-Whisky|Rauchig
-Wodka|Russland
-Rum|Piraten
-Tequila|Salz
-Sambuca|Anzünden
-Ouzo|Grieche
-Grappa|Verdauung
-Absinth|Grün
-Baileys|Cremig
-Eierlikör|Oma
-Malibu|Kokos
-Limoncello|Gelb
-Berliner Luft|Minze
-Klopfer|Klein
-Ramazzotti|Kräuter
-Obstler|Berghütte
-Korn|Norddeutschland
-Mexikaner|Tomate
-Wodka-Energy|Wach
-Jägerbomb|Versenken
-Piña Colada|Ananas
-Caipirinha|Brasilien
-Sex on the Beach|Pfirsich
-Tequila Sunrise|Farbverlauf
-Long Island Iced Tea|Stark
-Margarita|Salzrand
-Cosmopolitan|Cranberry
-Bloody Mary|Sellerie
-Moscow Mule|Kupferbecher
-Martini|Olive
-Negroni|Orange
-Whiskey Sour|Eiweiß
-Espresso Martini|Wachmacher
-White Russian|Sahne
-Mai Tai|Schirmchen
-Mimosa|Brunch
-Slush-Eis|Freibad
-Trinkpäckchen|Strohhalm
+Leitungswasser|Kalkrand
+Sprudel|Schluckauf
+Apfelschorle|Sportheim
+Apfelsaft|Fallobst
+Orangensaft|Zahnpasta
+Multivitaminsaft|Pausenbrot
+Tomatensaft|Bordservice
+Kirschsaft|Tischwäsche
+Traubensaft|Weinlese
+Johannisbeersaft|Gartenzaun
+KiBa|Sonnenuntergang
+Karottensaft|Lätzchen
+Ananassaft|Pizzastreit
+Limonade|Wespen
+Cola|Milchzahn
+Sprite|Zitronenscheibe
+Almdudler|Trachtenpaar
+Club-Mate|Nachtschicht
+Bionade|Bioladen
+Eiskaffee|Eisdiele
+Espresso|Stehtisch
+Cappuccino|Oberlippe
+Americano|Soldaten
+Filterkaffee|Thermoskanne
+Instantkaffee|Campingkocher
+Hafermilch|Aufpreis
+Kuhmilch|Pausenhof
+Sojamilch|Tofu
+Bananenmilch|Mixer
+Erdbeermilch|Schnurrbart
+Buttermilch|Pfannkuchen
+Milchshake|Saugkraft
+Molke|Käserei
+Ayran|Drehspieß
+Pfefferminztee|Kaugummi
+Kamillentee|Wärmflasche
+Früchtetee|Jugendherberge
+Matcha|Bambus
+Ingwertee|Kratzen
+Rooibostee|Abendruhe
+Kombucha|Einmachglas
+Proteinshake|Umkleide
+Kokoswasser|Machete
+Isodrink|Zielgerade
+Holundersirup|Gartenschere
+Pils|Bierdeckel
+Weizenbier|Frühstück
+Radler|Biergarten
+Altbier|Strichliste
+Helles|Kastanien
+Guinness|Wartezeit
+Maßkrug|Muskelkater
+Rotwein|Tischdecke
+Weißwein|Kühler
+Rosé|Picknickdecke
+Weinschorle|Dorffest
+Prosecco|Empfang
+Champagner|Siegerehrung
+Federweißer|Aufrecht
+Sangria|Urlaubsliebe
+Apfelwein|Steinkrug
+Cider|Pub
+Met|Mittelaltermarkt
+Eierpunsch|Handschuhe
+Erdbeerbowle|Schöpfkelle
+Kinderpunsch|Laternenumzug
+Hugo|Balkonkräuter
+Whisky|Kamin
+Wodka|Gefrierfach
+Rum|Backregal
+Tequila|Handrücken
+Sambuca|Kaffeebohne
+Ouzo|Rechnung
+Grappa|Espressotasse
+Absinth|Zuckerwürfel
+Baileys|Pralinen
+Eierlikör|Waffelbecher
+Malibu|Strandbar
+Limoncello|Gefriertruhe
+Klopfer|Tischkante
+Ramazzotti|Zitronenschale
+Obstler|Streuobstwiese
+Korn|Kegelbahn
+Mexikaner|Pfeffermühle
+Wodka-Energy|Clubnacht
+Jägerbomb|Kettenreaktion
+Caipirinha|Holzstößel
+Margarita|Glasrand
+Cosmopolitan|Serienabend
+Martini|Smoking
+Negroni|Orangenschale
+Mimosa|Sonntagsfrühstück
+Slush-Eis|Hirnfrost
+Trinkpäckchen|Schulranzen

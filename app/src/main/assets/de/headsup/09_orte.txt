@@ -1,5 +1,4 @@
 # orte|Orte & Länder|🌍
-Deutschland
 Österreich
 Schweiz
 Frankreich
@@ -40,7 +39,6 @@ Stuttgart
 Dresden
 Leipzig
 Düsseldorf
-Konstanz
 Paris
 London
 Rom
@@ -72,9 +70,7 @@ Big Ben
 Taj Mahal
 Mount Everest
 Zugspitze
-Bodensee
 Nordsee
-Oktoberfest
 Disneyland
 Sahara
 Amazonas
@@ -115,8 +111,6 @@ San Francisco
 Miami
 Rio de Janeiro
 Sydney
-Sylt
-Rügen
 Ostsee
 Schwarzwald
 Alpen
@@ -181,26 +175,6 @@ Ecuador
 Grönland
 Dortmund
 Essen
-Bielefeld
-Münster
-Bonn
-Aachen
-Mainz
-Freiburg
-Karlsruhe
-Mannheim
-Augsburg
-Regensburg
-Ulm
-Kiel
-Lübeck
-Rostock
-Erfurt
-Weimar
-Magdeburg
-Potsdam
-Kassel
-Göttingen
 Tübingen
 Salzburg
 Innsbruck
@@ -338,8 +312,6 @@ Bayerischer Wald
 Lüneburger Heide
 Spreewald
 Wattenmeer
-Helgoland
-Usedom
 Norderney
 Fehmarn
 Toskana

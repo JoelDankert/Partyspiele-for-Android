@@ -73,7 +73,6 @@ Waschstraße
 Tankstelle
 Drive-in
 Selbstbedienungskasse
-Pfandautomat
 Fahrstuhl
 Drehtür
 Zähne putzen
@@ -244,7 +243,6 @@ Sumoringen
 Karate
 Sackhüpfen
 Eierlauf
-Topfschlagen
 Verstecken spielen
 Limbo
 Moonwalk
@@ -287,7 +285,6 @@ Weihnachtsmann
 Osterhase
 Tarzan
 King Kong
-Charlie Chaplin
 Freiheitsstatue
 Mona Lisa
 Titanic-Pose

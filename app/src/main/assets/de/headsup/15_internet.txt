@@ -26,7 +26,6 @@ PayPal
 Online-Banking
 Bitcoin
 eBay
-Kleinanzeigen
 Zoom
 Skype
 E-Mail
