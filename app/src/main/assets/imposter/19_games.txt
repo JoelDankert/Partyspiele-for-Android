@@ -1,0 +1,129 @@
+# games|Games & Spiele|🎮|0
+Minecraft|Blöcke
+Fortnite|Tänze
+GTA|Kriminell
+FIFA|Freunde
+Call of Duty|Krieg
+Counter-Strike|Bombe
+League of Legends|Toxisch
+World of Warcraft|Fantasy
+Valorant|Zielen
+Overwatch|Helden
+Among Us|Verrat
+Fall Guys|Stolpern
+Rocket League|Autos
+Mario Kart|Banane
+Super Mario|Klempner
+Super Smash Bros.|Prügelei
+Zelda|Schwert
+Animal Crossing|Insel
+Pokémon GO|Spaziergang
+Tetris|Reihe
+Pac-Man|Geister
+Space Invaders|Außerirdische
+Pong|Uralt
+Donkey Kong|Fässer
+Sonic|Schnell
+Snake|Nokia
+Moorhuhn|Büro
+Die Sims|Alltag
+Wii Sports|Bewegung
+Just Dance|Schwitzen
+Guitar Hero|Knöpfe
+Assassin's Creed|Klettern
+Resident Evil|Zombies
+The Last of Us|Pilze
+Red Dead Redemption|Pferd
+The Witcher|Monster
+Skyrim|Drachen
+Elden Ring|Schwierig
+Cyberpunk 2077|Zukunft
+God of War|Mythologie
+Tomb Raider|Archäologie
+Battlefield|Panzer
+Halo|Weltraum
+Age of Empires|Strategie
+Anno 1800|Aufbauen
+Landwirtschafts-Simulator|Traktor
+Euro Truck Simulator|Autobahn
+Need for Speed|Tuning
+Gran Turismo|Rennstrecke
+Stardew Valley|Bauernhof
+Portal|Rätsel
+Roblox|Kinder
+Clash of Clans|Dorf
+Clash Royale|Karten
+Brawl Stars|Handy
+Candy Crush|Süß
+Angry Birds|Schleuder
+Subway Surfers|Rennen
+Temple Run|Flucht
+Fruit Ninja|Schneiden
+Flappy Bird|Röhren
+Doodle Jump|Hüpfen
+Quizduell|Wissen
+Wordle|Buchstaben
+Minesweeper|Vorsicht
+Solitär|Allein
+Geoguessr|Landkarte
+Monopoly|Miete
+Mensch ärgere dich nicht|Rauswerfen
+Die Siedler von Catan|Rohstoffe
+Carcassonne|Plättchen
+Risiko|Eroberung
+Cluedo|Mord
+Scrabble|Wörter
+Tabu|Erklären
+Activity|Pantomime
+Uno|Farben
+Skat|Kneipe
+Mau-Mau|Sieben
+Schafkopf|Bayern
+Rommé|Oma
+Doppelkopf|Partner
+Schwimmen|Einunddreißig
+Wizard|Vorhersage
+Phase 10|Reihenfolge
+Skip-Bo|Stapel
+Ligretto|Hektik
+Halli Galli|Glocke
+Dobble|Symbole
+Exploding Kittens|Katzen
+Memory|Paare
+Kniffel|Block
+Jenga|Turm
+Twister|Verrenken
+Mikado|Ruhe
+Vier gewinnt|Senkrecht
+Schiffe versenken|Koordinaten
+Tic-Tac-Toe|Kreuz
+Mühle|Steine
+Dame|Diagonal
+Backgammon|Würfel
+Domino|Umfallen
+Rummikub|Zahlen
+Das verrückte Labyrinth|Gänge
+Scotland Yard|London
+Spiel des Lebens|Karriere
+Stadt, Land, Fluss|Stopp
+Codenames|Agenten
+Dixit|Fantasie
+Azul|Muster
+Zug um Zug|Strecke
+Qwirkle|Formen
+Die Werwölfe von Düsterwald|Abstimmung
+Exit – Das Spiel|Zeitdruck
+Blackjack|Casino
+Roulette|Kugel
+Bingo|Senioren
+Lotto|Glück
+Galgenmännchen|Raten
+Schere, Stein, Papier|Entscheidung
+Flaschendrehen|Kreis
+Wahrheit oder Pflicht|Mutprobe
+Ich packe meinen Koffer|Merken
+Topfschlagen|Kindergeburtstag
+Reise nach Jerusalem|Stühle
+Verstecken|Zählen
+Escape Room|Schloss
+Flipper|Kugel

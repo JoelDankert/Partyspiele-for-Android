@@ -121,3 +121,161 @@ Popeye
 Robin Hood
 Frankensteins Monster
 King Kong
+Conni
+Caillou
+Bernd das Brot
+Der kleine Maulwurf
+Käpt'n Blaubär
+Hein Blöd
+Der kleine Eisbär
+Der Grüffelo
+Jim Knopf
+Lukas der Lokomotivführer
+Momo
+Die kleine Hexe
+Petterson und Findus
+Shaun das Schaf
+Teletubbies
+Ernie und Bert
+Krümelmonster
+Kermit der Frosch
+Miss Piggy
+Tabaluga
+Karlsson vom Dach
+Ronja Räubertochter
+Das kleine Gespenst
+Regenbogenfisch
+Die drei ???
+TKKG
+Bibi und Tina
+Das hässliche Entlein
+Hänsel und Gretel
+Frau Holle
+Der Froschkönig
+Der gestiefelte Kater
+Der böse Wolf
+Die Bremer Stadtmusikanten
+Baron Münchhausen
+Till Eulenspiegel
+Max und Moritz
+Struwwelpeter
+Alice im Wunderland
+Der verrückte Hutmacher
+Die Grinsekatze
+Der kleine Prinz
+Willy Wonka
+Mary Poppins
+Paddington
+Tigger
+I-Aah
+Minnie Maus
+Tinker Bell
+Belle
+Das Biest
+Quasimodo
+Cruella de Vil
+Maleficent
+Ursula die Meerhexe
+Scar
+Dschafar
+Dschinni
+Baymax
+WALL-E
+Merida
+Mike Glotzkowski
+Mr. Incredible
+Remy die Ratte
+Lord Farquaad
+Prinzessin Fiona
+Sid das Faultier
+Scrat
+King Julien
+Hicks und Ohnezahn
+Po der Panda
+Thaddäus Tentakel
+Mr. Krabs
+Plankton
+Sandy Cheeks
+Marge Simpson
+Lisa Simpson
+Mr. Burns
+Peter Griffin
+Rick und Morty
+Eric Cartman
+Phineas und Ferb
+Perry das Schnabeltier
+Kim Possible
+Hannah Montana
+Tweety
+Fred Feuerstein
+Idefix
+Miraculix
+Troubadix
+Die Daltons
+Papa Schlumpf
+Gargamel
+Tim und Struppi
+Ash Ketchum
+Sailor Moon
+Naruto
+Ruffy
+Glurak
+Relaxo
+Prinzessin Zelda
+Kirby
+Wario
+Toad
+Creeper
+Steve aus Minecraft
+Crash Bandicoot
+Doctor Strange
+Black Widow
+Wolverine
+Groot
+Loki
+Venom
+Robin
+Aquaman
+The Flash
+Draco Malfoy
+Severus Snape
+Dobby
+Bellatrix Lestrange
+Hedwig
+Legolas
+Sauron
+Bilbo Beutlin
+Luke Skywalker
+Prinzessin Leia
+Baby Yoda
+Edward Cullen
+Bella Swan
+Terminator
+Rocky Balboa
+Rambo
+E.T.
+Forrest Gump
+Godzilla
+Pennywise
+Chucky die Mörderpuppe
+Hannibal Lecter
+Ghostface
+Walter White
+Barney Stinson
+Sheldon Cooper
+Jon Snow
+Daenerys Targaryen
+Dr. House
+Bernd Stromberg
+MacGyver
+Zorro
+Romeo und Julia
+Medusa
+Zeus
+Amor
+Knecht Ruprecht
+Krampus
+Christkind
+Sensenmann
+Yeti
+Nessie

@@ -116,3 +116,240 @@ Rotwein
 Tequila
 Gin Tonic
 Radler
+Flammkuchen
+Quiche
+Zwiebelkuchen
+Calzone
+Ravioli
+Tortellini
+Cannelloni
+Nudelsalat
+Nudelauflauf
+Spaghetti Aglio e Olio
+Bruschetta
+Focaccia
+Ciabatta
+Mozzarella
+Parmesan
+Feta
+Camembert
+Salami
+Schinken
+Leberwurst
+Wiener Würstchen
+Speck
+Schweinebraten
+Schweinshaxe
+Sauerbraten
+Cordon bleu
+Hackbraten
+Chili con Carne
+Nachos
+Guacamole
+Quesadilla
+Fajitas
+Enchiladas
+Lahmacun
+Dürüm
+Köfte
+Schawarma
+Baklava
+Tzatziki
+Moussaka
+Couscous
+Bulgur
+Shakshuka
+Samosa
+Naan
+Chicken Tikka Masala
+Bibimbap
+Kimchi
+Gyoza
+Miso-Suppe
+Edamame
+Bubble Tea
+Poke Bowl
+Sommerrolle
+Pho
+Gebratene Nudeln
+Peking-Ente
+Glückskeks
+Wasabi
+Sojasoße
+Tofu
+Reis
+Kartoffelgratin
+Ofenkartoffel
+Kroketten
+Schupfnudeln
+Kohlrouladen
+Rosenkohl
+Rotkohl
+Spinat
+Brokkoli
+Blumenkohl
+Karotte
+Gurke
+Tomate
+Paprika
+Aubergine
+Zucchini
+Kürbis
+Kürbissuppe
+Tomatensuppe
+Erbsensuppe
+Mais
+Radieschen
+Rote Bete
+Champignons
+Pfifferlinge
+Kopfsalat
+Oliven
+Saure Gurken
+Ingwer
+Pfeffer
+Salz
+Zimt
+Vanille
+Basilikum
+Petersilie
+Senf
+Mayonnaise
+Sojamilch
+Hafermilch
+Butter
+Quark
+Joghurt
+Frischkäse
+Honig
+Marmelade
+Erdnussbutter
+Ahornsirup
+Haferflocken
+Cornflakes
+Porridge
+Grießbrei
+Brötchen
+Schwarzbrot
+Knäckebrot
+Toastbrot
+Baguette
+Laugenstange
+Bagel
+Sandwich
+Wrap
+Eiersalat
+Omelett
+Gekochtes Ei
+French Toast
+Matjes
+Räucherlachs
+Garnelen
+Muscheln
+Kaviar
+Hummer
+Backfisch
+Schaschlik
+Grillkäse
+Kräuterbutter
+Chicken Wings
+Corn Dog
+Zwiebelringe
+Süßkartoffelpommes
+Apfel
+Birne
+Pfirsich
+Kirsche
+Pflaume
+Weintrauben
+Himbeere
+Blaubeere
+Brombeere
+Mango
+Kiwi
+Papaya
+Granatapfel
+Drachenfrucht
+Maracuja
+Limette
+Grapefruit
+Mandarine
+Dattel
+Feige
+Rhabarber
+Walnuss
+Erdnüsse
+Pistazie
+Cashewkerne
+Salzstangen
+Studentenfutter
+Trüffel
+Pralinen
+Marzipan
+Marshmallow
+Lollipop
+Bonbon
+Karamell
+Nougat
+Schokokuss
+Schokofondue
+Zimtsterne
+Vanillekipferl
+Zimtschnecke
+Franzbrötchen
+Bienenstich
+Streuselkuchen
+Marmorkuchen
+Apfelkuchen
+Donauwelle
+Sachertorte
+Windbeutel
+Macarons
+Cookies
+Cupcake
+Crêpe
+Churros
+Germknödel
+Dampfnudel
+Rote Grütze
+Mousse au Chocolat
+Panna Cotta
+Crème brûlée
+Vanillepudding
+Schokoladenkuchen
+Eiskaffee
+Milchshake
+Bananensplit
+Espresso
+Latte macchiato
+Iced Matcha Latte
+Chai Latte
+Pumpkin Spice Latte
+Kamillentee
+Eistee
+Limonade
+Tonic Water
+Sprudelwasser
+Mate
+Tomatensaft
+Weizenbier
+Alkoholfreies Bier
+Kölsch
+Feuerzangenbowle
+Eierlikör
+Wodka
+Whisky
+Rum
+Pfeffi
+Ouzo
+Sangria
+Champagner
+Hugo
+Caipirinha
+Piña Colada
+Cuba Libre
+Moscow Mule
+Long Island Iced Tea
+Bloody Mary
+Cider
+Espresso Martini

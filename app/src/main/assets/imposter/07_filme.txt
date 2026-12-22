@@ -99,3 +99,128 @@ Pokémon|Fangen
 Die Sendung mit der Maus|Orange
 Wer wird Millionär?|Joker
 Der Tatortreiniger|Putzen
+Die Unglaublichen|Superkräfte
+Die Monster AG|Türen
+Alles steht Kopf|Gefühle
+Zoomania|Polizei
+Rapunzel – Neu verföhnt|Turm
+Aladdin|Wunsch
+Mulan|Armee
+Schneewittchen|Apfel
+Cinderella|Schuh
+Dornröschen|Schlaf
+Peter Pan|Fliegen
+Pinocchio|Holz
+Bambi|Wald
+Dumbo|Zirkus
+Susi und Strolch|Spaghetti
+101 Dalmatiner|Punkte
+Die Schlümpfe|Pilze
+Wall-E|Müll
+Coco|Skelett
+Encanto|Kolumbien
+Kung Fu Panda|Nudelsuppe
+Ich – Einfach unverbesserlich|Schurke
+Paddington|Marmelade
+Charlie und die Schokoladenfabrik|Ticket
+Drei Haselnüsse für Aschenbrödel|Winter
+Tom und Jerry|Verfolgung
+Scooby-Doo|Geister
+Phineas und Ferb|Sommerferien
+Biene Maja|Wiese
+Wickie und die starken Männer|Nase
+Pippi Langstrumpf|Pferd
+Heidi|Alpen
+Bibi Blocksberg|Besen
+Die wilden Kerle|Fußball
+Die Wilden Hühner|Bande
+Das Sandmännchen|Abend
+Sesamstraße|Puppen
+Löwenzahn|Bauwagen
+Wetten, dass..?|Couch
+Let's Dance|Parkett
+Deutschland sucht den Superstar|Casting
+The Voice of Germany|Stuhl
+The Masked Singer|Rätsel
+Schlag den Raab|Ausdauer
+Das perfekte Dinner|Gastgeber
+Die Höhle der Löwen|Investition
+Bares für Rares|Händler
+Shopping Queen|Budget
+Bauer sucht Frau|Hof
+Frauentausch|Haushalt
+Berlin – Tag & Nacht|WG
+Gute Zeiten, schlechte Zeiten|Vorabend
+Promi Big Brother|Kameras
+Alarm für Cobra 11|Autobahn
+Der letzte Bulle|Koma
+Stromberg|Büro
+Pastewka|Nachbarin
+jerks.|Fremdscham
+Türkisch für Anfänger|Patchwork
+How to Sell Drugs Online (Fast)|Kinderzimmer
+Im Westen nichts Neues|Schützengraben
+Good Bye, Lenin!|Mauerfall
+Die Welle|Experiment
+Das Parfum|Geruch
+Er ist wieder da|Satire
+Honig im Kopf|Großvater
+(T)Raumschiff Surprise|Weltall
+Willkommen bei den Hartmanns|Gast
+Emily in Paris|Marketing
+The Witcher|Monster
+Vikings|Axt
+Prison Break|Tattoo
+Lost|Absturz
+Dexter|Blut
+Better Call Saul|Anwalt
+House of Cards|Politik
+The Last of Us|Pilz
+Die Discounter|Kasse
+Gossip Girl|Gerüchte
+Sex and the City|Freundinnen
+Gilmore Girls|Kleinstadt
+Vampire Diaries|Brüder
+Riverdale|Milchshake
+Pretty Little Liars|Nachrichten
+Elite|Schuluniform
+Sex Education|Therapie
+Euphoria|Glitzer
+Black Mirror|Technik
+Modern Family|Verwandtschaft
+Brooklyn Nine-Nine|Revier
+Scrubs|Kittel
+Dr. House|Gehstock
+Malcolm mittendrin|Chaos
+Baywatch|Badeanzug
+Rick and Morty|Portal
+Naruto|Ninja
+One Piece|Schatz
+Dragon Ball|Kugeln
+Death Note|Notizbuch
+American Pie|Gebäck
+Der Teufel trägt Prada|Mode
+Tatsächlich ... Liebe|Weihnachten
+Der Grinch|Grün
+Bridget Jones|Tagebuch
+Ocean's Eleven|Casino
+Mission: Impossible|Selbstzerstörung
+Top Gun|Pilot
+The Wolf of Wall Street|Aktien
+Fight Club|Seife
+Django Unchained|Kopfgeld
+Kill Bill|Schwert
+Das Schweigen der Lämmer|Interview
+Shining|Hotel
+Der Exorzist|Priester
+Shutter Island|Anstalt
+Der Marsianer|Kartoffeln
+Dune|Sand
+Planet der Affen|Aufstand
+Transformers|Verwandlung
+Jumanji|Würfel
+Nachts im Museum|Ausstellung
+Sister Act|Kloster
+High School Musical|Basketball
+Mr. Bean|Teddy
+Knives Out|Erbe

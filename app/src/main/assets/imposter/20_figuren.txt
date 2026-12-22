@@ -1,0 +1,138 @@
+# figuren|Figuren & Märchen|🧙|0
+Rotkäppchen|Wald
+Schneewittchen|Apfel
+Dornröschen|Schlaf
+Aschenputtel|Schuh
+Rapunzel|Turm
+Hänsel und Gretel|Ofen
+Frau Holle|Schnee
+Rumpelstilzchen|Name
+Der Froschkönig|Kuss
+Der gestiefelte Kater|Müller
+Die Bremer Stadtmusikanten|Stapel
+Der Wolf und die sieben Geißlein|Versteck
+Die drei kleinen Schweinchen|Haus
+Hans im Glück|Tauschen
+Sterntaler|Hemd
+Das tapfere Schneiderlein|Fliegen
+Die Prinzessin auf der Erbse|Matratzen
+Des Kaisers neue Kleider|Nackt
+Das hässliche Entlein|Schwan
+Die kleine Meerjungfrau|Stimme
+Der Rattenfänger von Hameln|Flöte
+Schneeweißchen und Rosenrot|Schwestern
+Tischlein deck dich|Esel
+Zwerg|Bart
+Riese|Groß
+Hexe|Besen
+Zauberer|Hut
+Gute Fee|Wünsche
+Prinzessin|Krone
+Ritter|Rüstung
+Drache|Feuer
+Einhorn|Regenbogen
+Vampir|Knoblauch
+Werwolf|Mond
+Zombie|Langsam
+Gespenst|Laken
+Mumie|Ägypten
+Kobold|Frech
+Elfe|Ohren
+Troll|Brücke
+Flaschengeist|Lampe
+Nixe|Wasser
+Zahnfee|Kissen
+Osterhase|Verstecken
+Weihnachtsmann|Rentiere
+Christkind|Locken
+Krampus|Rute
+Sandmännchen|Abend
+Robin Hood|Bogen
+König Artus|Tafelrunde
+Merlin|Weise
+Peter Pan|Fliegen
+Captain Hook|Krokodil
+Tinkerbell|Glitzer
+Pinocchio|Lüge
+Aladdin|Teppich
+Alice im Wunderland|Kaninchen
+Der verrückte Hutmacher|Tee
+Winnie Puuh|Honig
+Bambi|Reh
+Dumbo|Zirkus
+Mulan|China
+Pocahontas|Fluss
+Tarzan|Liane
+Mogli|Bär
+Simba|Afrika
+Micky Maus|Handschuhe
+Donald Duck|Matrose
+Dagobert Duck|Geiz
+Goofy|Tollpatschig
+Elsa|Eis
+Olaf|Karotte
+Bugs Bunny|Möhre
+Tom und Jerry|Jagd
+Scooby-Doo|Geister
+Garfield|Lasagne
+Snoopy|Hundehütte
+Der rosarote Panther|Schleichen
+Tweety|Käfig
+Homer Simpson|Donut
+Patrick Star|Rosa
+Pikachu|Blitz
+Hello Kitty|Schleife
+Pippi Langstrumpf|Zöpfe
+Michel aus Lönneberga|Streiche
+Ronja Räubertochter|Burg
+Karlsson vom Dach|Propeller
+Biene Maja|Gelb
+Heidi|Alm
+Wickie|Wikinger
+Pumuckl|Schreiner
+Das Sams|Samstag
+Räuber Hotzenplotz|Kaffeemühle
+Die kleine Hexe|Rabe
+Jim Knopf|Lokomotive
+Benjamin Blümchen|Zoo
+Bibi Blocksberg|Hörspiel
+Bob der Baumeister|Helm
+Feuerwehrmann Sam|Einsatz
+Die Schlümpfe|Blau
+Max und Moritz|Streiche
+Struwwelpeter|Fingernägel
+Asterix|Zaubertrank
+Obelix|Wildschwein
+Lucky Luke|Schatten
+Tim und Struppi|Reporter
+Der Grüffelo|Maus
+Die Raupe Nimmersatt|Obst
+Der kleine Prinz|Planet
+Käpt'n Blaubär|Seemannsgarn
+Bernd das Brot|Schlechtgelaunt
+Peppa Wutz|Schwein
+Paw Patrol|Hunde
+Sherlock Holmes|Pfeife
+Dracula|Schloss
+Frankensteins Monster|Schrauben
+Hulk|Wut
+Wonder Woman|Lasso
+Catwoman|Krallen
+Thor|Hammer
+Darth Vader|Atmen
+Yoda|Klein
+Gollum|Schatz
+Gandalf|Stab
+Hermine|Bücher
+Dobby|Socke
+Voldemort|Nase
+Jack Sparrow|Rum
+Katniss Everdeen|Pfeil
+Zorro|Maske
+Medusa|Schlangen
+Zeus|Olymp
+Herkules|Stark
+Baron Münchhausen|Kanonenkugel
+Ali Baba|Räuber
+Quasimodo|Glocken
+Moby Dick|Wal

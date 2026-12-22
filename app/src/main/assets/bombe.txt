@@ -213,3 +213,294 @@ Schlechte Angewohnheiten
 Halloween-Kostüme
 Farben
 Blumen und Bäume
+Dinge im Gefrierfach
+Dinge im Vorratsschrank
+Schokoriegel und Schokolade
+Chipssorten und Knabberzeug
+Joghurt- und Puddingsorten
+Müsli und Cornflakes
+Brot und Brötchen
+Wurstsorten
+Fische und Meeresfrüchte
+Suppen und Eintöpfe
+Kartoffelgerichte
+Gerichte mit Ei
+Gerichte mit Reis
+Gerichte mit Käse
+Asiatische Gerichte
+Italienische Gerichte
+Vegane Lebensmittel
+Beeren und Nüsse
+Heißgetränke aller Art
+Teesorten
+Säfte und Limos
+Softdrink-Marken
+Zutaten zum Backen
+Zutaten für einen Burger
+Zutaten für einen Smoothie
+Füllungen für Wraps und Sandwiches
+Belag für Crêpes und Waffeln
+Weihnachtsplätzchen und Lebkuchen
+Dinge, die man frittieren kann
+Dinge, die man in den Ofen schiebt
+Dinge, die sauer schmecken
+Essen, das ständig kleckert
+Essen, nach dem man Mundgeruch hat
+Essen, das Kinder hassen
+Billige Studentengerichte
+Gerichte in der Mensa
+Dinge am Buffet
+Dinge beim Picknick
+Dinge beim Bäcker
+Dinge auf dem Wochenmarkt
+Restaurants und Fast-Food-Ketten
+Supermärkte und Drogerien
+Tiere in Afrika
+Tiere in Australien
+Tiere mit Streifen oder Flecken
+Tiere, die Eier legen
+Tiere mit Hörnern oder Geweih
+Tiere, die schnell sind
+Tiere, die man essen kann
+Tiere, die nachts aktiv sind
+Tiere, die in Filmen vorkommen
+Tierische Geräusche
+Tiere mit S am Anfang
+Tiere mit K am Anfang
+Zusammengesetzte Wörter mit Tieren
+Länder in Asien
+Länder in Afrika
+Länder in Amerika
+Länder mit Meerzugang
+Länder mit Rot in der Flagge
+Länder mit A am Anfang
+Städte am Meer
+Städte in Italien und Spanien
+Städte mit B am Anfang
+Deutsche Unistädte
+Bundesländer und ihre Hauptstädte
+Gebirge und Berge
+Seen und Meere
+Berliner Stadtteile und Orte
+Ziele für eine Klassenfahrt
+Ziele für einen Städtetrip
+Orte, an denen man sich verlaufen kann
+Orte, an denen es kalt ist
+Orte, an denen man schwitzt
+Orte, an denen man Musik hört
+Orte zum Verstecken
+Orte zum Lernen
+Orte, an denen man einschlafen kann
+Orte, an denen man Eintritt zahlt
+Dinge auf dem Schreibtisch
+Dinge im Hörsaal
+Dinge im Mäppchen
+Dinge im Rucksack
+Dinge im Kleiderschrank
+Dinge im Wohnzimmer
+Dinge auf dem Dachboden
+Dinge auf dem Balkon
+Dinge in der Garage
+Dinge im Schwimmbad
+Dinge im Kino
+Dinge im Zug
+Dinge im Flugzeug
+Dinge auf einem Schiff
+Dinge in einer Bar
+Dinge im Club
+Dinge im Museum
+Dinge in der Kirche
+Dinge beim Friseur
+Dinge beim Zahnarzt
+Dinge in der Apotheke
+Dinge im Schminktäschchen
+Dinge im Werkzeugkoffer
+Dinge im Freizeitpark
+Dinge auf dem Flohmarkt
+Dinge auf einem Kindergeburtstag
+Dinge auf dem Weihnachtsbaum
+Dinge an Silvester
+Dinge an Ostern
+Dinge an Karneval
+Dinge auf einer WG-Party
+Dinge in einer Burg
+Dinge auf einem Piratenschiff
+Dinge in einem Spukhaus
+Dinge auf der Straße
+Dinge am Himmel
+Dinge am Fahrrad
+Dinge am Computer
+Dinge im Müll
+Dinge im Portemonnaie
+Dinge in der Hosentasche
+Dinge auf dem Fußballplatz
+Dinge im Skiurlaub
+Putzsachen und Haushaltshelfer
+Geschirr und Besteck
+Schreib- und Bastelsachen
+Kosmetik und Pflegeprodukte
+Stoffe und Materialien
+Spielzeuge
+Waffen aus Filmen und Spielen
+Technikmarken
+Automodelle
+Airlines und Reiseanbieter
+Ämter und Behördenkram
+Berufe im Krankenhaus
+Berufe im Handwerk
+Berufe beim Film und Fernsehen
+Berufe, in denen man früh aufsteht
+Berufe, die gefährlich sind
+Nervige Nebenjobs
+Sportarten im Wasser
+Wintersportarten
+Sportarten ohne Ball
+Übungen im Fitnessstudio
+Tänze und Tanzstile
+Nationalmannschaften im Fußball
+Computerspielfiguren
+Star-Wars-Figuren
+Disney-Figuren
+Simpsons-Figuren
+Marvel- und DC-Filme
+Weihnachtsfilme
+Actionfilme
+Komödien
+Animationsfilme
+Deutsche Filme und Serien
+Sitcoms
+Kinderserien
+Animes und Mangas
+Bücher, die jeder kennt
+Märchen
+Sänger
+Boybands und Girlgroups
+Lieder der 80er und 90er
+Songs zum Mitgrölen
+Karaoke-Klassiker
+Sommerhits
+Ballermann-Hits
+Musicals und Opern
+Künstler und Maler
+Politiker
+Historische Persönlichkeiten
+Erfindungen
+Berühmte Tiere
+Berühmte Paare
+Götter und Sagengestalten
+Fabelwesen
+Planeten, Sterne und Sternzeichen
+Vornamen mit J
+Vornamen mit T
+Vornamen mit drei oder vier Buchstaben
+Typische Namen für Lehrer
+Deutsche Nachnamen
+Wörter mit V am Anfang
+Wörter mit doppeltem O, E oder A
+Wörter, die auf -keit enden
+Wörter, die auf -chen enden
+Wörter mit drei Buchstaben
+Zusammengesetzte Wörter mit Haus
+Zusammengesetzte Wörter mit Kopf
+Zusammengesetzte Wörter mit Sonne
+Zusammengesetzte Wörter mit Bier
+Zusammengesetzte Wörter mit Schnee
+Reimwörter auf Hose
+Reimwörter auf Bein
+Spanische Wörter, die jeder kennt
+Französische Wörter im Deutschen
+Abkürzungen
+Verben für Fortbewegung
+Wörter für Geld
+Wörter für super
+Wörter für dumm
+Wetterwörter
+Emojis
+Sätze, die man im Meeting hört
+Sätze, die man beim Arzt hört
+Sätze, die Betrunkene sagen
+Sätze, die im Horrorfilm Unglück bringen
+Ausreden, keinen Sport zu machen
+Ausreden bei der Fahrkartenkontrolle
+Ausreden, nicht abwaschen zu müssen
+Gründe, nachts wach zu liegen
+Gründe zu weinen
+Gründe zu feiern
+Gründe, den Job zu kündigen
+Gründe, aufs Handy zu schauen
+Dinge, die man abends macht
+Dinge, die man im Urlaub macht
+Dinge, die man bei Regen macht
+Dinge, die man in der Vorlesung macht
+Dinge, die man heimlich macht
+Dinge, die man allein zu Hause macht
+Dinge, die man nur einmal im Jahr macht
+Dinge, die man aufschiebt
+Dinge, die man im Aufzug nicht tun sollte
+Dinge, die man nie googeln sollte
+Dinge, die man online kauft
+Dinge, die man gebraucht kauft
+Dinge, die man mieten kann
+Dinge, die man vergisst
+Dinge, die man werfen kann
+Dinge, die man öffnen kann
+Dinge, die man falten kann
+Dinge, die man teilen kann
+Dinge, die man schütteln kann
+Dinge, die man mit einer Hand tun kann
+Dinge, die man reparieren kann
+Dinge, die man an die Wand hängt
+Dinge, die man auf dem Kopf trägt
+Dinge, die blau sind
+Dinge, die schwarz sind
+Dinge, die weiß sind
+Dinge, die rosa sind
+Dinge, die eckig sind
+Dinge, die spitz sind
+Dinge, die schwer sind
+Dinge, die lang und dünn sind
+Dinge, die schnell sind
+Dinge, die langsam sind
+Dinge, die glitschig sind
+Dinge, die glitzern
+Dinge, die schwimmen
+Dinge, die piepen oder klingeln
+Dinge, die schmelzen
+Dinge, die sich drehen
+Dinge, die Löcher haben
+Dinge, die immer teurer werden
+Dinge, die nichts kosten
+Dinge, die Glück oder Pech bringen
+Dinge, die süchtig machen
+Dinge, die peinlich sind
+Dinge, die entspannen
+Dinge, die Hunde lieben
+Dinge, die Katzen tun
+Dinge, die Babys machen
+Dinge, die Influencer machen
+Dinge, die Boomer sagen oder tun
+Dinge, die Kinder nicht dürfen
+Dinge aus Metall
+Dinge aus Leder oder Stoff
+Dinge aus Stein
+Dinge mit Zahlen drauf
+Dinge mit Stecker
+Dinge mit Deckel
+Dinge mit Griff
+Dinge, die man im Sommer braucht
+Dinge für die erste eigene Wohnung
+Dinge, die man bei der Bahn erlebt
+Dinge, die auf Partys schiefgehen
+Dinge, die auf einer Bucketlist stehen
+Superkräfte
+Geschenke zum Einzug
+Geschenke für die beste Freundin
+Vorsätze fürs neue Jahr
+Mottos für eine Party
+Frisuren und Bartformen
+Feiertage und Feste
+Verbrechen und Straftaten
+Verschwörungstheorien und Mythen
+Geräusche
+Hausregeln in der WG
+Tipps für Erstis

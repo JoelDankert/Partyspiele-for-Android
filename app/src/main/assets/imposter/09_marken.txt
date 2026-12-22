@@ -99,3 +99,238 @@ Converse|Stoff
 The North Face|Jacke
 Lacoste|Tennis
 Chanel|Duft
+Penny|Discounter
+Netto|Hund
+Alnatura|Bio
+Müller|Drogerie
+Saturn|Technik
+OBI|Biber
+Hornbach|Projekt
+Bauhaus|Baumarkt
+Decathlon|Sport
+Deichmann|Schuhe
+C&A|Familie
+Primark|Billig
+Shein|China
+Temu|Schnäppchen
+Vinted|Gebraucht
+Kleinanzeigen|Verhandeln
+Otto|Katalog
+About You|Influencer
+Douglas|Parfüm
+Thalia|Bücher
+Tchibo|Bohnen
+Depot|Deko
+Action|Krimskrams
+TEDi|Euro
+Lieferando|Hunger
+HelloFresh|Kochbox
+Flixbus|Grün
+Ryanair|Handgepäck
+Booking.com|Hotel
+Sixt|Miete
+Check24|Vergleich
+DHL|Gelb
+Hermes|Paketshop
+Telekom|Magenta
+Vodafone|Netz
+O2|Blasen
+Sparkasse|Rot
+Visa|Karte
+Klarna|Später
+N26|Konto
+Allianz|Versicherung
+Siemens|Technologie
+Bayer|Aspirin
+Braun|Rasur
+Gillette|Klinge
+Oral-B|Zähne
+Dyson|Staub
+Thermomix|Rühren
+Weber|Grill
+WMF|Besteck
+Tesa|Kleben
+Pritt|Basteln
+Edding|Permanent
+Stabilo|Leuchten
+Lamy|Füller
+Faber-Castell|Buntstift
+Duden|Rechtschreibung
+Post-it|Zettel
+Eastpak|Rucksack
+Jack Wolfskin|Pfote
+Fjällräven|Fuchs
+Patagonia|Outdoor
+Vans|Skateboard
+New Balance|Buchstabe
+Asics|Joggen
+Reebok|Fitness
+Dr. Martens|Stiefel
+Timberland|Gelb
+UGG|Gefüttert
+Calvin Klein|Bund
+Tommy Hilfiger|Flagge
+Ralph Lauren|Polo
+Hugo Boss|Anzug
+Prada|Mailand
+Versace|Medusa
+Dior|Parfüm
+Balenciaga|Klobig
+Supreme|Streetwear
+Carhartt|Arbeitskleidung
+Victoria's Secret|Engel
+Swarovski|Funkeln
+Pandora|Armband
+Casio|Digital
+Fossil|Armbanduhr
+Sprite|Zitrone
+Club-Mate|Hacker
+fritz-kola|Hamburg
+Volvic|Vulkan
+Lipton|Tee
+Nescafé|Löslich
+Jacobs|Filter
+Dallmayr|München
+Hohes C|Vitamine
+Beck's|Bremen
+Krombacher|Regenwald
+Heineken|Niederlande
+Corona|Limette
+Guinness|Schwarz
+Paulaner|Weizen
+Augustiner|München
+Absolut|Schweden
+Jack Daniel's|Tennessee
+Bacardi|Fledermaus
+Aperol|Orange
+Baileys|Sahne
+Berentzen|Apfel
+Kleiner Feigling|Feige
+Nutella|Palmöl
+Ferrero Rocher|Gold
+Raffaello|Kokos
+Snickers|Erdnuss
+Mars|Riegel
+Twix|Doppelt
+Bounty|Karibik
+KitKat|Pause
+M&M's|Bunt
+Smarties|Linsen
+Lindt|Osterhase
+Merci|Danke
+Mon Chéri|Kirsche
+Überraschungsei|Basteln
+Kinder Bueno|Haselnuss
+Hanuta|Sticker
+Knoppers|Vormittag
+Leibniz|Zähne
+Prinzenrolle|Kekse
+Dickmann's|Schaum
+tic tac|Klappern
+Mentos|Fontäne
+Fisherman's Friend|Scharf
+Ricola|Kräuter
+Wrigley's|Kauen
+Ahoj-Brause|Kribbeln
+Chio|Paprika
+Funny-frisch|Knabbern
+Ben & Jerry's|Becher
+Magnum|Knacken
+Langnese|Freibad
+Iglo|Kapitän
+Wagner|Tiefkühltruhe
+Barilla|Nudeln
+Miracoli|Kindheit
+Heinz|Tomate
+Thomy|Tube
+Philadelphia|Frischkäse
+Oatly|Hafer
+Alpro|Pflanzlich
+Müllermilch|Shake
+Rügenwalder Mühle|Vegetarisch
+Kellogg's|Frühstück
+Pom-Bär|Kindergeburtstag
+Ültje|Nüsse
+Hipp|Brei
+Vapiano|Chipkarte
+Nordsee|Fisch
+BackWerk|Snack
+Dunkin'|Glasur
+Pizza Hut|Dach
+Xbox|Grün
+Steam|Sale
+Logitech|Maus
+Huawei|China
+Xiaomi|Preiswert
+Nokia|Unzerstörbar
+HP|Drucker
+Lenovo|Laptop
+Bose|Kopfhörer
+JBL|Bass
+GoPro|Helm
+Fitbit|Schritte
+Garmin|Laufen
+Philips|Glühbirne
+LG|Fernseher
+Intel|Prozessor
+Adobe|Bearbeitung
+Zoom|Pandemie
+Discord|Server
+Twitch|Chat
+Reddit|Forum
+Pinterest|Inspiration
+LinkedIn|Karriere
+Tinder|Match
+Wikipedia|Wissen
+ChatGPT|Antwort
+Duolingo|Eule
+Twitter|Vogel
+Telegram|Papierflieger
+Sky|Bundesliga
+DAZN|Sport
+RTL|Reality
+Skoda|Tschechien
+Seat|Spanien
+Renault|Raute
+Peugeot|Löwe
+Fiat|Kleinwagen
+Mini|England
+Smart|Parklücke
+Volvo|Sicherheit
+Bugatti|Geschwindigkeit
+Rolls-Royce|Butler
+Jaguar|Britisch
+Jeep|Gelände
+Kia|Südkorea
+Trabant|DDR
+Aral|Blau
+Continental|Reifen
+Lime|Roller
+BlaBlaCar|Mitfahren
+Stihl|Säge
+Kärcher|Hochdruck
+Vorwerk|Haustür
+Persil|Weiß
+Lenor|Weich
+Pril|Geschirr
+Meister Proper|Glatze
+WC-Ente|Rand
+Swiffer|Wischen
+Zewa|Küchenrolle
+o.b.|Monatlich
+Durex|Verhütung
+Axe|Umkleide
+Old Spice|Seefahrt
+Head & Shoulders|Schuppen
+L'Oréal|Wert
+Maybelline|Wimpern
+essence|Günstig
+Schwarzkopf|Haare
+Listerine|Mund
+Penaten|Wund
+Ravensburger|Puzzle
+Hasbro|Brettspiel
+Mattel|Puppe
+Steiff|Knopf
+Tamagotchi|Pflege
+Carrera|Rennbahn

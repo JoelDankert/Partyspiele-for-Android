@@ -99,3 +99,188 @@ Emma Watson|Buch
 Marilyn Monroe|Blond
 Thomas Gottschalk|Locken
 Klaas Heufer-Umlauf|Wette
+Katy Perry|Feuerwerk
+Lana Del Rey|Melancholie
+Dua Lipa|Disco
+Miley Cyrus|Abrissbirne
+Selena Gomez|Disney
+Madonna|Achtziger
+Shakira|Hüfte
+Jennifer Lopez|Bronx
+Olivia Rodrigo|Führerschein
+Sabrina Carpenter|Espresso
+Travis Scott|Autotune
+Snoop Dogg|Kalifornien
+Jay-Z|Unternehmer
+50 Cent|Club
+The Weeknd|Blendlicht
+Post Malone|Gesichtstattoo
+Bob Marley|Dreadlocks
+John Lennon|Brille
+Kurt Cobain|Grunge
+David Guetta|Pult
+Robin Schulz|Remix
+Paul Kalkbrenner|Techno
+Peter Fox|See
+Nena|Luftballons
+Nina Chuba|Wildberry
+Ayliva|Herzschmerz
+Tim Bendzko|Welt
+Max Giesinger|Tanzen
+Andreas Bourani|Hymne
+Cro|Panda
+Bushido|Tempelhof
+RAF Camora|Wien
+Marteria|Rostock
+Casper|Bielefeld
+Beethoven|Bonn
+Johann Sebastian Bach|Orgel
+Johann Wolfgang von Goethe|Weimar
+Friedrich Schiller|Räuber
+William Shakespeare|Drama
+Leonardo da Vinci|Lächeln
+Vincent van Gogh|Ohr
+Pablo Picasso|Kubismus
+Frida Kahlo|Augenbrauen
+Salvador Dalí|Uhren
+Andy Warhol|Dose
+Karl Marx|Kapital
+Martin Luther|Thesen
+Martin Luther King|Rede
+Nelson Mandela|Südafrika
+Mahatma Gandhi|Gewaltlosigkeit
+Mutter Teresa|Kalkutta
+Dalai Lama|Tibet
+Julius Caesar|Salat
+Christoph Kolumbus|Schiff
+Isaac Newton|Apfel
+Marie Curie|Strahlung
+Stephen Hawking|Zeit
+Sigmund Freud|Couch
+Neil Armstrong|Fußabdruck
+Alexander Gerst|Raumstation
+Otto von Bismarck|Kaiserreich
+Konrad Adenauer|Rhein
+Willy Brandt|Kniefall
+Helmut Kohl|Einheit
+Helmut Schmidt|Zigarette
+Gerhard Schröder|Hannover
+Joachim Gauck|Pfarrer
+Frank-Walter Steinmeier|Bellevue
+Annalena Baerbock|Außenpolitik
+Christian Lindner|Finanzen
+Heidi Reichinnek|Linke
+Ursula von der Leyen|Brüssel
+Joe Biden|Sonnenbrille
+Kamala Harris|Vize
+Michelle Obama|Autobiografie
+Prinz William|Thronfolge
+Kate Middleton|Wales
+Meghan Markle|Serie
+Franz Beckenbauer|Kaiser
+Oliver Kahn|Tor
+Miroslav Klose|Salto
+Philipp Lahm|Kapitän
+Mario Götze|Finale
+Mats Hummels|Abwehr
+Marco Reus|Dortmund
+Joshua Kimmich|Ehrgeiz
+Harry Kane|Elfmeter
+Robert Lewandowski|Polen
+Erling Haaland|Norwegen
+Zlatan Ibrahimović|Selbstbewusstsein
+Zinédine Zidane|Marseille
+Diego Maradona|Hand
+Joachim Löw|Schal
+Julian Nagelsmann|Jung
+Pep Guardiola|Taktik
+Alexandra Popp|Kopfball
+Michael Jordan|Schuhe
+LeBron James|Korb
+Tiger Woods|Golf
+Serena Williams|Aufschlag
+Rafael Nadal|Sand
+Novak Đoković|Serbien
+Alexander Zverev|Hamburg
+Max Verstappen|Niederlande
+Wladimir Klitschko|Ukraine
+Michael Phelps|Wasser
+Hape Kerkeling|Jakobsweg
+Otto Waalkes|Ostfriesland
+Bully Herbig|Parodie
+Mario Barth|Freundin
+Bülent Ceylan|Mannheim
+Kaya Yanar|Akzent
+Anke Engelke|Comedy
+Carolin Kebekus|Köln
+Felix Lobrecht|Podcast
+Olaf Schubert|Pullunder
+Palina Rojinski|Tanz
+Markus Lanz|Talkshow
+Sonja Zietlow|Dschungel
+Kai Pflaume|Quiz
+Christoph Maria Herbst|Büro
+Bjarne Mädel|Putzen
+Jan Josef Liefers|Münster
+Moritz Bleibtreu|Schauspiel
+Christoph Waltz|Bösewicht
+Daniel Brühl|Barcelona
+Nora Tschirner|Hasen
+Karoline Herfurth|Regie
+Steffen Henssler|Fisch
+Tim Mälzer|Küche
+Gordon Ramsay|Schreien
+Jamie Oliver|Olivenöl
+Frank Rosin|Restaurant
+Bob Ross|Wolken
+Verona Pooth|Werbung
+Karl Lagerfeld|Handschuhe
+Guido Maria Kretschmer|Mode
+Paris Hilton|Hotel
+Rezo|Zerstörung
+Gronkh|Gaming
+LeFloid|Nachrichten
+Dagi Bee|Kosmetik
+Papaplatte|Reaktion
+Trymacs|Schach
+MrBeast|Geld
+Mai Thi Nguyen-Kim|Chemie
+Harald Lesch|Universum
+Robert Geiss|Monaco
+Robbie Williams|Entertainer
+Elton John|Klavier
+Mick Jagger|Zunge
+Tom Hanks|Insel
+Morgan Freeman|Stimme
+Samuel L. Jackson|Fluchen
+Keanu Reeves|Motorrad
+Ryan Reynolds|Humor
+Ryan Gosling|Jazz
+George Clooney|Kaffee
+Daniel Radcliffe|Narbe
+Robert Pattinson|Vampir
+Zendaya|Wüste
+Tom Holland|Klettern
+Timothée Chalamet|Locken
+Margot Robbie|Puppe
+Scarlett Johansson|Agentin
+Jennifer Aniston|Frisur
+Angelina Jolie|Archäologin
+Julia Roberts|Lachen
+Jennifer Lawrence|Bogen
+Meryl Streep|Preise
+Sylvester Stallone|Boxen
+Bruce Lee|Kampfkunst
+Jackie Chan|Akrobatik
+Chuck Norris|Witze
+Charlie Chaplin|Melone
+Walt Disney|Maus
+Steven Spielberg|Regie
+J. K. Rowling|Zauberei
+Stephen King|Grusel
+Astrid Lindgren|Kindheit
+Oprah Winfrey|Interview
+Whitney Houston|Leibwächter
+Pelé|Santos
+Amy Winehouse|Soul
+Britney Spears|Zweitausender

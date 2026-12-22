@@ -94,3 +94,106 @@ Eistee|Pfirsich
 Bubble Tea|Trend
 Mojito|Minze
 Sekt|Anstoßen
+Carbonara|Speck
+Mac and Cheese|Amerika
+Pad Thai|Wok
+Curry|Gewürz
+Frühlingsrolle|Knusprig
+Burrito|Gewickelt
+Nachos|Kino
+Quesadilla|Mexiko
+Paella|Spanien
+Tapas|Teilen
+Gyros|Griechenland
+Tzatziki|Atem
+Lahmacun|Zusammengerollt
+Börek|Blätterteig
+Baklava|Pistazien
+Steak|Blutig
+Spareribs|Finger
+Chili con Carne|Bohnen
+Hotdog|Schweden
+Club Sandwich|Dreieckig
+Bagel|Loch
+Toast Hawaii|Überbacken
+Flammkuchen|Dünn
+Zwiebelkuchen|Herbst
+Kartoffelpuffer|Apfelmus
+Bratkartoffeln|Pfanne
+Knödel|Rund
+Königsberger Klopse|Kapern
+Schweinebraten|Kruste
+Schweinshaxe|Oktoberfest
+Mettbrötchen|Roh
+Leberwurst|Aufstrich
+Salami|Scheiben
+Spiegelei|Eigelb
+Omelett|Gefaltet
+Porridge|Hafer
+Cornflakes|Schüssel
+Lachs|Räuchern
+Garnelen|Meer
+Thunfisch|Dose
+Tofu|Vegan
+Feta|Salzlake
+Camembert|Stinken
+Parmesan|Reiben
+Butter|Streichen
+Reis|Beilage
+Pilze|Sammeln
+Paprika|Bunt
+Tomate|Rot
+Spinat|Popeye
+Blumenkohl|Weiß
+Aubergine|Emoji
+Zucchini|Garten
+Kürbis|Schnitzen
+Radieschen|Scharf
+Oliven|Mittelmeer
+Rosenkohl|Bitter
+Süßkartoffel|Orange
+Apfel|Baum
+Birne|Obst
+Kirsche|Kern
+Weintrauben|Rebe
+Pfirsich|Pelzig
+Kiwi|Haarig
+Himbeere|Strauch
+Granatapfel|Spritzen
+Datteln|Wüste
+Walnuss|Knacken
+Lakritz|Geschmackssache
+Zuckerwatte|Jahrmarkt
+Lolli|Stiel
+Kaugummi|Blase
+Marshmallow|Lagerfeuer
+Spaghettieis|Eisdiele
+Schokokuss|Schaum
+Spekulatius|Dezember
+Stollen|Puderzucker
+Vanillekipferl|Halbmond
+Bienenstich|Mandeln
+Donauwelle|Kirschen
+Rote Grütze|Beeren
+Panna Cotta|Italien
+Crème brûlée|Flamme
+Macarons|Paris
+Zimtschnecke|Hefe
+Wackelpudding|Zittern
+Cola|Koffein
+Apfelschorle|Durst
+Limonade|Prickeln
+Orangensaft|Pressen
+Matcha|Pulver
+Cappuccino|Schaum
+Espresso|Klein
+Pfefferminztee|Erkältung
+Radler|Mischung
+Weizenbier|Bayern
+Gin Tonic|Wacholder
+Tequila|Salz
+Wodka|Russland
+Jägermeister|Kräuter
+Whisky|Schottland
+Piña Colada|Karibik
+Cuba Libre|Limette

@@ -125,3 +125,16 @@ class BombeTest {
         assertEquals(220L, gaps.last())
     }
 }
+
+class NewCategoriesTest {
+    private val known = setOf("a", "b")
+    private val def = setOf("a", "b", "c")
+
+    @Test fun newOnesJoinOnlyAFullSelection() {
+        assertEquals(def, withNewCategories(null, known, def))
+        assertEquals(def, withNewCategories(known, known, def))
+        assertEquals(def + "spicy", withNewCategories(known + "spicy", known, def))
+        assertEquals(setOf("a"), withNewCategories(setOf("a"), known, def))
+        assertEquals(setOf("a", "b"), withNewCategories(setOf("a", "b"), def, def))
+    }
+}

@@ -120,6 +120,17 @@ class TiltDetector(
     }
 }
 
+/** Categories that existed before new ones were tracked. */
+private val IMP_V1 = setOf("essen", "tiere", "orte", "berufe", "dinge", "sport", "filme", "promis", "marken", "laender", "anlaesse")
+private val WBI_V1 = setOf("promis", "figuren", "filme", "tiere", "berufe", "essen", "musik", "scharade", "orte", "marken", "alltag")
+
+/** New categories join only if everything known so far was selected; a deliberate narrower choice stays as it is. */
+fun withNewCategories(saved: Set<String>?, known: Set<String>, def: Set<String>): Set<String> = when {
+    saved == null -> def
+    saved.containsAll(known) -> saved + (def - known)
+    else -> saved
+}
+
 object Prefs {
     internal lateinit var sp: SharedPreferences
 
@@ -140,7 +151,11 @@ object Prefs {
     class S(private val key: String) {
         var value by mutableStateOf(emptySet<String>())
             private set
-        internal fun load(def: Set<String>) { value = sp.getStringSet(key, null)?.toSet() ?: def }
+        internal fun load(def: Set<String>, firstKnown: Set<String>) {
+            val known = sp.getStringSet(key + "_known", null)?.toSet() ?: firstKnown
+            value = withNewCategories(sp.getStringSet(key, null)?.toSet(), known, def)
+            sp.edit().putStringSet(key + "_known", def).putStringSet(key, value).apply()
+        }
         fun set(v: Set<String>) { value = v; sp.edit().putStringSet(key, v).apply() }
     }
 
@@ -174,8 +189,8 @@ object Prefs {
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
         listOf(sound, vibe, impHint, wweCount, impTroll, panSpicy, wweSpicy, bombSpicy).forEach { it.load() }
         listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme).forEach { it.load() }
-        impCats.load(Words.imposter.filter { !it.spicy }.map { it.id }.toSet())
-        wbiCats.load(Words.headsUp.map { it.id }.filter { it != "spicy" }.toSet())
+        impCats.load(Words.imposter.filter { !it.spicy }.map { it.id }.toSet(), IMP_V1)
+        wbiCats.load(Words.headsUp.map { it.id }.filter { it != "spicy" }.toSet(), WBI_V1)
     }
 }
 

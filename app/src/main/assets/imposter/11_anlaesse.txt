@@ -93,3 +93,163 @@ Paketlieferung|Klingel
 Tag der Arbeit|Demo
 Flohmarktbesuch|Trödel
 Diätbeginn|Montag
+Abistreich|Schulhof
+Kindergeburtstag|Topfschlagen
+Goldene Hochzeit|Jahrzehnte
+Kommunion|Weiß
+Mottoparty|Verkleidung
+Poolparty|Aufblasbar
+Hausparty|Polizei
+Karaokeabend|Mikrofon
+Clubbesuch|Türsteher
+Vorglühen|Billig
+Kneipentour|Durst
+Casinoabend|Jetons
+Weinprobe|Spucken
+Kochabend|Schürze
+Raclette-Abend|Pfännchen
+Pizzaabend|Karton
+Serienmarathon|Couch
+LAN-Party|Kabel
+Escape Room|Rätsel
+Bowlingabend|Leihschuhe
+Kinobesuch|Popcorn
+Theaterbesuch|Vorhang
+Museumsbesuch|Audioguide
+Zoobesuch|Gehege
+Freizeitpark|Warteschlange
+Freibadtag|Pommes
+Strandtag|Sonnencreme
+Saunabesuch|Handtuch
+Skiurlaub|Hütte
+Campingurlaub|Heringe
+Städtetrip|Blasen
+Backpacking|Hostel
+Kreuzfahrt|Buffet
+Wanderung|Gipfelkreuz
+Fahrradtour|Helm
+Bootsfahrt|Schwimmweste
+Angelausflug|Stille
+Weihnachtsmarkt|Glühwein
+Plätzchenbacken|Teig
+Weihnachtsbaum schmücken|Kugeln
+Ostereiersuche|Garten
+Laternenumzug|Lieder
+Rosenmontag|Kamelle
+Altweiber|Krawatte
+Tanz in den Mai|Frühling
+Kirmes|Losbude
+Straßenfest|Nachbarschaft
+Schützenfest|Uniform
+Christopher Street Day|Regenbogen
+Tag der Deutschen Einheit|Oktober
+Aprilscherz|Reinlegen
+Freitag der 13.|Aberglaube
+Zeitumstellung|Stunde
+Schaltjahr|Februar
+Schneeballschlacht|Handschuhe
+Erster Schnee|Schlitten
+Sommergewitter|Donner
+Hitzewelle|Ventilator
+Sonnenfinsternis|Brille
+Fußball-WM|Autokorso
+Stadionbesuch|Schal
+Marathonlauf|Startnummer
+Fitnessstudio|Handtuch
+Yogakurs|Matte
+Tanzkurs|Takt
+Schwimmkurs|Seepferdchen
+Probetraining|Muskelkater
+Erste Fahrstunde|Abwürgen
+Blitzer|Foto
+Verkehrskontrolle|Papiere
+Falschparken|Knöllchen
+Tanken|Preis
+Parkplatzsuche|Runden
+TÜV-Termin|Plakette
+Schwarzfahren|Kontrolleur
+Verschlafen|Wecker
+Arztbesuch|Wartezimmer
+Impfung|Oberarm
+Krankschreibung|Attest
+Krankenhausbesuch|Trauben
+Bürgeramt|Nummer
+Umtausch|Kassenbon
+Möbelaufbau|Schrauben
+Renovierung|Farbe
+WLAN-Ausfall|Router
+Handyverlust|Panik
+Schlüssel vergessen|Ausgesperrt
+Wäschewaschen|Socken
+Müll rausbringen|Tonne
+Putzplan|WG
+Nebenkostenabrechnung|Heizung
+Auszug bei den Eltern|Selbstständigkeit
+Nachbarschaftsstreit|Lärm
+Nachtschicht|Kaffee
+Betriebsausflug|Pflichtprogramm
+Praktikum|Kopieren
+Probearbeiten|Eindruck
+Bewerbungsfoto|Lächeln
+Kaffeepause|Automat
+Videokonferenz|Stummgeschaltet
+Afterwork|Drinks
+Dienstreise|Spesen
+Lohnabrechnung|Abzüge
+Erstsemesterwoche|Kennenlernen
+Vorlesung|Hörsaal
+Gruppenarbeit|Trittbrettfahrer
+Referat|Folien
+Bachelorarbeit|Quellen
+Prüfungsanmeldung|Frist
+Auslandssemester|Erasmus
+Exmatrikulation|Ende
+Mensaessen|Tablett
+Studentenparty|Wohnheim
+Nachhilfe|Mathe
+Nachsitzen|Strafe
+Sportunterricht|Turnbeutel
+Hitzefrei|Thermometer
+Mündliche Prüfung|Blackout
+Verlobung|Diamant
+Zusammenziehen|Schlüssel
+Schwiegereltern kennenlernen|Eindruck
+Scheidung|Anwalt
+Candle-Light-Dinner|Romantik
+Dating-App-Treffen|Profilbild
+Ghosting|Funkstille
+Geburt|Kreißsaal
+Babysitten|Taschengeld
+Erster Zahn|Fee
+Haustierkauf|Verantwortung
+Gassigehen|Beutel
+Tierarztbesuch|Transportbox
+Onlineshopping|Warenkorb
+Friedhofsbesuch|Kerze
+Testamentseröffnung|Erbe
+Gottesdienst|Orgel
+Tattootermin|Nadel
+Shoppingtour|Tüten
+Restaurantbesuch|Trinkgeld
+Dönerstopp|Nachts
+Fast-Food-Abend|Reue
+Kuchenbacken|Rührschüssel
+Festivalcamping|Dixi
+Sperrmüll|Straße
+Feueralarm|Sammelpunkt
+Fahrstuhl steckt fest|Notruf
+Selfie|Winkel
+Umzugshelfer|Pizza
+Sonnenbrand|Aloe
+Kofferpacken|Reißverschluss
+Sicherheitskontrolle|Flüssigkeiten
+Jetlag|Zeitzone
+Hotelfrühstück|Buffet
+Familienfoto|Blinzeln
+Überraschungsparty|Verstecken
+Ramadan|Sonnenuntergang
+Zuckerfest|Süßigkeiten
+Dreikönigstag|Sternsinger
+Fastenzeit|Verzicht
+Ehrenamt|Freiwillig
+Volljährigkeit|Achtzehn
