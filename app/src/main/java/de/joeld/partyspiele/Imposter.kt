@@ -163,37 +163,43 @@ private fun ImpSetup(acc: Accent, onStart: () -> Unit) {
                 StepperRow("Imposter", Prefs.impCount.value, 1, maxImposters(Prefs.impPlayers.value)) { Prefs.impCount.set(it) }
             }
             Spacer(Modifier.height(24.dp))
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(
-                    "Kategorien",
-                    style = MaterialTheme.typography.titleMedium,
-                    fontWeight = FontWeight.Bold,
-                    modifier = Modifier.weight(1f),
-                )
-                Text(
-                    if (all) "Keine" else "Alle",
-                    color = acc.a,
-                    fontWeight = FontWeight.Bold,
-                    modifier = Modifier.bouncy {
-                        Prefs.impCats.set(if (all) emptySet() else sel + cats.map { it.id })
-                    }.padding(8.dp),
-                )
-            }
-            Spacer(Modifier.height(8.dp))
-            FlowRow(
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                verticalArrangement = Arrangement.spacedBy(8.dp),
-            ) {
-                cats.forEach { c ->
-                    Chip("${c.emoji}  ${c.name}", c.id in sel, acc) {
-                        Prefs.impCats.set(if (c.id in sel) sel - c.id else sel + c.id)
-                    }
-                }
-            }
+            CategoryChips(cats.map { it.id to "${it.emoji}  ${it.name}" }, sel, acc) { Prefs.impCats.set(it) }
             Spacer(Modifier.height(16.dp))
         }
         BigButton(if (active.isEmpty()) "Kategorie wählen" else "Starten", acc, enabled = active.isNotEmpty(), onClick = onStart)
         Spacer(Modifier.height(12.dp))
+    }
+}
+
+/** Shared category picker (Imposter and Wer bin ich): header with Alle/Keine and toggle chips. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun CategoryChips(items: List<Pair<String, String>>, sel: Set<String>, acc: Accent, onChange: (Set<String>) -> Unit) {
+    val all = items.all { it.first in sel }
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Text(
+            "Kategorien",
+            style = MaterialTheme.typography.titleMedium,
+            fontWeight = FontWeight.Bold,
+            modifier = Modifier.weight(1f),
+        )
+        Text(
+            if (all) "Keine" else "Alle",
+            color = acc.a,
+            fontWeight = FontWeight.Bold,
+            modifier = Modifier.bouncy {
+                onChange(if (all) sel - items.map { it.first }.toSet() else sel + items.map { it.first })
+            }.padding(8.dp),
+        )
+    }
+    Spacer(Modifier.height(8.dp))
+    FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        items.forEach { (id, label) ->
+            Chip(label, id in sel, acc) { onChange(if (id in sel) sel - id else sel + id) }
+        }
     }
 }
 

@@ -13,6 +13,8 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -76,10 +78,13 @@ fun WerBinIchGame(onExit: () -> Unit) {
         when {
             p == HP.Decks || d == null -> Column(Modifier.fillMaxSize().safeDrawingPadding()) {
                 TopBar("Wer bin ich", onExit) { settings = true }
-                DeckGrid {
-                    deck = it
-                    results.clear()
-                    phase = HP.Ready
+                WbiSetup(acc) {
+                    val chosen = Words.headsUp.filter { it.id in Prefs.wbiCats.value }
+                    if (chosen.isNotEmpty()) {
+                        deck = Deck("mix", "Mix", "", chosen.flatMap { it.words }.distinct())
+                        results.clear()
+                        phase = HP.Ready
+                    }
                 }
             }
             p == HP.Ready -> HeadsReady(acc) { phase = HP.Play }
@@ -100,36 +105,17 @@ fun WerBinIchGame(onExit: () -> Unit) {
 }
 
 @Composable
-private fun DeckGrid(onPick: (Deck) -> Unit) {
-    LazyVerticalGrid(
-        GridCells.Fixed(2),
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(20.dp),
-        horizontalArrangement = Arrangement.spacedBy(12.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
-    ) {
-        itemsIndexed(Words.headsUp) { i, d ->
-            val a = Accents.all[i % Accents.all.size]
-            Box(
-                Modifier
-                    .aspectRatio(0.95f)
-                    .popIn((i % 6) * 40)
-                    .bouncy { onPick(d) }
-                    .clip(RoundedCornerShape(28.dp))
-                    .background(a.brush)
-                    .padding(18.dp),
-            ) {
-                Text(d.emoji, fontSize = 42.sp, modifier = Modifier.align(Alignment.TopStart))
-                Column(Modifier.align(Alignment.BottomStart)) {
-                    Text(d.name, color = Color.White, fontSize = 22.sp, lineHeight = 26.sp, fontWeight = FontWeight.Black)
-                    Text(
-                        "${d.words.size} Begriffe",
-                        color = Color.White.copy(alpha = 0.8f),
-                        style = MaterialTheme.typography.bodyMedium,
-                    )
-                }
-            }
+private fun WbiSetup(acc: Accent, onStart: () -> Unit) {
+    val sel = Prefs.wbiCats.value
+    val active = Words.headsUp.filter { it.id in sel }
+    Column(Modifier.fillMaxSize().padding(horizontal = 20.dp)) {
+        Column(Modifier.weight(1f).verticalScroll(rememberScrollState())) {
+            Spacer(Modifier.height(8.dp))
+            CategoryChips(Words.headsUp.map { it.id to "${it.emoji}  ${it.name}" }, sel, acc) { Prefs.wbiCats.set(it) }
+            Spacer(Modifier.height(16.dp))
         }
+        BigButton(if (active.isEmpty()) "Kategorie wählen" else "Starten", acc, enabled = active.isNotEmpty(), onClick = onStart)
+        Spacer(Modifier.height(12.dp))
     }
 }
 
