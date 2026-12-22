@@ -168,7 +168,6 @@ UNO|Colori
 Non t'arrabbiare|Eliminare
 Scrabble|Lettere
 I coloni di Catan|Risorse
-Skat|Presa
 Mau-Mau|Sette
 Yahtzee|Dadi
 Activity|Mimo

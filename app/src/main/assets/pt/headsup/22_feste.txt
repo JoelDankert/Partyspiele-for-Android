@@ -51,8 +51,6 @@ Brindar
 Dia de Reis
 Cantores de Reis
 Carnaval
-Segunda-feira de Carnaval
-Carnaval das mulheres
 Quarta-feira de Cinzas
 Quaresma
 Fantasia
@@ -80,7 +78,6 @@ Dia do Trabalho
 Baile da véspera de 1º de maio
 Mastro de maio
 Pegadinha de 1º de abril
-Dia da Unidade Alemã
 Oktoberfest
 Caneca de um litro de cerveja
 Tenda de cerveja
@@ -143,7 +140,6 @@ Parada do Orgulho LGBT
 Festival
 Festa de rua
 Festa do vinho
-Festa dos atiradores
 Karaokê
 Bufê
 Segurança de balada

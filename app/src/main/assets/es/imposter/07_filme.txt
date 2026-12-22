@@ -24,9 +24,6 @@ Batman|Capa
 Spider-Man|Telaraña
 Los Vengadores|Equipo
 Los Minions|Amarillo
-Fack ju Göhte|Instituto
-Un conejo sin orejas|Romance
-El tesoro de Manitú|Western
 El juego del calamar|Corea
 Stranger Things|Ochenta
 La casa de papel|Máscaras
@@ -40,10 +37,7 @@ Los Simpson|Amarillo
 Bob Esponja|Mar
 Los Bridgerton|Baile
 Miércoles|Internado
-Tatort|Domingo
-Germany's Next Topmodel|Pasarela
 Love Island|Villa
-Dschungelcamp|Telebasura
 Der Bachelor|Rosas
 Babylon Berlin|Veinte
 El submarino|Guerra
@@ -96,9 +90,7 @@ Sherlock|Londres
 Padre de familia|Perro
 South Park|Capucha
 Pokémon|Atrapar
-Die Sendung mit der Maus|Naranja
 ¿Quién quiere ser millonario?|Comodín
-Der Tatortreiniger|Limpiar
 Los Increíbles|Superpoderes
 Monstruos, S.A.|Puertas
 Del revés|Emociones
@@ -131,42 +123,15 @@ La abeja Maya|Prado
 Vicky el Vikingo|Nariz
 Pippi Calzaslargas|Caballo
 Heidi|Alpes
-Bibi Blocksberg|Escoba
-Las Fieras Fútbol Club|Balón
-Las gallinas locas|Pandilla
-Das Sandmännchen|Noche
 Barrio Sésamo|Marionetas
-Löwenzahn|Caravana
-Wetten, dass..?|Sofá
 Let's Dance|Parqué
-Deutschland sucht den Superstar|Casting
-The Voice of Germany|Silla
 The Masked Singer|Misterio
-Schlag den Raab|Resistencia
-Das perfekte Dinner|Anfitrión
-Die Höhle der Löwen|Inversión
-Bares für Rares|Anticuarios
-Shopping Queen|Presupuesto
-Bauer sucht Frau|Granja
-Frauentausch|Hogar
-Berlin – Tag & Nacht|Piso
-Gute Zeiten, schlechte Zeiten|Tarde
-Promi Big Brother|Cámaras
 Alerta Cobra|Autopista
-El último poli duro|Coma
-Stromberg|Oficina
-Pastewka|Vecina
-jerks.|Vergüenza
-Turco para principiantes|Familia
 Cómo vender drogas online (a toda pastilla)|Habitación
 Sin novedad en el frente|Trinchera
 Good Bye, Lenin!|Muro
 La ola|Experimento
 El perfume|Olor
-Ha vuelto|Sátira
-Honig im Kopf|Abuelo
-(T)Raumschiff Surprise|Espacio
-Bienvenido a Alemania|Invitado
 Emily in Paris|Marketing
 The Witcher|Monstruo
 Vikings|Hacha
@@ -176,7 +141,6 @@ Dexter|Sangre
 Better Call Saul|Abogado
 House of Cards|Política
 The Last of Us|Hongo
-Die Discounter|Caja
 Gossip Girl|Rumores
 Sexo en Nueva York|Amigas
 Las chicas Gilmore|Pueblo

@@ -120,7 +120,6 @@ Aparcar|Atrás
 Gasolinera|Caro
 Túnel de lavado|Cepillos
 Taller mecánico|Factura
-ITV|Pegatina
 Paso a nivel|Paciencia
 Estación de tren|Vía
 Aeropuerto|Maleta
@@ -136,4 +135,3 @@ Choque por alcance|Distancia
 Triángulo de emergencia|Colocar
 Límite de velocidad|Debate
 Pegatina medioambiental|Verde
-Deutschlandticket|Mensual

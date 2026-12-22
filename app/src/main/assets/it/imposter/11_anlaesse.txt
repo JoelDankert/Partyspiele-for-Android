@@ -66,7 +66,6 @@ Pausa pranzo|Mensa
 Riunione di team|Calendario
 Riunione dei genitori|Sedie
 Gita scolastica|Autobus
-Bundesjugendspiele|Attestato
 Consegna delle pagelle|Voti
 Pigiama party|Materassino
 Caffè con le amiche|Pettegolezzi
@@ -135,14 +134,11 @@ Fare i biscotti|Impasto
 Decorare l'albero di Natale|Palline
 Caccia alle uova di Pasqua|Giardino
 Sfilata delle lanterne|Canzoni
-Lunedì delle Rose|Caramelle
 Giovedì grasso|Cravatta
 Festa di Calendimaggio|Primavera
 Luna park|Lotteria
 Festa di quartiere|Vicinato
-Schützenfest|Uniforme
 Gay Pride|Arcobaleno
-Giorno dell'unità tedesca|Ottobre
 Pesce d'aprile|Fregare
 Venerdì 13|Superstizione
 Cambio dell'ora|Lancette
@@ -166,14 +162,12 @@ Posto di blocco|Documenti
 Divieto di sosta|Multa
 Fare benzina|Prezzo
 Cercare parcheggio|Giri
-Revisione dell'auto|Bollino
 Viaggiare senza biglietto|Controllore
 Non sentire la sveglia|Ritardo
 Visita medica|Attesa
 Vaccinazione|Braccio
 Congedo per malattia|Certificato
 Visita in ospedale|Uva
-Ufficio anagrafe|Numero
 Cambio merce|Scontrino
 Montaggio dei mobili|Viti
 Ristrutturazione|Vernice

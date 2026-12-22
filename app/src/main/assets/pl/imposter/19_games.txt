@@ -76,11 +76,8 @@ Scrabble|Słowa
 Tabu|Wyjaśnianie
 Activity|Pantomima
 Uno|Kolory
-Skat|Knajpa
 Makao|Siódemka
-Schafkopf|Bawaria
 Remik|Babcia
-Doppelkopf|Partner
 Wizard|Przewidywanie
 Phase 10|Kolejność
 Skip-Bo|Stos

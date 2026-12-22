@@ -15,7 +15,6 @@ Croissant|Café da manhã
 Panqueca|Domingo
 Waffle|Coração
 Pipoca|Salgado
-Spätzle|Suábia
 Salada de batata|Churrasco
 Tiramisù|Sobremesa
 Nutella|Pote
@@ -27,7 +26,6 @@ Cerveja|Engradado
 Vinho|Rolha
 Aperol Spritz|Verão
 Vinho quente|Caneca
-Spezi|Laranja
 Energético|Lata
 Smoothie|Liquidificador
 Sorvete|Bola
@@ -44,7 +42,6 @@ Limão|Azedo
 Alho|Vampiro
 Mostarda|Salsicha
 Goulash|Hungria
-Maultaschen|Caldo
 Lebkuchen|Advento
 Kaiserschmarrn|Alpes
 Bratwurst|Carvão
@@ -67,8 +64,6 @@ Bruschetta|Entrada
 Risoto|Mexer
 Nhoque|Batata
 Ravióli|Acampamento
-Leberkäse|Açougue
-Weißwurst|Manhã
 Almôndega|Refeitório
 Nuggets de frango|Molho
 Palitos de peixe|Congelador
@@ -121,10 +116,8 @@ Torta de cebola|Outono
 Panqueca de batata|Purê de maçã
 Batata sauté|Frigideira
 Knödel|Redondo
-Königsberger Klopse|Alcaparras
 Porco assado|Casquinha
 Joelho de porco|Oktoberfest
-Mettbrötchen|Cru
 Patê de fígado|Passar
 Salame|Fatias
 Ovo frito|Gema
@@ -167,13 +160,11 @@ Algodão-doce|Parque
 Pirulito|Palito
 Chiclete|Bolha
 Marshmallow|Fogueira
-Spaghettieis|Sorveteria
 Schokokuss|Espuma
 Spekulatius|Dezembro
 Stollen|Açúcar
 Vanillekipferl|Meia-lua
 Bienenstich|Amêndoas
-Donauwelle|Cerejas
 Rote Grütze|Frutinhas
 Panna cotta|Itália
 Crème brûlée|Chama

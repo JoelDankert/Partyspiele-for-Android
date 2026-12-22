@@ -234,7 +234,6 @@ Radar de velocidade
 Bonde
 Estação de trem
 Ônibus substituto do trem
-Deutschlandticket
 Máquina de passagens
 Escada rolante
 Ponto de ônibus
@@ -295,8 +294,6 @@ Farmácia
 Atestado médico
 Plano de saúde
 Horário no cabeleireiro
-Posto de atendimento ao cidadão
-Taxa de rádio e TV
 Contrato de aluguel
 Caução
 Conta do condomínio
@@ -333,7 +330,6 @@ Trabalho da faculdade
 TCC
 Biblioteca
 Flashcards
-BAföG
 Férias da faculdade
 Intercâmbio
 Semana dos calouros

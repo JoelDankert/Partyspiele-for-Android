@@ -5,7 +5,6 @@ Barbie
 Bobby-Car
 Tamagotchi
 Furby
-Diddl Mouse
 Baby Born
 Polly Pocket
 Schleich animals
@@ -52,7 +51,6 @@ Treehouse
 Ball pit
 Bounce house
 Kiddie pool
-Seahorse swimming badge
 Water wings
 Chinese jump rope
 Hopscotch
@@ -73,20 +71,11 @@ Baby teeth
 Tooth Fairy
 Braces
 Preschool
-The Little Sandman
 SpongeBob SquarePants
-Die Sendung mit der Maus
-KiKA LIVE
-Bernd the Bread
-Löwenzahn
 Vicky the Viking
 Maya the Bee
 Pippi Longstocking
-Bibi Blocksberg
-Bibi and Tina
-Benjamin the Elephant
 The Three Investigators
-TKKG
 Audio drama cassette
 Hannah Montana
 iCarly
@@ -105,23 +94,14 @@ Caillou
 Dora the Explorer
 Peppa Pig
 H2O: Just Add Water
-Schloss Einstein
-The Peppercorns
-The Wild Soccer Bunch
-Wild Chicks
 High School Musical
 Winx Club
-Galileo
-Super RTL
-Toggo
 Diary of a Wimpy Kid
 Magic Tree House
 The Gruffalo
 The Very Hungry Caterpillar
-Conni
 Hidden picture book
 Mickey Mouse comic
-Bravo
 Kinder Surprise egg
 Capri-Sun
 Fizzy drink powder
@@ -147,8 +127,6 @@ Nintendo DS
 MP3 player
 iPod
 Flip phone
-Jamba ringtone
-SchülerVZ
 ICQ
 MSN
 CD player

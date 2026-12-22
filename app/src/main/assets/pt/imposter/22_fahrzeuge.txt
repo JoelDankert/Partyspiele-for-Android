@@ -120,7 +120,6 @@ Estacionar|Ré
 Posto de gasolina|Caro
 Lava-rápido|Escovas
 Oficina mecânica|Conta
-TÜV|Selo
 Cancela ferroviária|Paciência
 Estação de trem|Trilho
 Aeroporto|Mala
@@ -136,4 +135,3 @@ Batida traseira|Distância
 Triângulo de sinalização|Montar
 Limite de velocidade|Discussão
 Selo ambiental|Verde
-Deutschlandticket|Mensal

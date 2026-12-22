@@ -65,7 +65,6 @@ Pils|Nalewanie
 Piwo pszeniczne|Drożdże
 Radler|Rower
 Piwo bezalkoholowe|Kierowca
-Kölsch|Katedra
 Altbier|Düsseldorf
 Helles|Monachium
 Guinness|Irlandia
@@ -82,7 +81,6 @@ Sangria|Wiadro
 Wino jabłkowe|Frankfurt
 Cydr|Jabłka
 Miód pitny|Wikingowie
-Feuerzangenbowle|Głowa cukru
 Poncz jajeczny|Jarmark bożonarodzeniowy
 Poncz truskawkowy|Owoce
 Poncz dla dzieci|Bezalkoholowy
@@ -102,7 +100,6 @@ Baileys|Kremowy
 Ajerkoniak|Babcia
 Malibu|Kokos
 Limoncello|Żółty
-Pfeffi|Pasta do zębów
 Berliner Luft|Mięta
 Klopfer|Mały
 Ramazzotti|Zioła

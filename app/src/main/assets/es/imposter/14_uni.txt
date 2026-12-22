@@ -11,7 +11,6 @@ Estudiante de primero|Novato
 Semana de bienvenida|Conocerse
 Vacaciones semestrales|Trabajo
 Residencia universitaria|Cocina
-BAföG|Solicitud
 Abono de transporte universitario|Autobús
 Examen|Sudar
 Examen oral|Nervioso
@@ -97,7 +96,6 @@ Borratintas|Azul
 Compás|Círculo
 Escuadra|Ángulo
 Mochila escolar|Espalda
-Cucurucho del primer día de colegio|Dulces
 Reunión de padres y profesores|Conversación
 Parte de clase|Anotación
 Horario|Tabla
@@ -105,7 +103,6 @@ Día sin clase por calor|Alegría
 Quiosco del colegio|Cola
 Periódico escolar|Artículo
 Broma de fin de instituto|Caos
-Bundesjugendspiele|Diploma
 Caballito de mar|Insignia
 Comentario de un poema|Versos
 Estudio de funciones|Derivada

@@ -26,7 +26,6 @@ Tambourine|Shaking
 Drum|Rhythm
 Synthesizer|Eighties
 Techno|Berlin
-Schlager|Mallorca
 Hip-Hop|Street
 Rock|Loud
 Heavy metal|Hair

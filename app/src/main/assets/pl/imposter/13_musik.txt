@@ -26,7 +26,6 @@ Tamburyn|Potrząsanie
 Bęben|Rytm
 Syntezator|Lata osiemdziesiąte
 Techno|Berlin
-Szlagier|Majorka
 Hip-hop|Ulica
 Rock|Głośny
 Heavy Metal|Włosy

@@ -1,9 +1,6 @@
 # figuren|Characters|🦸
 Pumuckl
 Maya the Bee
-Benjamin the Elephant
-Bibi Blocksberg
-The Little Sandman
 The Mouse
 Bob the Builder
 Pippi Longstocking
@@ -121,9 +118,7 @@ Popeye
 Robin Hood
 Frankenstein's monster
 King Kong
-Conni
 Caillou
-Bernd the Bread
 The Little Mole
 Captain Bluebear
 Hein Blöd
@@ -147,7 +142,6 @@ The Little Ghost
 The Rainbow Fish
 The Three Investigators
 TKKG
-Bibi and Tina
 The Ugly Duckling
 Hansel and Gretel
 Mother Holle

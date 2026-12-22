@@ -66,7 +66,6 @@ Przerwa obiadowa|Stołówka
 Spotkanie zespołu|Kalendarz
 Wywiadówka|Krzesła
 Szkolna wycieczka|Autobus
-Szkolne zawody sportowe|Dyplom
 Rozdanie świadectw|Oceny
 Piżama party|Śpiwór
 Spotkanie przy kawie|Plotki
@@ -135,14 +134,11 @@ Pieczenie ciasteczek|Wałek
 Ubieranie choinki|Bombki
 Szukanie pisanek|Ogród
 Pochód z lampionami|Piosenki
-Rosenmontag|Cukierki
 Altweiber|Krawat
 Tanz in den Mai|Wiosna
 Wesołe miasteczko|Loteria
 Festyn uliczny|Sąsiedztwo
-Festyn strzelecki|Mundur
 Parada równości|Tęcza
-Dzień Jedności Niemiec|Październik
 Prima aprilis|Wkręcanie
 Piątek trzynastego|Przesąd
 Zmiana czasu|Godzina
@@ -166,14 +162,12 @@ Kontrola drogowa|Dokumenty
 Złe parkowanie|Mandat
 Tankowanie|Cena
 Szukanie miejsca parkingowego|Kółka
-Przegląd techniczny|Naklejka
 Jazda na gapę|Kontroler
 Zaspanie|Budzik
 Wizyta u lekarza|Poczekalnia
 Szczepienie|Ramię
 Zwolnienie lekarskie|Zaświadczenie
 Odwiedziny w szpitalu|Winogrona
-Urząd miasta|Numerek
 Zwrot towaru|Paragon
 Składanie mebli|Śruby
 Remont|Farba

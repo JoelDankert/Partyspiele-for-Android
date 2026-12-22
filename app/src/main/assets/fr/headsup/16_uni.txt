@@ -51,7 +51,6 @@ Commentaire de poème
 Exposé
 Travail de groupe
 Première rentrée
-Cornet de rentrée
 École primaire
 Lycée
 Bac
@@ -93,7 +92,6 @@ Carte d'étudiant
 Titre de transport étudiant
 Vacances universitaires
 Frais de semestre
-BAföG
 Résidence étudiante
 Association étudiante
 Bibliothèque

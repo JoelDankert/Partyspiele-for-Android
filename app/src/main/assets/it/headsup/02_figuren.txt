@@ -1,9 +1,6 @@
 # figuren|Personaggi|🦸
 Pumuckl
 L'ape Maia
-Benjamin Blümchen
-Bibi Blocksberg
-Das Sandmännchen
 Die Maus
 Bob aggiustatutto
 Pippi Calzelunghe
@@ -121,9 +118,7 @@ Braccio di Ferro
 Robin Hood
 Il mostro di Frankenstein
 King Kong
-Conni
 Caillou
-Bernd das Brot
 La piccola talpa
 Capitano Orso Blu
 Hein Blöd
@@ -147,7 +142,6 @@ Il piccolo fantasma
 Il pesciolino Arcobaleno
 I tre investigatori
 TKKG
-Bibi e Tina
 Il brutto anatroccolo
 Hansel e Gretel
 Madama Holle

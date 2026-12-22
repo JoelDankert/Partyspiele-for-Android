@@ -76,11 +76,8 @@ Scrabble|Palabras
 Tabú|Explicar
 Activity|Mímica
 Uno|Colores
-Skat|Bar
 Mau-Mau|Siete
-Schafkopf|Baviera
 Rummy|Abuela
-Doppelkopf|Compañero
 Schwimmen|Treintaiuno
 Wizard|Predicción
 Phase 10|Orden

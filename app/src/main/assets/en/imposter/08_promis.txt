@@ -1,7 +1,6 @@
 # promis|Celebrities|⭐|0
 Angela Merkel|Rhombus
 Olaf Scholz|SPD
-Helene Fischer|Schlager
 Taylor Swift|Tour
 Beyoncé|Diva
 Rihanna|Barbados
@@ -22,37 +21,18 @@ Michael Schumacher|Racing
 Boris Becker|Wimbledon
 Dirk Nowitzki|Dallas
 Heidi Klum|Costume
-Dieter Bohlen|Jury
-Stefan Raab|Show
-Joko Winterscheidt|Duo
-Jan Böhmermann|Satire
 Kanye West|Sneaker
 Billie Eilish|Whispering
 Ed Sheeran|Guitar
 Justin Bieber|Teen
 Leonardo DiCaprio|Oscar
 Brad Pitt|Hollywood
-Til Schweiger|Mumbling
-Matthias Schweighöfer|Comedy
-Elyas M'Barek|Teacher
-Capital Bra|Rap
-Apache 207|Scooter
-Shirin David|Diva
 Lena Meyer-Landrut|Eurovision
-MontanaBlack|Stream
-Knossi|Twitch
-Julien Bam|Music video
-Pamela Reif|Workout
 Mozart|Salzburg
 Napoleon|Short
 Cleopatra|Pyramids
 Michael Jackson|Pop
-Barbara Schöneberger|Hosting
-Günther Jauch|Millionaire
 Friedrich Merz|CDU
-Robert Habeck|Greens
-Markus Söder|Franconia
-Karl Lauterbach|Pandemic
 Vladimir Putin|Kremlin
 Volodymyr Zelenskyy|Kyiv
 Emmanuel Macron|Paris
@@ -86,10 +66,6 @@ Harry Styles|Boy band
 Bruno Mars|Hawaii
 Elvis Presley|Hips
 Freddie Mercury|Mustache
-Herbert Grönemeyer|Bochum
-Udo Lindenberg|Hat
-Sido|Mask
-Mark Forster|Cap
 Johnny Depp|Pirate
 Tom Cruise|Stunts
 Will Smith|Slap
@@ -97,8 +73,6 @@ Dwayne Johnson|Muscles
 Arnold Schwarzenegger|Austria
 Emma Watson|Book
 Marilyn Monroe|Blonde
-Thomas Gottschalk|Curls
-Klaas Heufer-Umlauf|Bet
 Katy Perry|Fireworks
 Lana Del Rey|Melancholy
 Dua Lipa|Disco
@@ -121,18 +95,7 @@ Kurt Cobain|Grunge
 David Guetta|Turntable
 Robin Schulz|Remix
 Paul Kalkbrenner|Techno
-Peter Fox|Lake
 Nena|Balloons
-Nina Chuba|Wildberry
-Ayliva|Heartbreak
-Tim Bendzko|World
-Max Giesinger|Dancing
-Andreas Bourani|Anthem
-Cro|Panda
-Bushido|Tempelhof
-RAF Camora|Vienna
-Marteria|Rostock
-Casper|Bielefeld
 Beethoven|Bonn
 Johann Sebastian Bach|Organ
 Johann Wolfgang von Goethe|Weimar
@@ -158,18 +121,12 @@ Marie Curie|Radiation
 Stephen Hawking|Time
 Sigmund Freud|Couch
 Neil Armstrong|Footprint
-Alexander Gerst|Space station
 Otto von Bismarck|Empire
 Konrad Adenauer|Rhine
 Willy Brandt|Kneeling
 Helmut Kohl|Unity
 Helmut Schmidt|Cigarette
 Gerhard Schröder|Hanover
-Joachim Gauck|Pastor
-Frank-Walter Steinmeier|Bellevue
-Annalena Baerbock|Diplomacy
-Christian Lindner|Finances
-Heidi Reichinnek|Left
 Ursula von der Leyen|Brussels
 Joe Biden|Sunglasses
 Kamala Harris|Vice
@@ -205,48 +162,14 @@ Alexander Zverev|Hamburg
 Max Verstappen|Netherlands
 Wladimir Klitschko|Ukraine
 Michael Phelps|Water
-Hape Kerkeling|Camino
-Otto Waalkes|East Frisia
-Bully Herbig|Parody
-Mario Barth|Girlfriend
-Bülent Ceylan|Mannheim
-Kaya Yanar|Accent
-Anke Engelke|Comedy
-Carolin Kebekus|Cologne
-Felix Lobrecht|Podcast
-Olaf Schubert|Sweater vest
-Palina Rojinski|Dance
-Markus Lanz|Talk show
-Sonja Zietlow|Jungle
-Kai Pflaume|Quiz
-Christoph Maria Herbst|Office
-Bjarne Mädel|Cleaning
-Jan Josef Liefers|Münster
-Moritz Bleibtreu|Acting
 Christoph Waltz|Villain
 Daniel Brühl|Barcelona
-Nora Tschirner|Bunnies
-Karoline Herfurth|Directing
-Steffen Henssler|Fish
-Tim Mälzer|Kitchen
 Gordon Ramsay|Yelling
 Jamie Oliver|Oil
-Frank Rosin|Restaurant
 Bob Ross|Clouds
-Verona Pooth|Advertising
 Karl Lagerfeld|Gloves
-Guido Maria Kretschmer|Fashion
 Paris Hilton|Hotel
-Rezo|Destruction
-Gronkh|Gaming
-LeFloid|News
-Dagi Bee|Cosmetics
-Papaplatte|Reaction
-Trymacs|Chess
 MrBeast|Money
-Mai Thi Nguyen-Kim|Chemistry
-Harald Lesch|Universe
-Robert Geiss|Monaco
 Robbie Williams|Entertainer
 Elton John|Piano
 Mick Jagger|Tongue

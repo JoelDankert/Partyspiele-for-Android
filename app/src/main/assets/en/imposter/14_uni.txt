@@ -11,7 +11,6 @@ Freshman|Newbie
 Orientation week|Mingling
 Semester break|Term paper
 Dorm|Communal
-BAföG|Application
 Semester ticket|Bus
 Written exam|Sweating
 Oral exam|Nervous
@@ -97,7 +96,6 @@ Ink eraser|Blue
 Drawing compass|Circle
 Set square|Angle
 School bag|Back
-School cone|Sweets
 Parent-teacher conference|Conversation
 Class register|Entry
 Class schedule|Table
@@ -105,7 +103,6 @@ Heat day off school|Joy
 School snack bar|Line
 School newspaper|Article
 Senior prank|Chaos
-Bundesjugendspiele|Certificate
 Seepferdchen|Badge
 Poetry analysis|Verses
 Curve sketching|Derivative

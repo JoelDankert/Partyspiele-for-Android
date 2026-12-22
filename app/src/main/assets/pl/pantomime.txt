@@ -809,7 +809,6 @@ Zajmowanie miejsca w bibliotece ręcznikiem
 Głośny kaszel w bibliotece
 Robienie projektu grupowego w pojedynkę
 Rzutnik nie działa
-Wypełnianie wniosku o BAföG
 Stan konta pod koniec miesiąca
 Rzucanie biretem w górę
 Skradanie się na wykład po czasie
@@ -874,7 +873,6 @@ Turbulencje w samolocie
 Środkowe miejsce w samolocie
 Walizka się nie domyka
 Nocny autobus po imprezie
-Deutsche Bahn ma opóźnienie
 Brak miejsca siedzącego w pełnym pociągu
 Skrobanie szyby samochodu
 Mandat za wycieraczką

@@ -234,7 +234,6 @@ Speed camera
 Streetcar
 Train station
 Rail replacement bus
-Deutschlandticket
 Ticket machine
 Escalator
 Bus stop
@@ -295,8 +294,6 @@ Pharmacy
 Sick note
 Health insurance
 Hair appointment
-Citizens' office
-Broadcasting fee
 Lease
 Security deposit
 Utility bill
@@ -333,7 +330,6 @@ Term paper
 Bachelor's thesis
 Library
 Flashcards
-BAföG
 Semester break
 Semester abroad
 Freshman orientation week

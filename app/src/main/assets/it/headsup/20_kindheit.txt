@@ -5,7 +5,6 @@ Barbie
 Bobbycar
 Tamagotchi
 Furby
-Topo Diddl
 Baby Born
 Polly Pocket
 Animali Schleich
@@ -52,7 +51,6 @@ Casa sull'albero
 Piscina di palline
 Castello gonfiabile
 Piscinetta gonfiabile
-Primo brevetto di nuoto
 Braccioli
 Salto dell'elastico
 Gioco della campana
@@ -73,20 +71,11 @@ Denti da latte
 Fatina dei denti
 Apparecchio per i denti
 Asilo
-Sandmännchen
 SpongeBob
-Die Sendung mit der Maus
-KiKA LIVE
-Bernd das Brot
-Löwenzahn
 Vicky il vichingo
 L'ape Maia
 Pippi Calzelunghe
-Bibi Blocksberg
-Bibi e Tina
-Benjamin Blümchen
 I tre investigatori
-TKKG
 Audiocassetta di fiabe
 Hannah Montana
 iCarly
@@ -105,23 +94,14 @@ Caillou
 Dora l'esploratrice
 Peppa Pig
 H2O
-Schloss Einstein
-Die Pfefferkörner
-Die Wilden Kerle
-Die Wilden Hühner
 High School Musical
 Winx Club
-Galileo
-Super RTL
-Toggo
 Diario di una schiappa
 La magica casa sull'albero
 Il Gruffalò
 Il piccolo Bruco Maisazio
-Conni
 Libro cerca e trova
 Giornalino di Topolino
-Bravo
 Ovetto con sorpresa
 Capri-Sun
 Polverina frizzante
@@ -147,8 +127,6 @@ Nintendo DS
 Lettore MP3
 iPod
 Cellulare a conchiglia
-Suoneria Jamba
-SchülerVZ
 ICQ
 MSN
 Lettore CD

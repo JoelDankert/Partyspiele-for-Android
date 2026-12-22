@@ -809,7 +809,6 @@ Reserving a library seat with a towel
 Loud coughing in the library
 Doing the group project alone
 Projector isn't working
-Filling out a BAföG application
 Bank balance at the end of the month
 Throwing your graduation cap in the air
 Sneaking into the lecture hall late
@@ -874,7 +873,6 @@ Turbulence on a plane
 Middle seat on a plane
 Suitcase won't close
 Night bus after the party
-Deutsche Bahn is running late
 No seat on a packed train
 Scraping ice off the windshield
 Parking ticket on the windshield

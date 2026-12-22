@@ -76,11 +76,8 @@ Scrabble|Parole
 Taboo|Spiegare
 Activity|Mimo
 Uno|Colori
-Skat|Pub
 Mau-Mau|Sette
-Schafkopf|Baviera
 Ramino|Nonna
-Doppelkopf|Compagno
 Trentuno|Carte
 Wizard|Previsione
 Phase 10|Sequenza

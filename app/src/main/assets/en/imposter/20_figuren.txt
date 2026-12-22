@@ -46,7 +46,6 @@ Easter bunny|Hiding
 Santa Claus|Reindeer
 Christkind|Curls
 Krampus|Switch
-Sandman|Evening
 Robin Hood|Bow
 King Arthur|Round Table
 Merlin|Wise
@@ -94,8 +93,6 @@ Das Sams|Saturday
 The Robber Hotzenplotz|Coffee grinder
 The Little Witch|Raven
 Jim Button|Locomotive
-Benjamin the Elephant|Zoo
-Bibi Blocksberg|Audio play
 Bob the Builder|Helmet
 Fireman Sam|Mission
 The Smurfs|Blue
@@ -109,7 +106,6 @@ The Gruffalo|Mouse
 The Very Hungry Caterpillar|Fruit
 The Little Prince|Planet
 Captain Bluebear|Tall tales
-Bernd the Bread|Grumpy
 Peppa Pig|Swine
 Paw Patrol|Dogs
 Sherlock Holmes|Pipe

@@ -1,9 +1,6 @@
 # figuren|Personnages|🦸
 Pumuckl
 Maya l'abeille
-Benjamin Blümchen
-Bibi Blocksberg
-Le Marchand de sable
 La souris
 Bob le bricoleur
 Fifi Brindacier
@@ -121,9 +118,7 @@ Popeye
 Robin Hood
 Le monstre de Frankenstein
 King Kong
-Conni
 Caillou
-Bernd das Brot
 La Petite Taupe
 Käpt'n Blaubär
 Hein Blöd
@@ -147,7 +142,6 @@ Le Petit Fantôme
 Arc-en-ciel, le plus beau poisson des océans
 Les Trois Jeunes Détectives
 TKKG
-Bibi et Tina
 Le Vilain Petit Canard
 Hansel et Gretel
 Dame Holle

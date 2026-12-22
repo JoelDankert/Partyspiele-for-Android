@@ -26,7 +26,6 @@ Tamburello|Scuotere
 Tamburo|Ritmo
 Sintetizzatore|Ottanta
 Techno|Berlino
-Schlager|Maiorca
 Hip hop|Strada
 Rock|Rumoroso
 Heavy metal|Capelli

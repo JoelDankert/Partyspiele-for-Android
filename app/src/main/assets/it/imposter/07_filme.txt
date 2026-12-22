@@ -24,9 +24,6 @@ Batman|Mantello
 Spider-Man|Ragnatela
 Avengers|Squadra
 Minions|Giallo
-Fuck you, prof!|Scuola
-Keinohrhasen|Romanticismo
-Der Schuh des Manitu|Western
 Squid Game|Corea
 Stranger Things|Ottanta
 La casa di carta|Maschere
@@ -40,10 +37,7 @@ I Simpson|Giallo
 SpongeBob|Mare
 Bridgerton|Ballo
 Mercoledì|Collegio
-Tatort|Domenica
-Germany's Next Topmodel|Passerella
 Love Island|Villa
-Dschungelcamp|Trash
 Der Bachelor|Rose
 Babylon Berlin|Venti
 U-Boot 96|Guerra
@@ -96,9 +90,7 @@ Sherlock|Londra
 I Griffin|Cane
 South Park|Cappuccio
 Pokémon|Catturare
-Die Sendung mit der Maus|Arancione
 Chi vuol essere milionario?|Aiuto
-Der Tatortreiniger|Pulire
 Gli Incredibili|Superpoteri
 Monsters & Co.|Porte
 Inside Out|Emozioni
@@ -131,42 +123,15 @@ L'ape Maia|Prato
 Vicky il vichingo|Naso
 Pippi Calzelunghe|Cavallo
 Heidi|Alpi
-Bibi Blocksberg|Scopa
-La tribù del pallone|Calcio
-Die Wilden Hühner|Banda
-Das Sandmännchen|Sera
 Sesame Street|Pupazzi
-Löwenzahn|Carrozzone
-Wetten, dass..?|Divano
 Let's Dance|Parquet
-Deutschland sucht den Superstar|Casting
-The Voice of Germany|Sedia
 The Masked Singer|Enigma
-Schlag den Raab|Resistenza
-Das perfekte Dinner|Padrone
-Die Höhle der Löwen|Investimento
-Bares für Rares|Antiquario
-Shopping Queen|Budget
-Bauer sucht Frau|Fattoria
-Frauentausch|Casa
-Berlin – Tag & Nacht|Coinquilini
-Gute Zeiten, schlechte Zeiten|Preserale
-Promi Big Brother|Telecamere
 Squadra speciale Cobra 11|Autostrada
-Last Cop - L'ultimo sbirro|Coma
-Stromberg|Ufficio
-Pastewka|Vicina
-jerks.|Imbarazzo
-Kebab for Breakfast|Famiglia
 Come vendere droga online (in fretta)|Cameretta
 Niente di nuovo sul fronte occidentale|Trincea
 Good Bye, Lenin!|Muro
 L'onda|Esperimento
 Profumo - Storia di un assassino|Odore
-Lui è tornato|Satira
-Honig im Kopf|Nonno
-(T)Raumschiff Surprise|Spazio
-Benvenuto in Germania!|Ospite
 Emily in Paris|Marketing
 The Witcher|Mostro
 Vikings|Ascia
@@ -176,7 +141,6 @@ Dexter|Sangue
 Better Call Saul|Avvocato
 House of Cards|Politica
 The Last of Us|Fungo
-Die Discounter|Cassa
 Gossip Girl|Pettegolezzi
 Sex and the City|Amiche
 Una mamma per amica|Cittadina

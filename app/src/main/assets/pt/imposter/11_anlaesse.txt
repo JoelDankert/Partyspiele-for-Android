@@ -66,7 +66,6 @@ Pausa para o almoço|Refeitório
 Reunião de equipe|Agenda
 Reunião de pais|Cadeiras
 Passeio da escola|Ônibus
-Bundesjugendspiele|Certificado
 Entrega do boletim|Notas
 Festa do pijama|Saco de dormir
 Café com as amigas|Fofoca
@@ -135,14 +134,11 @@ Fazer biscoitos de Natal|Massa
 Enfeitar a árvore de Natal|Bolas
 Caça aos ovos de Páscoa|Jardim
 Procissão das lanternas|Canções
-Rosenmontag|Balas
 Altweiber|Gravata
 Baile da véspera de maio|Primavera
 Quermesse|Barraca da sorte
 Festa de rua|Vizinhança
-Schützenfest|Uniforme
 Parada do Orgulho LGBT|Arco-íris
-Dia da Unidade Alemã|Outubro
 Primeiro de abril|Pegadinha
 Sexta-feira 13|Superstição
 Mudança para o horário de verão|Relógio
@@ -166,14 +162,12 @@ Blitz de trânsito|Documentos
 Estacionar em local proibido|Multa
 Abastecer|Preço
 Procurar vaga|Voltas
-Vistoria do carro|Selo
 Viajar sem passagem|Fiscal
 Perder a hora|Despertador
 Consulta médica|Sala de espera
 Vacinação|Braço
 Afastamento por doença|Atestado
 Visita no hospital|Uvas
-Ida ao cartório|Senha
 Troca de produto|Nota fiscal
 Montagem de móveis|Parafusos
 Reforma|Tinta

@@ -40,7 +40,6 @@ Rolex|Watch
 Gucci|Luxury
 Louis Vuitton|Handbag
 Starbucks|Cup
-Deutsche Bahn|Delay
 Lufthansa|Flying
 Tempo|Sniffles
 Nivea|Cream
@@ -135,7 +134,6 @@ Hermes|Parcel shop
 Telekom|Magenta
 Vodafone|Network
 O2|Bubbles
-Sparkasse|Red
 Visa|Card
 Klarna|Later
 N26|Account
@@ -288,7 +286,6 @@ Twitter|Bird
 Telegram|Paper plane
 Sky|Bundesliga
 DAZN|Sports
-RTL|Reality
 Skoda|Czechia
 Seat|Spain
 Renault|Diamond

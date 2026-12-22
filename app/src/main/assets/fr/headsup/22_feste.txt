@@ -51,8 +51,6 @@ Trinquer
 Épiphanie
 Chanteurs à l'étoile
 Carnaval
-Lundi gras
-Jeudi gras
 Mercredi des Cendres
 Carême
 Costume
@@ -80,7 +78,6 @@ Fête du Travail
 Bal de la veille du 1er mai
 Arbre de mai
 Poisson d'avril
-Jour de l'Unité allemande
 Oktoberfest
 Chope d'un litre
 Chapiteau à bière
@@ -143,7 +140,6 @@ Marche des fiertés
 Festival
 Fête de rue
 Fête du vin
-Schützenfest
 Karaoké
 Buffet
 Videur

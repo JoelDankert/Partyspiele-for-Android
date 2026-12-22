@@ -26,7 +26,6 @@ Tambourin|Secouer
 Tambour|Rythme
 Synthétiseur|Eighties
 Techno|Berlin
-Schlager|Majorque
 Hip-Hop|Rue
 Rock|Bruyant
 Heavy Metal|Cheveux

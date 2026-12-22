@@ -66,7 +66,6 @@ Lunch break|Cafeteria
 Team meeting|Calendar
 Parents' night|Chairs
 Field trip|Bus
-Bundesjugendspiele|Certificate
 Report card day|Grades
 Sleepover|Sleeping bag
 Coffee klatch|Gossip
@@ -135,14 +134,11 @@ Baking Christmas cookies|Dough
 Decorating the Christmas tree|Baubles
 Easter egg hunt|Garden
 Lantern parade|Songs
-Rosenmontag|Candy
 Altweiber|Necktie
 Dance into May|Spring
 Carnival fair|Raffle
 Street festival|Neighborhood
-Schützenfest|Uniform
 Christopher Street Day|Rainbow
-German Unity Day|October
 April Fools' prank|Tricking
 Friday the 13th|Superstition
 Daylight saving time|Hour
@@ -166,14 +162,12 @@ Traffic stop|Papers
 Illegal parking|Ticket
 Getting gas|Price
 Looking for parking|Circles
-Car inspection|Sticker
 Fare-dodging|Inspector
 Oversleeping|Alarm
 Doctor's visit|Waiting room
 Vaccination|Upper arm
 Sick leave|Note
 Hospital visit|Grapes
-Citizens' office|Number
 Returning a purchase|Receipt
 Assembling furniture|Screws
 Renovation|Paint

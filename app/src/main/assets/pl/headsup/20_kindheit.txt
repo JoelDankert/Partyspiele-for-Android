@@ -5,7 +5,6 @@ Barbie
 Jeździk
 Tamagotchi
 Furby
-Myszka Diddl
 Baby Born
 Polly Pocket
 Zwierzątka Schleich
@@ -52,7 +51,6 @@ Domek na drzewie
 Basen z kulkami
 Dmuchany zamek
 Brodzik
-Odznaka pływacka „Konik morski”
 Rękawki do pływania
 Gra w gumę
 Gra w klasy
@@ -73,20 +71,11 @@ Mleczaki
 Zębowa Wróżka
 Aparat na zęby
 Przedszkole
-Piaskowy Dziadek
 SpongeBob Kanciastoporty
-Die Sendung mit der Maus
-KiKA LIVE
-Bernd das Brot
-Löwenzahn
 Wickie
 Pszczółka Maja
 Pippi Pończoszanka
-Bibi Blocksberg
-Bibi i Tina
-Słoń Benjamin
 Trzej Detektywi
-TKKG
 Słuchowisko na kasecie
 Hannah Montana
 iCarly
@@ -105,23 +94,14 @@ Kajtuś
 Dora poznaje świat
 Świnka Peppa
 H2O – wystarczy kropla
-Schloss Einstein
-Die Pfefferkörner
-Die Wilden Kerle
-Dzikie kury
 High School Musical
 Klub Winx
-Galileo
-Super RTL
-Toggo
 Dziennik cwaniaczka
 Magiczny domek na drzewie
 Gruffalo
 Bardzo głodna gąsienica
-Zuzia
 Książka z wyszukiwankami
 Komiks z Myszką Miki
-Bravo
 Jajko niespodzianka
 Capri-Sun
 Oranżada w proszku
@@ -147,8 +127,6 @@ Nintendo DS
 Odtwarzacz MP3
 iPod
 Telefon z klapką
-Dzwonek z Jamby
-SchülerVZ
 ICQ
 MSN
 Odtwarzacz CD

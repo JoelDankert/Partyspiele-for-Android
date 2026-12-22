@@ -24,9 +24,6 @@ Batman|Peleryna
 Spider-Man|Sieć
 Avengers|Drużyna
 Minionki|Żółty
-Fack ju Göhte|Szkoła
-Keinohrhasen|Romans
-Der Schuh des Manitu|Western
 Squid Game|Korea
 Stranger Things|Lata osiemdziesiąte
 Dom z papieru|Maski
@@ -40,10 +37,7 @@ Simpsonowie|Żółty
 SpongeBob|Morze
 Bridgertonowie|Bal
 Wednesday|Internat
-Tatort|Niedzielny wieczór
-Germany's Next Topmodel|Wybieg
 Love Island|Willa
-Dschungelcamp|Tandeta
 Der Bachelor|Róże
 Babylon Berlin|Lata dwudzieste
 Okręt|Wojna
@@ -96,9 +90,7 @@ Sherlock|Londyn
 Family Guy|Pies
 South Park|Kaptur
 Pokémon|Łapanie
-Die Sendung mit der Maus|Pomarańczowy
 Milionerzy|Koło ratunkowe
-Der Tatortreiniger|Sprzątanie
 Iniemamocni|Supermoce
 Potwory i spółka|Drzwi
 W głowie się nie mieści|Uczucia
@@ -131,42 +123,15 @@ Pszczółka Maja|Łąka
 Wickie, mały wiking|Nos
 Pippi Pończoszanka|Koń
 Heidi|Alpy
-Bibi Blocksberg|Miotła
-Die wilden Kerle|Piłka nożna
-Die Wilden Hühner|Banda
-Piaskowy Dziadek|Wieczór
 Ulica Sezamkowa|Kukiełki
-Löwenzahn|Barakowóz
-Wetten, dass..?|Kanapa
 Let's Dance|Parkiet
-Deutschland sucht den Superstar|Casting
-The Voice of Germany|Fotel
 The Masked Singer|Zagadka
-Schlag den Raab|Wytrzymałość
-Das perfekte Dinner|Gospodarz
-Die Höhle der Löwen|Inwestycja
-Bares für Rares|Handlarze
-Shopping Queen|Budżet
-Bauer sucht Frau|Gospodarstwo
-Frauentausch|Dom
-Berlin – Tag & Nacht|Współlokatorzy
-Gute Zeiten, schlechte Zeiten|Przedwieczór
-Promi Big Brother|Kamery
 Kobra – oddział specjalny|Autostrada
-Der letzte Bulle|Śpiączka
-Stromberg|Biuro
-Pastewka|Sąsiadka
-jerks.|Żenada
-Turecki dla początkujących|Patchwork
 Jak sprzedawać dragi w sieci (szybko)|Pokój nastolatka
 Na Zachodzie bez zmian|Okopy
 Good bye, Lenin!|Upadek muru
 Fala|Eksperyment
 Pachnidło|Woń
-On wrócił|Satyra
-Honig im Kopf|Dziadek
-(T)Raumschiff Surprise|Kosmos
-Witamy u Hartmannów|Gość
 Emily w Paryżu|Marketing
 Wiedźmin|Potwór
 Wikingowie|Topór
@@ -176,7 +141,6 @@ Dexter|Krew
 Zadzwoń do Saula|Prawnik
 House of Cards|Polityka
 The Last of Us|Grzyb
-Die Discounter|Kasa
 Plotkara|Pogłoski
 Seks w wielkim mieście|Przyjaciółki
 Kochane kłopoty|Miasteczko

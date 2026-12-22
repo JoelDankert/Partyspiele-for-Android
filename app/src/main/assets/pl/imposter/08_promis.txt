@@ -1,7 +1,6 @@
 # promis|Gwiazdy|⭐|0
 Angela Merkel|Romb
 Olaf Scholz|SPD
-Helene Fischer|Szlagier
 Taylor Swift|Trasa
 Beyoncé|Diva
 Rihanna|Barbados
@@ -22,37 +21,18 @@ Michael Schumacher|Wyścig
 Boris Becker|Wimbledon
 Dirk Nowitzki|Dallas
 Heidi Klum|Kostium
-Dieter Bohlen|Jury
-Stefan Raab|Show
-Joko Winterscheidt|Duet
-Jan Böhmermann|Satyra
 Kanye West|Sneakersy
 Billie Eilish|Szept
 Ed Sheeran|Gitara
 Justin Bieber|Nastolatki
 Leonardo DiCaprio|Oscar
 Brad Pitt|Hollywood
-Til Schweiger|Mamrotanie
-Matthias Schweighöfer|Komedia
-Elyas M'Barek|Nauczyciel
-Capital Bra|Rap
-Apache 207|Skuter
-Shirin David|Diva
 Lena Meyer-Landrut|Eurowizja
-MontanaBlack|Stream
-Knossi|Twitch
-Julien Bam|Teledysk
-Pamela Reif|Trening
 Mozart|Salzburg
 Napoleon|Niski
 Kleopatra|Piramidy
 Michael Jackson|Pop
-Barbara Schöneberger|Prowadzenie
-Günther Jauch|Milioner
 Friedrich Merz|CDU
-Robert Habeck|Zieloni
-Markus Söder|Frankonia
-Karl Lauterbach|Pandemia
 Władimir Putin|Kreml
 Wołodymyr Zełenski|Kijów
 Emmanuel Macron|Paryż
@@ -86,10 +66,6 @@ Harry Styles|Boysband
 Bruno Mars|Hawaje
 Elvis Presley|Biodra
 Freddie Mercury|Wąsy
-Herbert Grönemeyer|Bochum
-Udo Lindenberg|Kapelusz
-Sido|Maska
-Mark Forster|Czapka
 Johnny Depp|Pirat
 Tom Cruise|Kaskaderka
 Will Smith|Policzek
@@ -97,8 +73,6 @@ Dwayne Johnson|Mięśnie
 Arnold Schwarzenegger|Austria
 Emma Watson|Książka
 Marilyn Monroe|Blondynka
-Thomas Gottschalk|Loki
-Klaas Heufer-Umlauf|Zakład
 Katy Perry|Fajerwerki
 Lana Del Rey|Melancholia
 Dua Lipa|Disco
@@ -121,18 +95,7 @@ Kurt Cobain|Grunge
 David Guetta|Konsoleta
 Robin Schulz|Remix
 Paul Kalkbrenner|Techno
-Peter Fox|Jezioro
 Nena|Balony
-Nina Chuba|Wildberry
-Ayliva|Złamane serce
-Tim Bendzko|Świat
-Max Giesinger|Taniec
-Andreas Bourani|Hymn
-Cro|Panda
-Bushido|Tempelhof
-RAF Camora|Wiedeń
-Marteria|Rostock
-Casper|Bielefeld
 Beethoven|Bonn
 Johann Sebastian Bach|Organy
 Johann Wolfgang von Goethe|Weimar
@@ -158,18 +121,12 @@ Maria Skłodowska-Curie|Promieniowanie
 Stephen Hawking|Czas
 Zygmunt Freud|Kozetka
 Neil Armstrong|Odcisk buta
-Alexander Gerst|Stacja kosmiczna
 Otto von Bismarck|Cesarstwo
 Konrad Adenauer|Ren
 Willy Brandt|Uklęknięcie
 Helmut Kohl|Zjednoczenie
 Helmut Schmidt|Papieros
 Gerhard Schröder|Hanower
-Joachim Gauck|Pastor
-Frank-Walter Steinmeier|Bellevue
-Annalena Baerbock|Polityka zagraniczna
-Christian Lindner|Finanse
-Heidi Reichinnek|Lewica
 Ursula von der Leyen|Bruksela
 Joe Biden|Okulary przeciwsłoneczne
 Kamala Harris|Wiceprezydentka
@@ -205,48 +162,14 @@ Alexander Zverev|Hamburg
 Max Verstappen|Holandia
 Władimir Kliczko|Ukraina
 Michael Phelps|Woda
-Hape Kerkeling|Droga św. Jakuba
-Otto Waalkes|Fryzja Wschodnia
-Bully Herbig|Parodia
-Mario Barth|Dziewczyna
-Bülent Ceylan|Mannheim
-Kaya Yanar|Akcent
-Anke Engelke|Komedia
-Carolin Kebekus|Kolonia
-Felix Lobrecht|Podcast
-Olaf Schubert|Bezrękawnik
-Palina Rojinski|Taniec
-Markus Lanz|Talk-show
-Sonja Zietlow|Dżungla
-Kai Pflaume|Quiz
-Christoph Maria Herbst|Biuro
-Bjarne Mädel|Sprzątanie
-Jan Josef Liefers|Münster
-Moritz Bleibtreu|Aktorstwo
 Christoph Waltz|Czarny charakter
 Daniel Brühl|Barcelona
-Nora Tschirner|Zające
-Karoline Herfurth|Reżyseria
-Steffen Henssler|Ryba
-Tim Mälzer|Kuchnia
 Gordon Ramsay|Krzyk
 Jamie Oliver|Oliwa
-Frank Rosin|Restauracja
 Bob Ross|Chmury
-Verona Pooth|Reklama
 Karl Lagerfeld|Rękawiczki
-Guido Maria Kretschmer|Moda
 Paris Hilton|Hotel
-Rezo|Zniszczenie
-Gronkh|Gaming
-LeFloid|Wiadomości
-Dagi Bee|Kosmetyki
-Papaplatte|Reakcja
-Trymacs|Szachy
 MrBeast|Pieniądze
-Mai Thi Nguyen-Kim|Chemia
-Harald Lesch|Wszechświat
-Robert Geiss|Monako
 Robbie Williams|Showman
 Elton John|Fortepian
 Mick Jagger|Język

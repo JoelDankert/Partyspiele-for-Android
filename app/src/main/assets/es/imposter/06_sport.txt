@@ -168,7 +168,6 @@ UNO|Colores
 Parchís|Comer
 Scrabble|Letras
 Catan|Recursos
-Skat|Baza
 Mau-Mau|Siete
 Yahtzee|Dados
 Activity|Mímica

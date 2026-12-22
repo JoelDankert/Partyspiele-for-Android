@@ -234,7 +234,6 @@ Autovelox
 Tram
 Stazione
 Autobus sostitutivo del treno
-Deutschlandticket
 Biglietteria automatica
 Scala mobile
 Fermata dell'autobus
@@ -295,8 +294,6 @@ Farmacia
 Certificato di malattia
 Cassa malattia
 Appuntamento dal parrucchiere
-Ufficio anagrafe
-Canone televisivo
 Contratto d'affitto
 Cauzione
 Conguaglio delle spese condominiali
@@ -333,7 +330,6 @@ Tesina
 Tesi triennale
 Biblioteca
 Flashcard
-BAföG
 Vacanze tra i semestri
 Semestre all'estero
 Settimana delle matricole

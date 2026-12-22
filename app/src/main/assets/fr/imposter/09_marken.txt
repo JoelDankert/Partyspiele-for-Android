@@ -40,7 +40,6 @@ Rolex|Montre
 Gucci|Luxe
 Louis Vuitton|Sac à main
 Starbucks|Gobelet
-Deutsche Bahn|Retard
 Lufthansa|Voler
 Tempo|Rhume
 Nivea|Crème
@@ -135,7 +134,6 @@ Hermes|Point relais
 Telekom|Magenta
 Vodafone|Réseau
 O2|Bulles
-Sparkasse|Rouge
 Visa|Carte
 Klarna|Plus tard
 N26|Compte
@@ -288,7 +286,6 @@ Twitter|Oiseau
 Telegram|Avion en papier
 Sky|Bundesliga
 DAZN|Sport
-RTL|Téléréalité
 Skoda|Tchéquie
 Seat|Espagne
 Renault|Losange

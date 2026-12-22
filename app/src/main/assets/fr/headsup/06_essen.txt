@@ -11,13 +11,9 @@ Lasagnes
 Sushis
 Tacos
 Burrito
-Käsespätzle
-Maultaschen
 Salade de pommes de terre
 Bratwurst
 Bretzel
-Leberkäse
-Weißwurst
 Choucroute
 Rouladen
 Goulasch
@@ -33,7 +29,6 @@ Nutella
 Muesli
 Œufs brouillés
 Œuf au plat
-Toast Hawaii
 Raclette
 Fondue
 Avocat
@@ -53,7 +48,6 @@ Cappuccino
 Thé
 Chocolat chaud
 Jus de pomme pétillant
-Spezi
 Coca
 Bière
 Vin blanc
@@ -67,7 +61,6 @@ Boisson énergisante
 Ramen
 Falafel
 Pad thaï
-Königsberger Klopse
 Boulette de viande
 Asperges
 Chou kale
@@ -95,7 +88,6 @@ Rouleau de printemps frit
 Curry
 Salade César
 Fromage au four
-Mettbrötchen
 Pain d'épices
 Stollen de Noël
 Spéculoos
@@ -105,7 +97,6 @@ Muffin
 Riz au lait
 Jelly
 Réglisse
-Spaghettieis
 Amandes caramélisées
 Noix de coco
 Ail
@@ -140,7 +131,6 @@ Saucisses de Vienne
 Lard
 Rôti de porc
 Jarret de porc
-Sauerbraten
 Cordon bleu
 Pain de viande
 Chili con carne
@@ -181,7 +171,6 @@ Riz
 Gratin de pommes de terre
 Pomme de terre au four
 Croquettes
-Schupfnudeln
 Chou farci
 Choux de Bruxelles
 Chou rouge
@@ -296,12 +285,10 @@ Fondue au chocolat
 Étoiles à la cannelle
 Croissants à la vanille
 Roulé à la cannelle
-Franzbrötchen
 Nid d'abeille
 Gâteau streusel
 Gâteau marbré
 Tarte aux pommes
-Donauwelle
 Sachertorte
 Chou à la crème
 Macarons
@@ -334,13 +321,10 @@ Maté
 Jus de tomate
 Bière blanche
 Bière sans alcool
-Kölsch
-Feuerzangenbowle
 Liqueur aux œufs
 Vodka
 Whisky
 Rhum
-Pfeffi
 Ouzo
 Sangria
 Champagne

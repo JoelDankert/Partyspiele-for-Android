@@ -44,7 +44,6 @@ Animaux à fourrure
 Pays d'Europe
 Pays hors d'Europe
 Capitales
-Villes allemandes
 Villes des États-Unis
 Îles
 Fleuves et rivières
@@ -124,8 +123,6 @@ Acteurs
 Chanteuses
 Groupes de musique
 Rappeurs
-Célébrités allemandes
-YouTubeurs et streameurs allemands
 Émissions de télé
 Tubes de soirée
 Chansons d'amour
@@ -277,8 +274,6 @@ Pays qui commencent par A
 Villes au bord de la mer
 Villes d'Italie et d'Espagne
 Villes qui commencent par B
-Villes universitaires allemandes
-Länder allemands et leurs capitales
 Montagnes et massifs
 Lacs et mers
 Quartiers et lieux de Berlin
@@ -367,7 +362,6 @@ Films de Noël
 Films d'action
 Comédies
 Films d'animation
-Films et séries allemands
 Sitcoms
 Séries pour enfants
 Animes et mangas
@@ -379,7 +373,6 @@ Chansons des années 80 et 90
 Chansons à brailler en chœur
 Classiques du karaoké
 Tubes de l'été
-Tubes du Ballermann
 Comédies musicales et opéras
 Artistes et peintres
 Politiciens
@@ -394,7 +387,6 @@ Prénoms qui commencent par J
 Prénoms qui commencent par T
 Prénoms de trois ou quatre lettres
 Noms typiques de profs
-Noms de famille allemands
 Mots qui commencent par V
 Mots avec deux L, deux N ou deux T à la suite
 Mots qui finissent en -eur

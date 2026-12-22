@@ -87,13 +87,10 @@ Phase 10
 Wizard
 Exploding Kittens
 Cards Against Humanity
-Skat
 Pôquer
 Blackjack
 Mau-Mau
 Rummy
-Doppelkopf
-Schafkopf
 Jogo do Mico
 Jogo da memória
 Yahtzee

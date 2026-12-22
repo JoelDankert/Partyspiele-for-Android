@@ -24,9 +24,6 @@ Batman|Cape
 Spider-Man|Web
 The Avengers|Team
 Minions|Yellow
-Fack ju Göhte|School
-Keinohrhasen|Romance
-Der Schuh des Manitu|Western
 Squid Game|Korea
 Stranger Things|Eighties
 Money Heist|Masks
@@ -40,10 +37,7 @@ The Simpsons|Yellow
 SpongeBob|Ocean
 Bridgerton|Ball
 Wednesday|Boarding school
-Tatort|Sunday
-Germany's Next Topmodel|Runway
 Love Island|Villa
-Dschungelcamp|Trash
 The Bachelor|Roses
 Babylon Berlin|Twenties
 Das Boot|War
@@ -96,9 +90,7 @@ Sherlock|London
 Family Guy|Dog
 South Park|Hood
 Pokémon|Catching
-Die Sendung mit der Maus|Orange
 Who Wants to Be a Millionaire|Lifeline
-Der Tatortreiniger|Cleaning
 The Incredibles|Superpowers
 Monsters, Inc.|Doors
 Inside Out|Emotions
@@ -131,42 +123,15 @@ Maya the Bee|Meadow
 Vicky the Viking|Nose
 Pippi Longstocking|Horse
 Heidi|Alps
-Bibi Blocksberg|Broom
-The Wild Soccer Bunch|Ball
-Wild Chicks|Gang
-Das Sandmännchen|Evening
 Sesame Street|Puppets
-Löwenzahn|Trailer
-Wetten, dass..?|Couch
 Let's Dance|Dance floor
-Deutschland sucht den Superstar|Casting
-The Voice of Germany|Chair
 The Masked Singer|Riddle
-Schlag den Raab|Endurance
-Das perfekte Dinner|Host
-Die Höhle der Löwen|Investment
-Bares für Rares|Dealers
-Shopping Queen|Budget
-Bauer sucht Frau|Farm
-Frauentausch|Household
-Berlin – Tag & Nacht|Flatshare
-Gute Zeiten, schlechte Zeiten|Evening
-Promi Big Brother|Cameras
 Alarm für Cobra 11|Highway
-Der letzte Bulle|Coma
-Stromberg|Office
-Pastewka|Neighbor
-jerks.|Cringe
-Turkish for Beginners|Patchwork
 How to Sell Drugs Online (Fast)|Bedroom
 All Quiet on the Western Front|Trench
 Good Bye, Lenin!|Reunification
 The Wave|Experiment
 Perfume|Smell
-Look Who's Back|Satire
-Honig im Kopf|Grandfather
-(T)Raumschiff Surprise|Space
-Willkommen bei den Hartmanns|Guest
 Emily in Paris|Marketing
 The Witcher|Monster
 Vikings|Ax
@@ -176,7 +141,6 @@ Dexter|Blood
 Better Call Saul|Lawyer
 House of Cards|Politics
 The Last of Us|Fungus
-Die Discounter|Checkout
 Gossip Girl|Rumors
 Sex and the City|Girlfriends
 Gilmore Girls|Small town

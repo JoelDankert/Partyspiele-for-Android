@@ -46,7 +46,6 @@ Coniglio pasquale|Nascondere
 Babbo Natale|Renne
 Gesù Bambino|Riccioli
 Krampus|Verga
-Omino della sabbia|Sera
 Robin Hood|Arco
 Re Artù|Tavola
 Mago Merlino|Saggio
@@ -94,8 +93,6 @@ Das Sams|Sabato
 Il brigante Hotzenplotz|Macinacaffè
 La piccola strega|Corvo
 Jim Bottone|Locomotiva
-Benjamin Blümchen|Zoo
-Bibi Blocksberg|Audiolibro
 Bob aggiustatutto|Casco
 Sam il pompiere|Intervento
 I Puffi|Blu
@@ -109,7 +106,6 @@ Il Gruffalò|Topo
 Il piccolo Bruco Maisazio|Frutta
 Il piccolo principe|Pianeta
 Capitan Orso Blu|Frottole
-Bernd das Brot|Scontroso
 Peppa Pig|Maiale
 Paw Patrol|Cani
 Sherlock Holmes|Pipa

@@ -120,7 +120,6 @@ Créneau|Reculer
 Station-service|Cher
 Station de lavage|Brosses
 Garage automobile|Facture
-TÜV|Vignette
 Passage à niveau|Patience
 Gare|Quai
 Aéroport|Valise
@@ -136,4 +135,3 @@ Collision par l'arrière|Distance
 Triangle de signalisation|Installer
 Limitation de vitesse|Débat
 Vignette écologique|Vert
-Deutschlandticket|Mensuel

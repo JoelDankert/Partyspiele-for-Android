@@ -809,7 +809,6 @@ Reservar lugar na biblioteca com uma toalha
 Tosse alta na biblioteca
 Fazer o trabalho em grupo sozinho
 O projetor não funciona
-Preencher o pedido de BAföG
 Saldo da conta no fim do mês
 Jogar o capelo para o alto
 Entrar de fininho atrasado na aula
@@ -874,7 +873,6 @@ Turbulência no avião
 Assento do meio no avião
 A mala não fecha
 Ônibus noturno depois da festa
-A Deutsche Bahn está atrasada
 Ficar sem lugar no trem lotado
 Raspar o gelo do para-brisa
 Multa no para-brisa

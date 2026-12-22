@@ -29,15 +29,11 @@ Inception
 Interstellar
 Joker
 The Avengers
-Suck Me Shakespeer
-Rabbit Without Ears
-Manitou's Shoe
 Good Bye, Lenin!
 Run Lola Run
 Das Boot
 The Wave
 All Quiet on the Western Front
-Tatort
 Dark
 Babylon Berlin
 Game of Thrones
@@ -58,15 +54,9 @@ Prison Break
 Peaky Blinders
 Gilmore Girls
 Two and a Half Men
-Germany's Next Topmodel
-Dschungelcamp
-Bauer sucht Frau
 Love Island
 Who Wants to Be a Millionaire?
-Die Sendung mit der Maus
 Sesame Street
-GZSZ
-Berlin – Tag & Nacht
 Rocky
 Terminator
 E.T.
@@ -90,9 +80,6 @@ The Wolf of Wall Street
 Django Unchained
 Shutter Island
 The Intouchables
-Head Full of Honey
-Traumschiff Surprise
-The Wild Soccer Bunch
 The Lives of Others
 Downfall
 Casino Royale
@@ -122,7 +109,6 @@ Vikings
 The Last of Us
 Let's Dance
 The Masked Singer
-Schlag den Raab
 Inglourious Basterds
 Kill Bill
 The Silence of the Lambs
@@ -210,60 +196,20 @@ Encanto
 Brave
 My Neighbor Totoro
 The NeverEnding Story
-The Flying Classroom
 Emil and the Detectives
-Wild Chicks
-Bibi & Tina
 The Baader Meinhof Complex
-Sun and Concrete
-The Perfect Secret
-Welcome to Germany
-Look Who's Back
-Kokowääh
-Rabbit Without Ears 2
-Turkish for Beginners
 Perfume
-Bang Boom Bang
 Dinner for One
 Sissi
 Winnetou
 Bud Spencer and Terence Hill
-Stromberg
-Pastewka
-Der Tatortreiniger
-jerks.
 How to Sell Drugs Online
-Club der roten Bänder
 Alarm für Cobra 11
-Der Bergdoktor
-Das Traumschiff
-In aller Freundschaft
-Rote Rosen
-Sturm der Liebe
-Barbara Salesch
-Frauentausch
 The Bachelor
-Das Sommerhaus der Stars
-Promi Big Brother
 Are You the One?
 Temptation Island
 Too Hot to Handle
-DSDS
-The Voice of Germany
-Das Supertalent
-Das perfekte Dinner
-Shopping Queen
-Die Höhle der Löwen
-Bares für Rares
-Wetten, dass..?
-Schlag den Star
-TV total
-heute-show
-Tagesschau
-Galileo
-7 vs. Wild
 LOL: Last One Laughing
-Wer stiehlt mir die Show?
 Takeshi's Castle
 Ninja Warrior
 Sex and the City
@@ -311,9 +257,6 @@ One Piece
 Naruto
 Attack on Titan
 Tom and Jerry
-Löwenzahn
-Wissen macht Ah!
-Schloss Einstein
 H2O: Just Add Water
 Hannah Montana
 iCarly

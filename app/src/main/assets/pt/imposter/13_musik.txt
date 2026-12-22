@@ -26,7 +26,6 @@ Pandeiro|Sacudir
 Tambor|Ritmo
 Sintetizador|Anos oitenta
 Techno|Berlim
-Schlager|Maiorca
 Hip-Hop|Rua
 Rock|Barulhento
 Heavy Metal|Cabelo

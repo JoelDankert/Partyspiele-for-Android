@@ -11,13 +11,9 @@ Lasanha
 Sushi
 Tacos
 Burrito
-Käsespätzle
-Maultaschen
 Salada de batata
 Bratwurst
 Pretzel
-Leberkäse
-Weißwurst
 Chucrute
 Rouladen
 Goulash
@@ -33,7 +29,6 @@ Nutella
 Granola
 Ovo mexido
 Ovo frito
-Torrada havaiana
 Raclette
 Fondue
 Abacate
@@ -53,7 +48,6 @@ Cappuccino
 Chá
 Chocolate quente
 Suco de maçã com gás
-Spezi
 Cola
 Cerveja
 Vinho branco
@@ -67,7 +61,6 @@ Energético
 Lámen
 Falafel
 Pad Thai
-Königsberger Klopse
 Almôndega
 Aspargo
 Couve
@@ -95,7 +88,6 @@ Rolinho primavera
 Curry
 Salada Caesar
 Queijo assado
-Mettbrötchen
 Pão de mel
 Christstollen
 Spekulatius
@@ -105,7 +97,6 @@ Muffin
 Arroz-doce
 Gelatina
 Alcaçuz
-Spaghettieis
 Amêndoas caramelizadas
 Coco
 Alho
@@ -140,7 +131,6 @@ Salsicha vienense
 Bacon
 Porco assado
 Joelho de porco
-Sauerbraten
 Cordon bleu
 Bolo de carne
 Chili con Carne
@@ -181,7 +171,6 @@ Arroz
 Batata gratinada
 Batata assada
 Croquetes
-Schupfnudeln
 Charuto de repolho
 Couve-de-bruxelas
 Repolho roxo
@@ -296,12 +285,10 @@ Fondue de chocolate
 Estrelas de canela
 Biscoitinhos de baunilha
 Rolinho de canela
-Franzbrötchen
 Bienenstich
 Cuca
 Bolo mármore
 Bolo de maçã
-Donauwelle
 Sachertorte
 Carolina com chantili
 Macarons
@@ -334,13 +321,10 @@ Mate
 Suco de tomate
 Cerveja de trigo
 Cerveja sem álcool
-Kölsch
-Feuerzangenbowle
 Licor de ovos
 Vodca
 Uísque
 Rum
-Licor de menta
 Ouzo
 Sangria
 Champanhe

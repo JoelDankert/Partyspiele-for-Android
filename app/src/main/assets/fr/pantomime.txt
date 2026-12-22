@@ -809,7 +809,6 @@ Réserver sa place à la bibliothèque avec une serviette
 Tousser bruyamment à la bibliothèque
 Faire tout seul un travail de groupe
 Le vidéoprojecteur ne marche pas
-Remplir un dossier de bourse
 Solde du compte à la fin du mois
 Lancer sa toque de diplômé en l'air
 Se glisser en retard dans l'amphi
@@ -874,7 +873,6 @@ Turbulences dans l'avion
 Siège du milieu dans l'avion
 La valise ne ferme pas
 Bus de nuit après la soirée
-La Deutsche Bahn a du retard
 Ne pas trouver de place assise dans un train bondé
 Gratter le givre du pare-brise
 PV sur le pare-brise

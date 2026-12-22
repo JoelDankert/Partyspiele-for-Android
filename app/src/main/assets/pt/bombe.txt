@@ -44,7 +44,6 @@ Animais com pelo
 Países da Europa
 Países fora da Europa
 Capitais
-Cidades alemãs
 Cidades dos EUA
 Ilhas
 Rios
@@ -124,8 +123,6 @@ Atores
 Cantoras
 Bandas
 Rappers
-Famosos alemães
-YouTubers e streamers alemães
 Programas de TV
 Hits de festa
 Músicas de amor
@@ -277,8 +274,6 @@ Países que começam com A
 Cidades à beira-mar
 Cidades da Itália e da Espanha
 Cidades que começam com B
-Cidades universitárias alemãs
-Estados alemães e suas capitais
 Montanhas e cordilheiras
 Lagos e mares
 Bairros e lugares de Berlim
@@ -367,7 +362,6 @@ Filmes de Natal
 Filmes de ação
 Comédias
 Filmes de animação
-Filmes e séries alemães
 Sitcoms
 Séries infantis
 Animes e mangás
@@ -379,7 +373,6 @@ Músicas dos anos 80 e 90
 Músicas para cantar berrando
 Clássicos do karaokê
 Hits do verão
-Hits do Ballermann
 Musicais e óperas
 Artistas e pintores
 Políticos
@@ -394,7 +387,6 @@ Nomes próprios com J
 Nomes próprios com T
 Nomes próprios de três ou quatro letras
 Nomes típicos de professor
-Sobrenomes alemães
 Palavras que começam com V
 Palavras com OO, EE ou AA
 Palavras que terminam em -eza

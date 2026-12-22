@@ -11,7 +11,6 @@ Calouro|Novato
 Semana de recepção|Conhecer
 Férias da faculdade|Trabalho
 Residência estudantil|Cozinha compartilhada
-BAföG|Requerimento
 Passe estudantil|Ônibus
 Prova|Suar
 Prova oral|Nervoso
@@ -97,7 +96,6 @@ Apagador de tinta|Azul
 Compasso|Círculo
 Esquadro|Ângulo
 Mochila escolar|Costas
-Cone de doces do primeiro dia de aula|Guloseimas
 Reunião de pais e professores|Conversa
 Diário de classe|Registro
 Horário das aulas|Tabela
@@ -105,7 +103,6 @@ Dispensa por calor|Alegria
 Cantina da escola|Fila
 Jornal da escola|Artigo
 Trote dos formandos|Caos
-Bundesjugendspiele|Certificado
 Seepferdchen|Distintivo
 Interpretação de poema|Versos
 Estudo de funções|Derivada

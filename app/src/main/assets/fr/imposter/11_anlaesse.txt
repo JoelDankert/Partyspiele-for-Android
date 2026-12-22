@@ -66,7 +66,6 @@ Pause déjeuner|Cantine
 Réunion d'équipe|Agenda
 Réunion parents-profs|Chaises
 Sortie scolaire|Bus
-Bundesjugendspiele|Diplôme
 Remise des bulletins|Notes
 Soirée pyjama|Sac de couchage
 Goûter entre copines|Ragots
@@ -135,14 +134,11 @@ Biscuits de Noël|Pâte
 Décorer le sapin de Noël|Boules
 Chasse aux œufs|Jardin
 Défilé aux lanternes|Chansons
-Lundi des Roses|Bonbons
 Altweiber|Cravate
 Danse de mai|Printemps
 Fête foraine|Tombola
 Fête de rue|Voisinage
-Fête des tireurs|Uniforme
 Marche des fiertés|Arc-en-ciel
-Jour de l'Unité allemande|Octobre
 Poisson d'avril|Piéger
 Vendredi 13|Superstition
 Changement d'heure|Horloge
@@ -166,14 +162,12 @@ Contrôle routier|Papiers
 Stationnement interdit|PV
 Faire le plein|Prix
 Chercher une place|Tours
-Contrôle technique|Vignette
 Voyager sans billet|Contrôleur
 Panne d'oreiller|Réveil
 Visite chez le médecin|Attente
 Vaccin|Bras
 Arrêt maladie|Certificat
 Visite à l'hôpital|Raisin
-Services municipaux|Numéro
 Échange d'un article|Ticket
 Montage de meubles|Vis
 Rénovation|Peinture

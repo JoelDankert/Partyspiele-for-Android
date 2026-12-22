@@ -51,7 +51,6 @@ Análise de poema
 Seminário
 Trabalho em grupo
 Primeiro dia na escola
-Cone de doces do primeiro dia de aula
 Ensino fundamental
 Ensino médio
 Abitur
@@ -93,7 +92,6 @@ Carteirinha de estudante
 Passe estudantil
 Férias da faculdade
 Taxa semestral
-BAföG
 Moradia estudantil
 Centro acadêmico
 Biblioteca

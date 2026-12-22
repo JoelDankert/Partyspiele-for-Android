@@ -15,7 +15,6 @@ Croissant|Colazione
 Pancake|Domenica
 Waffle|Cuore
 Popcorn|Salato
-Spätzle|Svevia
 Insalata di patate|Grigliata
 Tiramisù|Dessert
 Nutella|Barattolo
@@ -27,7 +26,6 @@ Birra|Cassa
 Vino|Tappo
 Aperol Spritz|Estate
 Vin brulé|Tazza
-Spezi|Arancia
 Energy drink|Lattina
 Smoothie|Frullatore
 Gelato|Pallina
@@ -44,7 +42,6 @@ Limone|Aspro
 Aglio|Vampiro
 Senape|Würstel
 Gulasch|Ungheria
-Maultaschen|Brodo
 Lebkuchen|Avvento
 Kaiserschmarrn|Alpi
 Bratwurst|Carbonella
@@ -67,8 +64,6 @@ Bruschetta|Antipasto
 Risotto|Mescolare
 Gnocchi|Patata
 Ravioli|Campeggio
-Leberkäse|Macelleria
-Weißwurst|Mattina
 Polpetta|Mensa
 Nuggets di pollo|Salsa
 Bastoncini di pesce|Congelatore
@@ -121,10 +116,8 @@ Torta di cipolle|Autunno
 Frittelle di patate|Mele
 Patate saltate|Padella
 Canederli|Rotondo
-Königsberger Klopse|Capperi
 Arrosto di maiale|Crosta
 Stinco di maiale|Oktoberfest
-Mettbrötchen|Crudo
 Leberwurst|Spalmare
 Salame|Fette
 Uovo al tegamino|Tuorlo
@@ -167,13 +160,11 @@ Zucchero filato|Giostre
 Lecca-lecca|Bastoncino
 Gomma da masticare|Bolla
 Marshmallow|Falò
-Spaghettieis|Gelateria
 Schokokuss|Schiuma
 Spekulatius|Dicembre
 Stollen|Zucchero
 Vanillekipferl|Mezzaluna
 Bienenstich|Mandorle
-Donauwelle|Ciliegie
 Rote Grütze|Bacche
 Panna cotta|Italia
 Crème brûlée|Fiamma

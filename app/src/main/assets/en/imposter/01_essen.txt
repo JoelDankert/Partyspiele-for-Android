@@ -15,7 +15,6 @@ Croissant|Breakfast
 Pancakes|Sunday
 Waffles|Heart
 Popcorn|Salty
-Spätzle|Swabia
 Potato salad|Barbecue
 Tiramisu|Dessert
 Nutella|Jar
@@ -27,7 +26,6 @@ Beer|Crate
 Wine|Cork
 Aperol Spritz|Summer
 Mulled wine|Mug
-Spezi|Orange
 Energy Drink|Can
 Smoothie|Blender
 Ice cream|Scoop
@@ -44,7 +42,6 @@ Lemon|Sour
 Garlic|Vampire
 Mustard|Sausage
 Goulash|Hungary
-Maultaschen|Broth
 Gingerbread|Advent
 Kaiserschmarrn|Alps
 Bratwurst|Charcoal
@@ -67,8 +64,6 @@ Bruschetta|Appetizer
 Risotto|Stirring
 Gnocchi|Potato
 Ravioli|Camping
-Leberkäse|Butcher
-Weißwurst|Morning
 Meatball patty|Cafeteria
 Chicken nuggets|Sauce
 Fish sticks|Freezer
@@ -121,10 +116,8 @@ Onion tart|Fall
 Potato pancakes|Applesauce
 Fried potatoes|Pan
 Dumplings|Round
-Königsberger Klopse|Capers
 Roast pork|Crust
 Pork knuckle|Oktoberfest
-Mettbrötchen|Raw
 Liverwurst|Spread
 Salami|Slices
 Fried egg|Yolk
@@ -167,13 +160,11 @@ Cotton candy|Fair
 Lollipop|Stick
 Chewing gum|Bubble
 Marshmallow|Campfire
-Spaghetti ice cream|Parlor
 Chocolate marshmallow|Foam
 Spekulatius|December
 Stollen|Powder
 Vanillekipferl|Crescent
 Bienenstich|Almonds
-Donauwelle|Cherries
 Rote Grütze|Berries
 Panna Cotta|Italy
 Crème brûlée|Flame

@@ -168,7 +168,6 @@ UNO|Kolory
 Chińczyk|Zbijanie
 Scrabble|Litery
 Catan|Surowce
-Skat|Lewa
 Makao|Siódemka
 Kości|Rzucanie
 Activity|Pantomima

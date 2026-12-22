@@ -120,7 +120,6 @@ Parking a car|Reverse
 Gas station|Expensive
 Car wash|Brushes
 Auto repair shop|Bill
-TÜV|Sticker
 Railroad crossing gate|Patience
 Train station|Track
 Airport|Suitcase
@@ -136,4 +135,3 @@ Rear-end collision|Distance
 Warning triangle|Setting up
 Speed limit|Discussion
 Emissions sticker|Green
-Deutschlandticket|Monthly

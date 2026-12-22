@@ -51,7 +51,6 @@ Poetry analysis
 Presentation
 Group project
 First day of school
-School cone
 Elementary school
 College-prep high school
 Abitur
@@ -93,7 +92,6 @@ Student ID
 Student transit pass
 Semester break
 Semester fee
-BAföG
 Dorm
 Student council
 Library

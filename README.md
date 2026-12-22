@@ -1,6 +1,6 @@
 # Partyspiele
 
-Five party games for one phone, passed around the room. Native Android app, fully offline. Available in English, German, Spanish, French, Italian, Polish and Brazilian Portuguese; the language can be changed in the settings.
+Six party games for one phone, passed around the room. Native Android app, fully offline. Available in English, German, Spanish, French, Italian, Polish and Brazilian Portuguese; the language can be changed in the settings.
 
 <p>
   <img src="docs/home.png" width="23%" alt="Home screen with five game cards">
@@ -18,6 +18,8 @@ Five party games for one phone, passed around the room. Native Android app, full
 - **Bombe** – name something that fits the category and pass the phone on before it blows up.
 
 There are more than 11,000 words, questions and categories per language. The other languages are translated from the German lists; corrections are welcome. Adult (18+) content is separate, off by default and not part of the F-Droid build.
+
+- **Werewolf** – pass the phone to reveal roles, play through the night, and discuss and vote without a timer. Based on the [Miller’s Hollow rulebook](https://cdn.svc.asmodee.net/production-zygomatic/uploads/2025/03/LMELG01EN_RULES-2023_WEB.pdf); role selection, a runoff vote and a wolf-parity victory can be configured.
 
 ## Install
 

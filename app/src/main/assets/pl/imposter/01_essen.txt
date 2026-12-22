@@ -15,7 +15,6 @@ Croissant|Śniadanie
 Naleśniki|Niedziela
 Gofry|Serce
 Popcorn|Słone
-Spätzle|Szwabia
 Sałatka ziemniaczana|Grill
 Tiramisu|Deser
 Nutella|Słoik
@@ -27,7 +26,6 @@ Piwo|Skrzynka
 Wino|Korek
 Aperol Spritz|Lato
 Grzane wino|Kubek
-Spezi|Pomarańcza
 Energetyk|Puszka
 Smoothie|Blender
 Lody|Gałka
@@ -44,7 +42,6 @@ Cytryna|Kwaśny
 Czosnek|Wampir
 Musztarda|Kiełbaska
 Gulasz|Węgry
-Maultaschen|Rosół
 Piernik|Adwent
 Kaiserschmarrn|Alpy
 Bratwurst|Węgiel
@@ -67,8 +64,6 @@ Bruschetta|Przystawka
 Risotto|Mieszanie
 Gnocchi|Ziemniak
 Ravioli|Kemping
-Leberkäse|Rzeźnik
-Weißwurst|Przedpołudnie
 Kotlet mielony|Stołówka
 Nuggetsy z kurczaka|Sos
 Paluszki rybne|Zamrażarka
@@ -121,10 +116,8 @@ Placek cebulowy|Jesień
 Placki ziemniaczane|Mus jabłkowy
 Smażone ziemniaki|Patelnia
 Knedle|Okrągły
-Klopsy królewieckie|Kapary
 Pieczeń wieprzowa|Skórka
 Golonka|Oktoberfest
-Mettbrötchen|Surowy
 Pasztetowa|Smarowidło
 Salami|Plasterki
 Jajko sadzone|Żółtko
@@ -167,13 +160,11 @@ Wata cukrowa|Jarmark
 Lizak|Patyk
 Guma do żucia|Balon
 Pianki marshmallow|Ognisko
-Lody spaghetti|Lodziarnia
 Schokokuss|Pianka
 Spekulatius|Grudzień
 Stollen|Cukier puder
 Vanillekipferl|Półksiężyc
 Bienenstich|Migdały
-Donauwelle|Wiśnie
 Rote Grütze|Owoce jagodowe
 Panna Cotta|Włochy
 Crème brûlée|Płomień

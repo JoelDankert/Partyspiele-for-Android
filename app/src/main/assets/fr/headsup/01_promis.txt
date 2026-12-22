@@ -1,5 +1,4 @@
 # promis|Célébrités|⭐
-Helene Fischer
 Angela Merkel
 Olaf Scholz
 Friedrich Merz
@@ -23,34 +22,10 @@ Freddie Mercury
 Madonna
 Eminem
 Snoop Dogg
-Capital Bra
-Apache 207
-Shirin David
-Cro
-Mark Forster
-Herbert Grönemeyer
-Udo Lindenberg
-Peter Fox
 Nena
-Sarah Connor
 Lena Meyer-Landrut
 Bill Kaulitz
-Ski Aggu
-Nina Chuba
-Dieter Bohlen
 Heidi Klum
-Joko Winterscheidt
-Klaas Heufer-Umlauf
-Stefan Raab
-Jan Böhmermann
-Thomas Gottschalk
-Günther Jauch
-Barbara Schöneberger
-Florian Silbereisen
-Daniela Katzenberger
-Til Schweiger
-Matthias Schweighöfer
-Elyas M'Barek
 Leonardo DiCaprio
 Brad Pitt
 Johnny Depp
@@ -74,12 +49,6 @@ Dirk Nowitzki
 Usain Bolt
 Roger Federer
 Jürgen Klopp
-Montanablack
-Gronkh
-Knossi
-Julien Bam
-Pamela Reif
-Papaplatte
 Albert Einstein
 Napoléon
 Cléopâtre
@@ -96,9 +65,6 @@ Greta Thunberg
 Vladimir Poutine
 Marilyn Monroe
 Charlie Chaplin
-Robert Habeck
-Markus Söder
-Karl Lauterbach
 Selena Gomez
 Ariana Grande
 Bruno Mars
@@ -106,12 +72,6 @@ Drake
 Miley Cyrus
 Katy Perry
 Britney Spears
-Bushido
-Otto Waalkes
-Bully Herbig
-Hape Kerkering
-Anke Engelke
-Kaya Yanar
 Emma Watson
 Daniel Radcliffe
 Angelina Jolie
@@ -140,9 +100,6 @@ Volodymyr Zelensky
 Joe Biden
 Michelle Obama
 Kamala Harris
-Alice Weidel
-Heidi Reichinnek
-Christian Lindner
 Annalena Baerbock
 Helmut Kohl
 Jules César
@@ -168,31 +125,7 @@ David Bowie
 Amy Winehouse
 Whitney Houston
 Kurt Cobain
-Sido
-Kollegah
-Haftbefehl
-Luciano
-Ayliva
-Ikkimel
-Tim Bendzko
-Xavier Naidoo
-Andrea Berg
-Roland Kaiser
-Mickie Krause
 Bruce Darnell
-Oliver Pocher
-Mario Barth
-Felix Lobrecht
-Tommi Schmitt
-Carolin Kebekus
-Bastian Pastewka
-Christoph Maria Herbst
-Palina Rojinski
-Sophie Passmann
-Rezo
-Bibi Claßen
-Dagi Bee
-Rewinside
 MrBeast
 Kylie Jenner
 Paris Hilton
@@ -231,7 +164,5 @@ J. K. Rowling
 Stephen Hawking
 Jeff Bezos
 Christoph Waltz
-Moritz Bleibtreu
-Nora Tschirner
 Bob Ross
 Neil Armstrong

@@ -168,7 +168,6 @@ UNO|Couleurs
 Petits chevaux|Éjecter
 Scrabble|Lettres
 Catan|Ressources
-Skat|Pli
 Mau-Mau|Sept
 Yahtzee|Dés
 Activity|Mime

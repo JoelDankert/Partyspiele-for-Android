@@ -234,7 +234,6 @@ Radar
 Tram
 Gare
 Bus de remplacement
-Deutschlandticket
 Distributeur de billets de train
 Escalator
 Arrêt de bus
@@ -295,8 +294,6 @@ Pharmacie
 Arrêt maladie
 Assurance maladie
 Rendez-vous chez le coiffeur
-Service d'état civil
-Redevance audiovisuelle
 Bail
 Caution
 Décompte des charges
@@ -333,7 +330,6 @@ Dossier à rendre
 Mémoire de licence
 Bibliothèque universitaire
 Fiches de révision
-BAföG
 Vacances universitaires
 Semestre à l'étranger
 Semaine d'intégration

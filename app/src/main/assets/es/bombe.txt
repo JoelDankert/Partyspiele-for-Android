@@ -44,7 +44,6 @@ Animales con pelo
 Países de Europa
 Países de fuera de Europa
 Capitales
-Ciudades alemanas
 Ciudades de Estados Unidos
 Islas
 Ríos
@@ -124,8 +123,6 @@ Actores
 Cantantes femeninas
 Grupos de música
 Raperos
-Famosos alemanes
-Youtubers y streamers alemanes
 Programas de televisión
 Temazos de fiesta
 Canciones de amor
@@ -277,8 +274,6 @@ Países que empiezan por A
 Ciudades con mar
 Ciudades de Italia y España
 Ciudades que empiezan por B
-Ciudades universitarias alemanas
-Estados federados alemanes y sus capitales
 Cordilleras y montañas
 Lagos y mares
 Barrios y lugares de Berlín
@@ -367,7 +362,6 @@ Películas navideñas
 Películas de acción
 Comedias
 Películas de animación
-Películas y series alemanas
 Sitcoms
 Series infantiles
 Animes y mangas
@@ -379,7 +373,6 @@ Canciones de los 80 y los 90
 Canciones para cantar a gritos
 Clásicos del karaoke
 Canciones del verano
-Éxitos del Ballermann
 Musicales y óperas
 Artistas y pintores
 Políticos
@@ -394,7 +387,6 @@ Nombres de persona con J
 Nombres de persona con T
 Nombres de persona de tres o cuatro letras
 Nombres típicos de profesores
-Apellidos alemanes
 Palabras que empiezan por V
 Palabras con doble L
 Palabras que terminan en -eza

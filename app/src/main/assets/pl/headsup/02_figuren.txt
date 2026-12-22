@@ -1,9 +1,6 @@
 # figuren|Postacie|🦸
 Pumuckl
 Pszczółka Maja
-Słoń Benjamin
-Bibi Blocksberg
-Piaskowy Dziadek
 Die Maus
 Bob Budowniczy
 Pippi Pończoszanka
@@ -121,9 +118,7 @@ Popeye
 Robin Hood
 Potwór Frankensteina
 King Kong
-Zuzia
 Kajtuś
-Bernd das Brot
 Krecik
 Käpt'n Blaubär
 Hein Blöd
@@ -147,7 +142,6 @@ Mały Duszek
 Tęczowa Rybka
 Trzej Detektywi
 TKKG
-Bibi i Tina
 Brzydkie Kaczątko
 Jaś i Małgosia
 Pani Zima

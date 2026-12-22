@@ -66,7 +66,6 @@ Pausa para comer|Comedor
 Reunión de equipo|Calendario
 Reunión de padres|Sillas
 Excursión escolar|Autobús
-Bundesjugendspiele|Diploma
 Entrega de notas|Calificaciones
 Fiesta de pijamas|Saco
 Tertulia con café|Cotilleo
@@ -135,14 +134,11 @@ Hacer galletas de Navidad|Masa
 Decorar el árbol de Navidad|Bolas
 Búsqueda de huevos de Pascua|Jardín
 Desfile de farolillos|Canciones
-Lunes de Carnaval|Caramelos
 Jueves de comadres|Corbata
 Baile de la noche de mayo|Primavera
 Feria|Tómbola
 Fiesta de barrio|Vecindario
-Fiesta de tiradores|Uniforme
 Desfile del Orgullo|Arcoíris
-Día de la Unidad Alemana|Octubre
 Broma del primero de abril|Engañar
 Viernes 13|Superstición
 Cambio de hora|Reloj
@@ -166,14 +162,12 @@ Control de tráfico|Papeles
 Aparcar mal|Multa
 Repostar|Precio
 Buscar aparcamiento|Vueltas
-Cita para la ITV|Pegatina
 Viajar sin billete|Revisor
 Quedarse dormido|Despertador
 Ir al médico|Espera
 Vacunación|Brazo
 Baja médica|Justificante
 Visita al hospital|Uvas
-Oficina municipal|Número
 Devolución|Tique
 Montar muebles|Tornillos
 Reforma|Pintura

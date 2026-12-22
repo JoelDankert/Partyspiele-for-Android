@@ -46,7 +46,6 @@ Coelhinho da Páscoa|Esconder
 Papai Noel|Renas
 Menino Jesus|Cachos
 Krampus|Vara
-Sandmännchen|Noite
 Robin Hood|Arco
 Rei Arthur|Távola Redonda
 Merlin|Sábio
@@ -94,8 +93,6 @@ Das Sams|Sábado
 O Ladrão Hotzenplotz|Moedor de café
 A Bruxinha|Corvo
 Jim Knopf|Locomotiva
-Benjamin Blümchen|Zoológico
-Bibi Blocksberg|Audiolivro
 Bob, o Construtor|Capacete
 Bombeiro Sam|Missão
 Os Smurfs|Azul
@@ -109,7 +106,6 @@ O Grúfalo|Rato
 Uma Lagarta Muito Comilona|Frutas
 O Pequeno Príncipe|Planeta
 Käpt'n Blaubär|Lorota
-Bernd das Brot|Mal-humorado
 Peppa Pig|Porco
 Patrulha Canina|Filhotes
 Sherlock Holmes|Cachimbo

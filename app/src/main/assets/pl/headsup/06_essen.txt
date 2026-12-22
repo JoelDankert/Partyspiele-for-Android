@@ -11,13 +11,9 @@ Lasagne
 Sushi
 Tacos
 Burrito
-Käsespätzle
-Maultaschen
 Sałatka ziemniaczana
 Kiełbasa z grilla
 Precel
-Leberkäse
-Biała kiełbasa bawarska
 Kiszona kapusta
 Rolady
 Gulasz
@@ -33,7 +29,6 @@ Nutella
 Musli
 Jajecznica
 Jajko sadzone
-Tost hawajski
 Raclette
 Fondue
 Awokado
@@ -53,7 +48,6 @@ Cappuccino
 Herbata
 Kakao
 Sok jabłkowy z wodą gazowaną
-Spezi
 Cola
 Piwo
 Białe wino
@@ -67,7 +61,6 @@ Napój energetyczny
 Ramen
 Falafel
 Pad Thai
-Klopsiki królewieckie
 Kotlet mielony
 Szparagi
 Jarmuż
@@ -95,7 +88,6 @@ Sajgonka
 Curry
 Sałatka Cezar
 Pieczony camembert
-Bułka z surowym mięsem mielonym
 Pierniki
 Strucla bożonarodzeniowa
 Spekulatius
@@ -105,7 +97,6 @@ Muffin
 Ryż na mleku
 Galaretka
 Lukrecja
-Lody spaghetti
 Prażone migdały
 Kokos
 Czosnek
@@ -140,7 +131,6 @@ Wiedeńskie kiełbaski
 Boczek
 Pieczeń wieprzowa
 Golonka
-Sauerbraten
 Cordon bleu
 Pieczeń rzymska
 Chili con carne
@@ -181,7 +171,6 @@ Ryż
 Zapiekanka ziemniaczana
 Pieczony ziemniak
 Krokiety
-Schupfnudeln
 Gołąbki
 Brukselka
 Czerwona kapusta
@@ -296,12 +285,10 @@ Fondue czekoladowe
 Cynamonowe gwiazdki
 Waniliowe rogaliki
 Cynamonka
-Franzbrötchen
 Bienenstich
 Ciasto z kruszonką
 Babka marmurkowa
 Szarlotka
-Donauwelle
 Tort Sachera
 Ptyś
 Makaroniki
@@ -334,13 +321,10 @@ Yerba mate
 Sok pomidorowy
 Piwo pszeniczne
 Piwo bezalkoholowe
-Kölsch
-Feuerzangenbowle
 Ajerkoniak
 Wódka
 Whisky
 Rum
-Pfeffi
 Ouzo
 Sangria
 Szampan

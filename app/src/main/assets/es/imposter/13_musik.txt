@@ -26,7 +26,6 @@ Pandereta|Agitar
 Tambor|Ritmo
 Sintetizador|Ochenta
 Techno|Berlín
-Schlager|Mallorca
 Hip-Hop|Calle
 Rock|Ruidoso
 Heavy Metal|Melena

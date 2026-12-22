@@ -15,7 +15,6 @@ Croissant|Petit-déjeuner
 Crêpe|Dimanche
 Gaufres|Cœur
 Popcorn|Salé
-Spätzle|Souabe
 Salade de pommes de terre|Barbecue
 Tiramisu|Dessert
 Nutella|Pot
@@ -27,7 +26,6 @@ Bière|Caisse
 Vin|Bouchon
 Aperol Spritz|Été
 Vin chaud|Tasse
-Spezi|Orange
 Boisson énergisante|Canette
 Smoothie|Mixeur
 Glace|Boule
@@ -44,7 +42,6 @@ Citron|Acide
 Ail|Vampire
 Moutarde|Saucisse
 Goulasch|Hongrie
-Maultaschen|Bouillon
 Pain d'épices|Avent
 Kaiserschmarrn|Alpes
 Bratwurst|Charbon
@@ -67,8 +64,6 @@ Bruschetta|Entrée
 Risotto|Remuer
 Gnocchis|Patate
 Raviolis|Camping
-Leberkäse|Boucherie
-Weißwurst|Matinée
 Boulette de viande|Cantine
 Nuggets de poulet|Sauce
 Bâtonnets de poisson pané|Congélateur
@@ -121,10 +116,8 @@ Tarte à l'oignon|Automne
 Galettes de pommes de terre|Compote
 Pommes de terre sautées|Poêle
 Knödel|Rond
-Königsberger Klopse|Câpres
 Rôti de porc|Croûte
 Jarret de porc|Oktoberfest
-Mettbrötchen|Cru
 Saucisse de foie|Tartiner
 Salami|Tranches
 Œuf au plat|Jaune
@@ -167,13 +160,11 @@ Barbe à papa|Foire
 Sucette|Bâton
 Chewing-gum|Bulle
 Marshmallow|Feu
-Spaghettieis|Glacier
 Tête au chocolat|Mousse
 Spéculoos|Décembre
 Stollen|Sucre
 Vanillekipferl|Croissant
 Bienenstich|Amandes
-Donauwelle|Cerises
 Rote Grütze|Baies
 Panna Cotta|Italie
 Crème brûlée|Flamme

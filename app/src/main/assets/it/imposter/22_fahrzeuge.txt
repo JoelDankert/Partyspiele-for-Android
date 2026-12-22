@@ -120,7 +120,6 @@ Parcheggiare|Retromarcia
 Benzinaio|Caro
 Autolavaggio|Spazzole
 Officina|Conto
-Revisione|Bollino
 Passaggio a livello|Pazienza
 Stazione|Binario
 Aeroporto|Valigia
@@ -136,4 +135,3 @@ Tamponamento|Distanza
 Triangolo di emergenza|Posizionare
 Limite di velocità|Discussione
 Bollino ambientale|Verde
-Deutschlandticket|Mensile

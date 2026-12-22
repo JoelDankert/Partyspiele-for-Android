@@ -24,9 +24,6 @@ Batman|Capa
 Homem-Aranha|Teia
 Os Vingadores|Equipe
 Minions|Amarelo
-Fack ju Göhte|Escola
-Keinohrhasen|Romance
-Der Schuh des Manitu|Faroeste
 Round 6|Coreia
 Stranger Things|Anos oitenta
 La Casa de Papel|Máscaras
@@ -40,10 +37,7 @@ Os Simpsons|Amarelo
 Bob Esponja|Mar
 Bridgerton|Baile
 Wandinha|Internato
-Tatort|Domingo
-Germany's Next Topmodel|Passarela
 Love Island|Mansão
-Dschungelcamp|Trash
 Der Bachelor|Rosas
 Babylon Berlin|Anos vinte
 O Barco: Inferno no Mar|Guerra
@@ -96,9 +90,7 @@ Sherlock|Londres
 Uma Família da Pesada|Cachorro
 South Park|Capuz
 Pokémon|Capturar
-Die Sendung mit der Maus|Laranja
 Wer wird Millionär?|Coringa
-Der Tatortreiniger|Faxina
 Os Incríveis|Superpoderes
 Monstros S.A.|Portas
 Divertida Mente|Emoções
@@ -131,42 +123,15 @@ A Abelha Maia|Campina
 Vicky, o Viking|Nariz
 Píppi Meialonga|Cavalo
 Heidi|Alpes
-Bibi Blocksberg|Vassoura
-Die wilden Kerle|Futebol
-Die Wilden Hühner|Turma
-Das Sandmännchen|Noite
 Vila Sésamo|Fantoches
-Löwenzahn|Trailer
-Wetten, dass..?|Sofá
 Let's Dance|Pista
-Deutschland sucht den Superstar|Seleção
-The Voice of Germany|Cadeira
 The Masked Singer|Enigma
-Schlag den Raab|Resistência
-Das perfekte Dinner|Anfitrião
-Die Höhle der Löwen|Investimento
-Bares für Rares|Comerciante
-Shopping Queen|Orçamento
-Bauer sucht Frau|Fazenda
-Frauentausch|Casa
-Berlin – Tag & Nacht|República
-Gute Zeiten, schlechte Zeiten|Fim de tarde
-Promi Big Brother|Câmeras
 Alarm für Cobra 11|Rodovia
-Der letzte Bulle|Coma
-Stromberg|Escritório
-Pastewka|Vizinha
-jerks.|Vergonha alheia
-Türkisch für Anfänger|Família
 Como Vender Drogas Online (Rápido)|Quarto
 Nada de Novo no Front|Trincheira
 Adeus, Lenin!|Muro
 A Onda|Experimento
 Perfume: A História de um Assassino|Cheiro
-Ele Está de Volta|Sátira
-Honig im Kopf|Avô
-(T)Raumschiff Surprise|Espaço
-Willkommen bei den Hartmanns|Hóspede
 Emily in Paris|Marketing
 The Witcher|Monstros
 Vikings|Machado
@@ -176,7 +141,6 @@ Dexter|Sangue
 Better Call Saul|Advogado
 House of Cards|Política
 The Last of Us|Fungo
-Die Discounter|Caixa
 Gossip Girl|Fofocas
 Sex and the City|Amigas
 Gilmore Girls: Tal Mãe, Tal Filha|Cidadezinha

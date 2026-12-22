@@ -51,8 +51,6 @@ Brindar
 Día de Reyes
 Niños cantores de los Reyes Magos
 Carnaval
-Lunes de carnaval
-Jueves de carnaval de las mujeres
 Miércoles de Ceniza
 Cuaresma
 Disfraz
@@ -80,7 +78,6 @@ Día del Trabajador
 Baile de la víspera de mayo
 Árbol de mayo
 Broma del Día de los Inocentes
-Día de la Unidad Alemana
 Oktoberfest
 Jarra de cerveza de litro
 Carpa de cerveza
@@ -143,7 +140,6 @@ Orgullo LGTBI
 Festival
 Fiesta en la calle
 Fiesta del vino
-Fiesta de los tiradores
 Karaoke
 Bufé
 Portero de discoteca

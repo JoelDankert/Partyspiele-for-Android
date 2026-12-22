@@ -46,7 +46,6 @@ Lapin de Pâques|Cacher
 Père Noël|Rennes
 Enfant Jésus|Boucles
 Krampus|Verge
-Marchand de sable|Soir
 Robin des Bois|Arc
 Le roi Arthur|Table ronde
 Merlin|Sage
@@ -94,8 +93,6 @@ Das Sams|Samedi
 Le Brigand Briquambroque|Moulin à café
 La Petite Sorcière|Corbeau
 Jim Bouton|Locomotive
-Benjamin Blümchen|Zoo
-Bibi Blocksberg|Audio
 Bob le bricoleur|Casque
 Sam le pompier|Intervention
 Les Schtroumpfs|Bleu
@@ -109,7 +106,6 @@ Gruffalo|Souris
 La Chenille qui fait des trous|Fruits
 Le Petit Prince|Planète
 Käpt'n Blaubär|Bobards
-Bernd das Brot|Grincheux
 Peppa Pig|Cochon
 La Pat' Patrouille|Chiens
 Sherlock Holmes|Pipe

@@ -1,7 +1,6 @@
 # promis|Famosos|⭐|0
 Angela Merkel|Losango
 Olaf Scholz|SPD
-Helene Fischer|Schlager
 Taylor Swift|Turnê
 Beyoncé|Diva
 Rihanna|Barbados
@@ -22,37 +21,18 @@ Michael Schumacher|Corrida
 Boris Becker|Wimbledon
 Dirk Nowitzki|Dallas
 Heidi Klum|Fantasia
-Dieter Bohlen|Jurado
-Stefan Raab|Show
-Joko Winterscheidt|Dupla
-Jan Böhmermann|Sátira
 Kanye West|Tênis
 Billie Eilish|Sussurro
 Ed Sheeran|Violão
 Justin Bieber|Adolescente
 Leonardo DiCaprio|Oscar
 Brad Pitt|Hollywood
-Til Schweiger|Resmungar
-Matthias Schweighöfer|Comédia
-Elyas M'Barek|Professor
-Capital Bra|Rap
-Apache 207|Lambreta
-Shirin David|Diva
 Lena Meyer-Landrut|Eurovisão
-MontanaBlack|Live
-Knossi|Twitch
-Julien Bam|Clipe
-Pamela Reif|Treino
 Mozart|Salzburgo
 Napoleão|Baixinho
 Cleópatra|Pirâmides
 Michael Jackson|Pop
-Barbara Schöneberger|Apresentação
-Günther Jauch|Milionário
 Friedrich Merz|CDU
-Robert Habeck|Verdes
-Markus Söder|Francônia
-Karl Lauterbach|Pandemia
 Vladimir Putin|Kremlin
 Volodymyr Zelensky|Kiev
 Emmanuel Macron|Paris
@@ -86,10 +66,6 @@ Harry Styles|Boy band
 Bruno Mars|Havaí
 Elvis Presley|Quadril
 Freddie Mercury|Bigode
-Herbert Grönemeyer|Bochum
-Udo Lindenberg|Chapéu
-Sido|Máscara
-Mark Forster|Boné
 Johnny Depp|Pirata
 Tom Cruise|Dublês
 Will Smith|Tapa
@@ -97,8 +73,6 @@ Dwayne Johnson|Músculos
 Arnold Schwarzenegger|Áustria
 Emma Watson|Livro
 Marilyn Monroe|Loira
-Thomas Gottschalk|Cachos
-Klaas Heufer-Umlauf|Aposta
 Katy Perry|Fogos
 Lana Del Rey|Melancolia
 Dua Lipa|Discoteca
@@ -121,18 +95,7 @@ Kurt Cobain|Grunge
 David Guetta|Mesa de som
 Robin Schulz|Remix
 Paul Kalkbrenner|Techno
-Peter Fox|Lago
 Nena|Balões
-Nina Chuba|Wildberry
-Ayliva|Dor de cotovelo
-Tim Bendzko|Mundo
-Max Giesinger|Dançar
-Andreas Bourani|Hino
-Cro|Panda
-Bushido|Tempelhof
-RAF Camora|Viena
-Marteria|Rostock
-Casper|Bielefeld
 Beethoven|Bonn
 Johann Sebastian Bach|Órgão
 Johann Wolfgang von Goethe|Weimar
@@ -158,18 +121,12 @@ Marie Curie|Radiação
 Stephen Hawking|Tempo
 Sigmund Freud|Divã
 Neil Armstrong|Pegada
-Alexander Gerst|Estação espacial
 Otto von Bismarck|Império Alemão
 Konrad Adenauer|Reno
 Willy Brandt|Ajoelhar
 Helmut Kohl|Reunificação
 Helmut Schmidt|Cigarro
 Gerhard Schröder|Hannover
-Joachim Gauck|Pastor
-Frank-Walter Steinmeier|Bellevue
-Annalena Baerbock|Política externa
-Christian Lindner|Finanças
-Heidi Reichinnek|Esquerda
 Ursula von der Leyen|Bruxelas
 Joe Biden|Óculos escuros
 Kamala Harris|Vice
@@ -205,48 +162,14 @@ Alexander Zverev|Hamburgo
 Max Verstappen|Holanda
 Wladimir Klitschko|Ucrânia
 Michael Phelps|Água
-Hape Kerkeling|Caminho de Santiago
-Otto Waalkes|Frísia Oriental
-Bully Herbig|Paródia
-Mario Barth|Namorada
-Bülent Ceylan|Mannheim
-Kaya Yanar|Sotaque
-Anke Engelke|Comédia
-Carolin Kebekus|Colônia
-Felix Lobrecht|Podcast
-Olaf Schubert|Colete
-Palina Rojinski|Dança
-Markus Lanz|Talk show
-Sonja Zietlow|Selva
-Kai Pflaume|Quiz
-Christoph Maria Herbst|Escritório
-Bjarne Mädel|Faxina
-Jan Josef Liefers|Münster
-Moritz Bleibtreu|Atuação
 Christoph Waltz|Vilão
 Daniel Brühl|Barcelona
-Nora Tschirner|Coelhos
-Karoline Herfurth|Direção
-Steffen Henssler|Peixe
-Tim Mälzer|Cozinha
 Gordon Ramsay|Gritar
 Jamie Oliver|Azeite
-Frank Rosin|Restaurante
 Bob Ross|Nuvens
-Verona Pooth|Publicidade
 Karl Lagerfeld|Luvas
-Guido Maria Kretschmer|Moda
 Paris Hilton|Hotel
-Rezo|Destruição
-Gronkh|Gaming
-LeFloid|Notícias
-Dagi Bee|Cosméticos
-Papaplatte|Reação
-Trymacs|Xadrez
 MrBeast|Dinheiro
-Mai Thi Nguyen-Kim|Química
-Harald Lesch|Universo
-Robert Geiss|Mônaco
 Robbie Williams|Showman
 Elton John|Piano
 Mick Jagger|Língua

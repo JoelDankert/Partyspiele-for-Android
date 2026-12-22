@@ -66,7 +66,6 @@ Canteiro de obras|Barulho
 Fábrica|Esteira
 Delegacia|Denúncia
 Tribunal|Sentença
-Cartório de registro|Paciência
 Banco|Cofre
 Garagem subterrânea|Cancela
 Ponto de ônibus|Esperar

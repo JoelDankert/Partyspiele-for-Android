@@ -46,7 +46,6 @@ Conejo de Pascua|Esconder
 Papá Noel|Renos
 Niño Jesús|Rizos
 Krampus|Vara
-El hombre de arena|Noche
 Robin Hood|Arco
 Rey Arturo|Caballeros
 Merlín|Sabio
@@ -94,8 +93,6 @@ Das Sams|Sábado
 El bandido Saltodemata|Molinillo
 La pequeña bruja|Cuervo
 Jim Botón|Locomotora
-Benjamin Blümchen|Zoo
-Bibi Blocksberg|Audiocuento
 Bob el constructor|Casco
 Sam el bombero|Emergencia
 Los Pitufos|Azul
@@ -109,7 +106,6 @@ El grúfalo|Ratón
 La pequeña oruga glotona|Fruta
 El principito|Planeta
 Capitán Osoazul|Batallitas
-Bernd das Brot|Malhumorado
 Peppa Pig|Cerdo
 La Patrulla Canina|Perros
 Sherlock Holmes|Pipa

@@ -234,7 +234,6 @@ Radar de velocidad
 Tranvía
 Estación de tren
 Autobús sustitutorio del tren
-Deutschlandticket
 Máquina de billetes
 Escalera mecánica
 Parada de autobús
@@ -295,8 +294,6 @@ Farmacia
 Baja médica
 Seguro médico
 Cita en la peluquería
-Oficina de atención ciudadana
-Canon de radio y televisión
 Contrato de alquiler
 Fianza
 Factura de gastos del piso
@@ -333,7 +330,6 @@ Trabajo académico
 Trabajo de fin de grado
 Biblioteca
 Tarjetas de estudio
-BAföG
 Vacaciones universitarias
 Semestre en el extranjero
 Semana de novatos

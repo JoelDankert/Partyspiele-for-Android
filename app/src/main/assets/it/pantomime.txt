@@ -809,7 +809,6 @@ Tenere il posto in biblioteca con l'asciugamano
 Tossire forte in biblioteca
 Fare da soli il lavoro di gruppo
 Il proiettore non funziona
-Compilare la domanda per la borsa di studio
 Saldo del conto a fine mese
 Lanciare in aria il tocco di laurea
 Entrare di soppiatto in aula in ritardo
@@ -874,7 +873,6 @@ Turbolenze in aereo
 Posto centrale in aereo
 La valigia non si chiude
 Autobus notturno dopo la festa
-La Deutsche Bahn è in ritardo
 Non trovare posto sul treno pieno
 Raschiare il ghiaccio dal parabrezza
 Multa sul parabrezza

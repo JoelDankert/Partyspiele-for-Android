@@ -29,15 +29,11 @@ Inception
 Interstellar
 Joker
 Avengers
-Fack ju Göhte
-Keinohrhasen
-Der Schuh des Manitu
 Good Bye, Lenin!
 Cours, Lola, cours
 Le Bateau
 La Vague
 À l'Ouest, rien de nouveau
-Tatort
 Dark
 Babylon Berlin
 Game of Thrones
@@ -58,15 +54,9 @@ Prison Break
 Peaky Blinders
 Gilmore Girls
 Mon oncle Charlie
-Germany's Next Topmodel
-Dschungelcamp
-Bauer sucht Frau
 Love Island
 Qui veut gagner des millions ?
-Die Sendung mit der Maus
 1, rue Sésame
-GZSZ
-Berlin – Tag & Nacht
 Rocky
 Terminator
 E.T.
@@ -90,9 +80,6 @@ Le Loup de Wall Street
 Django Unchained
 Shutter Island
 Intouchables
-Honig im Kopf
-Traumschiff Surprise
-Die wilden Kerle
 La Vie des autres
 La Chute
 Casino Royale
@@ -122,7 +109,6 @@ Vikings
 The Last of Us
 Let's Dance
 Mask Singer
-Schlag den Raab
 Inglourious Basterds
 Kill Bill
 Le Silence des agneaux
@@ -210,60 +196,20 @@ Encanto
 Rebelle
 Mon voisin Totoro
 L'Histoire sans fin
-La Classe volante
 Émile et les Détectives
-Die wilden Hühner
-Bibi et Tina
 La Bande à Baader
-Sonne und Beton
-Das perfekte Geheimnis
-Willkommen bei den Hartmanns
-Il est de retour
-Kokowääh
-Zweiohrküken
-Türkisch für Anfänger
 Le Parfum
-Bang Boom Bang
 Dinner for One
 Sissi
 Winnetou
 Bud Spencer et Terence Hill
-Stromberg
-Pastewka
-Der Tatortreiniger
-jerks.
 Comment vendre de la drogue en ligne (vite)
-Club der roten Bänder
 Alerte Cobra
-Der Bergdoktor
-Das Traumschiff
-In aller Freundschaft
-Rote Rosen
-Sturm der Liebe
-Barbara Salesch
-Frauentausch
 Le Bachelor
-Das Sommerhaus der Stars
-Promi Big Brother
 Are You the One?
 L'Île de la tentation
 Too Hot to Handle
-DSDS
-The Voice of Germany
-Das Supertalent
-Das perfekte Dinner
-Shopping Queen
-Die Höhle der Löwen
-Bares für Rares
-Wetten, dass..?
-Schlag den Star
-TV total
-heute-show
-Tagesschau
-Galileo
-7 vs. Wild
 LOL: Last One Laughing
-Wer stiehlt mir die Show?
 Takeshi's Castle
 Ninja Warrior
 Sex and the City
@@ -311,9 +257,6 @@ One Piece
 Naruto
 L'Attaque des Titans
 Tom et Jerry
-Löwenzahn
-Wissen macht Ah!
-Schloss Einstein
 H2O
 Hannah Montana
 iCarly

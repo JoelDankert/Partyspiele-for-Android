@@ -76,11 +76,8 @@ Scrabble|Mots
 Taboo|Expliquer
 Activity|Mime
 Uno|Couleurs
-Skat|Bistrot
 Mau-Mau|Sept
-Schafkopf|Bavière
 Rami|Mamie
-Doppelkopf|Partenaire
 Schwimmen|Trente-et-un
 Wizard|Prédiction
 Phase 10|Ordre

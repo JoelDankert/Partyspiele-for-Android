@@ -234,7 +234,6 @@ Fotoradar
 Tramwaj
 Dworzec
 Zastępcza komunikacja autobusowa
-Deutschlandticket
 Automat biletowy
 Schody ruchome
 Przystanek autobusowy
@@ -295,8 +294,6 @@ Apteka
 Zwolnienie lekarskie
 Kasa chorych
 Wizyta u fryzjera
-Urząd miasta
-Abonament RTV
 Umowa najmu
 Kaucja
 Rozliczenie opłat za mieszkanie
@@ -333,7 +330,6 @@ Praca zaliczeniowa
 Praca licencjacka
 Biblioteka
 Fiszki
-BAföG
 Przerwa międzysemestralna
 Semestr za granicą
 Tydzień pierwszaka

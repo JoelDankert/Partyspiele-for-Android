@@ -11,7 +11,6 @@ Matricola|Principiante
 Settimana di orientamento|Conoscersi
 Pausa tra i semestri|Tesina
 Studentato|Cucina
-BAföG|Domanda
 Abbonamento studenti|Autobus
 Esame scritto|Sudare
 Esame orale|Nervoso
@@ -97,7 +96,6 @@ Cancellina|Blu
 Compasso|Cerchio
 Squadra|Angolo
 Zaino di scuola|Schiena
-Cono di dolciumi|Caramelle
 Colloquio con i genitori|Conversazione
 Registro di classe|Nota
 Orario delle lezioni|Tabella
@@ -105,7 +103,6 @@ Scuola chiusa per caldo|Gioia
 Bar della scuola|Coda
 Giornalino scolastico|Articolo
 Scherzi dei maturandi|Caos
-Bundesjugendspiele|Attestato
 Primo brevetto di nuoto|Distintivo
 Analisi di una poesia|Versi
 Studio di funzione|Derivata

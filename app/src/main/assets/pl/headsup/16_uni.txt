@@ -51,7 +51,6 @@ Analiza wiersza
 Referat
 Praca w grupach
 Rozpoczęcie pierwszej klasy
-Rożek pierwszoklasisty
 Szkoła podstawowa
 Liceum
 Matura
@@ -93,7 +92,6 @@ Legitymacja studencka
 Bilet semestralny
 Przerwa międzysemestralna
 Opłata semestralna
-BAföG
 Akademik
 Samorząd studencki
 Biblioteka

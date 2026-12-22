@@ -44,7 +44,6 @@ Animals with fur
 Countries in Europe
 Countries outside Europe
 Capital cities
-German cities
 Cities in the US
 Islands
 Rivers
@@ -124,8 +123,6 @@ Actors
 Female singers
 Bands
 Rappers
-German celebrities
-German YouTubers and streamers
 TV shows
 Party hits
 Love songs
@@ -277,8 +274,6 @@ Countries that start with A
 Cities by the sea
 Cities in Italy and Spain
 Cities that start with B
-German college towns
-German states and their capitals
 Mountains and mountain ranges
 Lakes and seas
 Berlin neighborhoods and places
@@ -367,7 +362,6 @@ Christmas movies
 Action movies
 Comedies
 Animated movies
-German movies and series
 Sitcoms
 Kids' shows
 Anime and manga
@@ -379,7 +373,6 @@ Songs from the '80s and '90s
 Songs to belt out
 Karaoke classics
 Summer hits
-Ballermann hits
 Musicals and operas
 Artists and painters
 Politicians
@@ -394,7 +387,6 @@ First names that start with J
 First names that start with T
 First names with three or four letters
 Typical teacher names
-German last names
 Words that start with V
 Words with a double O, E, or A
 Words that end in -ity

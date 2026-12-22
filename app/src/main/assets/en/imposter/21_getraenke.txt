@@ -65,7 +65,6 @@ Pilsner|Tapping
 Wheat beer|Yeast
 Radler|Bicycle
 Non-alcoholic beer|Driver
-Kölsch|Cathedral
 Altbier|Düsseldorf
 Helles|Munich
 Guinness|Ireland
@@ -82,7 +81,6 @@ Sangria|Bucket
 Apfelwein|Frankfurt
 Hard cider|Apples
 Mead|Vikings
-Feuerzangenbowle|Sugarloaf
 Eggnog|Christmas market
 Strawberry punch|Fruit
 Kids' punch|Alcohol-free
@@ -102,7 +100,6 @@ Baileys|Creamy
 Eierlikör|Grandma
 Malibu|Coconut
 Limoncello|Yellow
-Pfeffi|Toothpaste
 Berliner Luft|Mint
 Klopfer|Small
 Ramazzotti|Herbs

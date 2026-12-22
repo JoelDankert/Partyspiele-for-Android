@@ -65,7 +65,6 @@ Pils|Spina
 Weizenbier|Lievito
 Radler|Bicicletta
 Birra analcolica|Autista
-Kölsch|Duomo
 Altbier|Düsseldorf
 Helles|Monaco
 Guinness|Irlanda
@@ -82,7 +81,6 @@ Sangria|Secchio
 Vino di mele|Francoforte
 Sidro|Mele
 Idromele|Vichinghi
-Feuerzangenbowle|Zucchero
 Punch all'uovo|Natale
 Punch alle fragole|Frutta
 Punch per bambini|Analcolico
@@ -102,7 +100,6 @@ Baileys|Cremoso
 Liquore all'uovo|Nonna
 Malibu|Cocco
 Limoncello|Giallo
-Pfeffi|Dentifricio
 Berliner Luft|Menta
 Klopfer|Piccolo
 Ramazzotti|Erbe

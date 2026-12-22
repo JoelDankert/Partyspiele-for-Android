@@ -809,7 +809,6 @@ Reservar sitio en la biblioteca con una toalla
 Toser fuerte en la biblioteca
 Hacer solo el trabajo en grupo
 El proyector no funciona
-Rellenar la solicitud del BAföG
 Saldo de la cuenta a fin de mes
 Lanzar el birrete al aire
 Colarse tarde en el aula
@@ -874,7 +873,6 @@ Turbulencias en el avión
 Asiento del medio en el avión
 La maleta no cierra
 Bus nocturno después de la fiesta
-Retraso de la Deutsche Bahn
 No tener asiento en un tren lleno
 Rascar el hielo del parabrisas
 Multa en el parabrisas

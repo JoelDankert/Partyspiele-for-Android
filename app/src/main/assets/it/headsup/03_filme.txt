@@ -29,15 +29,11 @@ Inception
 Interstellar
 Joker
 Avengers
-Fuck you, prof!
-Keinohrhasen
-Der Schuh des Manitu
 Good Bye, Lenin!
 Lola corre
 U-Boot 96
 L'onda
 Niente di nuovo sul fronte occidentale
-Tatort
 Dark
 Babylon Berlin
 Game of Thrones
@@ -58,15 +54,9 @@ Prison Break
 Peaky Blinders
 Gilmore Girls
 Two and a Half Men
-Germany's Next Topmodel
-Dschungelcamp
-Bauer sucht Frau
 Love Island
 Chi vuol essere milionario?
-Die Sendung mit der Maus
 Sesame Street
-GZSZ
-Berlin – Tag & Nacht
 Rocky
 Terminator
 E.T.
@@ -90,9 +80,6 @@ The Wolf of Wall Street
 Django Unchained
 Shutter Island
 Quasi amici
-Honig im Kopf
-Traumschiff Surprise
-Die wilden Kerle
 Le vite degli altri
 La caduta
 Casino Royale
@@ -122,7 +109,6 @@ Vikings
 The Last of Us
 Let's Dance
 The Masked Singer
-Schlag den Raab
 Bastardi senza gloria
 Kill Bill
 Il silenzio degli innocenti
@@ -210,60 +196,20 @@ Encanto
 Ribelle - The Brave
 Il mio vicino Totoro
 La storia infinita
-La classe volante
 Emil e i detective
-Die wilden Hühner
-Bibi e Tina
 La banda Baader Meinhof
-Sonne und Beton
-Perfetti sconosciuti
-Willkommen bei den Hartmanns
-Lui è tornato
-Kokowääh
-Zweiohrküken
-Kebab for Breakfast
 Profumo - Storia di un assassino
-Bang Boom Bang
 Dinner for One
 La principessa Sissi
 Winnetou
 Bud Spencer e Terence Hill
-Stromberg
-Pastewka
-Der Tatortreiniger
-jerks.
 Come vendere droga online (in fretta)
-Club der roten Bänder
 Squadra Speciale Cobra 11
-Der Bergdoktor
-Das Traumschiff
-In aller Freundschaft
-Rote Rosen
-Tempesta d'amore
-Barbara Salesch
-Frauentausch
 Der Bachelor
-Das Sommerhaus der Stars
-Promi Big Brother
 Are You the One?
 Temptation Island
 Too Hot to Handle
-DSDS
-The Voice of Germany
-Das Supertalent
-Das perfekte Dinner
-Shopping Queen
-Die Höhle der Löwen
-Bares für Rares
-Wetten, dass..?
-Schlag den Star
-TV total
-heute-show
-Tagesschau
-Galileo
-7 vs. Wild
 LOL: Last One Laughing
-Wer stiehlt mir die Show?
 Takeshi's Castle
 Ninja Warrior
 Sex and the City
@@ -311,9 +257,6 @@ One Piece
 Naruto
 Attack on Titan
 Tom e Jerry
-Löwenzahn
-Wissen macht Ah!
-Schloss Einstein
 H2O
 Hannah Montana
 iCarly

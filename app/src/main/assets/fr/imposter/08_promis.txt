@@ -1,7 +1,6 @@
 # promis|Célébrités|⭐|0
 Angela Merkel|Losange
 Olaf Scholz|SPD
-Helene Fischer|Variété
 Taylor Swift|Tournée
 Beyoncé|Diva
 Rihanna|Barbade
@@ -22,37 +21,18 @@ Michael Schumacher|Course
 Boris Becker|Wimbledon
 Dirk Nowitzki|Dallas
 Heidi Klum|Costume
-Dieter Bohlen|Jury
-Stefan Raab|Show
-Joko Winterscheidt|Duo
-Jan Böhmermann|Satire
 Kanye West|Baskets
 Billie Eilish|Chuchoter
 Ed Sheeran|Guitare
 Justin Bieber|Ado
 Leonardo DiCaprio|Oscar
 Brad Pitt|Hollywood
-Til Schweiger|Marmonner
-Matthias Schweighöfer|Comédie
-Elyas M'Barek|Prof
-Capital Bra|Rap
-Apache 207|Scooter
-Shirin David|Diva
 Lena Meyer-Landrut|Eurovision
-MontanaBlack|Stream
-Knossi|Twitch
-Julien Bam|Clip
-Pamela Reif|Entraînement
 Mozart|Salzbourg
 Napoléon|Petit
 Cléopâtre|Pyramides
 Michael Jackson|Pop
-Barbara Schöneberger|Animation
-Günther Jauch|Millionnaire
 Friedrich Merz|CDU
-Robert Habeck|Écolos
-Markus Söder|Franconie
-Karl Lauterbach|Pandémie
 Vladimir Poutine|Kremlin
 Volodymyr Zelensky|Kyiv
 Emmanuel Macron|Paris
@@ -86,10 +66,6 @@ Harry Styles|Boys band
 Bruno Mars|Hawaii
 Elvis Presley|Hanche
 Freddie Mercury|Moustache
-Herbert Grönemeyer|Bochum
-Udo Lindenberg|Chapeau
-Sido|Masque
-Mark Forster|Casquette
 Johnny Depp|Pirate
 Tom Cruise|Cascades
 Will Smith|Gifle
@@ -97,8 +73,6 @@ Dwayne Johnson|Muscles
 Arnold Schwarzenegger|Autriche
 Emma Watson|Livre
 Marilyn Monroe|Blond
-Thomas Gottschalk|Boucles
-Klaas Heufer-Umlauf|Pari
 Katy Perry|Feu d'artifice
 Lana Del Rey|Mélancolie
 Dua Lipa|Disco
@@ -121,18 +95,7 @@ Kurt Cobain|Grunge
 David Guetta|Platines
 Robin Schulz|Remix
 Paul Kalkbrenner|Techno
-Peter Fox|Lac
 Nena|Ballons
-Nina Chuba|Wildberry
-Ayliva|Chagrin
-Tim Bendzko|Monde
-Max Giesinger|Danser
-Andreas Bourani|Hymne
-Cro|Panda
-Bushido|Tempelhof
-RAF Camora|Vienne
-Marteria|Rostock
-Casper|Bielefeld
 Beethoven|Bonn
 Jean-Sébastien Bach|Orgue
 Johann Wolfgang von Goethe|Weimar
@@ -158,18 +121,12 @@ Marie Curie|Radiation
 Stephen Hawking|Temps
 Sigmund Freud|Divan
 Neil Armstrong|Empreinte
-Alexander Gerst|Station spatiale
 Otto von Bismarck|Empire
 Konrad Adenauer|Rhin
 Willy Brandt|Génuflexion
 Helmut Kohl|Unité
 Helmut Schmidt|Cigarette
 Gerhard Schröder|Hanovre
-Joachim Gauck|Pasteur
-Frank-Walter Steinmeier|Bellevue
-Annalena Baerbock|Diplomatie
-Christian Lindner|Finances
-Heidi Reichinnek|Gauche
 Ursula von der Leyen|Bruxelles
 Joe Biden|Lunettes de soleil
 Kamala Harris|Vice-présidente
@@ -205,48 +162,14 @@ Alexander Zverev|Hambourg
 Max Verstappen|Pays-Bas
 Vladimir Klitschko|Ukraine
 Michael Phelps|Eau
-Hape Kerkeling|Compostelle
-Otto Waalkes|Frise orientale
-Bully Herbig|Parodie
-Mario Barth|Copine
-Bülent Ceylan|Mannheim
-Kaya Yanar|Accent
-Anke Engelke|Comédie
-Carolin Kebekus|Cologne
-Felix Lobrecht|Podcast
-Olaf Schubert|Débardeur
-Palina Rojinski|Danse
-Markus Lanz|Talk-show
-Sonja Zietlow|Jungle
-Kai Pflaume|Quiz
-Christoph Maria Herbst|Bureau
-Bjarne Mädel|Ménage
-Jan Josef Liefers|Münster
-Moritz Bleibtreu|Comédien
 Christoph Waltz|Méchant
 Daniel Brühl|Barcelone
-Nora Tschirner|Lapins
-Karoline Herfurth|Réalisation
-Steffen Henssler|Poisson
-Tim Mälzer|Cuisine
 Gordon Ramsay|Crier
 Jamie Oliver|Huile d'olive
-Frank Rosin|Restaurant
 Bob Ross|Nuages
-Verona Pooth|Publicité
 Karl Lagerfeld|Gants
-Guido Maria Kretschmer|Mode
 Paris Hilton|Hôtel
-Rezo|Destruction
-Gronkh|Gaming
-LeFloid|Actualités
-Dagi Bee|Cosmétiques
-Papaplatte|Réaction
-Trymacs|Échecs
 MrBeast|Argent
-Mai Thi Nguyen-Kim|Chimie
-Harald Lesch|Univers
-Robert Geiss|Monaco
 Robbie Williams|Showman
 Elton John|Piano
 Mick Jagger|Langue

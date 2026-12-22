@@ -24,9 +24,6 @@ Batman|Cape
 Spider-Man|Toile
 Avengers|Équipe
 Les Minions|Jaune
-Un prof pas comme les autres|École
-Keinohrhasen|Romance
-Qui peut sauver le Far West ?|Western
 Squid Game|Corée
 Stranger Things|Eighties
 La Casa de papel|Masques
@@ -40,10 +37,7 @@ Les Simpson|Jaune
 Bob l'éponge|Mer
 La Chronique des Bridgerton|Bal
 Mercredi|Internat
-Tatort|Dimanche
-Germany's Next Topmodel|Podium
 Love Island|Villa
-Dschungelcamp|Trash
 Der Bachelor|Roses
 Babylon Berlin|Twenties
 Le Bateau|Guerre
@@ -96,9 +90,7 @@ Sherlock|Londres
 Les Griffin|Chien
 South Park|Capuche
 Pokémon|Attraper
-Die Sendung mit der Maus|Orange
 Qui veut gagner des millions ?|Joker
-Der Tatortreiniger|Nettoyer
 Les Indestructibles|Superpouvoirs
 Monstres et Cie|Portes
 Vice-versa|Émotions
@@ -131,42 +123,15 @@ Maya l'abeille|Prairie
 Vic le Viking|Nez
 Fifi Brindacier|Cheval
 Heidi|Alpes
-Bibi Blocksberg|Balai
-Die wilden Kerle|Foot
-Die Wilden Hühner|Bande
-Le Marchand de sable|Soir
 1, rue Sésame|Marionnettes
-Löwenzahn|Roulotte
-Wetten, dass..?|Canapé
 Let's Dance|Parquet
-Deutschland sucht den Superstar|Casting
-The Voice of Germany|Fauteuil
 The Masked Singer|Énigme
-Schlag den Raab|Endurance
-Das perfekte Dinner|Hôte
-Die Höhle der Löwen|Investissement
-Bares für Rares|Brocanteur
-Shopping Queen|Budget
-Bauer sucht Frau|Ferme
-Frauentausch|Ménage
-Berlin – Tag & Nacht|Colocation
-Gute Zeiten, schlechte Zeiten|Quotidien
-Promi Big Brother|Caméras
 Alerte Cobra|Autoroute
-Mick Brisgau|Coma
-Stromberg|Bureau
-Pastewka|Voisine
-jerks.|Malaise
-Türkisch für Anfänger|Recomposé
 How to Sell Drugs Online (Fast)|Chambre
 À l'Ouest, rien de nouveau|Tranchée
 Good Bye, Lenin!|Mur
 La Vague|Expérience
 Le Parfum : Histoire d'un meurtrier|Odeur
-Il est de retour|Satire
-Honig im Kopf|Grand-père
-(T)Raumschiff Surprise|Espace
-Willkommen bei den Hartmanns|Invité
 Emily in Paris|Marketing
 The Witcher|Monstre
 Vikings|Hache
@@ -176,7 +141,6 @@ Dexter|Sang
 Better Call Saul|Avocat
 House of Cards|Politique
 The Last of Us|Champignon
-Die Discounter|Caisse
 Gossip Girl|Rumeurs
 Sex and the City|Copines
 Gilmore Girls|Village

@@ -29,15 +29,11 @@ Origen
 Interstellar
 Joker
 Avengers
-Fack ju Göhte
-Un conejo sin orejas
-El tesoro de Manitú
 Good Bye, Lenin!
 Corre, Lola, corre
 El submarino
 La ola
 Sin novedad en el frente
-Tatort
 Dark
 Babylon Berlin
 Juego de tronos
@@ -58,15 +54,9 @@ Prison Break
 Peaky Blinders
 Las chicas Gilmore
 Dos hombres y medio
-Germany's Next Topmodel
-Dschungelcamp
-Granjero busca esposa
 Love Island
 ¿Quién quiere ser millonario?
-Die Sendung mit der Maus
 Barrio Sésamo
-GZSZ
-Berlin – Tag & Nacht
 Rocky
 Terminator
 E.T.
@@ -90,9 +80,6 @@ El lobo de Wall Street
 Django desencadenado
 Shutter Island
 Intocable
-Honig im Kopf
-Traumschiff Surprise
-Las Fieras Fútbol Club
 La vida de los otros
 El hundimiento
 Casino Royale
@@ -122,7 +109,6 @@ Vikings
 The Last of Us
 Let's Dance
 The Masked Singer
-Schlag den Raab
 Malditos bastardos
 Kill Bill
 El silencio de los corderos
@@ -210,60 +196,20 @@ Encanto
 Brave
 Mi vecino Totoro
 La historia interminable
-El aula voladora
 Emilio y los detectives
-Las gallinas locas
-Bibi y Tina
 RAF: Facción del Ejército Rojo
-Sonne und Beton
-Das perfekte Geheimnis
-Willkommen bei den Hartmanns
-Ha vuelto
-Kokowääh
-Zweiohrküken
-Turco para principiantes
 El perfume
-Bang Boom Bang
 Dinner for One
 Sissi
 Winnetou
 Bud Spencer y Terence Hill
-Stromberg
-Pastewka
-Der Tatortreiniger
-jerks.
 Cómo vender drogas online
-Pulseras rojas
 Alerta Cobra
-Der Bergdoktor
-Das Traumschiff
-In aller Freundschaft
-Rote Rosen
-Sturm der Liebe
-Barbara Salesch
-Frauentausch
 Der Bachelor
-Das Sommerhaus der Stars
-Promi Big Brother
 Are You the One?
 Temptation Island
 Too Hot to Handle
-DSDS
-The Voice of Germany
-Das Supertalent
-Das perfekte Dinner
-Shopping Queen
-Die Höhle der Löwen
-Bares für Rares
-Wetten, dass..?
-Schlag den Star
-TV total
-heute-show
-Tagesschau
-Galileo
-7 vs. Wild
 LOL: Last One Laughing
-Wer stiehlt mir die Show?
 Humor amarillo
 Ninja Warrior
 Sexo en Nueva York
@@ -311,9 +257,6 @@ One Piece
 Naruto
 Ataque a los titanes
 Tom y Jerry
-Löwenzahn
-Wissen macht Ah!
-Schloss Einstein
 H2O
 Hannah Montana
 iCarly

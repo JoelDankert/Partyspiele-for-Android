@@ -223,6 +223,7 @@ object Accents {
     val pantomime = Accent(Color(0xFFF7DE9E), Color(0xFF7D5A0A), Art.Pantomime)
     val wwe = Accent(Color(0xFFB5D4EE), Color(0xFF2B5F8C), Art.WerWuerde)
     val wbi = Accent(Color(0xFFBDDFC0), Color(0xFF2E6A45), Art.WerBinIch)
+    val wolf = Accent(Color(0xFFBDDDD3), Color(0xFF235C4E), Art.Wolf)
     val bombe = Accent(Color(0xFFD2C4EC), Color(0xFF5C4692), Art.Bombe)
 }
 

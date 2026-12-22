@@ -76,11 +76,8 @@ Scrabble|Palavras
 Tabu|Explicar
 Activity|Mímica
 Uno|Cores
-Skat|Boteco
 Mau-Mau|Sete
-Schafkopf|Baviera
 Rommé|Vó
-Doppelkopf|Parceiro
 Schwimmen|Trinta e um
 Wizard|Previsão
 Phase 10|Sequência

@@ -40,7 +40,6 @@ Rolex|Zegarek
 Gucci|Luksus
 Louis Vuitton|Torebka
 Starbucks|Kubek
-Deutsche Bahn|Opóźnienie
 Lufthansa|Latanie
 Tempo|Katar
 Nivea|Krem
@@ -135,7 +134,6 @@ Hermes|Punkt odbioru
 Telekom|Magenta
 Vodafone|Sieć
 O2|Bąbelki
-Sparkasse|Czerwony
 Visa|Karta
 Klarna|Później
 N26|Konto
@@ -288,7 +286,6 @@ Twitter|Ptak
 Telegram|Papierowy samolot
 Sky|Bundesliga
 DAZN|Sport
-RTL|Reality
 Škoda|Czechy
 Seat|Hiszpania
 Renault|Romb

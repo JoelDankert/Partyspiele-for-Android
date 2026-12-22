@@ -11,13 +11,9 @@ Lasagne
 Sushi
 Tacos
 Burrito
-Käsespätzle
-Maultaschen
 Potato salad
 Bratwurst
 Pretzel
-Leberkäse
-Weißwurst
 Sauerkraut
 Rouladen
 Goulash
@@ -33,7 +29,6 @@ Nutella
 Muesli
 Scrambled eggs
 Fried egg
-Toast Hawaii
 Raclette
 Fondue
 Avocado
@@ -53,7 +48,6 @@ Cappuccino
 Tea
 Hot chocolate
 Apple spritzer
-Spezi
 Cola
 Beer
 White wine
@@ -67,7 +61,6 @@ Energy drink
 Ramen
 Falafel
 Pad thai
-Königsberger Klopse
 German meatball
 Asparagus
 Kale
@@ -95,7 +88,6 @@ Spring roll
 Curry
 Caesar salad
 Baked cheese
-Raw pork on a roll
 Gingerbread
 Stollen
 Speculoos
@@ -105,7 +97,6 @@ Muffin
 Rice pudding
 Jell-O
 Licorice
-Spaghetti ice cream
 Candied almonds
 Coconut
 Garlic
@@ -140,7 +131,6 @@ Vienna sausages
 Bacon
 Roast pork
 Pork knuckle
-Sauerbraten
 Cordon bleu
 Meatloaf
 Chili con carne
@@ -181,7 +171,6 @@ Rice
 Potato gratin
 Baked potato
 Croquettes
-Schupfnudeln
 Cabbage rolls
 Brussels sprouts
 Red cabbage
@@ -296,12 +285,10 @@ Chocolate fondue
 Cinnamon stars
 Vanilla crescent cookies
 Cinnamon roll
-Franzbrötchen
 Bee sting cake
 Crumb cake
 Marble cake
 Apple cake
-Danube wave cake
 Sachertorte
 Cream puff
 Macarons
@@ -334,13 +321,10 @@ Mate
 Tomato juice
 Wheat beer
 Non-alcoholic beer
-Kölsch
-Flaming rum punch
 Eggnog liqueur
 Vodka
 Whiskey
 Rum
-Peppermint schnapps
 Ouzo
 Sangria
 Champagne

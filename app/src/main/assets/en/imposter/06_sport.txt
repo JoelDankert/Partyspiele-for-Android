@@ -168,7 +168,6 @@ UNO|Colors
 Mensch ärgere dich nicht|Kicking out
 Scrabble|Letters
 Catan|Resources
-Skat|Trick
 Mau-Mau|Seven
 Yahtzee|Dice
 Activity|Pantomime

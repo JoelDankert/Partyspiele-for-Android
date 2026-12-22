@@ -168,7 +168,6 @@ UNO|Cores
 Ludo|Expulsar
 Scrabble|Letras
 Catan|Recursos
-Skat|Vaza
 Mau-Mau|Sete
 Yahtzee|Dados
 Activity|Mímica

@@ -1,9 +1,6 @@
 # figuren|Personagens|🦸
 Pumuckl
 Abelha Maya
-Benjamin Blümchen
-Bibi Blocksberg
-Das Sandmännchen
 Die Maus
 Bob, o Construtor
 Píppi Meialonga
@@ -121,9 +118,7 @@ Popeye
 Robin Hood
 Monstro de Frankenstein
 King Kong
-Conni
 Caillou
-Bernd das Brot
 A Pequena Toupeira
 Käpt'n Blaubär
 Hein Blöd
@@ -147,7 +142,6 @@ O Pequeno Fantasma
 O Peixe Arco-Íris
 Die drei ???
 TKKG
-Bibi e Tina
 O Patinho Feio
 João e Maria
 Senhora Holle

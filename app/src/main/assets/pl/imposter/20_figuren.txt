@@ -46,7 +46,6 @@ Zając wielkanocny|Chowanie
 Święty Mikołaj|Renifery
 Dzieciątko|Loki
 Krampus|Rózga
-Piaskowy Dziadek|Wieczór
 Robin Hood|Łuk
 Król Artur|Okrągły Stół
 Merlin|Mądry
@@ -94,8 +93,6 @@ Das Sams|Sobota
 Rozbójnik Hotzenplotz|Młynek do kawy
 Mała czarownica|Kruk
 Kuba Guzik|Lokomotywa
-Benjamin Blümchen|Zoo
-Bibi Blocksberg|Słuchowisko
 Bob Budowniczy|Kask
 Strażak Sam|Akcja
 Smerfy|Niebieski
@@ -109,7 +106,6 @@ Gruffalo|Mysz
 Bardzo głodna gąsienica|Owoce
 Mały Książę|Planeta
 Käpt'n Blaubär|Zmyślone opowieści
-Bernd das Brot|Zrzędliwy
 Świnka Peppa|Prosię
 Psi Patrol|Szczeniaki
 Sherlock Holmes|Fajka

@@ -76,11 +76,8 @@ Scrabble|Words
 Taboo|Explaining
 Activity|Pantomime
 Uno|Colors
-Skat|Pub
 Mau-Mau|Seven
-Schafkopf|Bavaria
 Rummy|Grandma
-Doppelkopf|Partner
 Schwimmen|Thirty-one
 Wizard|Prediction
 Phase 10|Sequence

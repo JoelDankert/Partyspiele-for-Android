@@ -29,15 +29,11 @@ Incepcja
 Interstellar
 Joker
 Avengers
-Fack ju Göhte
-Keinohrhasen
-But Manitou
 Good Bye, Lenin!
 Biegnij Lola, biegnij
 Okręt
 Fala
 Na Zachodzie bez zmian
-Tatort
 Dark
 Babylon Berlin
 Gra o tron
@@ -58,15 +54,9 @@ Skazany na śmierć
 Peaky Blinders
 Kochane kłopoty
 Dwóch i pół
-Germany's Next Topmodel
-Dschungelcamp
-Bauer sucht Frau
 Love Island
 Milionerzy
-Die Sendung mit der Maus
 Ulica Sezamkowa
-GZSZ
-Berlin – Tag & Nacht
 Rocky
 Terminator
 E.T.
@@ -90,9 +80,6 @@ Wilk z Wall Street
 Django
 Wyspa tajemnic
 Nietykalni
-Honig im Kopf
-Traumschiff Surprise
-Die wilden Kerle
 Życie na podsłuchu
 Upadek
 Casino Royale
@@ -122,7 +109,6 @@ Wikingowie
 The Last of Us
 Let's Dance
 The Masked Singer
-Schlag den Raab
 Bękarty wojny
 Kill Bill
 Milczenie owiec
@@ -210,60 +196,20 @@ Nasze magiczne Encanto
 Merida Waleczna
 Mój sąsiad Totoro
 Niekończąca się opowieść
-Latająca klasa
 Emil i detektywi
-Dzikie kury
-Bibi i Tina
 Baader-Meinhof
-Sonne und Beton
-Das perfekte Geheimnis
-Willkommen bei den Hartmanns
-On wrócił
-Kokowääh
-Zweiohrküken
-Turecki dla początkujących
 Pachnidło
-Bang Boom Bang
 Dinner for One
 Sissi
 Winnetou
 Bud Spencer i Terence Hill
-Stromberg
-Pastewka
-Der Tatortreiniger
-jerks.
 How to Sell Drugs Online
-Club der roten Bänder
 Kobra – oddział specjalny
-Doktor z alpejskiej wioski
-Das Traumschiff
-In aller Freundschaft
-Rote Rosen
-Burza uczuć
-Barbara Salesch
-Frauentausch
 Der Bachelor
-Das Sommerhaus der Stars
-Promi Big Brother
 Are You the One?
 Temptation Island
 Too Hot to Handle
-DSDS
-The Voice of Germany
-Das Supertalent
-Das perfekte Dinner
-Shopping Queen
-Die Höhle der Löwen
-Bares für Rares
-Wetten, dass..?
-Schlag den Star
-TV total
-heute-show
-Tagesschau
-Galileo
-7 vs. Wild
 LOL: Last One Laughing
-Wer stiehlt mir die Show?
 Zamek Takeshi
 Ninja Warrior
 Seks w wielkim mieście
@@ -311,9 +257,6 @@ One Piece
 Naruto
 Atak Tytanów
 Tom i Jerry
-Löwenzahn
-Wissen macht Ah!
-Schloss Einstein
 H2O – wystarczy kropla
 Hannah Montana
 iCarly

@@ -44,7 +44,6 @@ Zwierzęta z futrem
 Kraje w Europie
 Kraje poza Europą
 Stolice
-Niemieckie miasta
 Miasta w USA
 Wyspy
 Rzeki
@@ -124,8 +123,6 @@ Aktorzy
 Piosenkarki
 Zespoły muzyczne
 Raperzy
-Niemieccy celebryci
-Niemieccy youtuberzy i streamerzy
 Programy telewizyjne
 Imprezowe hity
 Piosenki o miłości
@@ -277,8 +274,6 @@ Kraje na A
 Miasta nad morzem
 Miasta we Włoszech i w Hiszpanii
 Miasta na B
-Niemieckie miasta uniwersyteckie
-Niemieckie kraje związkowe i ich stolice
 Góry i pasma górskie
 Jeziora i morza
 Dzielnice i miejsca w Berlinie
@@ -367,7 +362,6 @@ Filmy świąteczne
 Filmy akcji
 Komedie
 Filmy animowane
-Niemieckie filmy i seriale
 Sitcomy
 Seriale dla dzieci
 Anime i mangi
@@ -379,7 +373,6 @@ Piosenki z lat 80. i 90.
 Piosenki do wspólnego wydzierania się
 Klasyki karaoke
 Letnie hity
-Hity z Ballermanna
 Musicale i opery
 Artyści i malarze
 Politycy
@@ -394,7 +387,6 @@ Imiona na J
 Imiona na T
 Imiona z trzech lub czterech liter
 Typowe imiona nauczycieli
-Niemieckie nazwiska
 Słowa na W
 Słowa z podwójnym L, S lub T
 Słowa kończące się na -stwo

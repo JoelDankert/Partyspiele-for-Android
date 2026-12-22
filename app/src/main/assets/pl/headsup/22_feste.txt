@@ -51,8 +51,6 @@ Wznoszenie toastu
 Trzech Króli
 Kolędnicy
 Karnawał
-Różany Poniedziałek
-Babski czwartek
 Środa Popielcowa
 Wielki Post
 Przebranie
@@ -80,7 +78,6 @@ Zielone Świątki
 Majówkowa potańcówka
 Drzewko majowe
 Żart primaaprilisowy
-Dzień Jedności Niemiec
 Oktoberfest
 Litrowy kufel
 Namiot piwny
@@ -143,7 +140,6 @@ Parada Równości
 Festiwal
 Festyn uliczny
 Święto wina
-Festyn strzelecki
 Karaoke
 Bufet
 Bramkarz w klubie

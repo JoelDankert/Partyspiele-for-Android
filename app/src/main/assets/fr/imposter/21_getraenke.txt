@@ -65,7 +65,6 @@ Pils|Pression
 Bière de blé|Levure
 Panaché|Vélo
 Bière sans alcool|Conducteur
-Kölsch|Cathédrale
 Altbier|Düsseldorf
 Helles|Munich
 Guinness|Irlande
@@ -82,7 +81,6 @@ Sangria|Seau
 Vin de pomme|Francfort
 Cidre|Pommes
 Hydromel|Vikings
-Feuerzangenbowle|Pain de sucre
 Lait de poule|Marché de Noël
 Punch à la fraise|Fruits
 Punch pour enfants|Sans alcool
@@ -102,7 +100,6 @@ Baileys|Crémeux
 Liqueur aux œufs|Mamie
 Malibu|Coco
 Limoncello|Jaune
-Pfeffi|Dentifrice
 Berliner Luft|Menthe
 Klopfer|Petit
 Ramazzotti|Plantes

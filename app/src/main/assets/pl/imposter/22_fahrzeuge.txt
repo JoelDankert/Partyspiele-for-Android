@@ -120,7 +120,6 @@ Parkowanie|Tyłem
 Stacja benzynowa|Drogi
 Myjnia samochodowa|Szczotki
 Warsztat samochodowy|Rachunek
-Przegląd techniczny|Naklejka
 Szlaban kolejowy|Cierpliwość
 Dworzec|Tor
 Lotnisko|Walizka
@@ -136,4 +135,3 @@ Najechanie na tył|Odstęp
 Trójkąt ostrzegawczy|Ustawianie
 Ograniczenie prędkości|Dyskusja
 Plakietka ekologiczna|Zielony
-Deutschlandticket|Co miesiąc
