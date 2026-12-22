@@ -208,13 +208,16 @@ private fun HeadsPlay(deck: Deck, acc: Accent, onResult: (String, Boolean) -> Un
     val secs = ((rem + 999) / 1000).toInt()
     Box(Modifier.fillMaxSize().background(acc.brush)) {
         Box(Modifier.fillMaxSize().background(overlay))
-        Text(
-            "✓ $score",
-            color = Color.White,
-            style = MaterialTheme.typography.titleLarge,
-            fontWeight = FontWeight.Black,
-            modifier = Modifier.align(Alignment.TopStart).padding(start = 84.dp, top = 28.dp),
-        )
+        Row(
+            Modifier.align(Alignment.TopStart).padding(start = 80.dp, top = 16.dp).height(48.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Box(Modifier.size(28.dp).clip(CircleShape).background(Color.White), contentAlignment = Alignment.Center) {
+                Icon(AppIcons.Check, "Erraten", tint = Green, modifier = Modifier.size(20.dp))
+            }
+            Spacer(Modifier.width(10.dp))
+            Text("$score", color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Black)
+        }
         Text(
             "$secs",
             color = if (secs <= 5) Color(0xFFFFE066) else Color.White,
@@ -268,7 +271,17 @@ private fun HeadsResult(results: List<Pair<String, Boolean>>, acc: Accent, onAga
                         .padding(horizontal = 16.dp, vertical = 12.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    Text(if (ok) "✓" else "✕", color = if (ok) Green else Orange, fontWeight = FontWeight.Black, fontSize = 18.sp)
+                    Box(
+                        Modifier.size(26.dp).clip(CircleShape).background(if (ok) Green else Orange),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Icon(
+                            if (ok) AppIcons.Check else AppIcons.Close,
+                            if (ok) "Erraten" else "Übersprungen",
+                            tint = Color.White,
+                            modifier = Modifier.size(18.dp),
+                        )
+                    }
                     Spacer(Modifier.width(12.dp))
                     Text(
                         w,
