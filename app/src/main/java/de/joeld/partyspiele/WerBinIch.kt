@@ -13,6 +13,10 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
+import androidx.compose.material3.Icon
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -87,8 +91,14 @@ fun WerBinIchGame(onExit: () -> Unit) {
                     }
                 }
             }
-            p == HP.Ready -> HeadsReady(acc) { phase = HP.Play }
-            p == HP.Play -> HeadsPlay(d, acc, onResult = { w, ok -> results += w to ok }) { phase = HP.Result }
+            p == HP.Ready -> Box(Modifier.fillMaxSize()) {
+                HeadsReady(acc) { phase = HP.Play }
+                OverlayBack { phase = HP.Decks }
+            }
+            p == HP.Play -> Box(Modifier.fillMaxSize()) {
+                HeadsPlay(d, acc, onResult = { w, ok -> results += w to ok }) { phase = HP.Result }
+                OverlayBack { phase = HP.Decks }
+            }
             else -> HeadsResult(
                 results.toList(),
                 acc,
@@ -198,7 +208,7 @@ private fun HeadsPlay(deck: Deck, acc: Accent, onResult: (String, Boolean) -> Un
             color = Color.White,
             style = MaterialTheme.typography.titleLarge,
             fontWeight = FontWeight.Black,
-            modifier = Modifier.align(Alignment.TopStart).padding(28.dp),
+            modifier = Modifier.align(Alignment.TopStart).padding(start = 84.dp, top = 28.dp),
         )
         Text(
             "$secs",
@@ -268,4 +278,19 @@ private fun HeadsResult(results: List<Pair<String, Boolean>>, acc: Accent, onAga
             BigButton("Nochmal", acc, Modifier.weight(1f), onClick = onAgain)
         }
     }
+}
+
+/** White back arrow over the full-screen landscape game. */
+@Composable
+private fun BoxScope.OverlayBack(onBack: () -> Unit) {
+    Box(
+        Modifier
+            .align(Alignment.TopStart)
+            .padding(16.dp)
+            .size(48.dp)
+            .bouncy(onClick = onBack)
+            .clip(CircleShape)
+            .background(Color.White.copy(alpha = 0.22f)),
+        contentAlignment = Alignment.Center,
+    ) { Icon(AppIcons.Back, "Zurück", tint = Color.White) }
 }

@@ -273,10 +273,10 @@ fun Panel(content: @Composable ColumnScope.() -> Unit) {
 }
 
 @Composable
-fun Chip(text: String, selected: Boolean, acc: Accent, onClick: () -> Unit) {
+fun Chip(text: String, selected: Boolean, acc: Accent, modifier: Modifier = Modifier, onClick: () -> Unit) {
     val bg = if (selected) acc.brush else SolidColor(MaterialTheme.colorScheme.surfaceContainerHigh)
     Box(
-        Modifier
+        modifier
             .bouncy(onClick = onClick)
             .clip(RoundedCornerShape(50))
             .background(bg)

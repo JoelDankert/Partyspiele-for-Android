@@ -197,8 +197,8 @@ fun CategoryChips(items: List<Pair<String, String>>, sel: Set<String>, acc: Acce
         horizontalArrangement = Arrangement.spacedBy(8.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
-        items.forEach { (id, label) ->
-            Chip(label, id in sel, acc) { onChange(if (id in sel) sel - id else sel + id) }
+        items.forEachIndexed { i, (id, label) ->
+            Chip(label, id in sel, acc, Modifier.popIn(i * 35)) { onChange(if (id in sel) sel - id else sel + id) }
         }
     }
 }
