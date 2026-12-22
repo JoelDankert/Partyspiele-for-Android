@@ -1,8 +1,12 @@
 package de.joeld.partyspiele
 
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.StrokeJoin
+import androidx.compose.material3.LocalTextStyle
 import androidx.compose.ui.semantics.clearAndSetSemantics
-import androidx.compose.ui.graphics.drawscope.clipRect
-import androidx.compose.ui.draw.drawWithContent
 import android.os.VibrationEffect
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
@@ -97,7 +101,11 @@ fun PantomimeGame(onExit: () -> Unit) {
                         style = MaterialTheme.typography.titleMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
-                    FitText(chosen, Modifier.weight(1f).fillMaxWidth(), maxSize = 84.sp, minSize = 22.sp)
+                    Spacer(Modifier.height(12.dp))
+                    Box(Modifier.weight(1f).fillMaxWidth().playCard(acc.fill, Ink).padding(24.dp)) {
+                        FitText(chosen, Modifier.fillMaxSize(), maxSize = 84.sp, minSize = 22.sp, color = Ink)
+                    }
+                    Spacer(Modifier.height(20.dp))
                     BigButton("Weiter zum Timer", acc) { phase = PP.Timer }
                     Spacer(Modifier.height(12.dp))
                 }
@@ -265,42 +273,42 @@ private fun PanTimer(acc: Accent, onEnd: (Boolean, Long) -> Unit) {
                 Text("$secs Sekunden", color = Ink.copy(alpha = 0.8f), style = MaterialTheme.typography.titleMedium)
             }
         } else {
-            // Drawn twice and split at the fill edge: ink on the pastel, normal text colour above it.
-            listOf(true to Ink, false to MaterialTheme.colorScheme.onBackground).forEach { (onFill, color) ->
-                Box(
-                    Modifier.fillMaxSize().drawWithContent {
-                        val edge = size.height * (1f - frac)
-                        clipRect(top = if (onFill) edge else 0f, bottom = if (onFill) size.height else edge) {
-                            this@drawWithContent.drawContent()
-                        }
-                    }.then(if (onFill) Modifier else Modifier.clearAndSetSemantics { }),
-                ) {
-                    Text(
-                        "$secs",
-                        color = color,
-                        fontSize = 220.sp,
-                        fontWeight = FontWeight.Black,
-                        modifier = Modifier.align(Alignment.Center).graphicsLayer {
-                            val k = 1f + 0.45f * kick.value
-                            scaleX = k
-                            scaleY = k
-                            cameraDistance = 16f * density
-                            rotationX = flip.value
-                            rotationY = spin.value
-                            rotationZ = wobble.value
-                            translationX = wobble.value * 3f
-                        },
-                    )
-                    Text(
-                        "Tippen = erraten",
-                        color = color.copy(alpha = 0.85f),
-                        style = MaterialTheme.typography.titleMedium,
-                        fontWeight = FontWeight.Bold,
-                        modifier = Modifier.align(Alignment.BottomCenter).safeDrawingPadding().padding(bottom = 28.dp),
-                    )
-                }
-            }
+            // Same ink everywhere; the outline in the timer colour carries it over the empty part.
+            OutlinedText(
+                "$secs",
+                acc.fill,
+                28.dp,
+                TextStyle(fontSize = 220.sp, fontWeight = FontWeight.Black),
+                Modifier.align(Alignment.Center).graphicsLayer {
+                    val k = 1f + 0.45f * kick.value
+                    scaleX = k
+                    scaleY = k
+                    cameraDistance = 16f * density
+                    rotationX = flip.value
+                    rotationY = spin.value
+                    rotationZ = wobble.value
+                    translationX = wobble.value * 3f
+                },
+            )
+            OutlinedText(
+                "Tippen = erraten",
+                acc.fill,
+                10.dp,
+                MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                Modifier.align(Alignment.BottomCenter).safeDrawingPadding().padding(bottom = 28.dp),
+            )
         }
+    }
+}
+
+/** Ink text on a thick rounded outline. */
+@Composable
+private fun OutlinedText(text: String, outline: Color, width: Dp, style: TextStyle, modifier: Modifier) {
+    val stroke = with(LocalDensity.current) { Stroke(width.toPx(), join = StrokeJoin.Round) }
+    val st = LocalTextStyle.current.merge(style)
+    Box(modifier, contentAlignment = Alignment.Center) {
+        Text(text, color = outline, style = st.copy(drawStyle = stroke), modifier = Modifier.clearAndSetSemantics { })
+        Text(text, color = Ink, style = st)
     }
 }
 

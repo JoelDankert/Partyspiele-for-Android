@@ -1,5 +1,6 @@
 package de.joeld.partyspiele
 
+import androidx.compose.ui.zIndex
 import androidx.compose.ui.graphics.graphicsLayer
 import android.os.SystemClock
 import android.os.VibrationEffect
@@ -134,6 +135,7 @@ fun ImposterGame(onExit: () -> Unit) {
     if (settings) {
         SettingsSheet("Imposter", { settings = false }) {
             SwitchRow("Hinweiswort für Imposter", Prefs.impHint.value) { Prefs.impHint.set(it) }
+            SwitchRow("Kategorie anzeigen", Prefs.impShowCat.value) { Prefs.impShowCat.set(it) }
             SwitchRow("Überraschungsrunden", Prefs.impTroll.value) { Prefs.impTroll.set(it) }
             if (Prefs.impTroll.value) {
                 StepperRow("Alle sind Imposter", Prefs.trollAll.value, 0, 30, 1, { "$it %" }, compact = true) { Prefs.trollAll.set(it) }
@@ -244,7 +246,8 @@ private fun ImpReveal(r: ImpRound, idx: Int, acc: Accent, onNext: (Int) -> Unit)
             Spacer(Modifier.height(20.dp))
             FlipCard(
                 held,
-                Modifier.weight(1f).fillMaxWidth().pointerInput(Unit) {
+                // Above its siblings: the turning card swings over the button below.
+                Modifier.zIndex(1f).weight(1f).fillMaxWidth().pointerInput(Unit) {
                     detectTapGestures(onPress = {
                         held = true
                         Sfx.play(Sfx.S.FLIP)
@@ -298,8 +301,10 @@ private fun ImpReveal(r: ImpRound, idx: Int, acc: Accent, onNext: (Int) -> Unit)
                                     Text("Kein Hinweis", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 }
                             } else {
-                                Text(r.cat, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                                Spacer(Modifier.height(8.dp))
+                                if (Prefs.impShowCat.value) {
+                                    Text(r.cat, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                    Spacer(Modifier.height(8.dp))
+                                }
                                 FitText(r.word, Modifier.fillMaxWidth(), maxSize = 60.sp)
                             }
                         }

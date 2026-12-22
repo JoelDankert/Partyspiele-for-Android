@@ -179,6 +179,7 @@ object Prefs {
     val bombMin = I("bomb_min", 15)
     val bombMax = I("bomb_max", 50)
     val bombSpicy = B("bomb_spicy", false)
+    val impShowCat = B("imp_show_cat", false)
     val wbiTime = I("wbi_time", 60)
     val wbiCats = S("wbi_cats")
 
@@ -187,7 +188,7 @@ object Prefs {
         val seen = c.applicationContext.getSharedPreferences("seen", Context.MODE_PRIVATE)
         Draw.load = { seen.getStringSet(it, null).orEmpty() }
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
-        listOf(sound, vibe, impHint, wweCount, impTroll, panSpicy, wweSpicy, bombSpicy).forEach { it.load() }
+        listOf(sound, vibe, impHint, wweCount, impTroll, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
         listOf(impPlayers, impCount, panTime, panWords, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme).forEach { it.load() }
         impCats.load(Words.imposter.filter { !it.spicy }.map { it.id }.toSet(), IMP_V1)
         wbiCats.load(Words.headsUp.map { it.id }.filter { it != "spicy" }.toSet(), WBI_V1)
