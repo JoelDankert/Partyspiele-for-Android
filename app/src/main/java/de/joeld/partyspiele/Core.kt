@@ -96,29 +96,74 @@ object Draw {
  * Held upright at the forehead z≈0. Screen towards floor: z<0 → DOWN (correct).
  * Screen towards ceiling: z>0 → UP (skip). Re-arms only after returning to neutral.
  */
-class TiltDetector(
-    private val trigger: Float = 6.5f,
-    private val neutralBand: Float = 4f,
-    private val smoothing: Float = 0.35f,
-) {
-    companion object { const val NONE = 0; const val DOWN = 1; const val UP = -1 }
+class TiltDetector {
+    companion object {
+        const val NONE = 0
+        const val DOWN = 1
+        const val UP = -1
+        private const val TRIGGER = 29f // degrees relative to the resting angle
+        private const val CENTER = 16f
+    }
 
-    private var z = 0f
-    private var started = false
+    private var last = -1L
+    private var angle = 0f
+    private var rest: Float? = null
+    private var centerSince = -1L
+    private var candidate = NONE
+    private var candidateSince = 0L
     private var armed = false
-    val neutral: Boolean get() = started && abs(z) < neutralBand
+    var neutral = false
+        private set
 
-    fun feed(rawZ: Float): Int {
-        z = if (!started) { started = true; rawZ } else z + smoothing * (rawZ - z)
-        if (!armed) {
-            if (abs(z) < neutralBand) armed = true
+    // Milliseconds from the sensor clock, not the arrival time of a batch.
+    fun feed(z: Float, gravity: Float, now: Long): Int {
+        if (now <= last) return NONE
+        if (gravity !in 7.4f..12.2f || !z.isFinite()) {
+            candidate = NONE
+            centerSince = -1L
+            neutral = false
             return NONE
         }
-        return when {
-            z < -trigger -> { armed = false; DOWN }
-            z > trigger -> { armed = false; UP }
+        val raw = Math.toDegrees(kotlin.math.asin((z / gravity).coerceIn(-1f, 1f)).toDouble()).toFloat()
+        val dt = now - last
+        if (last < 0 || dt > 250) {
+            angle = raw
+            rest = null
+            armed = false
+            centerSince = -1L
+            candidate = NONE
+        } else {
+            angle += (raw - angle) * (1f - kotlin.math.exp(-dt / 30f))
+        }
+        last = now
+        val offset = angle - (rest ?: 0f)
+        neutral = abs(angle) <= 27f && abs(raw - angle) < 6f
+        if (!armed) {
+            val centered = if (rest == null) neutral else abs(offset) <= CENTER && abs(raw - angle) < 7f
+            if (!centered) centerSince = -1L
+            else if (centerSince < 0) centerSince = now
+            else if (now - centerSince >= 100) {
+                if (rest == null) rest = angle
+                armed = true
+            }
+            return NONE
+        }
+        // Follow slow posture drift, never chase a deliberate tilt.
+        if (abs(offset) < 12f && neutral) rest = rest!! + offset * (1f - kotlin.math.exp(-dt / 1300f))
+        val direction = when {
+            offset <= -TRIGGER -> DOWN
+            offset >= TRIGGER -> UP
             else -> NONE
         }
+        if (direction != candidate) {
+            candidate = direction
+            candidateSince = now
+        }
+        if (direction == NONE || now - candidateSince < 35) return NONE
+        armed = false
+        centerSince = -1L
+        candidate = NONE
+        return direction
     }
 }
 

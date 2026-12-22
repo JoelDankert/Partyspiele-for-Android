@@ -209,7 +209,9 @@ fun TiltSensor(onState: (event: Int, neutral: Boolean) -> Unit) {
         val det = TiltDetector()
         val l = object : SensorEventListener {
             override fun onSensorChanged(e: SensorEvent) {
-                val ev = det.feed(e.values[2])
+                val (x, y, z) = e.values
+                val magnitude = kotlin.math.sqrt(x * x + y * y + z * z)
+                val ev = det.feed(z, magnitude, e.timestamp / 1_000_000L)
                 cb(ev, det.neutral)
             }
             override fun onAccuracyChanged(s: Sensor?, a: Int) {}

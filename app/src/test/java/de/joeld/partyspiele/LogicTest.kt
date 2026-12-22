@@ -7,7 +7,46 @@ import org.junit.Test
 import java.io.File
 
 class TiltDetectorTest {
-    private fun run(d: TiltDetector, vararg zs: Float) = zs.map { d.feed(it) }.filter { it != TiltDetector.NONE }
+    private fun run(d: TiltDetector, vararg zs: Float) = zs.mapIndexed { i, z -> d.feed(z, 9.81f, i * 20L) }.filter { it != TiltDetector.NONE }
+
+    @Test fun moderateNodsFromAngledForeheadWorkBothWays() {
+        val d = TiltDetector()
+        val stream = FloatArray(25) { 2.5f } + FloatArray(8) { -3.8f } +
+            FloatArray(25) { 2.5f } + FloatArray(8) { 7.7f }
+        assertEquals(listOf(TiltDetector.DOWN, TiltDetector.UP), run(d, *stream))
+    }
+
+    @Test fun quickTiltCountsEvenWithoutGoingFlat() {
+        assertEquals(listOf(TiltDetector.DOWN), run(TiltDetector(), *FloatArray(15), *FloatArray(5) { -6f }))
+    }
+
+    @Test fun swingingThroughCenterDoesNotCountTwice() {
+        val stream = FloatArray(20) + FloatArray(15) { -9f } + FloatArray(20) { 9f }
+        assertEquals(listOf(TiltDetector.DOWN), run(TiltDetector(), *stream))
+    }
+
+    @Test fun sampleRateAndJoltsDoNotChangeScore() {
+        for (step in listOf(5L, 10L, 20L, 40L, 50L)) {
+            val d = TiltDetector()
+            val events = (0L..1800L step step).map { ms ->
+                val z = when (ms) {
+                    300L -> 9.8f
+                    in 400L..520L -> -13f
+                    in 700L..850L -> 6.5f
+                    in 1300L..1700L -> -7f
+                    else -> 0f
+                }
+                d.feed(z, if (z == -13f) 16f else 9.81f, ms)
+            }.filter { it != TiltDetector.NONE }
+            assertEquals("step $step", listOf(TiltDetector.UP, TiltDetector.DOWN), events)
+        }
+    }
+
+    @Test fun resumeFlatDoesNotScore() {
+        val d = TiltDetector()
+        run(d, *FloatArray(20))
+        for (ms in 1000L..1700L step 20L) assertEquals(TiltDetector.NONE, d.feed(9.8f, 9.81f, ms))
+    }
 
     @Test fun startsUnarmedUntilNeutral() {
         // Lying flat on a table (screen up) must not trigger anything.
