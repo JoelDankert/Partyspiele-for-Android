@@ -1,0 +1,24 @@
+<resources>
+    <string-array name="wolf_lines">
+        <item>Zamknijcie oczy. Wioska zasypia.</item>
+        <item>Wróżka się budzi. Dotknij gracza, aby zobaczyć jego rolę, i potwierdź.</item>
+        <item>Wróżka zasypia.</item>
+        <item>Wilkołaki się budzą. Wybierzcie po cichu ofiarę, dotknijcie jej numeru i potwierdźcie.</item>
+        <item>Wilkołaki zasypiają.</item>
+        <item>Wiedźma się budzi. Spójrz na ekran i zdecyduj, czy użyć mikstur.</item>
+        <item>Wiedźma zasypia.</item>
+        <item>Świta. Otwórzcie oczy.</item>
+        <item>Porozmawiajcie i rozpocznijcie głosowanie, gdy będziecie gotowi.</item>
+        <item>Głosujcie jednocześnie. Wpiszcie głosy i potwierdźcie.</item>
+        <item>Łowca odpada. Wybierz, kogo zabierasz ze sobą.</item>
+        <item>Koniec głosowania. Rozpocznijcie kolejną noc, gdy będziecie gotowi.</item>
+        <item>Koniec gry. Sprawdźcie wynik.</item>
+        <item>Narracja głosowa</item>
+        <item>Przekażcie telefon narratorowi. Czytaj na głos i naciskaj Dalej.</item>
+        <item>Połóżcie telefon na środku. Zapamiętajcie swoje numery.</item>
+        <item>Rozpocznij noc</item>
+        <item>Brak głosu. Czytaj na głos.</item>
+        <item>Dalej</item>
+        <item>Czytaj na głos</item>
+    </string-array>
+</resources>

@@ -1,0 +1,24 @@
+<resources>
+    <string-array name="wolf_lines">
+        <item>Fermez les yeux. Le village s’endort.</item>
+        <item>La voyante se réveille. Touche un joueur pour voir son rôle et confirme.</item>
+        <item>La voyante se rendort.</item>
+        <item>Les loups se réveillent. Choisissez une victime en silence, touchez son numéro et confirmez.</item>
+        <item>Les loups se rendorment.</item>
+        <item>La sorcière se réveille. Regarde l’écran et décide si tu utilises tes potions.</item>
+        <item>La sorcière se rendort.</item>
+        <item>Le jour se lève. Ouvrez les yeux.</item>
+        <item>Discutez puis lancez le vote quand vous êtes prêts.</item>
+        <item>Votez ensemble. Notez les voix et confirmez.</item>
+        <item>Le chasseur tombe. Choisis qui tu emportes.</item>
+        <item>Le vote est terminé. Lancez la prochaine nuit quand vous êtes prêts.</item>
+        <item>La partie est finie. Regardez le résultat.</item>
+        <item>Narration vocale</item>
+        <item>Passez le téléphone au narrateur. Lis à haute voix puis touche Suivant.</item>
+        <item>Placez le téléphone au centre. Retenez vos numéros.</item>
+        <item>Commencer la nuit</item>
+        <item>Voix indisponible. Lis à haute voix.</item>
+        <item>Suivant</item>
+        <item>Lire à haute voix</item>
+    </string-array>
+</resources>

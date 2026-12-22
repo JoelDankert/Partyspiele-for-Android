@@ -1,0 +1,24 @@
+<resources>
+    <string-array name="wolf_lines">
+        <item>Cerrad los ojos. La aldea se duerme.</item>
+        <item>La vidente despierta. Toca a un jugador para ver su rol y confirma.</item>
+        <item>La vidente se duerme.</item>
+        <item>Los lobos despiertan. Elegid en silencio una víctima, tocad su número y confirmad.</item>
+        <item>Los lobos se duermen.</item>
+        <item>La bruja despierta. Mira la pantalla y decide si usas tus pociones.</item>
+        <item>La bruja se duerme.</item>
+        <item>Amanece. Abrid los ojos.</item>
+        <item>Debatid y empezad a votar cuando queráis.</item>
+        <item>Votad a la vez. Anotad los votos y confirmad.</item>
+        <item>El cazador cae. Elige a quién te llevas contigo.</item>
+        <item>Termina la votación. Iniciad la siguiente noche cuando queráis.</item>
+        <item>Fin de la partida. Mirad el resultado.</item>
+        <item>Narración por voz</item>
+        <item>Pasad el móvil al narrador. Lee en voz alta y pulsa Siguiente.</item>
+        <item>Dejad el móvil en el centro. Recordad vuestros números.</item>
+        <item>Empezar la noche</item>
+        <item>Sin voz. Lee en voz alta.</item>
+        <item>Siguiente</item>
+        <item>Leer en voz alta</item>
+    </string-array>
+</resources>
