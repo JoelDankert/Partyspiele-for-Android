@@ -136,9 +136,9 @@ fun ImposterGame(onExit: () -> Unit) {
             }
             SwitchRow("Überraschungsrunden", Prefs.impTroll.value) { Prefs.impTroll.set(it) }
             if (Prefs.impTroll.value) {
-                StepperRow("Alle sind Imposter", Prefs.trollAll.value, 0, 30, 5, { "$it %" }, compact = true) { Prefs.trollAll.set(it) }
-                StepperRow("Kein Imposter", Prefs.trollNone.value, 0, 30, 5, { "$it %" }, compact = true) { Prefs.trollNone.set(it) }
-                StepperRow("Ein Imposter mehr", Prefs.trollExtra.value, 0, 30, 5, { "$it %" }, compact = true) { Prefs.trollExtra.set(it) }
+                StepperRow("Alle sind Imposter", Prefs.trollAll.value, 0, 30, 1, { "$it %" }, compact = true) { Prefs.trollAll.set(it) }
+                StepperRow("Kein Imposter", Prefs.trollNone.value, 0, 30, 1, { "$it %" }, compact = true) { Prefs.trollNone.set(it) }
+                StepperRow("Ein Imposter mehr", Prefs.trollExtra.value, 0, 30, 1, { "$it %" }, compact = true) { Prefs.trollExtra.set(it) }
             }
         }
     }
