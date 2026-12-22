@@ -134,13 +134,11 @@ fun ImposterGame(onExit: () -> Unit) {
             StepperRow("Diskussionstimer", Prefs.impTimer.value, 0, 10, format = { if (it == 0) "Aus" else "$it min" }) {
                 Prefs.impTimer.set(it)
             }
-            SwitchRow("Trollrunden", Prefs.impTroll.value) { Prefs.impTroll.set(it) }
+            SwitchRow("Überraschungsrunden", Prefs.impTroll.value) { Prefs.impTroll.set(it) }
             if (Prefs.impTroll.value) {
-                Panel {
-                    StepperRow("Alle sind Imposter", Prefs.trollAll.value, 0, 30, 5, { "$it %" }) { Prefs.trollAll.set(it) }
-                    StepperRow("Kein Imposter", Prefs.trollNone.value, 0, 30, 5, { "$it %" }) { Prefs.trollNone.set(it) }
-                    StepperRow("Extra-Imposter", Prefs.trollExtra.value, 0, 30, 5, { "$it %" }) { Prefs.trollExtra.set(it) }
-                }
+                StepperRow("Alle sind Imposter", Prefs.trollAll.value, 0, 30, 5, { "$it %" }, compact = true) { Prefs.trollAll.set(it) }
+                StepperRow("Kein Imposter", Prefs.trollNone.value, 0, 30, 5, { "$it %" }, compact = true) { Prefs.trollNone.set(it) }
+                StepperRow("Ein Imposter mehr", Prefs.trollExtra.value, 0, 30, 5, { "$it %" }, compact = true) { Prefs.trollExtra.set(it) }
             }
         }
     }
@@ -360,7 +358,7 @@ private fun ImpResult(r: ImpRound, acc: Accent, onAgain: () -> Unit, onSetup: ()
         Spacer(Modifier.weight(1f))
         if (r.troll != TROLL_NONE) {
             Text(
-                "TROLLRUNDE",
+                "ÜBERRASCHUNG",
                 color = Color.White,
                 fontWeight = FontWeight.Black,
                 modifier = Modifier.popIn(0).clip(RoundedCornerShape(50)).background(acc.brush)

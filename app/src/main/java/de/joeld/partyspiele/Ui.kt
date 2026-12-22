@@ -292,16 +292,22 @@ fun Chip(text: String, selected: Boolean, acc: Accent, modifier: Modifier = Modi
 }
 
 @Composable
-private fun RoundBtn(symbol: String, enabled: Boolean, onClick: () -> Unit) {
+private fun RoundBtn(symbol: String, enabled: Boolean, small: Boolean = false, onClick: () -> Unit) {
     Box(
         Modifier
-            .size(42.dp)
+            .size(if (small) 32.dp else 42.dp)
             .bouncy(enabled = enabled, onClick = onClick)
             .clip(CircleShape)
             .background(MaterialTheme.colorScheme.surfaceContainerHighest)
             .graphicsLayer { alpha = if (enabled) 1f else 0.35f },
         contentAlignment = Alignment.Center,
-    ) { Text(symbol, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold) }
+    ) {
+        Text(
+            symbol,
+            style = if (small) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge,
+            fontWeight = FontWeight.Bold,
+        )
+    }
 }
 
 @Composable
@@ -312,14 +318,23 @@ fun StepperRow(
     max: Int,
     step: Int = 1,
     format: (Int) -> String = { "$it" },
+    compact: Boolean = false,
     onChange: (Int) -> Unit,
 ) {
-    Row(Modifier.fillMaxWidth().padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text(label, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-        RoundBtn("−", value > min) { onChange((value - step).coerceAtLeast(min)) }
+    Row(
+        Modifier.fillMaxWidth().padding(vertical = if (compact) 3.dp else 10.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(
+            label,
+            style = if (compact) MaterialTheme.typography.bodyMedium else MaterialTheme.typography.bodyLarge,
+            color = if (compact) MaterialTheme.colorScheme.onSurfaceVariant else Color.Unspecified,
+            modifier = Modifier.weight(1f).padding(start = if (compact) 12.dp else 0.dp),
+        )
+        RoundBtn("−", value > min, compact) { onChange((value - step).coerceAtLeast(min)) }
         AnimatedContent(
             value,
-            modifier = Modifier.width(86.dp),
+            modifier = Modifier.width(if (compact) 60.dp else 86.dp),
             contentAlignment = Alignment.Center,
             transitionSpec = {
                 if (targetState > initialState) {
@@ -332,13 +347,13 @@ fun StepperRow(
         ) { v ->
             Text(
                 format(v),
-                style = MaterialTheme.typography.titleLarge,
+                style = if (compact) MaterialTheme.typography.titleSmall else MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
                 textAlign = TextAlign.Center,
                 modifier = Modifier.fillMaxWidth(),
             )
         }
-        RoundBtn("+", value < max) { onChange((value + step).coerceAtMost(max)) }
+        RoundBtn("+", value < max, compact) { onChange((value + step).coerceAtMost(max)) }
     }
 }
 
