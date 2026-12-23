@@ -300,7 +300,7 @@ fun WaveDial(
 
     val input = when {
         onDial != null -> Modifier.pointerInput("dial") {
-            val hub = Offset(size.width / 2f, size.height - size.width * 0.06f)
+            val hub = Offset(size.width / 2f, size.height.toFloat())
             awaitEachGesture {
                 val down = awaitFirstDown()
                 down.consume()
@@ -333,8 +333,8 @@ fun WaveDial(
         else -> Modifier
     }
 
-    Canvas(Modifier.fillMaxWidth().aspectRatio(1.75f).then(input)) {
-        val hub = Offset(size.width / 2f, size.height - size.width * 0.06f)
+    Canvas(Modifier.fillMaxWidth().aspectRatio(2f).then(input)) {
+        val hub = Offset(size.width / 2f, size.height)
         val r = size.width * 0.495f
         fun arc(color: Color, from: Float, sweep: Float) =
             drawArc(color, 180f + from, sweep, true, Offset(hub.x - r, hub.y - r), Size(2 * r, 2 * r))
@@ -374,17 +374,19 @@ fun WaveDial(
             // Slim blade: wide at the hub, pointed at the rim.
             val tip = at(angle, r * 0.93f * grow)
             val side = at(angle + 90f, 6.dp.toPx()) - hub
-            clipRect(bottom = hub.y) { drawPath(Path().apply {
+            clipRect { drawPath(Path().apply {
                 moveTo(hub.x + side.x, hub.y + side.y)
                 lineTo(tip.x, tip.y)
                 lineTo(hub.x - side.x, hub.y - side.y)
                 close()
             }, Ink) }
             val knob = at(angle, r * 0.66f * grow)
-            drawCircle(Ink, 17.dp.toPx() * grow, knob)
-            drawCircle(Accents.wave.fill, 9.dp.toPx() * grow, knob)
+            clipRect {
+                drawCircle(Ink, 17.dp.toPx() * grow, knob)
+                drawCircle(Accents.wave.fill, 9.dp.toPx() * grow, knob)
+            }
         }
-        // Half hub, flush with the straight edge.
+        // Half hub. Dial, needle and hub all stand on the bottom edge of the canvas.
         val h = size.width * 0.07f
         drawArc(Ink, 180f, 180f, true, Offset(hub.x - h, hub.y - h), Size(2 * h, 2 * h))
     }

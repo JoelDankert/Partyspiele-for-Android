@@ -157,14 +157,14 @@ fun Home(onOpen: (Screen) -> Unit) {
             IconBtn(AppIcons.Heart, tr(R.string.support), Accents.imposter.text) { onOpen(Screen.Support) }
             IconBtn(AppIcons.Tune, tr(R.string.settings)) { settings = true }
         }
-        // A hand of cards: each one covers the one before. Scrolls, and still fills tall screens.
+        // A hand of cards: each one covers the one before. Scrolls, and still fills tall screens; the last one runs off the bottom edge.
         BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
-            val peek = maxOf((maxHeight - navBottom - 20.dp) / games.size, 122.dp)
+            val peek = maxOf((maxHeight - navBottom - 24.dp) / games.size, 122.dp)
             val title = if (maxWidth < 350.dp) 29.sp else 36.sp
             Box(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
-                Spacer(Modifier.height(peek * games.size + navBottom + 20.dp))
+                Spacer(Modifier.height(peek * games.size + navBottom + 24.dp))
                 games.forEachIndexed { i, g ->
-                    GameCard(g, title, Modifier.offset(y = peek * i).height(peek + if (i == games.lastIndex) 0.dp else 28.dp)) { onOpen(g.screen) }
+                    GameCard(g, title, Modifier.offset(y = peek * i).height(peek + 28.dp + if (i == games.lastIndex) navBottom + 24.dp else 0.dp)) { onOpen(g.screen) }
                 }
             }
         }

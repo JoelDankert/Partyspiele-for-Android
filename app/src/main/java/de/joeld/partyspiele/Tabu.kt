@@ -4,6 +4,15 @@ import android.os.SystemClock
 import android.os.VibrationEffect
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.EnterExitState
+import androidx.compose.animation.SizeTransform
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.togetherWith
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.tween
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.layout.Arrangement
@@ -29,11 +38,15 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.TransformOrigin
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.zIndex
 import kotlinx.coroutines.launch
 
 /** [toString] is the word, it identifies the card in [Draw]. */
@@ -91,11 +104,14 @@ fun TabuGame(onExit: () -> Unit) {
     }
 }
 
+private val Buzzed = Color(0xFFEE7F74)
+
 @Composable
 private fun TabuPlay(acc: Accent, free: Boolean, results: List<Pair<TabuCard, TabuResult>>, onResult: (Pair<TabuCard, TabuResult>) -> Unit, onEnd: () -> Unit) {
     var card by remember { mutableStateOf(Draw.pick("tabu", Words.tabu)) }
     var finished by remember { mutableStateOf(false) }
     var last by remember { mutableStateOf(0L) }
+    var buzzed by remember { mutableStateOf<TabuCard?>(null) }
     val kick = remember { Animatable(0f) }
     val scope = rememberCoroutineScope()
     val cs = MaterialTheme.colorScheme
@@ -125,6 +141,7 @@ private fun TabuPlay(acc: Accent, free: Boolean, results: List<Pair<TabuCard, Ta
         Sfx.play(when (r) { TabuResult.RIGHT -> Sfx.S.CORRECT; TabuResult.SKIPPED -> Sfx.S.SWOOSH; TabuResult.TABOO -> Sfx.S.SKIP })
         Sfx.haptic(if (r == TabuResult.TABOO) VibrationEffect.EFFECT_HEAVY_CLICK else VibrationEffect.EFFECT_CLICK)
         onResult(card to r)
+        buzzed = if (r == TabuResult.TABOO) card else null
         card = Draw.pick("tabu", Words.tabu)
     }
 
@@ -136,7 +153,7 @@ private fun TabuPlay(acc: Accent, free: Boolean, results: List<Pair<TabuCard, Ta
                     val k = 1f + 0.25f * kick.value
                     scaleX = k
                     scaleY = k
-                    transformOrigin = androidx.compose.ui.graphics.TransformOrigin(0f, 0.5f)
+                    transformOrigin = TransformOrigin(0f, 0.5f)
                 },
                 color = if (secs <= 10) acc.text else cs.onBackground,
                 fontSize = 60.sp,
@@ -151,9 +168,33 @@ private fun TabuPlay(acc: Accent, free: Boolean, results: List<Pair<TabuCard, Ta
             )
         }
         Spacer(Modifier.height(10.dp))
-        AnimatedContent(card, Modifier.weight(1f), transitionSpec = { phaseSwap() }, label = "card") { c ->
+        AnimatedContent(
+            card,
+            Modifier.weight(1f).zIndex(1f),
+            transitionSpec = {
+                if (initialState !== buzzed) phaseSwap()
+                // The buzzed card stays on top while it drops off the screen.
+                else ((fadeIn(tween(240, 140)) + scaleIn(tween(260, 140), initialScale = 0.94f)) togetherWith fadeOut(tween(80, 440)))
+                    .apply { targetContentZIndex = -1f } using SizeTransform(clip = false)
+            },
+            label = "card",
+        ) { c ->
+            val fall by transition.animateFloat({ tween(520, easing = LinearEasing) }, label = "fall") {
+                if (it == EnterExitState.PostExit && c === buzzed) 1f else 0f
+            }
             Column(
-                Modifier.fillMaxSize().playCard(acc.fill, Ink).padding(horizontal = 24.dp, vertical = 22.dp),
+                Modifier.fillMaxSize()
+                    .graphicsLayer {
+                        // A short jolt upwards, then it tips over and falls.
+                        val jolt = (fall / 0.2f).coerceAtMost(1f)
+                        val drop = ((fall - 0.2f) / 0.8f).coerceAtLeast(0f)
+                        transformOrigin = TransformOrigin(0.15f, 0.9f)
+                        translationY = size.height * (1.5f * drop * drop - 0.03f * jolt)
+                        translationX = size.width * 0.12f * drop
+                        rotationZ = -4f * jolt + 34f * drop * drop
+                    }
+                    .bouncy(sound = false) { if (c === card) next(TabuResult.TABOO) }
+                    .playCard(lerp(acc.fill, Buzzed, (fall / 0.15f).coerceAtMost(1f)), Ink).padding(horizontal = 24.dp, vertical = 22.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
                 FitText(c.word, Modifier.fillMaxWidth().weight(1.3f), maxSize = 60.sp, minSize = 24.sp, color = Ink)

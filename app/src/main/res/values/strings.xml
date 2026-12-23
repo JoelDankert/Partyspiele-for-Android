@@ -115,7 +115,7 @@
     <string name="n_points">Punkte: %d</string>
     <string name="take_points">Punkte übernehmen</string>
     <string name="tabu_turn">Team %d erklärt</string>
-    <string name="tabu_how">Erkläre das Wort, ohne es selbst oder die fünf verbotenen Wörter zu sagen. Jemand vom anderen Team schaut mit aufs Handy.</string>
+    <string name="tabu_how">Erkläre das Wort, ohne es selbst oder die fünf verbotenen Wörter zu sagen. Jemand vom anderen Team schaut mit und tippt bei einem verbotenen Wort auf die Karte.</string>
     <string name="tabu_skips">Überspringen pro Runde</string>
     <string name="tabu_buzz">Verboten!</string>
     <string name="tabu_skip_n">Weiter (%d)</string>
@@ -149,7 +149,7 @@
     <string name="wave_free_0">Daneben!</string>
     <string name="team_mode">Team-Modus</string>
     <string name="n_guessed">Erraten: %d</string>
-    <string name="tabu_free_how">Erkläre das Wort, ohne es selbst oder die fünf verbotenen Wörter zu sagen. Danach ist der Nächste dran.</string>
+    <string name="tabu_free_how">Erkläre das Wort, ohne es selbst oder die fünf verbotenen Wörter zu sagen. Passiert es doch, tippt auf die Karte. Danach ist der Nächste dran.</string>
     <string name="pan_turn">Team %d spielt vor</string>
     <string name="pan_how">Einer spielt die Begriffe vor, sein Team rät. Jeder erratene Begriff gibt einen Punkt.</string>
     <string name="pan_how_watch">Beide Teams spielen auf Zeit. Das schnellere bekommt den Punkt.</string>
