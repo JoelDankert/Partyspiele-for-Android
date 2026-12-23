@@ -91,4 +91,34 @@ class TeamGamesTest {
         assertEquals(0f, waveAngle(-10f, 5f), 0f)
         assertEquals(180f, waveAngle(10f, 5f), 0f)
     }
+
+    @Test fun pantomimeTimerCountsTerms() {
+        val m = PanMatch()
+        m.finish(3, 5)
+        m.finish(2, 5)
+        assertEquals(listOf(3, 2), m.scores)
+        m.finish(2, 5)
+        assertNull("team 2 still has its turn", m.winner)
+        m.finish(1, 5)
+        assertEquals(0, m.winner)
+    }
+
+    @Test fun pantomimeStopwatchRewardsTheFasterTeam() {
+        val m = PanMatch()
+        m.finishWatch(12_300, 2)
+        assertEquals(12_300L, m.beat)
+        assertEquals(listOf(0, 0), m.scores)
+        assertFalse(m.fresh)
+        m.finishWatch(9_000, 2)
+        assertEquals(listOf(0, 1), m.scores)
+        assertEquals(12_300L to 9_000L, m.times)
+        m.finishWatch(8_000, 2)
+        m.finishWatch(8_000, 2)
+        assertEquals(listOf(0, 1), m.scores)
+        m.finishWatch(9_000, 2)
+        m.finishWatch(7_000, 2)
+        assertEquals(1, m.winner)
+        m.reset()
+        assertTrue(m.fresh && m.beat == null && m.times == null)
+    }
 }

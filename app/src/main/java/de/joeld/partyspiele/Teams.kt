@@ -11,8 +11,10 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -20,6 +22,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.delay
 
 /** Score of a running two-team game. */
 abstract class TeamMatch(private val start: List<Int>) {
@@ -31,6 +34,9 @@ abstract class TeamMatch(private val start: List<Int>) {
         protected set
 
     protected fun leader(): Int? = if (scores[0] == scores[1]) null else if (scores[0] > scores[1]) 0 else 1
+
+    /** Nothing played yet, so there is nothing to reset. */
+    val fresh: Boolean get() = scores == start && team == 0 && winner == null
 
     open fun reset() {
         scores = start
@@ -77,10 +83,59 @@ class WaveMatch : TeamMatch(listOf(0, 1)) {
     }
 }
 
+/** With the timer every guessed term counts; with the stopwatch the faster team of a pair of turns gets one point. */
+class PanMatch : TeamMatch(listOf(0, 0)) {
+    /** Time team 2 has to beat. */
+    var beat by mutableStateOf<Long?>(null)
+        private set
+
+    /** Both times of the last finished stopwatch pair. */
+    var times by mutableStateOf<Pair<Long, Long>?>(null)
+        private set
+
+    fun finish(points: Int, goal: Int) {
+        check(winner == null)
+        beat = null
+        times = null
+        add(team, points)
+        next(goal)
+    }
+
+    fun finishWatch(ms: Long, goal: Int) {
+        check(winner == null)
+        val first = beat
+        if (team == 0) {
+            beat = ms
+            times = null
+        } else {
+            beat = null
+            times = first?.let { it to ms }
+            if (first != null && first != ms) add(if (first < ms) 0 else 1, 1)
+        }
+        next(goal)
+    }
+
+    private fun add(to: Int, points: Int) {
+        scores = scores.mapIndexed { i, s -> if (i == to) s + points else s }
+    }
+
+    private fun next(goal: Int) {
+        if (team == 1 && scores.max() >= goal) winner = leader()
+        team = 1 - team
+    }
+
+    override fun reset() {
+        super.reset()
+        beat = null
+        times = null
+    }
+}
+
 /** Kept while the app runs, so a look at another game does not lose the score. */
 object Matches {
     val tabu = TabuMatch()
     val wave = WaveMatch()
+    val pan = PanMatch()
 }
 
 @Composable
@@ -103,6 +158,21 @@ fun ScoreBoard(match: TeamMatch, acc: Accent, active: Int?) {
     }
 }
 
+/** Asks once more, so a stray tap does not wipe the score. */
+@Composable
+private fun ResetButton(onReset: () -> Unit) {
+    var sure by remember { mutableStateOf(false) }
+    LaunchedEffect(sure) {
+        if (sure) {
+            delay(3000)
+            sure = false
+        }
+    }
+    SoftButton(tr(if (sure) R.string.reset_sure else R.string.reset_score), icon = if (sure) null else AppIcons.Refresh) {
+        if (sure) onReset() else sure = true
+    }
+}
+
 /** Between two rounds: score, whose turn it is, how it works. */
 @Composable
 fun TeamReady(match: TeamMatch, acc: Accent, turn: String, how: String, onStart: () -> Unit) {
@@ -110,6 +180,10 @@ fun TeamReady(match: TeamMatch, acc: Accent, turn: String, how: String, onStart:
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Spacer(Modifier.height(4.dp))
         ScoreBoard(match, acc, won ?: match.team)
+        if (won == null && !match.fresh) {
+            Spacer(Modifier.height(12.dp))
+            ResetButton { match.reset() }
+        }
         Spacer(Modifier.weight(1f))
         ArtImage(acc.art, acc.text, MaterialTheme.colorScheme.background, 130.dp)
         Spacer(Modifier.height(18.dp))
@@ -127,6 +201,26 @@ fun TeamReady(match: TeamMatch, acc: Accent, turn: String, how: String, onStart:
         }
         Spacer(Modifier.weight(1f))
         BigButton(tr(if (won != null) R.string.new_game else R.string.start), acc, onClick = { if (won != null) match.reset() else onStart() })
+        Spacer(Modifier.height(12.dp))
+    }
+}
+
+/** Start screen of a team game played without points. */
+@Composable
+fun FreeReady(acc: Accent, how: String, onStart: () -> Unit) {
+    Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+        Spacer(Modifier.weight(1f))
+        ArtImage(acc.art, acc.text, MaterialTheme.colorScheme.background, 170.dp)
+        Spacer(Modifier.height(20.dp))
+        Text(
+            how,
+            Modifier.padding(horizontal = 12.dp),
+            style = MaterialTheme.typography.titleLarge,
+            fontWeight = FontWeight.Bold,
+            textAlign = TextAlign.Center,
+        )
+        Spacer(Modifier.weight(1f))
+        BigButton(tr(R.string.start), acc, onClick = onStart)
         Spacer(Modifier.height(12.dp))
     }
 }

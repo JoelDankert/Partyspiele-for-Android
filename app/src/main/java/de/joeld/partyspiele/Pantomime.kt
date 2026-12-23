@@ -11,6 +11,7 @@ import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.ui.composed
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.semantics.onClick
+import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.runtime.rememberUpdatedState
 import android.os.SystemClock
@@ -51,7 +52,7 @@ import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
-private enum class PP { Word, Timer, Done }
+private enum class PP { Ready, Word, Timer, Done }
 
 private fun drawWords(): List<String> {
     val easy = if (Prefs.panSpicy.value) Words.pantomime + Words.pantomimeSpicy else Words.pantomime
@@ -67,14 +68,34 @@ private fun drawWords(): List<String> {
 @Composable
 fun PantomimeGame(onExit: () -> Unit) {
     val acc = Accents.pantomime
-    var phase by remember { mutableStateOf(PP.Word) }
+    val teams = Prefs.panTeams.value
+    val match = Matches.pan
+    var phase by remember { mutableStateOf(if (teams) PP.Ready else PP.Word) }
+    var hits by remember { mutableStateOf(emptySet<Int>()) }
     var words by remember { mutableStateOf(drawWords()) }
     var guessed by remember { mutableStateOf(false) }
     var usedMs by remember { mutableLongStateOf(0L) }
     var settings by remember { mutableStateOf(false) }
-    fun reset() {
+    fun start() {
         words = drawWords()
         phase = PP.Word
+    }
+    fun reset() {
+        if (!teams) return start()
+        // The phase guard keeps a double tap from scoring twice.
+        if (phase != PP.Done) return
+        if (Prefs.panStopwatch.value) match.finishWatch(usedMs, Prefs.panWatchGoal.value) else match.finish(hits.size, Prefs.panGoal.value)
+        phase = PP.Ready
+    }
+    fun done(g: Boolean, ms: Long) {
+        guessed = g
+        usedMs = ms
+        hits = if (g) words.indices.toSet() else emptySet()
+        phase = PP.Done
+    }
+    LaunchedEffect(teams) {
+        if (teams && phase == PP.Word) phase = PP.Ready
+        if (!teams && phase == PP.Ready) start()
     }
     val wordCount = Prefs.panWords.value
     val level = Prefs.panLevel.value
@@ -83,10 +104,32 @@ fun PantomimeGame(onExit: () -> Unit) {
         if (phase == PP.Word && drawnFor != wordCount to level) words = drawWords()
         drawnFor = wordCount to level
     }
-    BackHandler(phase != PP.Word) { if (phase == PP.Timer) phase = PP.Word else reset() }
+    BackHandler(phase != if (teams) PP.Ready else PP.Word) {
+        when (phase) {
+            PP.Timer -> phase = PP.Word
+            PP.Word -> phase = PP.Ready
+            else -> reset()
+        }
+    }
 
     AnimatedContent(phase, Modifier.fillMaxSize(), transitionSpec = { phaseSwap() }, label = "pan") { p ->
         when (p) {
+            PP.Ready -> Column(Modifier.fillMaxSize().safeDrawingPadding()) {
+                TopBar(tr(R.string.g_pantomime), onExit) { settings = true }
+                val beat = match.beat
+                val times = match.times
+                TeamReady(
+                    match,
+                    acc,
+                    tr(R.string.pan_turn, match.team + 1),
+                    when {
+                        !Prefs.panStopwatch.value -> tr(R.string.pan_how)
+                        beat != null -> tr(R.string.pan_beat, seconds(beat))
+                        times != null -> tr(R.string.pan_times, seconds(times.first), seconds(times.second))
+                        else -> tr(R.string.pan_how_watch)
+                    },
+                ) { start() }
+            }
             PP.Word -> Column(
                 Modifier.fillMaxSize().noRippleClick {
                     if (phase != PP.Word) return@noRippleClick
@@ -95,7 +138,7 @@ fun PantomimeGame(onExit: () -> Unit) {
                     phase = PP.Timer
                 }.safeDrawingPadding(),
             ) {
-                TopBar(tr(R.string.g_pantomime), onExit) { settings = true }
+                TopBar(tr(R.string.g_pantomime), { if (teams) phase = PP.Ready else onExit() }, if (teams) null else ({ settings = true }))
                 Column(Modifier.weight(1f).padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     WordCards(words, acc, Modifier.weight(1f))
                     Text(
@@ -109,27 +152,21 @@ fun PantomimeGame(onExit: () -> Unit) {
                     Spacer(Modifier.height(12.dp))
                 }
             }
-            PP.Timer -> if (Prefs.panSmall.value) PanSmall(acc, words) { g, ms ->
-                guessed = g
-                usedMs = ms
-                phase = PP.Done
-            } else if (Prefs.panStopwatch.value) PanStopwatch(acc, words) { ms ->
-                guessed = true
-                usedMs = ms
-                phase = PP.Done
-            } else PanTimer(acc, words) { g, ms ->
-                guessed = g
-                usedMs = ms
-                phase = PP.Done
-            }
+            PP.Timer -> if (Prefs.panSmall.value) PanSmall(acc, words) { g, ms -> done(g, ms) } else if (Prefs.panStopwatch.value) PanStopwatch(acc, words) { ms -> done(true, ms) } else PanTimer(acc, words) { g, ms -> done(g, ms) }
             PP.Done -> Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-                TopBar(tr(R.string.g_pantomime), onExit) { settings = true }
-                PanDone(Modifier.weight(1f), guessed, usedMs, words, acc) { reset() }
+                TopBar(tr(R.string.g_pantomime), { if (teams) reset() else onExit() }, if (teams) null else ({ settings = true }))
+                if (teams && !Prefs.panStopwatch.value) PanScore(Modifier.weight(1f), words, hits, acc, { hits = if (it in hits) hits - it else hits + it }) { reset() }
+                else PanDone(Modifier.weight(1f), guessed, usedMs, words, acc) { reset() }
             }
         }
     }
     if (settings) {
         SettingsSheet(tr(R.string.g_pantomime), { settings = false }) {
+            SwitchRow(tr(R.string.team_mode), teams) { Prefs.panTeams.set(it) }
+            if (teams) {
+                if (Prefs.panStopwatch.value) StepperRow(tr(R.string.points_to_win), Prefs.panWatchGoal.value, 1, 20) { Prefs.panWatchGoal.set(it) }
+                else StepperRow(tr(R.string.points_to_win), Prefs.panGoal.value, 5, 50, 5) { Prefs.panGoal.set(it) }
+            }
             ChoiceRow(tr(R.string.difficulty), listOf(tr(R.string.easy), tr(R.string.medium), tr(R.string.hard)), Prefs.panLevel.value) { Prefs.panLevel.set(it) }
             SwitchRow(tr(R.string.small_timer), Prefs.panSmall.value) { Prefs.panSmall.set(it) }
             SwitchRow(tr(R.string.stopwatch), Prefs.panStopwatch.value) { Prefs.panStopwatch.set(it) }
@@ -427,7 +464,7 @@ private fun PanDone(modifier: Modifier, guessed: Boolean, usedMs: Long, words: L
         )
         if (guessed) {
             Text(
-                tr(R.string.in_seconds, ((usedMs + 500) / 1000).toInt()),
+                tr(R.string.in_seconds, seconds(usedMs)),
                 style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -441,6 +478,43 @@ private fun PanDone(modifier: Modifier, guessed: Boolean, usedMs: Long, words: L
         words.forEach { FitText(it, Modifier.fillMaxWidth(), maxSize = 32.sp, weight = FontWeight.Bold) }
         Spacer(Modifier.weight(1f))
         BigButton(tr(R.string.next_round), acc, onClick = onNext)
+        Spacer(Modifier.height(12.dp))
+    }
+}
+
+/** Tenths, so two close stopwatch turns can be told apart. */
+private fun seconds(ms: Long): String = String.format(java.util.Locale.GERMANY, "%.1f", ms / 1000f)
+
+/** Team turn against the timer: tap the terms that were guessed. */
+@Composable
+private fun PanScore(modifier: Modifier, words: List<String>, hits: Set<Int>, acc: Accent, onToggle: (Int) -> Unit, onNext: () -> Unit) {
+    val cs = MaterialTheme.colorScheme
+    Column(modifier.fillMaxWidth().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+        Text(
+            "+${hits.size}",
+            Modifier.popIn(),
+            color = acc.text,
+            fontSize = 96.sp,
+            lineHeight = 98.sp,
+            fontWeight = FontWeight.Black,
+        )
+        Text(tr(R.string.pan_fix), color = cs.onSurfaceVariant, textAlign = TextAlign.Center)
+        Spacer(Modifier.height(16.dp))
+        Column(Modifier.weight(1f).fillMaxWidth()) {
+            words.forEachIndexed { i, w ->
+                if (i > 0) Spacer(Modifier.height(12.dp))
+                val on = i in hits
+                Box(
+                    Modifier.weight(1f).fillMaxWidth()
+                        .bouncy { onToggle(i) }
+                        .semantics { selected = on }
+                        .playCard(if (on) acc.fill else cs.surfaceContainerHigh, if (on) Ink else cs.onSurfaceVariant)
+                        .padding(20.dp),
+                ) { FitText(w, Modifier.fillMaxSize(), maxSize = 40.sp, minSize = 20.sp, color = if (on) Ink else cs.onSurfaceVariant) }
+            }
+        }
+        Spacer(Modifier.height(16.dp))
+        BigButton(tr(R.string.take_points), acc, onClick = onNext)
         Spacer(Modifier.height(12.dp))
     }
 }

@@ -49,6 +49,7 @@ private enum class TP { Ready, Play, Done }
 fun TabuGame(onExit: () -> Unit) {
     val acc = Accents.tabu
     val match = Matches.tabu
+    val free = Prefs.tabuFree.value
     var phase by remember { mutableStateOf(TP.Ready) }
     var results by remember { mutableStateOf(emptyList<Pair<TabuCard, TabuResult>>()) }
     var settings by remember { mutableStateOf(false) }
@@ -57,7 +58,7 @@ fun TabuGame(onExit: () -> Unit) {
             TP.Ready -> onExit()
             TP.Play -> phase = TP.Ready
             TP.Done -> {
-                match.finish(results.sumOf { it.second.points }, Prefs.tabuGoal.value)
+                if (!free) match.finish(results.sumOf { it.second.points }, Prefs.tabuGoal.value)
                 phase = TP.Ready
             }
         }
@@ -68,12 +69,15 @@ fun TabuGame(onExit: () -> Unit) {
         TopBar(tr(R.string.g_tabu), { back() }, if (phase == TP.Ready) ({ settings = true }) else null)
         AnimatedContent(phase, Modifier.weight(1f), transitionSpec = { phaseSwap() }, label = "tabu") { p ->
             when (p) {
-                TP.Ready -> TeamReady(match, acc, tr(R.string.tabu_turn, match.team + 1), tr(R.string.tabu_how)) {
+                TP.Ready -> if (free) FreeReady(acc, tr(R.string.tabu_free_how)) {
+                    results = emptyList()
+                    phase = TP.Play
+                } else TeamReady(match, acc, tr(R.string.tabu_turn, match.team + 1), tr(R.string.tabu_how)) {
                     results = emptyList()
                     phase = TP.Play
                 }
-                TP.Play -> TabuPlay(acc, results, { results = results + it }) { if (phase == TP.Play) phase = TP.Done }
-                TP.Done -> TabuDone(acc, results, { i, r -> results = results.mapIndexed { n, x -> if (n == i) x.first to r else x } }) { back() }
+                TP.Play -> TabuPlay(acc, free, results, { results = results + it }) { if (phase == TP.Play) phase = TP.Done }
+                TP.Done -> TabuDone(acc, free, results, { i, r -> results = results.mapIndexed { n, x -> if (n == i) x.first to r else x } }) { back() }
             }
         }
     }
@@ -81,13 +85,14 @@ fun TabuGame(onExit: () -> Unit) {
         SettingsSheet(tr(R.string.g_tabu), { settings = false }) {
             StepperRow(tr(R.string.round_time), Prefs.tabuTime.value, 30, 180, 15, { "$it s" }) { Prefs.tabuTime.set(it) }
             StepperRow(tr(R.string.tabu_skips), Prefs.tabuSkips.value, 0, 10) { Prefs.tabuSkips.set(it) }
-            StepperRow(tr(R.string.points_to_win), Prefs.tabuGoal.value, 5, 50, 5) { Prefs.tabuGoal.set(it) }
+            SwitchRow(tr(R.string.wave_free), Prefs.tabuFree.value) { Prefs.tabuFree.set(it) }
+            if (!Prefs.tabuFree.value) StepperRow(tr(R.string.points_to_win), Prefs.tabuGoal.value, 5, 50, 5) { Prefs.tabuGoal.set(it) }
         }
     }
 }
 
 @Composable
-private fun TabuPlay(acc: Accent, results: List<Pair<TabuCard, TabuResult>>, onResult: (Pair<TabuCard, TabuResult>) -> Unit, onEnd: () -> Unit) {
+private fun TabuPlay(acc: Accent, free: Boolean, results: List<Pair<TabuCard, TabuResult>>, onResult: (Pair<TabuCard, TabuResult>) -> Unit, onEnd: () -> Unit) {
     var card by remember { mutableStateOf(Draw.pick("tabu", Words.tabu)) }
     var finished by remember { mutableStateOf(false) }
     var last by remember { mutableStateOf(0L) }
@@ -139,7 +144,7 @@ private fun TabuPlay(acc: Accent, results: List<Pair<TabuCard, TabuResult>>, onR
                 fontWeight = FontWeight.Black,
             )
             Text(
-                tr(R.string.n_points, results.sumOf { it.second.points }),
+                if (free) tr(R.string.n_guessed, results.count { it.second == TabuResult.RIGHT }) else tr(R.string.n_points, results.sumOf { it.second.points }),
                 Modifier.padding(bottom = 8.dp),
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
@@ -174,20 +179,21 @@ private fun TabuPlay(acc: Accent, results: List<Pair<TabuCard, TabuResult>>, onR
 }
 
 @Composable
-private fun TabuDone(acc: Accent, results: List<Pair<TabuCard, TabuResult>>, onFix: (Int, TabuResult) -> Unit, onNext: () -> Unit) {
+private fun TabuDone(acc: Accent, free: Boolean, results: List<Pair<TabuCard, TabuResult>>, onFix: (Int, TabuResult) -> Unit, onNext: () -> Unit) {
     val cs = MaterialTheme.colorScheme
-    val sum = results.sumOf { it.second.points }
+    val sum = if (free) results.count { it.second == TabuResult.RIGHT } else results.sumOf { it.second.points }
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Text(tr(R.string.time_up), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-        Text(if (sum > 0) "+$sum" else "$sum", Modifier.popIn(), color = acc.text, fontSize = 96.sp, lineHeight = 98.sp, fontWeight = FontWeight.Black)
-        if (results.isNotEmpty()) Text(tr(R.string.tabu_fix), color = cs.onSurfaceVariant, textAlign = TextAlign.Center)
+        Text(if (sum > 0 && !free) "+$sum" else "$sum", Modifier.popIn(), color = acc.text, fontSize = 96.sp, lineHeight = 98.sp, fontWeight = FontWeight.Black)
+        if (free) Text(tr(if (sum == 1) R.string.one_guessed else R.string.many_guessed), color = cs.onSurfaceVariant)
+        else if (results.isNotEmpty()) Text(tr(R.string.tabu_fix), color = cs.onSurfaceVariant, textAlign = TextAlign.Center)
         Spacer(Modifier.height(12.dp))
         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             results.forEachIndexed { i, (card, r) ->
                 val right = r == TabuResult.RIGHT
                 Row(
                     Modifier.fillMaxWidth()
-                        .bouncy { onFix(i, TabuResult.entries[(r.ordinal + 1) % 3]) }
+                        .bouncy(enabled = !free) { onFix(i, TabuResult.entries[(r.ordinal + 1) % 3]) }
                         .playCard(if (right) acc.fill else cs.surfaceContainerHigh, if (right) Ink else cs.onSurfaceVariant)
                         .padding(horizontal = 22.dp, vertical = 18.dp),
                     verticalAlignment = Alignment.CenterVertically,
@@ -195,7 +201,7 @@ private fun TabuDone(acc: Accent, results: List<Pair<TabuCard, TabuResult>>, onF
                     val color = if (right) Ink else cs.onSurface
                     Text(card.word, Modifier.weight(1f), color = color, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                     Text(
-                        tr(when (r) { TabuResult.RIGHT -> R.string.tabu_right; TabuResult.SKIPPED -> R.string.was_skipped; TabuResult.TABOO -> R.string.tabu_minus }),
+                        tr(when (r) { TabuResult.RIGHT -> if (free) R.string.was_guessed else R.string.tabu_right; TabuResult.SKIPPED -> R.string.was_skipped; TabuResult.TABOO -> if (free) R.string.g_tabu else R.string.tabu_minus }),
                         color = color,
                         style = MaterialTheme.typography.bodyMedium,
                     )
@@ -203,7 +209,7 @@ private fun TabuDone(acc: Accent, results: List<Pair<TabuCard, TabuResult>>, onF
             }
         }
         Spacer(Modifier.height(12.dp))
-        BigButton(tr(R.string.take_points), acc, onClick = onNext)
+        BigButton(tr(if (free) R.string.next_round else R.string.take_points), acc, onClick = onNext)
         Spacer(Modifier.height(12.dp))
     }
 }

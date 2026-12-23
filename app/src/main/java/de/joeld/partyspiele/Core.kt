@@ -260,6 +260,11 @@ object Prefs {
     val tabuSkips = I("tabu_skips", 3)
     val tabuGoal = I("tabu_goal", 20)
     val waveGoal = I("wave_goal", 10)
+    val tabuFree = B("tabu_free", false)
+    val panTeams = B("pan_teams", true)
+    val panGoal = I("pan_goal", 10)
+    val panWatchGoal = I("pan_watch_goal", 5)
+    val waveFree = B("wave_free", false)
     val waveSide = B("wave_side", true)
     val wolfPlayers = I("wolf_players", 8)
     val wolfCount = I("wolf_count", 2)
@@ -271,8 +276,8 @@ object Prefs {
         val seen = c.applicationContext.getSharedPreferences("seen", Context.MODE_PRIVATE)
         Draw.load = { seen.getStringSet(it, null).orEmpty() }
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
-        listOf(sound, vibe, impHint, wweCount, impTroll, waveSide, panSmall, panStopwatch, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
-        listOf(impPlayers, impCount, panTime, panWords, panLevel, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme, tabuTime, tabuSkips, tabuGoal, waveGoal, wolfPlayers, wolfCount, wolfRoles).forEach { it.load() }
+        listOf(sound, vibe, impHint, wweCount, impTroll, tabuFree, panTeams, waveFree, waveSide, panSmall, panStopwatch, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
+        listOf(impPlayers, impCount, panTime, panWords, panLevel, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme, tabuTime, tabuSkips, tabuGoal, waveGoal, panGoal, panWatchGoal, wolfPlayers, wolfCount, wolfRoles).forEach { it.load() }
     }
 
     /** Needs the loaded word lists. */

@@ -37,8 +37,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.clipRect
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.input.pointer.pointerInput
@@ -85,6 +86,8 @@ private fun newTarget() = Random.nextInt(8, 173).toFloat()
 fun WaveGame(onExit: () -> Unit) {
     val acc = Accents.wave
     val match = Matches.wave
+    // Just for fun: no teams, no points, works with two players.
+    val free = Prefs.waveFree.value
     var phase by remember { mutableStateOf(WP.Ready) }
     var spectrum by remember { mutableStateOf(Words.wave.first()) }
     var target by remember { mutableStateOf(90f) }
@@ -114,7 +117,7 @@ fun WaveGame(onExit: () -> Unit) {
     }
     fun reveal(right: Boolean?) {
         sideRight = right
-        match.finish(wavePoints(dial, target), right != null && right == target > dial, Prefs.waveGoal.value)
+        if (!free) match.finish(wavePoints(dial, target), right != null && right == target > dial, Prefs.waveGoal.value)
         phase = WP.Reveal
     }
     BackHandler(phase != WP.Ready) { phase = WP.Ready }
@@ -135,16 +138,32 @@ fun WaveGame(onExit: () -> Unit) {
     Column(Modifier.fillMaxSize().safeDrawingPadding()) {
         TopBar(tr(R.string.g_wave), { if (phase == WP.Ready) onExit() else phase = WP.Ready }, if (phase == WP.Ready) ({ settings = true }) else null)
         AnimatedContent(phase == WP.Ready, Modifier.weight(1f), transitionSpec = { phaseSwap() }, label = "wave") { ready ->
-            if (ready) TeamReady(match, acc, tr(if (match.bonus) R.string.wave_again else R.string.wave_turn, match.team + 1), tr(R.string.wave_how)) { start() }
+            if (ready && free) FreeReady(acc, tr(R.string.wave_free_how)) { start() }
+            else if (ready) TeamReady(match, acc, tr(if (match.bonus) R.string.wave_again else R.string.wave_turn, match.team + 1), tr(R.string.wave_how)) { start() }
             else Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                 Column(Modifier.weight(1f), Arrangement.Center, Alignment.CenterHorizontally) {
                     AnimatedContent(if (phase == WP.Reveal && !shown) null else phase, transitionSpec = { phaseSwap() }, label = "head") { p ->
                         Column(Modifier.fillMaxWidth().height(150.dp), Arrangement.Center, Alignment.CenterHorizontally) {
                             when (p) {
                                 WP.Clue -> Head(tr(R.string.wave_clue), tr(R.string.wave_clue_how))
-                                WP.Guess -> Head(tr(R.string.team_n, roundTeam + 1), tr(R.string.wave_guess_how))
+                                WP.Guess -> Head(if (free) tr(R.string.wave_guess) else tr(R.string.team_n, roundTeam + 1), tr(R.string.wave_guess_how))
                                 WP.Side -> Head(tr(R.string.team_n, 2 - roundTeam), tr(R.string.wave_side_how))
-                                WP.Reveal -> {
+                                WP.Reveal -> if (free) {
+                                    Text(
+                                        tr(when (wavePoints(dial, target)) {
+                                            4 -> R.string.wave_free_4
+                                            3 -> R.string.wave_free_3
+                                            2 -> R.string.wave_free_2
+                                            else -> R.string.wave_free_0
+                                        }),
+                                        Modifier.popIn(),
+                                        color = acc.text,
+                                        fontSize = 60.sp,
+                                        lineHeight = 64.sp,
+                                        fontWeight = FontWeight.Black,
+                                        textAlign = TextAlign.Center,
+                                    )
+                                } else {
                                     val points = wavePoints(dial, target)
                                     Text(if (points > 0) "+$points" else "0", Modifier.popIn(), color = acc.text, fontSize = 92.sp, lineHeight = 94.sp, fontWeight = FontWeight.Black)
                                     val hit = sideRight != null && sideRight == target > dial && points != 4
@@ -182,12 +201,12 @@ fun WaveGame(onExit: () -> Unit) {
                         Spacer(Modifier.height(10.dp))
                         BigButton(tr(R.string.wave_clue_done), acc, enabled = seen && !peek) { phase = WP.Guess }
                     }
-                    WP.Guess -> BigButton(tr(R.string.wave_lock), acc) { if (Prefs.waveSide.value) phase = WP.Side else reveal(null) }
+                    WP.Guess -> BigButton(tr(R.string.wave_lock), acc) { if (Prefs.waveSide.value && !free) phase = WP.Side else reveal(null) }
                     WP.Side -> Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         BigButton(tr(R.string.wave_left), acc, Modifier.weight(1f)) { if (phase == WP.Side) reveal(false) }
                         BigButton(tr(R.string.wave_right), acc, Modifier.weight(1f)) { if (phase == WP.Side) reveal(true) }
                     }
-                    else -> BigButton(tr(R.string.next), acc, enabled = shown) { phase = WP.Ready }
+                    else -> BigButton(tr(if (free) R.string.next_round else R.string.next), acc, enabled = shown) { if (free) start() else phase = WP.Ready }
                 }
                 Spacer(Modifier.height(12.dp))
             }
@@ -195,8 +214,11 @@ fun WaveGame(onExit: () -> Unit) {
     }
     if (settings) {
         SettingsSheet(tr(R.string.g_wave), { settings = false }) {
-            StepperRow(tr(R.string.points_to_win), Prefs.waveGoal.value, 5, 30) { Prefs.waveGoal.set(it) }
-            SwitchRow(tr(R.string.wave_side_setting), Prefs.waveSide.value) { Prefs.waveSide.set(it) }
+            SwitchRow(tr(R.string.wave_free), Prefs.waveFree.value) { Prefs.waveFree.set(it) }
+            if (!Prefs.waveFree.value) {
+                StepperRow(tr(R.string.points_to_win), Prefs.waveGoal.value, 5, 30) { Prefs.waveGoal.set(it) }
+                SwitchRow(tr(R.string.wave_side_setting), Prefs.waveSide.value) { Prefs.waveSide.set(it) }
+            }
         }
     }
 }
@@ -338,11 +360,21 @@ fun WaveDial(
             style = Stroke(1.5.dp.toPx()),
         )
         if (grow > 0.01f) {
-            drawLine(Ink, hub, at(angle, r * 0.9f * grow), 7.dp.toPx(), StrokeCap.Round)
+            // Slim blade: wide at the hub, pointed at the rim.
+            val tip = at(angle, r * 0.93f * grow)
+            val side = at(angle + 90f, 6.dp.toPx()) - hub
+            clipRect(bottom = hub.y) { drawPath(Path().apply {
+                moveTo(hub.x + side.x, hub.y + side.y)
+                lineTo(tip.x, tip.y)
+                lineTo(hub.x - side.x, hub.y - side.y)
+                close()
+            }, Ink) }
             val knob = at(angle, r * 0.66f * grow)
             drawCircle(Ink, 17.dp.toPx() * grow, knob)
             drawCircle(Color(0xFFA9DDD8), 9.dp.toPx() * grow, knob)
         }
-        drawCircle(Ink, size.width * 0.055f, hub)
+        // Half hub, flush with the straight edge.
+        val h = size.width * 0.07f
+        drawArc(Ink, 180f, 180f, true, Offset(hub.x - h, hub.y - h), Size(2 * h, 2 * h))
     }
 }
