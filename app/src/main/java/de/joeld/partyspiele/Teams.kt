@@ -55,8 +55,8 @@ class TabuMatch : TeamMatch(listOf(0, 0)) {
     }
 }
 
-/** The second team starts with one point, as in the board game. */
-class WaveMatch : TeamMatch(listOf(0, 1)) {
+/** Both teams start at zero; the head start of the board game looked like a broken reset. */
+class WaveMatch : TeamMatch(listOf(0, 0)) {
     private var sudden = 0
 
     /** The same team plays again: four points and still behind. */

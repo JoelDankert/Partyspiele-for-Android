@@ -48,33 +48,28 @@ class TeamGamesTest {
 
     @Test fun waveSidePointAndCatchUp() {
         val m = WaveMatch()
-        assertEquals(listOf(0, 1), m.scores)
-        m.finish(3, true, 10)
-        assertEquals(listOf(3, 2), m.scores)
-        m.finish(0, true, 10)
-        assertEquals(listOf(4, 2), m.scores)
-        m.finish(3, false, 10)
-        m.finish(4, true, 10) // bullseye: no side point, still behind, plays again
-        assertEquals(listOf(7, 6), m.scores)
+        assertEquals(listOf(0, 0), m.scores)
+        m.finish(3, true, 9)
+        assertEquals(listOf(3, 1), m.scores)
+        m.finish(0, true, 9)
+        assertEquals(listOf(4, 1), m.scores)
+        m.finish(3, false, 9)
+        m.finish(4, true, 9) // bullseye: no side point, still behind, plays again
+        assertEquals(listOf(7, 5), m.scores)
         assertTrue(m.bonus)
         assertEquals(1, m.team)
-        m.finish(4, false, 10)
+        m.finish(4, false, 9)
         assertEquals(1, m.winner)
+        m.reset()
+        assertEquals(listOf(0, 0), m.scores)
+        assertTrue(m.fresh)
     }
 
     @Test fun waveDrawGoesToSuddenDeath() {
         val m = WaveMatch()
-        m.finish(4, false, 5) // 4:1
-        m.finish(4, false, 5) // 4:5
-        assertEquals(1, m.winner)
-        m.reset()
-        m.finish(4, false, 5) // 4:1
-        m.finish(3, true, 5) // 5:4
-        assertEquals(0, m.winner)
-        m.reset()
-        m.finish(2, false, 5) // 2:1
-        m.finish(3, true, 5) // 3:4
-        m.finish(2, true, 5) // 5:5
+        m.finish(2, false, 5) // 2:0
+        m.finish(4, false, 5) // 2:4
+        m.finish(3, true, 5) // 5:5
         assertNull(m.winner)
         m.finish(3, false, 5) // 5:8, team 1 still has its turn
         assertNull(m.winner)
