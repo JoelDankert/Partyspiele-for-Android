@@ -139,7 +139,7 @@ fun WaveGame(onExit: () -> Unit) {
         TopBar(tr(R.string.g_wave), { if (phase == WP.Ready) onExit() else phase = WP.Ready }, if (phase == WP.Ready) ({ settings = true }) else null)
         AnimatedContent(phase == WP.Ready, Modifier.weight(1f), transitionSpec = { phaseSwap() }, label = "wave") { ready ->
             if (ready && free) FreeReady(acc, tr(R.string.wave_free_how)) { start() }
-            else if (ready) TeamReady(match, acc, tr(if (match.bonus) R.string.wave_again else R.string.wave_turn, match.team + 1), tr(R.string.wave_how)) { start() }
+            else if (ready) TeamReady(match, acc, tr(if (match.bonus) R.string.wave_again else R.string.wave_turn, match.team + 1), tr(R.string.wave_how) + if (match.fresh && match.scores[1] == 1) "\n\n" + tr(R.string.wave_head_why) else "") { start() }
             else Column(Modifier.fillMaxSize().padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                 Column(Modifier.weight(1f), Arrangement.Center, Alignment.CenterHorizontally) {
                     AnimatedContent(if (phase == WP.Reveal && !shown) null else phase, transitionSpec = { phaseSwap() }, label = "head") { p ->
@@ -217,6 +217,10 @@ fun WaveGame(onExit: () -> Unit) {
             SwitchRow(tr(R.string.wave_free), Prefs.waveFree.value) { Prefs.waveFree.set(it) }
             if (!Prefs.waveFree.value) {
                 StepperRow(tr(R.string.points_to_win), Prefs.waveGoal.value, 5, 30) { Prefs.waveGoal.set(it) }
+                SwitchRow(tr(R.string.wave_head), Prefs.waveHead.value) {
+                    Prefs.waveHead.set(it)
+                    match.headStart(it)
+                }
                 SwitchRow(tr(R.string.wave_side_setting), Prefs.waveSide.value) { Prefs.waveSide.set(it) }
             }
         }

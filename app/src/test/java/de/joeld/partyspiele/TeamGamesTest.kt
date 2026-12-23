@@ -65,6 +65,20 @@ class TeamGamesTest {
         assertTrue(m.fresh)
     }
 
+    @Test fun waveHeadStart() {
+        val m = WaveMatch(true)
+        assertEquals(listOf(0, 1), m.scores)
+        assertTrue(m.fresh)
+        m.headStart(false)
+        assertEquals(listOf(0, 0), m.scores)
+        m.finish(3, false, 9)
+        m.headStart(true)
+        assertEquals("running game keeps its score", listOf(3, 0), m.scores)
+        m.reset()
+        assertEquals(listOf(0, 1), m.scores)
+        assertTrue(m.fresh)
+    }
+
     @Test fun waveDrawGoesToSuddenDeath() {
         val m = WaveMatch()
         m.finish(2, false, 5) // 2:0

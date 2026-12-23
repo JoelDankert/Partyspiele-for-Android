@@ -25,8 +25,9 @@ import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
 
 /** Score of a running two-team game. */
-abstract class TeamMatch(private val start: List<Int>) {
-    var scores by mutableStateOf(start)
+abstract class TeamMatch(first: List<Int>) {
+    protected var start by mutableStateOf(first)
+    var scores by mutableStateOf(first)
         protected set
     var team by mutableStateOf(0)
         protected set
@@ -55,8 +56,15 @@ class TabuMatch : TeamMatch(listOf(0, 0)) {
     }
 }
 
-/** Both teams start at zero; the head start of the board game looked like a broken reset. */
-class WaveMatch : TeamMatch(listOf(0, 0)) {
+/** With [head] the second team starts with one point, as in the board game. */
+class WaveMatch(head: Boolean = false) : TeamMatch(listOf(0, if (head) 1 else 0)) {
+    /** A running game keeps its score; the change then counts from the next reset. */
+    fun headStart(on: Boolean) {
+        val untouched = fresh
+        start = listOf(0, if (on) 1 else 0)
+        if (untouched) reset()
+    }
+
     private var sudden = 0
 
     /** The same team plays again: four points and still behind. */
@@ -134,7 +142,7 @@ class PanMatch : TeamMatch(listOf(0, 0)) {
 /** Kept while the app runs, so a look at another game does not lose the score. */
 object Matches {
     val tabu = TabuMatch()
-    val wave = WaveMatch()
+    val wave = WaveMatch(Prefs.waveHead.value)
     val pan = PanMatch()
 }
 

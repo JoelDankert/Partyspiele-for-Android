@@ -156,4 +156,6 @@
     <string name="pan_beat">Zu schlagen: %s Sekunden</string>
     <string name="pan_times">Team 1: %1$s s\nTeam 2: %2$s s</string>
     <string name="pan_fix">Tippe an, was erraten wurde.</string>
+    <string name="wave_head">Team 2 startet mit 1 Punkt</string>
+    <string name="wave_head_why">Team 2 startet mit 1 Punkt, weil Team 1 anfängt.</string>
 </resources>
