@@ -16,8 +16,8 @@ android {
         applicationId = "de.joeld.partyspiele"
         minSdk = 29
         targetSdk = 36
-        versionCode = 43
-        versionName = "2.26"
+        versionCode = 44
+        versionName = "2.27"
     }
     signingConfigs {
         create("release") {
@@ -37,7 +37,7 @@ android {
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
-    // "fdroid" leaves out the optional 18+ lists; everything else is identical.
+    // "fdroid" leaves out the optional 18+ lists and has a CC0 narrator voice; the code is identical.
     flavorDimensions += "content"
     productFlavors {
         create("full") { dimension = "content" }

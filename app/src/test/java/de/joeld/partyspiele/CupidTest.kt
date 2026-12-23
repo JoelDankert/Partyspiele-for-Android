@@ -38,7 +38,7 @@ class CupidTest {
         assertEquals(listOf(4, 7, 101, 10), cues(WOLVES, WolfPhase.HUNTER, listOf(0)))
         assertEquals(listOf(208), cues(WolfPhase.HUNTER, DAWN, listOf(7)))
         for (n in listOf(NOBODY_DIED) + (1..20).flatMap { listOf(DIED_NIGHT + it, DIED_ALSO + it) })
-            assertTrue("$n", java.io.File("src/main/assets/de/narrator/$n.ogg").length() > 5000)
+            for (f in listOf("full", "fdroid")) assertTrue("$f $n", java.io.File("src/$f/assets/de/narrator/$n.ogg").length() > 5000)
     }
 
     @Test fun loversAreTappedThenWakeWhileCupidSleeps() {
@@ -46,6 +46,9 @@ class CupidTest {
         assertEquals(listOf(30, 21, 22, 31), cues(MATCH, PAIR))
         assertEquals(listOf(1), cues(PAIR, WolfPhase.SEER))
         assertEquals(listOf(3), cues(PAIR, WOLVES))
-        for (cue in cues(MATCH, PAIR)) assertTrue(java.io.File("src/main/assets/de/narrator/$cue.ogg").isFile)
+        for (cue in cues(MATCH, PAIR)) for (f in listOf("full", "fdroid")) assertTrue(java.io.File("src/$f/assets/de/narrator/$cue.ogg").isFile)
+        // Both flavors speak exactly the same lines.
+        val clips = listOf("full", "fdroid").map { java.io.File("src/$it/assets/de/narrator").list()!!.toSet() }
+        assertEquals(clips[0], clips[1])
     }
 }

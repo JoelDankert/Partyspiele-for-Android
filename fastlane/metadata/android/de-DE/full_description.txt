@@ -1,9 +1,12 @@
-Partyspiele bringt fünf Spiele auf ein Handy. Niemand sonst muss etwas installieren, ihr gebt das Handy einfach weiter. App und Begriffe gibt es auf Deutsch, Englisch, Spanisch, Französisch, Italienisch, Polnisch und brasilianischem Portugiesisch.
+Partyspiele bringt acht Spiele auf ein Handy. Niemand sonst muss etwas installieren, ihr gebt das Handy einfach weiter. App und Begriffe sind auf Deutsch.
 
-* Imposter: Alle sehen das Wort, nur der Imposter nicht und muss bluffen. Mit Hinweiswort, mehreren Impostern und Überraschungsrunden, alles einstellbar.
-* Pantomime: Begriff aussuchen, vormachen und schneller sein als der Timer.
-* Wer würde eher: Fragen für die Runde, auf Wunsch mit 3-2-1-Countdown.
+* Imposter: Alle sehen das Wort, nur der Imposter nicht und muss bluffen. Mit Hinweiswort, mehreren Impostern und Überraschungsrunden.
+* Werwolf: Das Handy verteilt die Rollen und führt durch die Nacht, mit Erzählerstimme oder zum Vorlesen.
+* Pantomime: Begriffe vormachen, in Teams oder einfach so, mit Timer oder Stoppuhr.
+* Wortverbot: Ein Wort erklären, ohne die fünf verbotenen Wörter zu sagen.
 * Wer bin ich: Handy an die Stirn, nach unten kippen für richtig, nach oben für weiter.
+* Wer würde eher: Fragen für die Runde, auf Wunsch mit 3-2-1-Countdown.
+* Wellenlänge: Einen Hinweis geben und den Zeiger auf der Skala an die richtige Stelle drehen.
 * Bombe: Etwas zur Kategorie nennen und das Handy weitergeben, bevor es knallt.
 
 Tausende Begriffe in wählbaren Kategorien. Begriffe wiederholen sich erst, wenn alle dran waren, auch nach einem Neustart.
