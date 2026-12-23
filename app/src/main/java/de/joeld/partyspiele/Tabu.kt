@@ -54,7 +54,8 @@ class TabuCard(val word: String, val taboo: List<String>) {
     override fun toString() = word
 }
 
-enum class TabuResult(val points: Int) { RIGHT(1), SKIPPED(0), TABOO(-1) }
+/** [MISSED] is the card that was still open when the time ran out. */
+enum class TabuResult(val points: Int) { RIGHT(1), SKIPPED(0), TABOO(-1), MISSED(0) }
 
 private enum class TP { Ready, Play, Done }
 
@@ -126,6 +127,7 @@ private fun TabuPlay(acc: Accent, free: Boolean, results: List<Pair<TabuCard, Ta
         }
     }) {
         finished = true
+        onResult(card to TabuResult.MISSED)
         Sfx.play(Sfx.S.END)
         Sfx.long()
         onEnd()
@@ -138,7 +140,7 @@ private fun TabuPlay(acc: Accent, free: Boolean, results: List<Pair<TabuCard, Ta
         // A double tap must not judge the next card as well.
         if (finished || now - last < 400) return
         last = now
-        Sfx.play(when (r) { TabuResult.RIGHT -> Sfx.S.CORRECT; TabuResult.SKIPPED -> Sfx.S.SWOOSH; TabuResult.TABOO -> Sfx.S.SKIP })
+        Sfx.play(when (r) { TabuResult.RIGHT -> Sfx.S.CORRECT; TabuResult.SKIPPED -> Sfx.S.SWOOSH; else -> Sfx.S.SKIP })
         Sfx.haptic(if (r == TabuResult.TABOO) VibrationEffect.EFFECT_HEAVY_CLICK else VibrationEffect.EFFECT_CLICK)
         onResult(card to r)
         buzzed = if (r == TabuResult.TABOO) card else null
@@ -234,7 +236,7 @@ private fun TabuDone(acc: Accent, free: Boolean, results: List<Pair<TabuCard, Ta
                 val right = r == TabuResult.RIGHT
                 Row(
                     Modifier.fillMaxWidth()
-                        .bouncy(enabled = !free) { onFix(i, TabuResult.entries[(r.ordinal + 1) % 3]) }
+                        .bouncy(enabled = !free) { onFix(i, TabuResult.entries[(r.ordinal + 1) % TabuResult.entries.size]) }
                         .playCard(if (right) acc.fill else cs.surfaceContainerHigh, if (right) Ink else cs.onSurfaceVariant)
                         .padding(horizontal = 22.dp, vertical = 18.dp),
                     verticalAlignment = Alignment.CenterVertically,
@@ -242,7 +244,7 @@ private fun TabuDone(acc: Accent, free: Boolean, results: List<Pair<TabuCard, Ta
                     val color = if (right) Ink else cs.onSurface
                     Text(card.word, Modifier.weight(1f), color = color, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                     Text(
-                        tr(when (r) { TabuResult.RIGHT -> if (free) R.string.was_guessed else R.string.tabu_right; TabuResult.SKIPPED -> R.string.was_skipped; TabuResult.TABOO -> if (free) R.string.g_tabu else R.string.tabu_minus }),
+                        tr(when (r) { TabuResult.RIGHT -> if (free) R.string.was_guessed else R.string.tabu_right; TabuResult.SKIPPED -> R.string.was_skipped; TabuResult.MISSED -> R.string.was_missed; TabuResult.TABOO -> if (free) R.string.g_tabu else R.string.tabu_minus }),
                         color = color,
                         style = MaterialTheme.typography.bodyMedium,
                     )

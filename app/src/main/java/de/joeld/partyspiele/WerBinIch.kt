@@ -172,6 +172,8 @@ private fun HeadsPlay(deck: Deck, acc: Accent, onResult: (String, Boolean) -> Un
         }
     }) {
         over = true
+        // The open word counts as not guessed; during the flash it has already been judged.
+        if (flash == 0) onResult(word, false)
         Sfx.play(Sfx.S.END)
         Sfx.long()
         onEnd()
@@ -277,7 +279,7 @@ private fun HeadsResult(results: List<Pair<String, Boolean>>, acc: Accent, onAga
                     ) {
                         Icon(
                             if (ok) AppIcons.Check else AppIcons.Close,
-                            if (ok) tr(R.string.was_guessed) else tr(R.string.was_skipped),
+                            if (ok) tr(R.string.was_guessed) else tr(R.string.was_missed),
                             tint = Ink,
                             modifier = Modifier.size(18.dp),
                         )
