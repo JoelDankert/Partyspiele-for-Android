@@ -219,14 +219,14 @@ class Accent(val fill: Color, val deep: Color, val art: Art) {
 }
 
 object Accents {
-    val imposter = Accent(Color(0xFFF5B8B1), Color(0xFFA63C35), Art.Imposter)
-    val pantomime = Accent(Color(0xFFF7DE9E), Color(0xFF7D5A0A), Art.Pantomime)
-    val wwe = Accent(Color(0xFFB5D4EE), Color(0xFF2B5F8C), Art.WerWuerde)
-    val wbi = Accent(Color(0xFFBDDFC0), Color(0xFF2E6A45), Art.WerBinIch)
-    val wolf = Accent(Color(0xFFC6CBDA), Color(0xFF3F4A68), Art.Wolf)
-    val tabu = Accent(Color(0xFFF8CBA2), Color(0xFF8E4A14), Art.Tabu)
-    val wave = Accent(Color(0xFFA9DDD8), Color(0xFF1F6864), Art.Wave)
-    val bombe = Accent(Color(0xFFD2C4EC), Color(0xFF5C4692), Art.Bombe)
+    val imposter = Accent(Color(0xFFF3A59D), Color(0xFF9E352E), Art.Imposter)
+    val pantomime = Accent(Color(0xFFF9E28C), Color(0xFF75570A), Art.Pantomime)
+    val wwe = Accent(Color(0xFFF8BFDA), Color(0xFF96376F), Art.WerWuerde)
+    val wbi = Accent(Color(0xFFB4DC9C), Color(0xFF3A6826), Art.WerBinIch)
+    val wolf = Accent(Color(0xFF9AC2EE), Color(0xFF2A5688), Art.Wolf)
+    val tabu = Accent(Color(0xFFC9AEF0), Color(0xFF5F4196), Art.Tabu)
+    val wave = Accent(Color(0xFF8FD8D0), Color(0xFF1A655F), Art.Wave)
+    val bombe = Accent(Color(0xFFF8B97E), Color(0xFF8A4712), Art.Bombe)
 }
 
 object AppIcons {

@@ -375,7 +375,7 @@ fun WaveDial(
             }, Ink) }
             val knob = at(angle, r * 0.66f * grow)
             drawCircle(Ink, 17.dp.toPx() * grow, knob)
-            drawCircle(Color(0xFFA9DDD8), 9.dp.toPx() * grow, knob)
+            drawCircle(Accents.wave.fill, 9.dp.toPx() * grow, knob)
         }
         // Half hub, flush with the straight edge.
         val h = size.width * 0.07f

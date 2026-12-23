@@ -127,14 +127,15 @@ private class GameInfo(val screen: Screen, val name: String, val tag: String, va
 fun Home(onOpen: (Screen) -> Unit) {
     var settings by remember { mutableStateOf(false) }
     val games = listOf(
+        // Secret roles, then guessing, then quick rounds. Neighbours always contrast in colour.
         GameInfo(Screen.Imposter, tr(R.string.g_imposter), tr(R.string.tag_imposter), Accents.imposter),
+        GameInfo(Screen.Werwolf, tr(R.string.wolf_title), tr(R.string.wolf_tagline), Accents.wolf),
         GameInfo(Screen.Pantomime, tr(R.string.g_pantomime), tr(R.string.tag_pantomime), Accents.pantomime),
-        GameInfo(Screen.WerWuerde, tr(R.string.g_wwe), tr(R.string.tag_wwe), Accents.wwe),
         GameInfo(Screen.Tabu, tr(R.string.g_tabu), tr(R.string.tag_tabu), Accents.tabu),
         GameInfo(Screen.WerBinIch, tr(R.string.g_wbi), tr(R.string.tag_wbi), Accents.wbi),
-        GameInfo(Screen.Bombe, tr(R.string.g_bomb), tr(R.string.tag_bomb), Accents.bombe),
+        GameInfo(Screen.WerWuerde, tr(R.string.g_wwe), tr(R.string.tag_wwe), Accents.wwe),
         GameInfo(Screen.Wellenlaenge, tr(R.string.g_wave), tr(R.string.tag_wave), Accents.wave),
-        GameInfo(Screen.Werwolf, tr(R.string.wolf_title), tr(R.string.wolf_tagline), Accents.wolf),
+        GameInfo(Screen.Bombe, tr(R.string.g_bomb), tr(R.string.tag_bomb), Accents.bombe),
     )
     val safe = WindowInsets.safeDrawing
     val navBottom = safe.asPaddingValues().calculateBottomPadding()
