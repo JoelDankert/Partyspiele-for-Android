@@ -73,6 +73,9 @@
     <string name="countdown321">3-2-1-Countdown</string>
     <string name="round_time">Rundenzeit</string>
     <string name="go">Los!</string>
+    <string name="controls">Steuerung</string>
+    <string name="controls_tilt">Kippen</string>
+    <string name="controls_tap">Tippen</string>
     <string name="to_forehead">An die Stirn halten</string>
     <string name="right">Richtig!</string>
     <string name="skip">Weiter</string>

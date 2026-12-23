@@ -259,6 +259,8 @@ object Prefs {
     val bombSpicy = B("bomb_spicy", false)
     val impShowCat = B("imp_show_cat", false)
     val wbiTime = I("wbi_time", 60)
+    /** Tap the screen halves instead of tilting the phone. */
+    val wbiTouch = B("wbi_touch", false)
     val wbiCats = S("wbi_cats")
     val tabuTime = I("tabu_time", 60)
     val tabuSkips = I("tabu_skips", 3)
@@ -282,7 +284,7 @@ object Prefs {
         val seen = c.applicationContext.getSharedPreferences("seen", Context.MODE_PRIVATE)
         Draw.load = { seen.getStringSet(it, null).orEmpty() }
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
-        listOf(sound, vibe, impHint, wweCount, impTroll, tabuFree, panTeams, waveSpicy, waveFree, waveHead, waveSide, panSmall, panStopwatch, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
+        listOf(sound, vibe, wbiTouch, impHint, wweCount, impTroll, tabuFree, panTeams, waveSpicy, waveFree, waveHead, waveSide, panSmall, panStopwatch, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
         listOf(impPlayers, impCount, panTime, panWords, panLevel, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme, tabuTime, tabuSkips, tabuGoal, waveGoal, panGoal, panWatchGoal, wolfPlayers, wolfCount, wolfRoles).forEach { it.load() }
     }
 

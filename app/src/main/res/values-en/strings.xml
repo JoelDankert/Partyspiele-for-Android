@@ -72,6 +72,9 @@
     <string name="countdown321">3-2-1 countdown</string>
     <string name="round_time">Time per round</string>
     <string name="go">Go!</string>
+    <string name="controls">Controls</string>
+    <string name="controls_tilt">Tilt</string>
+    <string name="controls_tap">Tap</string>
     <string name="to_forehead">Hold it to your forehead</string>
     <string name="right">Correct!</string>
     <string name="skip">Skip</string>

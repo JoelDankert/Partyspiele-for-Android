@@ -1,0 +1,1 @@
+Who Am I?: new tap controls in the settings as an alternative to tilting. Tap right for guessed, left to skip.

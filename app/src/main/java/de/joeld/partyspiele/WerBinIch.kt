@@ -24,14 +24,19 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.displayCutout
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
@@ -54,8 +59,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
@@ -109,6 +117,7 @@ fun WerBinIchGame(onExit: () -> Unit) {
     }
     if (settings) {
         SettingsSheet(tr(R.string.g_wbi), { settings = false }) {
+            ChoiceRow(tr(R.string.controls), listOf(tr(R.string.controls_tilt), tr(R.string.controls_tap)), if (Prefs.wbiTouch.value) 1 else 0) { Prefs.wbiTouch.set(it == 1) }
             StepperRow(tr(R.string.round_time), Prefs.wbiTime.value, 30, 180, 15, { "$it s" }) { Prefs.wbiTime.set(it) }
         }
     }
@@ -131,9 +140,11 @@ private fun WbiSetup(acc: Accent, onStart: () -> Unit) {
 
 @Composable
 private fun HeadsReady(acc: Accent, onGo: () -> Unit) {
-    var counting by remember { mutableStateOf(false) }
+    // Touch controls need no forehead position, so the countdown starts right away.
+    val touch = Prefs.wbiTouch.value
+    var counting by remember { mutableStateOf(touch) }
     var since by remember { mutableLongStateOf(0L) }
-    TiltSensor { _, neutral ->
+    if (!touch) TiltSensor { _, neutral ->
         if (!counting) {
             if (neutral) {
                 val now = SystemClock.elapsedRealtime()
@@ -159,6 +170,7 @@ private fun HeadsReady(acc: Accent, onGo: () -> Unit) {
 @Composable
 private fun HeadsPlay(deck: Deck, acc: Accent, onResult: (String, Boolean) -> Unit, onEnd: () -> Unit) {
     val total = Prefs.wbiTime.value * 1000L
+    val touch = Prefs.wbiTouch.value
     val key = "wbi_${deck.id}"
     var word by remember { mutableStateOf(Draw.pick(key, deck.words)) }
     var flash by remember { mutableIntStateOf(0) }
@@ -178,9 +190,8 @@ private fun HeadsPlay(deck: Deck, acc: Accent, onResult: (String, Boolean) -> Un
         Sfx.long()
         onEnd()
     }
-    TiltSensor { ev, _ ->
-        if (ev != TiltDetector.NONE && flash == 0 && !over) {
-            val ok = ev == TiltDetector.DOWN
+    fun judge(ok: Boolean) {
+        if (flash == 0 && !over) {
             onResult(word, ok)
             if (ok) score++
             flash = if (ok) 1 else -1
@@ -193,6 +204,7 @@ private fun HeadsPlay(deck: Deck, acc: Accent, onResult: (String, Boolean) -> Un
             }
         }
     }
+    if (!touch) TiltSensor { ev, _ -> if (ev != TiltDetector.NONE) judge(ev == TiltDetector.DOWN) }
     val overlay by animateColorAsState(
         when (flash) {
             1 -> Green
@@ -229,13 +241,27 @@ private fun HeadsPlay(deck: Deck, acc: Accent, onResult: (String, Boolean) -> Un
         )
         AnimatedContent(
             shown,
-            Modifier.fillMaxSize().padding(horizontal = 48.dp, vertical = 76.dp),
+            Modifier.fillMaxSize().padding(horizontal = if (touch) 96.dp else 48.dp, vertical = 76.dp),
             transitionSpec = { (scaleIn(spring(0.5f, 500f), initialScale = 0.6f) + fadeIn()) togetherWith fadeOut(tween(80)) },
             label = "word",
         ) { s ->
             FitText(s, Modifier.fillMaxSize(), maxSize = 120.sp, minSize = 24.sp, color = Ink)
         }
+        if (touch) Row(Modifier.fillMaxSize()) {
+            TapHalf(AppIcons.Close, tr(R.string.skip), Alignment.CenterStart) { judge(false) }
+            TapHalf(AppIcons.Check, tr(R.string.right), Alignment.CenterEnd) { judge(true) }
+        }
     }
+}
+
+/** Half of the screen as an invisible button, with only a small symbol at its outer edge. */
+@Composable
+private fun RowScope.TapHalf(icon: ImageVector, label: String, side: Alignment, onTap: () -> Unit) {
+    Box(
+        Modifier.weight(1f).fillMaxHeight().semantics { contentDescription = label }.noRippleClick(onTap)
+            .windowInsetsPadding(WindowInsets.displayCutout).padding(horizontal = 28.dp),
+        contentAlignment = side,
+    ) { Icon(icon, null, tint = Ink, modifier = Modifier.size(36.dp)) }
 }
 
 @Composable
