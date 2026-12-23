@@ -107,8 +107,8 @@
     <string name="tap_guessed_small">Tippen = erraten</string>
     <string name="g_tabu">Wortverbot</string>
     <string name="tag_tabu">Sag das bloß nicht.</string>
-    <string name="g_wave">Wellenlänge</string>
-    <string name="tag_wave">Denkt ihr gleich?</string>
+    <string name="g_wave">Skalenfunk</string>
+    <string name="tag_wave">Wo auf der Skala?</string>
     <string name="team_n">Team %d</string>
     <string name="team_wins">Team %d gewinnt!</string>
     <string name="new_game">Neues Spiel</string>

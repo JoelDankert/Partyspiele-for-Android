@@ -8,7 +8,7 @@
     <string name="tag_imposter">Someone is bluffing.</string>
     <string name="tag_pantomime">Not a single word.</string>
     <string name="tag_wwe">Everyone points.</string>
-    <string name="tag_wbi">Hold the phone to your forehead.</string>
+    <string name="tag_wbi">Phone on your forehead.</string>
     <string name="tag_bomb">Pass it on!</string>
     <string name="settings">Settings</string>
     <string name="back">Back</string>
@@ -106,8 +106,8 @@
     <string name="tap_guessed_small">Tap if guessed</string>
     <string name="g_tabu">Forbidden Words</string>
     <string name="tag_tabu">Whatever you do, don\'t say it.</string>
-    <string name="g_wave">Wavelength</string>
-    <string name="tag_wave">Are you on the same wavelength?</string>
+    <string name="g_wave">Dial In</string>
+    <string name="tag_wave">Where on the scale?</string>
     <string name="team_n">Team %d</string>
     <string name="team_wins">Team %d wins!</string>
     <string name="new_game">New game</string>

@@ -23,5 +23,7 @@ class FlavorParityTest {
         assertEquals("Traitor", title("values-en", "g_imposter"))
         assertEquals("Wortverbot", title("values", "g_tabu"))
         assertEquals("Forbidden Words", title("values-en", "g_tabu"))
+        assertEquals("Skalenfunk", title("values", "g_wave"))
+        assertEquals("Dial In", title("values-en", "g_wave"))
     }
 }

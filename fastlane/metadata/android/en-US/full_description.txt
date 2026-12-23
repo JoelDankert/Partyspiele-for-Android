@@ -6,7 +6,7 @@ Partyspiele puts eight party games on one phone. Nobody else needs to install an
 * Forbidden Words: explain a word without saying any of the five forbidden ones.
 * Who Am I?: hold the phone to your forehead, tilt it down for correct and up to skip.
 * Most Likely To: questions for the group with an optional 3-2-1 countdown.
-* Wavelength: give one clue and turn the needle to the right spot on the scale.
+* Dial In: give one clue and turn the needle to the right spot on the scale.
 * Bomb: name something that fits the category and pass the phone on before it blows up.
 
 Thousands of words in selectable categories. Terms do not repeat until all of them have been used, even after a restart.

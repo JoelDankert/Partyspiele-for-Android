@@ -6,7 +6,7 @@ Partyspiele bringt acht Spiele auf ein Handy. Niemand sonst muss etwas installie
 * Wortverbot: Ein Wort erklären, ohne die fünf verbotenen Wörter zu sagen.
 * Wer bin ich: Handy an die Stirn, nach unten kippen für richtig, nach oben für weiter.
 * Wer würde eher: Fragen für die Runde, auf Wunsch mit 3-2-1-Countdown.
-* Wellenlänge: Einen Hinweis geben und den Zeiger auf der Skala an die richtige Stelle drehen.
+* Skalenfunk: Einen Hinweis geben und den Zeiger auf der Skala an die richtige Stelle drehen.
 * Bombe: Etwas zur Kategorie nennen und das Handy weitergeben, bevor es knallt.
 
 Tausende Begriffe in wählbaren Kategorien. Begriffe wiederholen sich erst, wenn alle dran waren, auch nach einem Neustart.
