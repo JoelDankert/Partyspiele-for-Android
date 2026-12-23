@@ -161,4 +161,5 @@
     <string name="wave_head_why">Team 2 startet mit 1 Punkt, weil Team 1 anfängt.</string>
     <string name="spicy_scales">18+ Skalen</string>
     <string name="wave_points">%d Punkte</string>
+    <string name="language">Sprache</string>
 </resources>

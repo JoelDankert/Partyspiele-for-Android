@@ -1,0 +1,305 @@
+# left|right
+Hot|Cold
+Overrated|Underrated
+Bad habit|Good habit
+Unnecessary|Vital
+Boring|Exciting
+Cheap|Expensive
+Quiet|Loud
+Soft|Hard
+Ugly|Beautiful
+Embarrassing|Cool
+Healthy|Unhealthy
+Safe|Life-threatening
+Easy to learn|Hard to learn
+Unsexy|Sexy
+Ordinary|Unique
+Bad movie|Masterpiece
+Bad gift|Perfect gift
+Everyone hates it|Everyone loves it
+Short-lived|Timeless
+Old-fashioned|Modern
+Smells bad|Smells good
+Tastes awful|Tastes amazing
+For kids|For adults
+Allowed|Forbidden
+Innocent|Evil
+Hero|Villain
+Fantasy|Reality
+Believable|Conspiracy theory
+Too early|Too late
+Poorly paid|Well paid
+Low-stress job|Stressful job
+Slow|Fast
+Tiny|Huge
+Light|Heavy
+Dry|Wet
+Smooth|Rough
+Round|Angular
+Dark|Bright
+Rare|Common
+Unknown|World-famous
+Unimportant|Important
+Chance|Skill
+Reason|Gut feeling
+Sad|Funny
+Unromantic|Romantic
+Bad first date|Perfect first date
+Reason to break up|No big deal
+Friend|Enemy
+Introverted|Extroverted
+Tidy|Chaotic
+Lazy|Hardworking
+Modest|Showy
+Stingy|Generous
+Polite|Rude
+Normal|Strange
+Harmless|Creepy
+Snack|Meal
+Sweet|Salty
+Mild|Spicy
+Not a sandwich|Definitely a sandwich
+Breakfast|Dinner
+Bad pizza topping|Best pizza topping
+Eat with utensils|Eat with your hands
+Kids' drink|Party drink
+Pet|Wild animal
+Dumb animal|Smart animal
+Cute animal|Gross animal
+Bad pet|Perfect pet
+Weakest animal|Strongest animal
+Summer|Winter
+In the morning|At night
+City|Countryside
+Indoors|Outdoors
+Bad travel destination|Dream destination
+Budget vacation|Luxury vacation
+Short trip|Long journey
+Better alone|Better in a group
+Not a sport|Extreme sport
+Boring to watch|Exciting to watch
+Luck|Talent
+Waste of time|Time well spent
+Art|Not art
+Bad music|Good music
+Background music|Party music
+For home|For public use
+Private|Public
+Secret|Everyone knows it
+White lie|Terrible lie
+Forgiven|Unforgivable
+Minor crime|Serious crime
+Morally right|Morally wrong
+Weak superpower|Mighty superpower
+Useless invention|Brilliant invention
+Wouldn't survive the apocalypse|Would survive the apocalypse
+Useless on a desert island|Useful on a desert island
+Past|Future
+Passing trend|Here to stay
+Out|In
+Uncomfortable|Comfortable
+Fragile|Indestructible
+Cheap hobby|Expensive hobby
+Nerdy|Sporty
+Childish|Grown-up
+Young|Old
+Immature|Wise
+Bad advice|Good advice
+Compliment|Insult
+Bad excuse|Good excuse
+Minor problem|Huge problem
+Easy to forget|Unforgettable
+Easy to find|Easy to lose
+Easy to spell|Hard to spell
+Wakes you up|Makes you sleepy
+Soothing|Annoying
+Doesn't hurt|Hurts like hell
+Clean|Dirty
+Natural|Artificial
+Handmade|Machine-made
+Theory|Practice
+Serious|Silly
+Bad headline|Good headline
+Illogical|Logical
+Predictable|Surprising
+Makes you fat|Makes you slim
+Makes you poor|Makes you rich
+Better old|Better new
+Replaceable|Irreplaceable
+Nobody needs it|Everyone needs it
+Subtle|Noticeable
+Nonviolent|Brutal
+Weak coffee|Strong coffee
+Rarely heard|Heard all the time
+Bad TV show|Binge-worthy show
+Whispering|Shouting
+Bad boss|Dream boss
+No talent needed|Lots of talent needed
+Children's book|Horror movie
+Everyone gets it|Nobody gets it
+Red flag|Green flag
+Bad superhero|Best superhero
+Bad pizza|Perfect pizza
+Everyone does it|Nobody does it
+Often said|Never said
+Okay to say out loud|Best kept to yourself
+Good conversation topic|Bad conversation topic
+Bad name for a baby|Great name for a baby
+Bad name for a dog|Great name for a dog
+Sounds boring|Sounds exciting
+Looks cheap|Looks expensive
+Feels gross|Feels great
+Bad party game|Good party game
+Kills the party|Gets the party going
+Quiet evening|Wild night
+Alcohol-free|High-proof
+Bad drink|Favorite drink
+Helps a hangover|Makes a hangover worse
+Eaten cold|Eaten hot
+Soft food|Crunchy food
+Bad theater snack|Best theater snack
+Fast food|Michelin-starred food
+Easy to cook|Hard to cook
+Bad breakfast|Perfect breakfast
+Keep out of the fridge|Keep in the fridge
+Only kids like it|Only adults like it
+Fruit|Vegetables
+Dessert|Main course
+Bitter|Sweet
+Boring ice cream flavor|Best ice cream flavor
+Lives in water|Lives on land
+Slow animal|Fast animal
+Small animal|Big animal
+Harmless animal|Deadly animal
+Animal you'd cuddle|Animal you'd run from
+Would beat me in a fight|Would lose to me in a fight
+Quiet animal|Loud animal
+Ugly animal|Beautiful animal
+Boring school subject|Exciting school subject
+Never used after school|Used every day
+Easy exam|Impossible exam
+Strict teacher|Laid-back teacher
+Unpopular job|Dream job
+Safe job|Dangerous job
+No degree needed|Years of study needed
+AI can do it|Only a human can do it
+Bad reason to quit|Good reason to quit
+Bad reason to skip school|Good reason to skip school
+Free time|Work
+Quitting time|Overtime
+Relaxing vacation|Adventurous vacation
+Cold country|Hot country
+Small country|Big country
+Tourist trap|Hidden gem
+Never pack it for vacation|Always pack it for vacation
+Fits in your pocket|Won't fit in any truck
+Slow vehicle|Fast vehicle
+Eco-friendly|Bad for the environment
+Short wait|Endless wait
+Takes seconds|Takes years
+Once in a lifetime|Every day
+Done alone|Done together
+Bad hobby|Great hobby
+Sport for beginners|Sport for pros
+Not a real sport|Real sport
+Calm sport|Brutal sport
+Bad song|Catchy song
+Sad song|Feel-good song
+Bad karaoke song|Best karaoke song
+Relaxing music|Aggressive music
+Bad actor|Oscar-worthy actor
+Family movie|Adults-only movie
+Book is better|Movie is better
+Only for fans|For everyone
+Underrated star|Overrated star
+Unlikable celebrity|Likable celebrity
+Used to be famous|Famous today
+Weak villain|Terrifying villain
+Magical|Scientific
+Useless everyday skill|Useful everyday skill
+Invisible|Impossible to miss
+Childhood memory|Grown-up stuff
+Grandma would love it|Grandma would be horrified
+Parents do it|Teens do it
+Teen slang|Grandma speak
+Old toy|New toy
+From yesterday|From tomorrow
+Always been around|Brand-new
+Will disappear soon|Still around in 100 years
+Bad invention|Best invention
+Low-tech|High-tech
+Offline|Online
+Bad app|Must-have app
+Bad ringtone|Perfect ringtone
+Don't post it|Post it right away
+Never goes viral|Goes viral instantly
+Kind comment|Mean comment
+Bad timing|Perfect timing
+Wrong for a wedding|Right for a wedding
+Wrong for a funeral|Right for a funeral
+Bad costume|Best costume
+Comfy clothes|Stylish clothes
+Fashion disaster|Style icon
+Summer clothes|Winter clothes
+Wear it at home|Wear it on the red carpet
+Bad color for a car|Best color for a car
+Bad color for a wall|Best color for a wall
+Cool color|Warm color
+Useless around the house|Household essential
+Easy to clean|Never comes clean
+Bad roommate|Perfect roommate
+Annoys no neighbors|Annoys every neighbor
+Bad hiding spot|Perfect hiding spot
+Bad weapon against zombies|Best weapon against zombies
+Minor fear|Biggest fear
+Superstition|Proven fact
+I don't buy it|I believe it right away
+Dumb idea|Brilliant idea
+Easy to explain|Hard to explain
+Easy to fake|Impossible to fake
+Easy to steal|Impossible to steal
+Easy to quit|Addictive
+Easy to forgive|Hard to forgive
+Small lie on a résumé|Big lie on a résumé
+Minor offense|Prison sentence
+Innocuous|Suspicious
+Small luxury|Pure luxury
+Bargain|Rip-off
+I'd give it away|I'd never part with it
+For 10 euros|For 10 million euros
+Not worth it|Always worth it
+Bad host gift|Perfect host gift
+Rude at the table|Polite at the table
+Minor faux pas|Huge faux pas
+Good manners|Bad manners
+Mild insult|Brutal insult
+Shy|Confident
+Sensible|Crazy
+Honest|Deceitful
+Patient|Impatient
+Brave|Fearful
+Optimistic|Pessimistic
+Naive|Distrustful
+Cool at 15|Cool at 50
+Bad trait in a friend|Best trait in a friend
+Acquaintance|Best friend
+Minor argument|Cutting ties
+Bad pet name|Sweet pet name
+Too little|Too much
+Empty|Full
+Shallow|Deep
+Short|Long
+Old and worthless|Old and valuable
+Sturdy|Wobbly
+Odorless|Smells awful
+Matte|Glossy
+Floats|Sinks
+Doesn't burn|Catches fire instantly
+Useful for camping|Useless for camping
+Bad weather|Perfect weather
+Typically German|Not typically German at all
+Monday feeling|Friday feeling
+Doesn't wake me up|Wakes me up instantly
+Puts me in a bad mood|Puts me in a good mood
+Leaves me cold|Makes me cry
+Not funny|Hilarious

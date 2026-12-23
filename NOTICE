@@ -14,3 +14,7 @@ Werewolf narrator clips
 - "full" flavor only (app/src/full/assets/de/narrator): generated with Phonon 40M
   Multilingual by Gradium, voice "Anton", CC BY-NC 4.0. Not part of the "fdroid" flavor.
   https://huggingface.co/gradium/phonon-40m-multilingual
+- English narrator (both flavors, app/src/main/assets/en/narrator): generated with
+  Piper, voice en_US-joe-medium (CC0 dataset and CC0 base model).
+  https://huggingface.co/rhasspy/piper-voices/tree/97f2183611472245675bc257b5849a85ad0e853e/en/en_US/joe/medium
+  Dataset: https://github.com/OHF-Voice/voice-datasets

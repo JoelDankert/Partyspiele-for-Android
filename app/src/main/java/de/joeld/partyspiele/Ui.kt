@@ -1,5 +1,6 @@
 package de.joeld.partyspiele
 
+import androidx.activity.compose.LocalActivity
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -488,28 +489,33 @@ fun SwitchRow(label: String, checked: Boolean, onChange: (Boolean) -> Unit) {
 
 @Composable
 fun ChoiceRow(label: String, options: List<String>, selected: Int, onChange: (Int) -> Unit) {
-    val cs = MaterialTheme.colorScheme
     Row(Modifier.fillMaxWidth().padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
         Text(label, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-        Row(Modifier.clip(ButtonShape).background(cs.surfaceContainerHigh).padding(4.dp)) {
-            options.forEachIndexed { i, name ->
-                val on = selected == i
-                Box(
-                    Modifier
-                        .height(40.dp)
-                        .clip(RoundedCornerShape(9.dp))
-                        .background(if (on) cs.primary else Color.Transparent)
-                        .noRippleClick { if (!on) { Sfx.toggle(i == 1); onChange(i) } }
-                        .padding(horizontal = 14.dp),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    Text(
-                        name,
-                        color = if (on) cs.onPrimary else cs.onSurfaceVariant,
-                        style = MaterialTheme.typography.labelLarge,
-                        fontWeight = FontWeight.Bold,
-                    )
-                }
+        ChoiceButtons(options, selected, onChange)
+    }
+}
+
+@Composable
+private fun ChoiceButtons(options: List<String>, selected: Int, onChange: (Int) -> Unit) {
+    val cs = MaterialTheme.colorScheme
+    Row(Modifier.clip(ButtonShape).background(cs.surfaceContainerHigh).padding(4.dp)) {
+        options.forEachIndexed { i, name ->
+            val on = selected == i
+            Box(
+                Modifier
+                    .height(40.dp)
+                    .clip(RoundedCornerShape(9.dp))
+                    .background(if (on) cs.primary else Color.Transparent)
+                    .noRippleClick { if (!on) { Sfx.toggle(i == 1); onChange(i) } }
+                    .padding(horizontal = 14.dp),
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(
+                    name,
+                    color = if (on) cs.onPrimary else cs.onSurfaceVariant,
+                    style = MaterialTheme.typography.labelLarge,
+                    fontWeight = FontWeight.Bold,
+                )
             }
         }
     }
@@ -518,6 +524,21 @@ fun ChoiceRow(label: String, options: List<String>, selected: Int, onChange: (In
 @Composable
 private fun ThemeRow() =
     ChoiceRow(tr(R.string.design), listOf(tr(R.string.system), tr(R.string.light), tr(R.string.dark)), Prefs.theme.value) { Prefs.theme.set(it) }
+
+@Composable
+private fun LanguageRow() {
+    val activity = LocalActivity.current as? MainActivity ?: return
+    val choices = listOf(null) + GameLanguage.entries
+    var selected by remember(activity) { mutableStateOf(AppLocale.choice(activity)) }
+    Column(Modifier.fillMaxWidth().padding(vertical = 10.dp)) {
+        Text(tr(R.string.language), style = MaterialTheme.typography.bodyLarge)
+        Spacer(Modifier.height(6.dp))
+        ChoiceButtons(listOf(tr(R.string.system)) + GameLanguage.entries.map { it.label }, choices.indexOf(selected)) {
+            selected = choices[it]
+            AppLocale.choose(activity, selected)
+        }
+    }
+}
 
 class SheetSpec(val title: String, val global: Boolean, val onDismiss: () -> Unit, val content: @Composable ColumnScope.() -> Unit)
 
@@ -577,6 +598,7 @@ fun BoxScope.SheetOverlay() {
             SwitchRow(tr(R.string.sound), Prefs.sound.value) { Prefs.sound.set(it) }
             SwitchRow(tr(R.string.vibration), Prefs.vibe.value) { Prefs.vibe.set(it) }
             ThemeRow()
+            if (sh.global) LanguageRow()
         }
     }
 }

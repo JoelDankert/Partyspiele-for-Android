@@ -1,0 +1,38 @@
+<resources>
+    <string-array name="wolf_lines">
+        <item>Everyone, close your eyes. The village goes to sleep.</item>
+        <item>Seer, wake up. Tap the player whose role you want to see, then confirm your choice.</item>
+        <item>Seer, go back to sleep.</item>
+        <item>Werewolves, wake up. Silently agree on a victim. Tap that player and confirm your choice.</item>
+        <item>Werewolves, go back to sleep.</item>
+        <item>Witch, wake up. Look at the screen and decide whether to use your potions.</item>
+        <item>Witch, go back to sleep.</item>
+        <item>It\'s morning. Everyone, open your eyes.</item>
+        <item>Discuss who seems suspicious. When you\'re ready, start the vote.</item>
+        <item>Everyone, vote at the same time. Then tap the player who was voted out, or skip.</item>
+        <item>The Hunter is out. Hunter, choose someone to take down with you.</item>
+        <item>Voting is over. When you\'re ready, start the next night.</item>
+        <item>The game is over. Check the results.</item>
+        <item>Voice narration</item>
+        <item>Hand the phone to the narrator. Narrator, read each prompt aloud, then tap Next.</item>
+        <item>Put the phone in the middle. Remember your player numbers.</item>
+        <item>Start night</item>
+        <item>Voice narration unavailable. Please read aloud.</item>
+        <item>Next</item>
+        <item>Switch to manual narration</item>
+        <item>Cupid, wake up. Choose two players to fall in love, then confirm your choice.</item>
+        <item>Cupid, go back to sleep.</item>
+        <item>If Cupid tapped you, wake up now. Look at each other. You\'re in love.</item>
+        <item>The lovers win together.</item>
+        <item>Cupid</item>
+        <item>Link two players on the first night. If one dies, so does the other.</item>
+        <item>In love with</item>
+        <item>Not in love</item>
+        <item>Confirm both</item>
+        <item>Read aloud yourself</item>
+        <item>Cupid, walk around quietly and tap the two lovers.</item>
+        <item>Lovers, go back to sleep.</item>
+    </string-array>
+    <string name="wolf_role_cupid">Cupid</string>
+    <string name="wolf_desc_cupid">Link two players on the first night. If one dies, so does the other.</string>
+</resources>

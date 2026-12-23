@@ -51,7 +51,7 @@ internal fun pauseAfter(cue: Int): Long = when (cue) {
     else -> 300L
 }
 
-internal class WolfVoice(private val context: Context) {
+internal class WolfVoice(private val context: Context, private val language: GameLanguage) {
     private var player: MediaPlayer? = null
     private var pending: CompletableDeferred<Boolean>? = null
     suspend fun say(cue: Int): Boolean {
@@ -61,7 +61,7 @@ internal class WolfVoice(private val context: Context) {
         val p = MediaPlayer()
         player = p
         return try {
-            context.assets.openFd("de/narrator/$cue.ogg").use {
+            context.assets.openFd(language.asset("narrator/$cue.ogg")).use {
                 p.setDataSource(it.fileDescriptor, it.startOffset, it.length)
             }
             p.setOnErrorListener { _, _, _ -> done.complete(false); true }

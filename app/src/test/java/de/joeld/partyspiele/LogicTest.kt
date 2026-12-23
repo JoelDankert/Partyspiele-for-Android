@@ -177,14 +177,21 @@ class ContentTest {
         }
     }
 
-    @Test fun germanOnly() {
+    @Test fun onlyGermanAndEnglishGameListsWithMatchingRows() {
         for (dir in listOf(assets, File("src/full/assets"))) {
-            assertEquals(listOf("de"), dir.listFiles()!!.filter { it.isDirectory }.map { it.name })
+            assertEquals(setOf("de", "en"), dir.listFiles()!!.filter { it.isDirectory }.map { it.name }.toSet())
+            val de = File(dir, "de")
+            val en = File(dir, "en")
+            fun texts(root: File) = root.walk().filter { it.extension == "txt" }.map { it.relativeTo(root).path }.toSet()
+            assertEquals(texts(de), texts(en))
+            for (relative in texts(de)) {
+                fun layout(root: File) = WordParser.lines(File(root, relative).readText()).map { line -> line.count { it == '|' } }
+                assertEquals(relative, layout(de), layout(en))
+            }
             assertFalse(dir.walk().any { "figuren" in it.name })
         }
-        val strings = File("src/main/res/values/strings.xml").readText()
-        assertTrue("Einstellungen" in strings)
-        assertFalse("name=\"language\"" in strings)
+        val englishCues = File(assets, "en/narrator").list()!!.toSet()
+        assertEquals(File("src/fdroid/assets/de/narrator").list()!!.toSet(), englishCues)
     }
 }
 

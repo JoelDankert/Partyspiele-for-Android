@@ -49,7 +49,7 @@ object WordParser {
     )
 }
 
-/** Deutsche Spielinhalte. */
+/** Game pools from the active language, with optional 18+ pools in the full flavor. */
 object Words {
     var imposter: List<Category> by mutableStateOf(emptyList()); private set
     var headsUp: List<Deck> by mutableStateOf(emptyList()); private set
@@ -65,13 +65,13 @@ object Words {
     var bombe: List<String> by mutableStateOf(emptyList()); private set
     var bombeSpicy: List<String> by mutableStateOf(emptyList()); private set
 
-    fun load(c: Context) {
+    internal fun load(c: Context, language: GameLanguage) {
         val am = c.assets
-        fun read(p: String) = am.open("de/$p").bufferedReader().use { it.readText() }
+        fun read(p: String) = am.open(language.asset(p)).bufferedReader().use { it.readText() }
         // The 18+ lists are only part of the "full" flavor.
-        val root = am.list("de").orEmpty().toSet()
+        val root = am.list(language.asset()).orEmpty().toSet()
         fun optional(p: String) = if (p in root) WordParser.lines(read(p)) else emptyList()
-        imposter = am.list("de/imposter").orEmpty().sorted().map { WordParser.category(read("imposter/$it")) }
+        imposter = am.list(language.asset("imposter")).orEmpty().sorted().map { WordParser.category(read("imposter/$it")) }
         headsUp = imposter.map(WordParser::deck)
         pantomime = WordParser.lines(read("pantomime.txt"))
         pantomimeMedium = WordParser.lines(read("pantomime_medium.txt"))
@@ -90,11 +90,13 @@ object Words {
 /** Draws without repetition per key until the pool is exhausted; remembered across app starts. */
 object Draw {
     private val used = HashMap<String, MutableSet<String>>()
+    internal var language = GameLanguage.GERMAN
     internal var load: (String) -> Set<String> = { emptySet() }
     internal var save: (String, Set<String>) -> Unit = { _, _ -> }
 
     fun <T> pick(name: String, pool: List<T>): T {
-        val key = name
+        // Keep the original German preference keys for existing installs.
+        val key = if (language == GameLanguage.GERMAN) name else "${language.tag}:$name"
         val u = used.getOrPut(key) { load(key).toMutableSet() }
         var free = pool.filter { it.toString() !in u }
         if (free.isEmpty()) {

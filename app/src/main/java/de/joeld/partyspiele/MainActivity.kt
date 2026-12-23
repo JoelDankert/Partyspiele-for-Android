@@ -1,6 +1,7 @@
 package de.joeld.partyspiele
 
 import androidx.compose.foundation.layout.BoxWithConstraints
+import android.content.Context
 import android.content.pm.ActivityInfo
 import android.hardware.Sensor
 import android.hardware.SensorEvent
@@ -69,12 +70,18 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
 
 class MainActivity : ComponentActivity() {
+    override fun attachBaseContext(newBase: Context) {
+        super.attachBaseContext(AppLocale.localizedContext(newBase))
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+        val language = AppLocale.languageOf(this)
         Prefs.init(this)
-        Words.load(this)
+        Words.load(this, language)
+        Draw.language = language
         Prefs.loadCategories()
         Sfx.init(this)
         setContent { AppTheme { App() } }

@@ -483,7 +483,8 @@ private fun PanDone(modifier: Modifier, guessed: Boolean, usedMs: Long, words: L
 }
 
 /** Tenths, so two close stopwatch turns can be told apart. */
-private fun seconds(ms: Long): String = String.format(java.util.Locale.GERMANY, "%.1f", ms / 1000f)
+@Composable
+private fun seconds(ms: Long): String = currentGameLanguage().format("%.1f", ms / 1000f)
 
 /** Team turn against the timer: tap the terms that were guessed. */
 @Composable

@@ -1,0 +1,463 @@
+Brushing teeth
+Showering
+Bathing
+Sleeping
+Snoring
+Yawning
+Sneezing
+Coughing
+Waking up
+Cycling
+Driving
+Motorcycling
+Swimming
+Dancing
+Cooking
+Baking
+Calling
+Selfie
+Vacuuming
+Ironing
+Washing the dishes
+Cleaning
+Sweeping
+Shopping
+Reading
+Writing
+Painting
+Photography
+Singing
+Laughing
+Crying
+Screaming
+Whispering
+Waving
+Clapping
+Praying
+Kissing
+Hugging
+Cuddling
+Arguing
+Tickling
+Scratching
+Tripping
+Slipping
+Falling
+Sneaking
+Running
+Hopping
+Climbing
+Crawling
+Throwing
+Catching
+Pushing
+Pulling
+Carrying
+Digging
+Sawing
+Hammering
+Drilling
+Lawn mowing
+Watering
+Handwashing
+Shaving
+Putting on makeup
+Blow-drying
+Combing
+Washing hair
+Dressing
+Swinging
+Seesawing
+Sliding
+Juggling
+Performing magic
+Hiding
+Searching
+Drinking
+Clinking glasses
+Chewing
+Blowing
+Whistling
+Hiccups
+Burping
+Farting
+Freezing
+Sweating
+Shivering
+Dreaming
+Sleepwalking
+Meditating
+Barbecuing
+Camping
+Sunbathing
+Scuba diving
+Snorkeling
+Parking
+Hitchhiking
+Sewing
+Knitting
+Kneading
+Stirring
+Cutting
+Peeling
+Typing
+Gaming
+Sobbing
+Boxing
+Soccer
+Tennis
+Basketball
+Volleyball
+Handball
+Table tennis
+Golf
+Bowling
+Pool
+Darts
+Baseball
+Ice hockey
+Rugby
+Skiing
+Snowboarding
+Ice skating
+Sledding
+Skateboarding
+Rollerblading
+Surfing
+Sailing
+Rowing
+Fishing
+Horseback riding
+Jogging
+Weightlifting
+Push-ups
+Squats
+Pull-up
+Jumping rope
+Yoga
+Gymnastics
+Ballet
+Karate
+Judo
+Fencing
+Archery
+High jump
+Long jump
+Marathon
+Tug-of-war
+Arm wrestling
+Trampoline
+Skydiving
+Handstand
+Somersault
+Goalkeeper
+Referee
+Cheerleader
+Limbo
+Breakdancing
+Moonwalk
+Waltz
+Dog
+Cat
+Mouse
+Rabbit
+Horse
+Cow
+Pig
+Sheep
+Goat
+Donkey
+Chicken
+Rooster
+Duck
+Goose
+Swan
+Peacock
+Monkey
+Gorilla
+Elephant
+Giraffe
+Lion
+Tiger
+Bear
+Panda
+Kangaroo
+Koala
+Penguin
+Crocodile
+Snake
+Frog
+Turtle
+Snail
+Spider
+Bee
+Mosquito
+Ant
+Butterfly
+Caterpillar
+Earthworm
+Shark
+Whale
+Dolphin
+Fish
+Octopus
+Crab
+Seal
+Camel
+Rhino
+Hippo
+Wolf
+Fox
+Hedgehog
+Squirrel
+Hamster
+Bat
+Owl
+Eagle
+Woodpecker
+Parrot
+Flamingo
+Stork
+Pigeon
+Ostrich
+Sloth
+Scorpion
+Dinosaur
+Unicorn
+Dragon
+Guitar
+Piano
+Drums
+Violin
+Flute
+Trumpet
+Harp
+Harmonica
+Triangle
+Air guitar
+Karaoke
+Conductor
+DJ
+Hairdresser
+Chef
+Waiter
+Police officer
+Firefighter
+Dentist
+Doctor
+Teacher
+Pilot
+Bus driver
+Construction worker
+Mail carrier
+Gardener
+Painter
+Baker
+Farmer
+Vet
+Surgeon
+Astronaut
+Model
+Photographer
+Detective
+Judge
+Soldier
+Sailor
+Lifeguard
+Boxer
+Dancer
+Singer
+Clown
+Magician
+King
+Queen
+Princess
+Knight
+Pirate
+Cowboy
+Ninja
+Robber
+Thief
+Spy
+Robot
+Zombie
+Ghost
+Vampire
+Mummy
+Werewolf
+Witch
+Angel
+Devil
+Mermaid
+Giant
+Dwarf
+Superhero
+Santa Claus
+Easter Bunny
+Baby
+Grandpa
+Grandma
+Batman
+Superman
+Spider-Man
+Hulk
+Tarzan
+Dracula
+Pinocchio
+Rapunzel
+Little Red Riding Hood
+Tired
+Angry
+Sad
+Happy
+In love
+Startled
+Scared
+Nervous
+Shy
+Proud
+Jealous
+Bored
+Offended
+Confused
+Drunk
+Hungry
+Thirsty
+Sick
+Pregnant
+Surprised
+Disgusted
+Seasick
+Headache
+Stomachache
+Toothache
+Sore muscles
+Sunburn
+Mosquito bite
+Syringe
+Bandage
+Crutches
+Wheelchair
+Banana
+Pizza
+Spaghetti
+Burger
+Ice cream
+Soup
+Popcorn
+Lemon
+Onion
+Apple
+Coconut
+Watermelon
+Corn on the cob
+Lollipop
+Chewing gum
+Cotton candy
+Coffee
+Tea
+Chopsticks
+Toothbrush
+Umbrella
+Glasses
+Hat
+Necktie
+Scarf
+Gloves
+Socks
+Shoes
+Shoelaces
+Zipper
+Belt
+Backpack
+Suitcase
+Key
+Phone
+Headphones
+Remote
+Alarm clock
+Watch
+Mirror
+Scissors
+Hammer
+Saw
+Screwdriver
+Ladder
+Broom
+Bucket
+Candle
+Lighter
+Balloon
+Soap bubbles
+Gift
+Ball
+Puzzle
+Chess
+Dice
+Camera
+Binoculars
+Magnifying glass
+Flashlight
+Traffic light
+Elevator
+Escalator
+Revolving door
+Door
+Window
+Toilet
+Shower
+Bathtub
+Bed
+Chair
+Washing machine
+Microwave
+Toaster
+Blender
+Fan
+Stroller
+Wheelbarrow
+Airplane
+Helicopter
+Train
+Ship
+Bus
+Tractor
+Rocket
+Roller coaster
+Carousel
+Bumper cars
+Rain
+Snow
+Thunderstorm
+Lightning
+Storm
+Wind
+Sun
+Earthquake
+Volcano
+Snowman
+Snowball
+Sandcastle
+Wave
+Tree
+Flower
+Cactus
+Fire
+Wedding
+Marriage proposal
+Birthday
+Halloween
+Christmas
+New Year’s Eve
+Fireworks
+Pillow fight
+Group photo
+Massage
+Marionette
+Statue
+Scarecrow
+Mirror image
+Shadow
+Slow motion
+Traffic jam
+Applause

@@ -64,7 +64,8 @@ fun WerwolfGame(onExit: () -> Unit) {
     var complete by remember { mutableIntStateOf(-1) }
     val ctx = androidx.compose.ui.platform.LocalContext.current
     val lines = remember { ctx.resources.getStringArray(R.array.wolf_lines) }
-    val voice = remember { WolfVoice(ctx.applicationContext) }
+    val language = currentGameLanguage()
+    val voice = remember(language) { WolfVoice(ctx.applicationContext, language) }
     DisposableEffect(voice) { onDispose { voice.close() } }
     var muted by remember { mutableStateOf(false) }
     var exit by remember { mutableStateOf(false) }
