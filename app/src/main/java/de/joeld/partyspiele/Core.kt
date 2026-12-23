@@ -34,6 +34,16 @@ object WordParser {
         return Category(h[0], h[1], h[2], h.getOrNull(3) == "1", entries)
     }
 
+    fun tabu(text: String): List<TabuCard> = lines(text).map { l ->
+        val (word, taboo) = l.split("|")
+        TabuCard(word.trim(), taboo.split(",").map { it.trim() })
+    }
+
+    fun spectra(text: String): List<Spectrum> = lines(text).map { l ->
+        val (left, right) = l.split("|")
+        Spectrum(left.trim(), right.trim())
+    }
+
     fun deck(category: Category): Deck = Deck(
         category.id, category.name, category.emoji, category.entries.map { it.first }
     )
@@ -47,6 +57,8 @@ object Words {
     var pantomimeMedium: List<String> by mutableStateOf(emptyList()); private set
     var pantomimeHard: List<String> by mutableStateOf(emptyList()); private set
     var pantomimeSpicy: List<String> by mutableStateOf(emptyList()); private set
+    var tabu: List<TabuCard> by mutableStateOf(emptyList()); private set
+    var wave: List<Spectrum> by mutableStateOf(emptyList()); private set
     var wwe: List<String> by mutableStateOf(emptyList()); private set
     var wweSpicy: List<String> by mutableStateOf(emptyList()); private set
     var bombe: List<String> by mutableStateOf(emptyList()); private set
@@ -64,6 +76,8 @@ object Words {
         pantomimeMedium = WordParser.lines(read("pantomime_medium.txt"))
         pantomimeHard = WordParser.lines(read("pantomime_hard.txt"))
         pantomimeSpicy = optional("pantomime_spicy.txt")
+        tabu = WordParser.tabu(read("tabu.txt"))
+        wave = WordParser.spectra(read("wellenlaenge.txt"))
         wwe = WordParser.lines(read("wwe.txt"))
         wweSpicy = optional("wwe_spicy.txt")
         bombe = WordParser.lines(read("bombe.txt"))
@@ -242,6 +256,11 @@ object Prefs {
     val impShowCat = B("imp_show_cat", false)
     val wbiTime = I("wbi_time", 60)
     val wbiCats = S("wbi_cats")
+    val tabuTime = I("tabu_time", 60)
+    val tabuSkips = I("tabu_skips", 3)
+    val tabuGoal = I("tabu_goal", 20)
+    val waveGoal = I("wave_goal", 10)
+    val waveSide = B("wave_side", true)
     val wolfPlayers = I("wolf_players", 8)
     val wolfCount = I("wolf_count", 2)
     /** Bit mask of the enabled special roles. */
@@ -252,8 +271,8 @@ object Prefs {
         val seen = c.applicationContext.getSharedPreferences("seen", Context.MODE_PRIVATE)
         Draw.load = { seen.getStringSet(it, null).orEmpty() }
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
-        listOf(sound, vibe, impHint, wweCount, impTroll, panSmall, panStopwatch, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
-        listOf(impPlayers, impCount, panTime, panWords, panLevel, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme, wolfPlayers, wolfCount, wolfRoles).forEach { it.load() }
+        listOf(sound, vibe, impHint, wweCount, impTroll, waveSide, panSmall, panStopwatch, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
+        listOf(impPlayers, impCount, panTime, panWords, panLevel, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme, tabuTime, tabuSkips, tabuGoal, waveGoal, wolfPlayers, wolfCount, wolfRoles).forEach { it.load() }
     }
 
     /** Needs the loaded word lists. */

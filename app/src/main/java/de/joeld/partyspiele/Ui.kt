@@ -224,6 +224,8 @@ object Accents {
     val wwe = Accent(Color(0xFFB5D4EE), Color(0xFF2B5F8C), Art.WerWuerde)
     val wbi = Accent(Color(0xFFBDDFC0), Color(0xFF2E6A45), Art.WerBinIch)
     val wolf = Accent(Color(0xFFC6CBDA), Color(0xFF3F4A68), Art.Wolf)
+    val tabu = Accent(Color(0xFFF8CBA2), Color(0xFF8E4A14), Art.Tabu)
+    val wave = Accent(Color(0xFFA9DDD8), Color(0xFF1F6864), Art.Wave)
     val bombe = Accent(Color(0xFFD2C4EC), Color(0xFF5C4692), Art.Bombe)
 }
 
@@ -304,12 +306,13 @@ fun BigButton(text: String, acc: Accent, modifier: Modifier = Modifier, enabled:
 }
 
 @Composable
-fun SoftButton(text: String, modifier: Modifier = Modifier, icon: ImageVector? = null, onClick: () -> Unit) {
+fun SoftButton(text: String, modifier: Modifier = Modifier, icon: ImageVector? = null, enabled: Boolean = true, sound: Boolean = true, onClick: () -> Unit) {
     Box(
         modifier
             .fillMaxWidth()
             .height(62.dp)
-            .bouncy(instant = true, onClick = onClick)
+            .bouncy(enabled = enabled, sound = sound, instant = true, onClick = onClick)
+            .graphicsLayer { alpha = if (enabled) 1f else 0.4f }
             .clip(ButtonShape)
             .background(MaterialTheme.colorScheme.surfaceContainerHigh),
         contentAlignment = Alignment.Center,

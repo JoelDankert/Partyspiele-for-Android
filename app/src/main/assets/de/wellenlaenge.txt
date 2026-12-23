@@ -1,0 +1,140 @@
+# links|rechts
+Heiß|Kalt
+Überbewertet|Unterschätzt
+Schlechte Angewohnheit|Gute Angewohnheit
+Unnötig|Lebenswichtig
+Langweilig|Spannend
+Billig|Teuer
+Leise|Laut
+Weich|Hart
+Hässlich|Wunderschön
+Peinlich|Cool
+Gesund|Ungesund
+Ungefährlich|Lebensgefährlich
+Einfach zu lernen|Schwer zu lernen
+Unsexy|Sexy
+Alltäglich|Einzigartig
+Schlechter Film|Meisterwerk
+Schlechtes Geschenk|Perfektes Geschenk
+Hasst jeder|Liebt jeder
+Kurzlebig|Unvergänglich
+Altmodisch|Modern
+Riecht schlecht|Riecht gut
+Schmeckt furchtbar|Schmeckt fantastisch
+Für Kinder|Für Erwachsene
+Erlaubt|Verboten
+Unschuldig|Böse
+Held|Schurke
+Fantasie|Realität
+Glaubwürdig|Verschwörungstheorie
+Zu früh|Zu spät
+Schlecht bezahlt|Gut bezahlt
+Entspannter Beruf|Stressiger Beruf
+Langsam|Schnell
+Winzig|Riesig
+Leicht|Schwer
+Trocken|Nass
+Glatt|Rau
+Rund|Eckig
+Dunkel|Hell
+Selten|Häufig
+Unbekannt|Weltberühmt
+Unwichtig|Wichtig
+Zufall|Können
+Kopf|Bauchgefühl
+Traurig|Lustig
+Unromantisch|Romantisch
+Schlechtes erstes Date|Perfektes erstes Date
+Trennungsgrund|Kleinigkeit
+Freund|Feind
+Introvertiert|Extrovertiert
+Ordentlich|Chaotisch
+Faul|Fleißig
+Bescheiden|Angeberisch
+Geizig|Großzügig
+Höflich|Unhöflich
+Normal|Seltsam
+Harmlos|Gruselig
+Snack|Mahlzeit
+Süß|Salzig
+Mild|Scharf
+Kein Sandwich|Eindeutig ein Sandwich
+Frühstück|Abendessen
+Schlechter Pizzabelag|Bester Pizzabelag
+Isst man mit Besteck|Isst man mit den Händen
+Kindergetränk|Partygetränk
+Haustier|Wildtier
+Dummes Tier|Schlaues Tier
+Niedliches Tier|Ekliges Tier
+Schlechtes Haustier|Perfektes Haustier
+Schwächstes Tier|Stärkstes Tier
+Sommer|Winter
+Morgens|Nachts
+Stadt|Land
+Drinnen|Draußen
+Schlechtes Reiseziel|Traumziel
+Billiger Urlaub|Luxusurlaub
+Kurzer Weg|Weite Reise
+Allein besser|In der Gruppe besser
+Kein Sport|Extremsport
+Langweilig zuzuschauen|Spannend zuzuschauen
+Glück|Talent
+Zeitverschwendung|Sinnvoll genutzte Zeit
+Kunst|Keine Kunst
+Schlechte Musik|Gute Musik
+Hintergrundmusik|Partymusik
+Für zu Hause|Für die Öffentlichkeit
+Privat|Öffentlich
+Geheimnis|Weiß jeder
+Notlüge|Schlimme Lüge
+Vergeben|Unverzeihlich
+Kleines Verbrechen|Schweres Verbrechen
+Moralisch richtig|Moralisch falsch
+Schwache Superkraft|Mächtige Superkraft
+Nutzlose Erfindung|Geniale Erfindung
+Überlebt Apokalypse nicht|Überlebt Apokalypse
+Nutzlos auf einsamer Insel|Nützlich auf einsamer Insel
+Vergangenheit|Zukunft
+Kurzer Trend|Bleibt für immer
+Out|In
+Unbequem|Bequem
+Zerbrechlich|Unzerstörbar
+Günstiges Hobby|Teures Hobby
+Nerdig|Sportlich
+Kindisch|Erwachsen
+Jung|Alt
+Unreif|Weise
+Schlechter Rat|Guter Rat
+Kompliment|Beleidigung
+Schlechte Ausrede|Gute Ausrede
+Kleines Problem|Riesiges Problem
+Leicht zu vergessen|Unvergesslich
+Leicht zu finden|Leicht zu verlieren
+Leicht zu buchstabieren|Schwer zu buchstabieren
+Macht wach|Macht müde
+Beruhigend|Nervig
+Tut nicht weh|Tut höllisch weh
+Sauber|Schmutzig
+Natürlich|Künstlich
+Handarbeit|Maschine
+Theorie|Praxis
+Ernst|Albern
+Schlechte Schlagzeile|Gute Schlagzeile
+Unlogisch|Logisch
+Vorhersehbar|Überraschend
+Macht dick|Macht schlank
+Macht arm|Macht reich
+Besser alt|Besser neu
+Ersetzbar|Unersetzlich
+Braucht niemand|Braucht jeder
+Unauffällig|Auffällig
+Gewaltfrei|Brutal
+Schwacher Kaffee|Starker Kaffee
+Hört man selten|Hört man ständig
+Schlechte Serie|Suchtgefahr
+Flüstern|Schreien
+Schlechter Chef|Traumchef
+Kein Talent nötig|Viel Talent nötig
+Kinderbuch|Horrorfilm
+Verstehen alle|Versteht niemand
+Red Flag|Green Flag

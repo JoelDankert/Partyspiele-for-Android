@@ -1,0 +1,94 @@
+package de.joeld.partyspiele
+
+import org.junit.Assert.*
+import org.junit.Test
+import java.io.File
+
+class TeamGamesTest {
+    private val assets = File("src/main/assets/de")
+
+    @Test fun tabuCards() {
+        val cards = WordParser.tabu(File(assets, "tabu.txt").readText())
+        assertTrue("${cards.size}", cards.size >= 200)
+        assertEquals(cards.size, cards.map { it.word.lowercase() }.toSet().size)
+        cards.forEach { c ->
+            assertEquals(c.word, 5, c.taboo.map { it.lowercase() }.toSet().size)
+            assertTrue(c.word, (c.taboo + c.word).none { w -> w.isBlank() || w.any { it.isWhitespace() } })
+            assertTrue(c.word, c.taboo.none { it.lowercase() in c.word.lowercase() || c.word.lowercase() in it.lowercase() })
+        }
+    }
+
+    @Test fun spectra() {
+        val s = WordParser.spectra(File(assets, "wellenlaenge.txt").readText())
+        assertTrue("${s.size}", s.size >= 100)
+        assertEquals(s.size, s.toSet().size)
+        s.forEach { assertTrue("$it", it.left.isNotBlank() && it.right.isNotBlank() && it.left != it.right) }
+    }
+
+    @Test fun tabuGivesBothTeamsEqualTurns() {
+        val m = TabuMatch()
+        m.finish(20, 20)
+        assertNull(m.winner)
+        assertEquals(1, m.team)
+        m.finish(20, 20)
+        assertNull(m.winner)
+        m.finish(-1, 20)
+        m.finish(3, 20)
+        assertEquals(listOf(19, 23), m.scores)
+        assertEquals(1, m.winner)
+        m.reset()
+        assertEquals(listOf(0, 0), m.scores)
+        assertEquals(0, m.team)
+    }
+
+    @Test fun waveScoresByDistance() {
+        assertEquals(listOf(4, 4, 3, 3, 2, 2, 0), listOf(0f, 4f, 4.1f, 12f, 12.1f, 20f, 20.1f).map { wavePoints(90f + it, 90f) })
+        assertEquals(3, wavePoints(80f, 90f))
+    }
+
+    @Test fun waveSidePointAndCatchUp() {
+        val m = WaveMatch()
+        assertEquals(listOf(0, 1), m.scores)
+        m.finish(3, true, 10)
+        assertEquals(listOf(3, 2), m.scores)
+        m.finish(0, true, 10)
+        assertEquals(listOf(4, 2), m.scores)
+        m.finish(3, false, 10)
+        m.finish(4, true, 10) // bullseye: no side point, still behind, plays again
+        assertEquals(listOf(7, 6), m.scores)
+        assertTrue(m.bonus)
+        assertEquals(1, m.team)
+        m.finish(4, false, 10)
+        assertEquals(1, m.winner)
+    }
+
+    @Test fun waveDrawGoesToSuddenDeath() {
+        val m = WaveMatch()
+        m.finish(4, false, 5) // 4:1
+        m.finish(4, false, 5) // 4:5
+        assertEquals(1, m.winner)
+        m.reset()
+        m.finish(4, false, 5) // 4:1
+        m.finish(3, true, 5) // 5:4
+        assertEquals(0, m.winner)
+        m.reset()
+        m.finish(2, false, 5) // 2:1
+        m.finish(3, true, 5) // 3:4
+        m.finish(2, true, 5) // 5:5
+        assertNull(m.winner)
+        m.finish(3, false, 5) // 5:8, team 1 still has its turn
+        assertNull(m.winner)
+        assertEquals(0, m.team)
+        m.finish(4, false, 5) // 9:8
+        assertEquals(0, m.winner)
+    }
+
+    @Test fun waveAngleFollowsTheFinger() {
+        assertEquals(0f, waveAngle(-10f, -0.0001f), 0.1f)
+        assertEquals(90f, waveAngle(0f, -10f), 0.01f)
+        assertEquals(45f, waveAngle(-10f, -10f), 0.01f)
+        assertEquals(135f, waveAngle(10f, -10f), 0.01f)
+        assertEquals(0f, waveAngle(-10f, 5f), 0f)
+        assertEquals(180f, waveAngle(10f, 5f), 0f)
+    }
+}

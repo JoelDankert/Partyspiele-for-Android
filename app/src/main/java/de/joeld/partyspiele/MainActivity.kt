@@ -39,6 +39,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
@@ -79,7 +81,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-enum class Screen { Home, Imposter, Pantomime, WerWuerde, WerBinIch, Bombe, Werwolf, Support }
+enum class Screen { Home, Imposter, Pantomime, WerWuerde, WerBinIch, Bombe, Werwolf, Tabu, Wellenlaenge, Support }
 
 @Composable
 fun App() {
@@ -108,6 +110,8 @@ fun App() {
                 Screen.WerWuerde -> WerWuerdeGame(home)
                 Screen.WerBinIch -> WerBinIchGame(home)
                 Screen.Bombe -> BombeGame(home)
+                Screen.Tabu -> TabuGame(home)
+                Screen.Wellenlaenge -> WaveGame(home)
                 Screen.Werwolf -> WerwolfGame(home)
                 Screen.Support -> SupportScreen(home)
             }
@@ -126,8 +130,10 @@ fun Home(onOpen: (Screen) -> Unit) {
         GameInfo(Screen.Imposter, tr(R.string.g_imposter), tr(R.string.tag_imposter), Accents.imposter),
         GameInfo(Screen.Pantomime, tr(R.string.g_pantomime), tr(R.string.tag_pantomime), Accents.pantomime),
         GameInfo(Screen.WerWuerde, tr(R.string.g_wwe), tr(R.string.tag_wwe), Accents.wwe),
+        GameInfo(Screen.Tabu, tr(R.string.g_tabu), tr(R.string.tag_tabu), Accents.tabu),
         GameInfo(Screen.WerBinIch, tr(R.string.g_wbi), tr(R.string.tag_wbi), Accents.wbi),
         GameInfo(Screen.Bombe, tr(R.string.g_bomb), tr(R.string.tag_bomb), Accents.bombe),
+        GameInfo(Screen.Wellenlaenge, tr(R.string.g_wave), tr(R.string.tag_wave), Accents.wave),
         GameInfo(Screen.Werwolf, tr(R.string.wolf_title), tr(R.string.wolf_tagline), Accents.wolf),
     )
     val safe = WindowInsets.safeDrawing
@@ -150,16 +156,15 @@ fun Home(onOpen: (Screen) -> Unit) {
             IconBtn(AppIcons.Heart, tr(R.string.support), Accents.imposter.text) { onOpen(Screen.Support) }
             IconBtn(AppIcons.Tune, tr(R.string.settings)) { settings = true }
         }
-        // A hand of cards: each one covers the one before; the last runs off the screen.
+        // A hand of cards: each one covers the one before. Scrolls, and still fills tall screens.
         BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
-            val peek = (maxHeight - navBottom) / games.size
+            val peek = maxOf((maxHeight - navBottom - 20.dp) / games.size, 122.dp)
             val title = if (maxWidth < 350.dp) 29.sp else 36.sp
-            games.forEachIndexed { i, g ->
-                GameCard(
-                    g,
-                    title,
-                    Modifier.offset(y = peek * i).height(peek + 28.dp + if (i == games.lastIndex) navBottom else 0.dp),
-                ) { onOpen(g.screen) }
+            Box(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+                Spacer(Modifier.height(peek * games.size + navBottom + 20.dp))
+                games.forEachIndexed { i, g ->
+                    GameCard(g, title, Modifier.offset(y = peek * i).height(peek + if (i == games.lastIndex) 0.dp else 28.dp)) { onOpen(g.screen) }
+                }
             }
         }
     }
@@ -171,9 +176,9 @@ private fun GameCard(g: GameInfo, title: TextUnit, modifier: Modifier, onClick: 
     Box(
         modifier
             .fillMaxWidth()
-            .bouncy(instant = true, onClick = onClick)
+            .bouncy(onClick = onClick)
             .background(MaterialTheme.colorScheme.background, CardShape)
-            .padding(top = 3.dp)
+            .padding(top = 5.dp)
             .playCard(g.acc.fill, Ink)
             .padding(horizontal = 24.dp, vertical = 20.dp),
     ) {
