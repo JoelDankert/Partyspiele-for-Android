@@ -1,6 +1,6 @@
 Partyspiele bringt acht Spiele auf ein Handy. Niemand sonst muss etwas installieren, ihr gebt das Handy einfach weiter. Spielbar auf Deutsch und Englisch.
 
-* Imposter: Alle sehen das Wort, nur der Imposter nicht und muss bluffen. Mit Hinweiswort, mehreren Impostern und Überraschungsrunden.
+* Verräter: Alle sehen das Wort, nur der Verräter nicht und muss bluffen. Mit Hinweiswort, mehreren Verrätern und Überraschungsrunden.
 * Werwolf: Das Handy verteilt die Rollen und führt durch die Nacht, mit Erzählerstimme oder zum Vorlesen.
 * Pantomime: Begriffe vormachen, in Teams oder einfach so, mit Timer oder Stoppuhr.
 * Wortverbot: Ein Wort erklären, ohne die fünf verbotenen Wörter zu sagen.

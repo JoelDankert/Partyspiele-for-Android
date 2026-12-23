@@ -191,7 +191,7 @@ class ContentTest {
             assertFalse(dir.walk().any { "figuren" in it.name })
         }
         val englishCues = File(assets, "en/narrator").list()!!.toSet()
-        assertEquals(File("src/fdroid/assets/de/narrator").list()!!.toSet(), englishCues)
+        assertEquals(File(assets, "de/narrator").list()!!.toSet(), englishCues)
     }
 }
 

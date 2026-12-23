@@ -4,14 +4,14 @@ Eight party games for one phone, passed around the room. Native Android app, ful
 
 <p>
   <img src="docs/home.png" width="23%" alt="Home screen with one coloured card per game">
-  <img src="docs/imposter.png" width="23%" alt="Card telling a player they are the imposter">
+  <img src="docs/imposter.png" width="23%" alt="Traitor game setup">
   <img src="docs/wellenlaenge.png" width="23%" alt="Wellenlänge dial with the revealed target">
   <img src="docs/wortverbot.png" width="23%" alt="Word card with five forbidden words">
 </p>
 
 ## Games
 
-- **Imposter** – everyone sees the word, except the imposter, who has to bluff. Optional hint word, several imposters and surprise rounds.
+- **Traitor** – everyone sees the word, except the traitor, who has to bluff. Optional hint word, several traitors and surprise rounds.
 - **Werwolf** – the phone deals the roles and leads through the night, with a narrator voice or lines to read aloud.
 - **Pantomime** – act out terms, in teams or just for fun, against a timer or a stopwatch.
 - **Wortverbot** – explain a word without saying any of the five forbidden ones.
@@ -36,7 +36,7 @@ Requires JDK 17 and the Android SDK (platform 37).
 ./gradlew testFullDebugUnitTest assembleFullDebug
 ```
 
-There are two flavors: `full` and `fdroid`, which leaves out the 18+ lists and uses a CC0 narrator voice.
+There are two flavors: `full` and `fdroid`, which leaves out the 18+ lists. Game logic, translations, and CC0 narrator voices are shared.
 
 Game content is plain text in [`app/src/main/assets`](app/src/main/assets), one entry per line. Unit tests check it for duplicates and format errors.
 

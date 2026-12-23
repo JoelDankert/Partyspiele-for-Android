@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name" translatable="false">Partyspiele</string>
-    <string name="g_imposter">Imposter</string>
+    <string name="g_imposter">Verräter</string>
     <string name="g_pantomime">Pantomime</string>
     <string name="g_wwe">Wer würde eher</string>
     <string name="g_wbi">Wer bin ich</string>
@@ -26,33 +26,33 @@
     <string name="start">Starten</string>
     <string name="next_round">Nächste Runde</string>
     <string name="seconds_short">%d s</string>
-    <string name="imp_hint_setting">Hinweiswort für Imposter</string>
+    <string name="imp_hint_setting">Hinweiswort für Verräter</string>
     <string name="imp_show_cat">Kategorie anzeigen</string>
     <string name="imp_surprise">Überraschungsrunden</string>
-    <string name="imp_all">Alle sind Imposter</string>
-    <string name="imp_none">Kein Imposter</string>
-    <string name="imp_extra">Ein Imposter mehr</string>
+    <string name="imp_all">Alle sind Verräter</string>
+    <string name="imp_none">Kein Verräter</string>
+    <string name="imp_extra">Ein Verräter mehr</string>
     <string name="players">Spieler</string>
-    <string name="imposters">Imposter</string>
+    <string name="imposters">Verräter</string>
     <string name="player_n">Spieler %d</string>
     <string name="hold">Gedrückt halten</string>
     <string name="look_again">Nochmal ansehen</string>
     <string name="you_are">Du bist</string>
-    <string name="imposter_caps">IMPOSTER</string>
+    <string name="imposter_caps">VERRÄTER</string>
     <string name="hint">Hinweis</string>
     <string name="no_hint">Kein Hinweis</string>
     <string name="to_player">Weiter zu Spieler %d</string>
     <string name="all_ready">Alle bereit</string>
     <string name="player">Spieler</string>
     <string name="begins">beginnt</string>
-    <string name="reveal">Imposter aufdecken</string>
+    <string name="reveal">Verräter aufdecken</string>
     <string name="surprise">ÜBERRASCHUNG</string>
     <string name="res_all">Alle waren</string>
-    <string name="res_all2">Imposter!</string>
+    <string name="res_all2">Verräter!</string>
     <string name="res_none">Es gab</string>
-    <string name="res_none2">keinen Imposter!</string>
-    <string name="res_many">Die Imposter waren</string>
-    <string name="res_one">Der Imposter war</string>
+    <string name="res_none2">keinen Verräter!</string>
+    <string name="res_many">Die Verräter waren</string>
+    <string name="res_one">Der Verräter war</string>
     <string name="the_word">Das Wort</string>
     <string name="new_round">Neue Runde</string>
     <string name="to_setup">Zur Auswahl</string>

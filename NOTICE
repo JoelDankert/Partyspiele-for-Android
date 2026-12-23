@@ -7,13 +7,10 @@ Typeface: "Bricolage Grotesque" by the Bricolage Grotesque Project Authors,
 SIL Open Font License 1.1 (see app/src/main/assets/OFL-Bricolage.txt).
 
 Werewolf narrator clips
-- "fdroid" flavor (app/src/fdroid/assets/de/narrator): generated with Piper, voice
+- German narrator (both flavors, app/src/main/assets/de/narrator): generated with Piper, voice
   "de_DE-thorsten-medium", CC0 1.0 Universal. Dataset: Thorsten-Voice by Thorsten
   Mueller, CC0 (https://github.com/thorstenMueller/Thorsten-Voice); base model "rdh", CC0.
   https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/thorsten/medium
-- "full" flavor only (app/src/full/assets/de/narrator): generated with Phonon 40M
-  Multilingual by Gradium, voice "Anton", CC BY-NC 4.0. Not part of the "fdroid" flavor.
-  https://huggingface.co/gradium/phonon-40m-multilingual
 - English narrator (both flavors, app/src/main/assets/en/narrator): generated with
   Piper, voice en_US-joe-medium (CC0 dataset and CC0 base model).
   https://huggingface.co/rhasspy/piper-voices/tree/97f2183611472245675bc257b5849a85ad0e853e/en/en_US/joe/medium
