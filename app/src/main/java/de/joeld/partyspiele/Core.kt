@@ -59,6 +59,7 @@ object Words {
     var pantomimeSpicy: List<String> by mutableStateOf(emptyList()); private set
     var tabu: List<TabuCard> by mutableStateOf(emptyList()); private set
     var wave: List<Spectrum> by mutableStateOf(emptyList()); private set
+    var waveSpicy: List<Spectrum> by mutableStateOf(emptyList()); private set
     var wwe: List<String> by mutableStateOf(emptyList()); private set
     var wweSpicy: List<String> by mutableStateOf(emptyList()); private set
     var bombe: List<String> by mutableStateOf(emptyList()); private set
@@ -78,6 +79,7 @@ object Words {
         pantomimeSpicy = optional("pantomime_spicy.txt")
         tabu = WordParser.tabu(read("tabu.txt"))
         wave = WordParser.spectra(read("wellenlaenge.txt"))
+        waveSpicy = if ("wellenlaenge_spicy.txt" in root) WordParser.spectra(read("wellenlaenge_spicy.txt")) else emptyList()
         wwe = WordParser.lines(read("wwe.txt"))
         wweSpicy = optional("wwe_spicy.txt")
         bombe = WordParser.lines(read("bombe.txt"))
@@ -264,6 +266,7 @@ object Prefs {
     val panTeams = B("pan_teams", true)
     val panGoal = I("pan_goal", 10)
     val panWatchGoal = I("pan_watch_goal", 5)
+    val waveSpicy = B("wave_spicy", false)
     val waveFree = B("wave_free", false)
     val waveHead = B("wave_head", true)
     val waveSide = B("wave_side", true)
@@ -277,7 +280,7 @@ object Prefs {
         val seen = c.applicationContext.getSharedPreferences("seen", Context.MODE_PRIVATE)
         Draw.load = { seen.getStringSet(it, null).orEmpty() }
         Draw.save = { k, v -> seen.edit().putStringSet(k, v).apply() }
-        listOf(sound, vibe, impHint, wweCount, impTroll, tabuFree, panTeams, waveFree, waveHead, waveSide, panSmall, panStopwatch, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
+        listOf(sound, vibe, impHint, wweCount, impTroll, tabuFree, panTeams, waveSpicy, waveFree, waveHead, waveSide, panSmall, panStopwatch, panSpicy, wweSpicy, bombSpicy, impShowCat).forEach { it.load() }
         listOf(impPlayers, impCount, panTime, panWords, panLevel, wbiTime, trollAll, trollNone, trollExtra, bombMin, bombMax, theme, tabuTime, tabuSkips, tabuGoal, waveGoal, panGoal, panWatchGoal, wolfPlayers, wolfCount, wolfRoles).forEach { it.load() }
     }
 

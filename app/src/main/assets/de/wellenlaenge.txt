@@ -138,3 +138,168 @@ Kein Talent nötig|Viel Talent nötig
 Kinderbuch|Horrorfilm
 Verstehen alle|Versteht niemand
 Red Flag|Green Flag
+Schlechter Superheld|Bester Superheld
+Schlechte Pizza|Perfekte Pizza
+Macht jeder|Macht niemand
+Sagt man oft|Sagt man nie
+Darf man laut sagen|Behält man besser für sich
+Gutes Gesprächsthema|Schlechtes Gesprächsthema
+Schlechter Name für ein Baby|Toller Name für ein Baby
+Schlechter Name für einen Hund|Toller Name für einen Hund
+Klingt langweilig|Klingt aufregend
+Sieht billig aus|Sieht teuer aus
+Fühlt sich eklig an|Fühlt sich toll an
+Schlechtes Partyspiel|Gutes Partyspiel
+Partykiller|Partykracher
+Ruhiger Abend|Eskalation
+Alkoholfrei|Hochprozentig
+Schlechter Drink|Lieblingsdrink
+Hilft gegen Kater|Macht Kater schlimmer
+Isst man kalt|Isst man heiß
+Weiches Essen|Knuspriges Essen
+Schlechter Snack im Kino|Bester Snack im Kino
+Fast Food|Sterneküche
+Leicht zu kochen|Schwer zu kochen
+Schlechtes Frühstück|Perfektes Frühstück
+Gehört nicht in den Kühlschrank|Gehört in den Kühlschrank
+Schmeckt nur Kindern|Schmeckt nur Erwachsenen
+Obst|Gemüse
+Nachtisch|Hauptgericht
+Bitter|Süß
+Langweilige Eissorte|Beste Eissorte
+Lebt im Wasser|Lebt an Land
+Langsames Tier|Schnelles Tier
+Kleines Tier|Großes Tier
+Harmloses Tier|Tödliches Tier
+Tier zum Kuscheln|Tier zum Weglaufen
+Gewinnt gegen mich im Kampf|Verliert gegen mich im Kampf
+Leises Tier|Lautes Tier
+Hässliches Tier|Schönes Tier
+Langweiliges Schulfach|Spannendes Schulfach
+Braucht man nach der Schule nie|Braucht man jeden Tag
+Leichte Prüfung|Unmögliche Prüfung
+Strenger Lehrer|Lockerer Lehrer
+Unbeliebter Beruf|Traumberuf
+Sicherer Beruf|Gefährlicher Beruf
+Braucht kein Studium|Braucht langes Studium
+Kann eine KI|Kann nur ein Mensch
+Schlechter Grund zu kündigen|Guter Grund zu kündigen
+Schlechter Grund zu schwänzen|Guter Grund zu schwänzen
+Freizeit|Arbeit
+Feierabend|Überstunden
+Urlaub zum Entspannen|Urlaub voller Abenteuer
+Kaltes Land|Heißes Land
+Kleines Land|Großes Land
+Touristenfalle|Geheimtipp
+Nimmt man nicht mit in den Urlaub|Nimmt man immer mit in den Urlaub
+Passt in die Hosentasche|Passt in keinen Lkw
+Langsames Fahrzeug|Schnelles Fahrzeug
+Umweltfreundlich|Umweltschädlich
+Kurze Wartezeit|Ewige Wartezeit
+Dauert Sekunden|Dauert Jahre
+Einmal im Leben|Jeden Tag
+Macht man allein|Macht man zusammen
+Schlechtes Hobby|Tolles Hobby
+Sport für Anfänger|Sport für Profis
+Keine richtige Sportart|Richtige Sportart
+Ruhiger Sport|Brutaler Sport
+Schlechtes Lied|Ohrwurm
+Trauriges Lied|Gute-Laune-Lied
+Schlechter Karaoke-Song|Bester Karaoke-Song
+Entspannte Musik|Aggressive Musik
+Schlechter Schauspieler|Oscarreif
+Film für die ganze Familie|Film ab 18
+Buch besser|Film besser
+Nur für Fans|Für alle
+Unterschätzter Star|Überschätzter Star
+Unsympathischer Promi|Sympathischer Promi
+War früher berühmt|Ist heute berühmt
+Schwacher Bösewicht|Furchteinflößender Bösewicht
+Magisch|Wissenschaftlich
+Schlechte Fähigkeit im Alltag|Nützliche Fähigkeit im Alltag
+Unsichtbar|Unübersehbar
+Kindheitserinnerung|Erwachsenenkram
+Oma würde es lieben|Oma wäre entsetzt
+Machen Eltern|Machen Jugendliche
+Jugendsprache|Omasprache
+Altes Spielzeug|Neues Spielzeug
+Von gestern|Von morgen
+Gab es immer schon|Ganz neu
+Verschwindet bald|Gibt es noch in 100 Jahren
+Schlechte Erfindung|Beste Erfindung
+Low-Tech|Hightech
+Offline|Online
+Schlechte App|Unverzichtbare App
+Schlechter Handyklingelton|Perfekter Handyklingelton
+Postet man nicht|Postet man sofort
+Geht nie viral|Geht sofort viral
+Freundlicher Kommentar|Fieser Kommentar
+Schlechter Zeitpunkt|Perfekter Zeitpunkt
+Unpassend auf einer Hochzeit|Passend auf einer Hochzeit
+Unpassend auf einer Beerdigung|Passend auf einer Beerdigung
+Schlechtes Kostüm|Bestes Kostüm
+Bequeme Kleidung|Schicke Kleidung
+Modesünde|Stilikone
+Kleidung für den Sommer|Kleidung für den Winter
+Trägt man zu Hause|Trägt man auf dem roten Teppich
+Schlechte Farbe für ein Auto|Beste Farbe für ein Auto
+Schlechte Farbe für eine Wand|Beste Farbe für eine Wand
+Kalte Farbe|Warme Farbe
+Unnötig im Haushalt|Unverzichtbar im Haushalt
+Schnell geputzt|Nie wieder sauber
+Schlechter Mitbewohner|Perfekter Mitbewohner
+Nervt Nachbarn nicht|Nervt alle Nachbarn
+Schlechtes Versteck|Perfektes Versteck
+Schlechte Waffe gegen Zombies|Beste Waffe gegen Zombies
+Kleine Angst|Größte Angst
+Aberglaube|Bewiesene Tatsache
+Glaube ich nicht|Glaube ich sofort
+Dumme Idee|Brillante Idee
+Leicht zu erklären|Schwer zu erklären
+Leicht zu fälschen|Unmöglich zu fälschen
+Leicht zu klauen|Unmöglich zu klauen
+Leicht aufzuhören|Macht süchtig
+Leicht zu verzeihen|Schwer zu verzeihen
+Kleine Lüge im Lebenslauf|Große Lüge im Lebenslauf
+Kavaliersdelikt|Gefängnisstrafe
+Unverdächtig|Verdächtig
+Kleiner Luxus|Purer Luxus
+Schnäppchen|Abzocke
+Würde ich verschenken|Würde ich nie hergeben
+Für 10 Euro|Für 10 Millionen Euro
+Lohnt sich nicht|Lohnt sich immer
+Schlechtes Mitbringsel|Perfektes Mitbringsel
+Unhöflich beim Essen|Höflich beim Essen
+Kleiner Fauxpas|Riesiger Fauxpas
+Gute Manieren|Schlechte Manieren
+Schwache Beleidigung|Heftige Beleidigung
+Schüchtern|Selbstbewusst
+Vernünftig|Verrückt
+Ehrlich|Verlogen
+Geduldig|Ungeduldig
+Mutig|Ängstlich
+Optimistisch|Pessimistisch
+Naiv|Misstrauisch
+Cool mit 15|Cool mit 50
+Schlechte Eigenschaft bei Freunden|Beste Eigenschaft bei Freunden
+Bekannter|Bester Freund
+Kleiner Streit|Kontaktabbruch
+Schlechter Kosename|Süßer Kosename
+Zu wenig|Zu viel
+Leer|Voll
+Flach|Tief
+Kurz|Lang
+Alt und wertlos|Alt und wertvoll
+Stabil|Wackelig
+Geruchlos|Stinkt extrem
+Matt|Glänzend
+Schwimmt|Geht unter
+Brennt nicht|Brennt sofort
+Nützlich beim Camping|Nutzlos beim Camping
+Schlechtes Wetter|Traumwetter
+Typisch deutsch|Gar nicht typisch deutsch
+Montagsgefühl|Freitagsgefühl
+Weckt mich nicht auf|Weckt mich sofort auf
+Macht schlechte Laune|Macht gute Laune
+Lässt mich kalt|Bringt mich zum Weinen
+Nicht witzig|Zum Totlachen

@@ -101,7 +101,7 @@ fun WaveGame(onExit: () -> Unit) {
     var settings by remember { mutableStateOf(false) }
 
     fun draw() {
-        spectrum = Draw.pick("wave", Words.wave)
+        spectrum = Draw.pick("wave", if (Prefs.waveSpicy.value) Words.wave + Words.waveSpicy else Words.wave)
         target = newTarget()
         seen = false
     }
@@ -163,6 +163,12 @@ fun WaveGame(onExit: () -> Unit) {
                                         fontWeight = FontWeight.Black,
                                         textAlign = TextAlign.Center,
                                     )
+                                    Text(
+                                        tr(R.string.wave_points, wavePoints(dial, target)),
+                                        style = MaterialTheme.typography.titleLarge,
+                                        fontWeight = FontWeight.Bold,
+                                        textAlign = TextAlign.Center,
+                                    )
                                 } else {
                                     val points = wavePoints(dial, target)
                                     Text(if (points > 0) "+$points" else "0", Modifier.popIn(), color = acc.text, fontSize = 92.sp, lineHeight = 94.sp, fontWeight = FontWeight.Black)
@@ -214,6 +220,7 @@ fun WaveGame(onExit: () -> Unit) {
     }
     if (settings) {
         SettingsSheet(tr(R.string.g_wave), { settings = false }) {
+            if (Words.waveSpicy.isNotEmpty()) SwitchRow(tr(R.string.spicy_scales), Prefs.waveSpicy.value) { Prefs.waveSpicy.set(it) }
             SwitchRow(tr(R.string.wave_free), Prefs.waveFree.value) { Prefs.waveFree.set(it) }
             if (!Prefs.waveFree.value) {
                 StepperRow(tr(R.string.points_to_win), Prefs.waveGoal.value, 5, 30) { Prefs.waveGoal.set(it) }
