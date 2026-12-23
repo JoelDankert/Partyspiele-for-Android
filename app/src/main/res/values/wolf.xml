@@ -50,4 +50,5 @@
     <string name="wolf_died_night">Letzte Nacht ist Spieler %d gestorben.</string>
     <string name="wolf_died_also">Auch Spieler %d ist gestorben.</string>
     <string name="wolf_tap_skip">Tippen zum Überspringen</string>
+    <string name="wolf_three_hint">Zu dritt gewinnt der Werwolf meist schon in der ersten Nacht. Nimm Hexe oder Jäger dazu.</string>
 </resources>

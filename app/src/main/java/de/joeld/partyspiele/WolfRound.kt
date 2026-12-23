@@ -6,6 +6,13 @@ enum class WolfRole { VILLAGER, WOLF, SEER, WITCH, HUNTER, CUPID }
 enum class WolfPhase { MATCH, PAIR, SEER, WOLVES, HEAL, POISON, DAWN, DISCUSS, VOTE, HUNTER, NIGHT_READY, OVER }
 enum class WolfWinner { VILLAGE, WOLVES, LOVERS, DRAW }
 
+/** Fewer wolves than half the group, but always one. */
+fun maxWolves(players: Int): Int = ((players - 2) / 2).coerceAtLeast(1)
+
+/** With three players the first victim already means parity; only witch or hunter can prevent that. */
+fun endsAfterFirstNight(players: Int, roles: Collection<WolfRole>): Boolean =
+    players == 3 && WolfRole.WITCH !in roles && WolfRole.HUNTER !in roles
+
 /** A round for one moderator; player IDs are zero-based indices into [roles]. */
 class WolfRound(roles: List<WolfRole>) {
     val roles: List<WolfRole> = roles.toList()

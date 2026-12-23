@@ -123,6 +123,34 @@ class WolfRoundTest {
         assertEquals(WolfWinner.VILLAGE, round.winner)
     }
 
+    @Test fun smallGroupsGetOneWolf() {
+        assertEquals(listOf(1, 1, 1, 2, 2, 3), listOf(3, 4, 5, 6, 7, 8).map(::maxWolves))
+        assertTrue(endsAfterFirstNight(3, listOf(seer)))
+        assertFalse(endsAfterFirstNight(3, listOf(witch)))
+        assertFalse(endsAfterFirstNight(3, listOf(hunter)))
+        assertFalse(endsAfterFirstNight(4, emptyList()))
+    }
+
+    @Test fun threePlayersReachTheVoteWithAWitch() {
+        val round = WolfRound(listOf(wolf, witch, villager))
+        round.attack(2)
+        round.heal(true)
+        round.poison(null)
+        assertNull(round.winner)
+        openVote(round)
+        round.vote(0)
+        assertEquals(WolfWinner.VILLAGE, round.winner)
+    }
+
+    @Test fun fourPlayersReachTheVoteWithoutSpecialRoles() {
+        val round = WolfRound(listOf(wolf, villager, villager, villager))
+        round.attack(1)
+        assertNull(round.winner)
+        openVote(round)
+        round.vote(0)
+        assertEquals(WolfWinner.VILLAGE, round.winner)
+    }
+
     @Test fun wolvesWinAtParity() {
         val round = WolfRound(listOf(wolf, villager, villager))
         round.attack(1)

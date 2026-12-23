@@ -101,12 +101,12 @@ fun WerwolfGame(onExit: () -> Unit) {
         TopBar(title, back, if (r == null) ({ settings = true }) else null)
         if (r == null) {
             Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                StepperRow(tr(R.string.wolf_players), players, 5, 20) {
+                StepperRow(tr(R.string.wolf_players), players, 3, 20) {
                     players = it
-                    wolves = wolves.coerceAtMost((players - 2) / 2)
+                    wolves = wolves.coerceAtMost(maxWolves(players))
                     while (players < wolves + Integer.bitCount(enabled)) enabled = enabled and (enabled - 1)
                 }
-                StepperRow(tr(R.string.wolf_wolves), wolves, 1, minOf((players - 2) / 2, players - Integer.bitCount(enabled))) { wolves = it }
+                StepperRow(tr(R.string.wolf_wolves), wolves, 1, minOf(maxWolves(players), players - Integer.bitCount(enabled))) { wolves = it }
                 Text(tr(R.string.wolf_special_roles), style = MaterialTheme.typography.bodyLarge)
                 CardGrid(specials.indices.toList(), 2) { i, m ->
                     val bit = 1 shl i
@@ -120,6 +120,9 @@ fun WerwolfGame(onExit: () -> Unit) {
                 }
                 val villagers = players - wolves - Integer.bitCount(enabled)
                 Text(tr(R.string.wolf_villagers_remaining, villagers), style = MaterialTheme.typography.bodyMedium)
+                if (endsAfterFirstNight(players, specials.filterIndexed { i, _ -> enabled and (1 shl i) != 0 })) {
+                    Text(tr(R.string.wolf_three_hint), color = acc.text, style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold)
+                }
             }
             Box(Modifier.padding(20.dp)) { BigButton(tr(R.string.start), acc, enabled = players >= wolves + Integer.bitCount(enabled)) { start() } }
         } else if (dealt < r.roles.size) {
