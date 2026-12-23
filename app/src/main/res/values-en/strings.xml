@@ -106,7 +106,7 @@
     <string name="tap_guessed_small">Tap if guessed</string>
     <string name="g_tabu">Forbidden Words</string>
     <string name="tag_tabu">Whatever you do, don\'t say it.</string>
-    <string name="g_wave">Dial In</string>
+    <string name="g_wave">Fine Tuning</string>
     <string name="tag_wave">Where on the scale?</string>
     <string name="team_n">Team %d</string>
     <string name="team_wins">Team %d wins!</string>

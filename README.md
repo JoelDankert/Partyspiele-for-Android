@@ -5,7 +5,7 @@ Eight party games for one phone, passed around the room. Native Android app, ful
 <p>
   <img src="docs/home.png" width="23%" alt="Home screen with one coloured card per game">
   <img src="docs/imposter.png" width="23%" alt="Traitor game setup">
-  <img src="docs/wellenlaenge.png" width="23%" alt="Dial In board with the revealed target">
+  <img src="docs/wellenlaenge.png" width="23%" alt="Fine Tuning dial with the revealed target">
   <img src="docs/wortverbot.png" width="23%" alt="Word card with five forbidden words">
 </p>
 
@@ -17,7 +17,7 @@ Eight party games for one phone, passed around the room. Native Android app, ful
 - **Wortverbot** – explain a word without saying any of the five forbidden ones.
 - **Wer bin ich** – hold the phone to your forehead, tilt down for correct and up to skip.
 - **Wer würde eher** – "who would be more likely to …" questions with an optional 3-2-1 countdown.
-- **Dial In** – give one clue and turn the needle to the right spot on the scale.
+- **Fine Tuning** – give one clue and turn the needle to the right spot on the scale.
 - **Bombe** – name something that fits the category and pass the phone on before it blows up.
 
 Adult (18+) content is separate and not part of the F-Droid build.
