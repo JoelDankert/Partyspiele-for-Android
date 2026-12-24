@@ -27,6 +27,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -96,8 +97,10 @@ fun WaveGame(onExit: () -> Unit) {
     var peek by remember { mutableStateOf(false) }
     var open by remember { mutableStateOf(false) }
     var shown by remember { mutableStateOf(false) }
-    var sideRight by remember { mutableStateOf<Boolean?>(null) }
     var roundTeam by remember { mutableStateOf(0) }
+    // Fixed at the reveal: the result is still fading out when the next target is drawn.
+    var points by remember { mutableStateOf(0) }
+    var sideHit by remember { mutableStateOf(false) }
     var settings by remember { mutableStateOf(false) }
 
     fun draw() {
@@ -111,13 +114,13 @@ fun WaveGame(onExit: () -> Unit) {
         peek = false
         open = false
         shown = false
-        sideRight = null
         roundTeam = match.team
         phase = WP.Clue
     }
     fun reveal(right: Boolean?) {
-        sideRight = right
-        if (!free) match.finish(wavePoints(dial, target), right != null && right == target > dial, Prefs.waveGoal.value)
+        points = wavePoints(dial, target)
+        sideHit = right != null && right == target > dial
+        if (!free) match.finish(points, sideHit, Prefs.waveGoal.value)
         phase = WP.Reveal
     }
     BackHandler(phase != WP.Ready) { phase = WP.Ready }
@@ -130,7 +133,6 @@ fun WaveGame(onExit: () -> Unit) {
         Sfx.haptic(VibrationEffect.EFFECT_HEAVY_CLICK)
         delay(750)
         shown = true
-        val points = wavePoints(dial, target)
         if (points > 0) Sfx.play(if (points == 4) Sfx.S.WIN else Sfx.S.CORRECT)
         if (points == 4) Sfx.long()
     }
@@ -150,7 +152,7 @@ fun WaveGame(onExit: () -> Unit) {
                                 WP.Side -> Head(tr(R.string.team_n, 2 - roundTeam), tr(R.string.wave_side_how))
                                 WP.Reveal -> if (free) {
                                     Text(
-                                        tr(when (wavePoints(dial, target)) {
+                                        tr(when (points) {
                                             4 -> R.string.wave_free_4
                                             3 -> R.string.wave_free_3
                                             2 -> R.string.wave_free_2
@@ -164,17 +166,15 @@ fun WaveGame(onExit: () -> Unit) {
                                         textAlign = TextAlign.Center,
                                     )
                                     Text(
-                                        tr(R.string.wave_points, wavePoints(dial, target)),
+                                        tr(R.string.wave_points, points),
                                         style = MaterialTheme.typography.titleLarge,
                                         fontWeight = FontWeight.Bold,
                                         textAlign = TextAlign.Center,
                                     )
                                 } else {
-                                    val points = wavePoints(dial, target)
                                     Text(if (points > 0) "+$points" else "0", Modifier.popIn(), color = acc.text, fontSize = 92.sp, lineHeight = 94.sp, fontWeight = FontWeight.Black)
-                                    val hit = sideRight != null && sideRight == target > dial && points != 4
                                     Text(
-                                        if (hit) tr(R.string.wave_side_hit, 2 - roundTeam) else tr(R.string.wave_for_team, roundTeam + 1),
+                                        if (sideHit && points != 4) tr(R.string.wave_side_hit, 2 - roundTeam) else tr(R.string.wave_for_team, roundTeam + 1),
                                         style = MaterialTheme.typography.titleMedium,
                                         fontWeight = FontWeight.Bold,
                                         textAlign = TextAlign.Center,
@@ -279,6 +279,11 @@ fun WaveDial(
     onHold: ((Boolean) -> Unit)?,
 ) {
     val fold by animateFloatAsState(if (open) 1f else 0f, tween(if (open) 620 else 220, easing = FastOutSlowInEasing), label = "fold")
+    // A new target stays out of sight until the fan has closed over the old one.
+    val closed by remember { derivedStateOf { fold == 0f } }
+    val last = remember { floatArrayOf(target) }
+    if (open || closed) last[0] = target
+    val drawn = last[0]
     val angle by animateFloatAsState(dial, spring(0.75f, 1400f), label = "needle")
     val grow by animateFloatAsState(if (needle) 1f else 0f, spring(0.6f, 300f), label = "grow")
     val setDial by rememberUpdatedState(onDial)
@@ -346,10 +351,10 @@ fun WaveDial(
         arc(Color(0xFFFFFCF5), 0f, 180f)
         if (fold > 0f) {
             for (z in Zones) {
-                val a = (target + z.from).coerceIn(0f, 180f)
-                val b = (target + z.to).coerceIn(0f, 180f)
+                val a = (drawn + z.from).coerceIn(0f, 180f)
+                val b = (drawn + z.to).coerceIn(0f, 180f)
                 if (b > a) arc(z.color, a, b - a)
-                val mid = target + (z.from + z.to) / 2f
+                val mid = drawn + (z.from + z.to) / 2f
                 if (mid in 3f..177f) {
                     val t = measurer.measure("${z.points}", number)
                     rotate(mid - 90f, hub) { drawText(t, topLeft = Offset(hub.x - t.size.width / 2f, hub.y - r * 0.92f)) }
