@@ -252,3 +252,4 @@ FlixBus|Overnight-ride
 Marlboro|Cowboy
 Labubu|Teeth
 KitchenAid|Wedding-gift
+SodaStream|Carrying-crates

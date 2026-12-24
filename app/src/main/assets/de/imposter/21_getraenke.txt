@@ -115,7 +115,6 @@ Hauswein|Karaffe
 Messwein|Ministrant
 Ginger-Ale|Flugzeug
 Monster|Bettkante
-SodaStream|Kistenschleppen
 Mandelmilch|Kalifornien
 Kokosmilch|Curry
 Muttermilch|Nachtschicht

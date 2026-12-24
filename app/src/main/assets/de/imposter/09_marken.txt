@@ -252,3 +252,4 @@ FlixBus|Nachtfahrt
 Marlboro|Cowboy
 Labubu|Zähne
 KitchenAid|Hochzeitsgeschenk
+SodaStream|Kistenschleppen
