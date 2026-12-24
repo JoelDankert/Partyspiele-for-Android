@@ -303,3 +303,183 @@ Weckt mich nicht auf|Weckt mich sofort auf
 Macht schlechte Laune|Macht gute Laune
 Lässt mich kalt|Bringt mich zum Weinen
 Nicht witzig|Zum Totlachen
+Rutschig|Klebrig
+Flüssig|Fest
+Stumpf|Spitz
+Dünn|Dick
+Eng|Weit
+Niedrig|Hoch
+Einfarbig|Kunterbunt
+Starr|Biegsam
+Minimalistisch|Kitschig
+Frisch|Verdorben
+Roh|Verbrannt
+Fettarm|Trieft vor Fett
+Wenig Zucker|Zuckerschock
+Krümelt nicht|Krümelt alles voll
+Sauber zu essen|Riesensauerei beim Essen
+Macht kaum satt|Macht pappsatt
+Passt nicht zu Käse|Passt perfekt zu Käse
+Passt nicht zu Schokolade|Passt perfekt zu Schokolade
+Eklig mit Ketchup|Lecker mit Ketchup
+Schmeckt besser selbst gemacht|Schmeckt besser gekauft
+Teile ich gern|Teile ich niemals
+Esse ich nur aus Höflichkeit|Esse ich heimlich nachts
+Schlechtes Katerfrühstück|Bestes Katerfrühstück
+Schlechtes Essen fürs erste Date|Bestes Essen fürs erste Date
+Schlechte Beilage|Beste Beilage
+Schlechte Soße|Beste Soße
+Schlechter Burgerbelag|Bester Burgerbelag
+Schlechte Chipssorte|Beste Chipssorte
+Schlechte Süßigkeit|Beste Süßigkeit
+Trinkt man langsam|Trinkt man auf ex
+Essen für jeden Tag|Essen für besondere Anlässe
+Schlechter Reiseproviant|Perfekter Reiseproviant
+Im Zug essen ist okay|Im Zug essen ist ein Verbrechen
+Hält ewig|Sofort essen
+Träges Tier|Hyperaktives Tier
+Treues Tier|Hinterhältiges Tier
+Unterschätztes Tier|Überschätztes Tier
+Pflegeleichtes Haustier|Anstrengendes Haustier
+Wäre ein schlechter Chef|Wäre ein guter Chef
+Dieses Tier wäre ich ungern|Dieses Tier wäre ich gern
+Kuschelig|Stachelig
+Elegantes Tier|Tollpatschiges Tier
+Einzelgänger|Herdentier
+Schlechter Name für eine Katze|Toller Name für eine Katze
+Schlechter Bandname|Genialer Bandname
+Schlechter Name für ein Boot|Toller Name für ein Boot
+Schlechtes Passwort|Sicheres Passwort
+Schlechtes Tattoomotiv|Tolles Tattoomotiv
+Schlechtes Emoji|Bestes Emoji
+Schlechtes Partymotto|Geniales Partymotto
+Schlechtes Lebensmotto|Weises Lebensmotto
+Schlechter erster Satz|Perfekter erster Satz
+Schlechte letzte Worte|Legendäre letzte Worte
+Schlechter Wunsch an eine Fee|Cleverer Wunsch an eine Fee
+Schlechter Weltrekord|Beeindruckender Weltrekord
+Schlechter Zaubertrick|Unglaublicher Zaubertrick
+Schlechtes Alibi|Wasserdichtes Alibi
+Schlechter Fluchtwagen|Perfekter Fluchtwagen
+Schlechter Komplize|Perfekter Komplize
+Schlechter Geheimagent|Perfekter Geheimagent
+Schlechter Ort zum Schlafen|Bester Ort zum Schlafen
+Schlechter Ort zum Weinen|Guter Ort zum Weinen
+Schlechter Ort für einen Antrag|Bester Ort für einen Antrag
+Schlechter Ort zum Tanzen|Bester Ort zum Tanzen
+Schlechter Ort zum Wohnen|Traumhafter Ort zum Wohnen
+Schlechter Ort für Selfies|Bester Ort für Selfies
+Schlechter Ort für Smalltalk|Guter Ort für Smalltalk
+Hier darf man laut sein|Hier muss man still sein
+Menschenleer|Völlig überfüllt
+Ein Tag reicht dort|Dort könnte ich ewig bleiben
+Erholsam|Anstrengend
+Planbar|Unberechenbar
+Pauschalurlaub|Weltreise mit Rucksack
+Kurz vor knapp|Drei Stunden zu früh
+Zu Fuß erreichbar|Am Ende der Welt
+Leicht zu packen|Passt in keinen Koffer
+Freiwillig|Nur unter Zwang
+Mache ich sofort|Schiebe ich ewig auf
+Mache ich gern|Hasse ich
+Kann ich im Schlaf|Kriege ich nie hin
+Halte ich fünf Minuten aus|Halte ich den ganzen Tag aus
+Nach einem Tag vergessen|Bereut man ein Leben lang
+Kleiner Fehler|Totale Katastrophe
+Leicht zu reparieren|Hoffnungslos kaputt
+Braucht Geduld|Braucht Muskeln
+Braucht Mut|Braucht Verstand
+Wenig Verantwortung|Riesige Verantwortung
+Lernt man als Kind|Lernt man nie
+Lernt man aus Büchern|Lernt man durch Fehler
+Unsinnig als Schulfach|Sollte Schulfach sein
+Leicht zu zeichnen|Unmöglich zu zeichnen
+Leicht vorzuspielen|Schwer vorzuspielen
+Leicht zu verstecken|Unmöglich zu verstecken
+Leicht zu verschenken|Schwer zu verschenken
+Leicht auszusprechen|Zungenbrecher
+Leicht zu ignorieren|Unmöglich zu ignorieren
+Unnützes Wissen|Überlebenswichtiges Wissen
+Oberflächlich|Tiefgründig
+Smalltalk|Gespräch um drei Uhr nachts
+Dezenter Hinweis|Wink mit dem Zaunpfahl
+Direkt|Durch die Blume
+Ironisch gemeint|Todernst gemeint
+Papawitz|Schwarzer Humor
+Lache ich innerlich|Lache ich Tränen
+Lustig beim ersten Mal|Immer wieder lustig
+Charmant|Aufdringlich
+Zurückhaltend|Dramaqueen
+Bodenständig|Abgehoben
+Spontan|Durchgeplant
+Rational|Emotional
+Nachtragend|Sofort vergessen
+Vertrauenswürdig|Zwielichtig
+Stur|Leicht zu überreden
+Tollpatschig|Geschickt
+Neugierig|Desinteressiert
+Albtraumgast|Lieblingsgast
+Schlechte Reisebegleitung|Perfekte Reisebegleitung
+Würde ich nicht reinlassen|Bekäme meinen Hausschlüssel
+Schlechter Babysitter|Perfekter Babysitter
+Schlechter Präsident|Guter Präsident
+Schlechter Wingman|Bester Wingman
+Verliert jeden Streit|Gewinnt jeden Streit
+Kommt immer zu früh|Kommt immer zu spät
+Sagt man beim ersten Treffen|Sagt man nach zehn Jahren
+Leichte Schwärmerei|Bis über beide Ohren verliebt
+Macht man als Single|Macht man als Paar
+Kleine Aufmerksamkeit|Große Liebeserklärung
+Süß gemeint|Totaler Stalker
+Harmlose Macke|Macht mich wahnsinnig
+Schlechte Entschuldigung|Ehrliche Entschuldigung
+Kleiner Verrat|Unfassbarer Verrat
+Harmloser Streich|Geht zu weit
+Darf man vor den Eltern|Bloß nicht vor den Eltern
+Peinlich vor dem Crush|Beeindruckt den Crush
+Peinliche Eltern|Coole Eltern
+Mache ich nur allein zu Hause|Mache ich vor Publikum
+Erlaubt mit 6|Erst ab 60
+Ich mit 10|Ich mit 80
+Steinzeit|Science-Fiction
+Fehlt mir aus der Kindheit|Zum Glück vorbei
+Retro und cool|Einfach nur veraltet
+Überlebt keinen Sturz|Überlebt jeden Sturz
+Erleichtert den Alltag|Macht alles komplizierter
+Nach einer Woche kaputt|Vererbt man den Enkeln
+Kaufe ich gebraucht|Kaufe ich nur neu
+Daran spare ich|Dafür gebe ich alles aus
+Fehlkauf|Bester Kauf meines Lebens
+Schlechter Lottogewinner-Kauf|Bester Lottogewinner-Kauf
+Kleinkram|Sperrgut
+Rette ich nicht aus dem Feuer|Rette ich als Erstes
+Fällt niemandem auf|Alle drehen sich um
+Schlechtes Büro-Outfit|Perfektes Büro-Outfit
+Schlechte Frisur|Beste Frisur
+Sonntagsaktivität|Samstagnacht
+Regentag|Strandtag
+Gemütlich|Ungemütlich
+Angenehmes Geräusch|Schlimmstes Geräusch
+Kitzelt|Brennt wie Feuer
+Kleiner Nervenkitzel|Pures Adrenalin
+Einschlafhilfe|Albtraumstoff
+Lustiger Tod im Film|Trauriger Tod im Film
+Schlechtes Filmende|Perfektes Filmende
+Schlechte Fortsetzung|Besser als das Original
+Schlechtes Videospiel|Bestes Videospiel
+Nebenfigur|Hauptfigur
+Sympathischer Schurke|Verhasster Schurke
+Schwacher Gegner|Endgegner
+Fair|Total unfair
+Kleiner Sieg|Größter Triumph
+Mitmachen reicht|Gewinnen um jeden Preis
+Sollte es öfter geben|Sollte man abschaffen
+Sollte kostenlos sein|Darf ruhig viel kosten
+Sollte strafbar sein|Verdient einen Orden
+Ohne wäre die Welt besser|Ohne wäre die Welt traurig
+Würden Aliens verstehen|Würde Aliens verwirren
+Ein Hund könnte das|Dafür braucht man ein Genie
+Erste-Welt-Problem|Echtes Problem
+Leise Kritik|Totaler Verriss
+Ein Stern|Fünf Sterne
+Klischee|Völlig originell

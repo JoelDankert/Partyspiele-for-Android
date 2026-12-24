@@ -303,3 +303,183 @@ Doesn't wake me up|Wakes me up instantly
 Puts me in a bad mood|Puts me in a good mood
 Leaves me cold|Makes me cry
 Not funny|Hilarious
+Slippery|Sticky
+Liquid|Solid
+Blunt|Sharp
+Thin|Thick
+Tight|Loose
+Low|High
+Plain|Colorful
+Rigid|Flexible
+Minimalist|Kitschy
+Fresh|Rotten
+Raw|Burnt
+Low-fat|Dripping with grease
+Low in sugar|Sugar rush
+No crumbs|Crumbs everywhere
+Neat to eat|Messy to eat
+Barely filling|Food coma
+Terrible with cheese|Perfect with cheese
+Terrible with chocolate|Perfect with chocolate
+Gross with ketchup|Great with ketchup
+Better homemade|Better store-bought
+Happy to share it|Would never share it
+I'd eat it to be polite|I'd eat it secretly at night
+Bad hangover breakfast|Best hangover breakfast
+Bad first date food|Best first date food
+Bad side dish|Best side dish
+Bad sauce|Best sauce
+Bad burger topping|Best burger topping
+Bad chip flavor|Best chip flavor
+Bad candy|Best candy
+Sip it slowly|Down it in one
+Everyday food|Special occasion food
+Bad travel snack|Perfect travel snack
+Fine to eat on a train|Criminal to eat on a train
+Keeps forever|Eat it right now
+Sluggish animal|Hyperactive animal
+Loyal animal|Sneaky animal
+Underrated animal|Overrated animal
+Low-maintenance pet|High-maintenance pet
+Would be a bad boss|Would be a good boss
+I'd hate to be this animal|I'd love to be this animal
+Cuddly|Prickly
+Elegant animal|Clumsy animal
+Loner|Herd animal
+Bad name for a cat|Great name for a cat
+Bad band name|Brilliant band name
+Bad name for a boat|Great name for a boat
+Bad password|Secure password
+Bad tattoo idea|Great tattoo idea
+Worst emoji|Best emoji
+Bad party theme|Brilliant party theme
+Bad life motto|Wise life motto
+Bad opening line|Perfect opening line
+Bad last words|Legendary last words
+Bad wish for a genie|Clever wish for a genie
+Lame world record|Impressive world record
+Lame magic trick|Unbelievable magic trick
+Weak alibi|Airtight alibi
+Bad getaway car|Perfect getaway car
+Bad partner in crime|Perfect partner in crime
+Bad secret agent|Perfect secret agent
+Bad place to sleep|Best place to sleep
+Bad place to cry|Good place to cry
+Bad place to propose|Best place to propose
+Bad place to dance|Best place to dance
+Bad place to live|Amazing place to live
+Bad place for a selfie|Best place for a selfie
+Bad place for small talk|Good place for small talk
+You can be loud here|You must be silent here
+Deserted|Totally overcrowded
+One day there is enough|I could stay there forever
+Restful|Exhausting
+Easy to plan|Unpredictable
+Package vacation|Backpacking the world
+Last minute|Three hours early
+Within walking distance|At the end of the world
+Easy to pack|Won't fit in a suitcase
+Voluntarily|Only if forced
+I'd do it right away|I'd put it off forever
+I love doing it|I hate doing it
+I can do it in my sleep|I'll never manage it
+Bearable for five minutes|Bearable all day
+Forgotten in a day|Regretted for life
+Small mistake|Total disaster
+Easy to fix|Broken beyond repair
+Takes patience|Takes muscle
+Takes courage|Takes brains
+Little responsibility|Huge responsibility
+You learn it as a kid|You never learn it
+Learned from books|Learned from mistakes
+Pointless as a school subject|Should be a school subject
+Easy to draw|Impossible to draw
+Easy to act out|Hard to act out
+Easy to hide|Impossible to hide
+Easy to gift|Hard to gift
+Easy to pronounce|Tongue twister
+Easy to ignore|Impossible to ignore
+Useless knowledge|Life-saving knowledge
+Superficial|Profound
+Small talk|3 a.m. conversation
+Subtle hint|About as subtle as a brick
+Blunt and direct|Politely wrapped
+Meant ironically|Meant dead seriously
+Dad joke|Dark humor
+I'd smile on the inside|I'd laugh until I cry
+Funny once|Funny every time
+Charming|Pushy
+Reserved|Drama queen
+Down-to-earth|Full of themselves
+Spontaneous|Planned to the minute
+Rational|Emotional
+Holds a grudge|Lets it go instantly
+Trustworthy|Shady
+Stubborn|Easily persuaded
+Clumsy|Skillful
+Curious|Uninterested
+Nightmare guest|Favorite guest
+Bad travel buddy|Perfect travel buddy
+Wouldn't let them in|Would give them my house key
+Bad babysitter|Perfect babysitter
+Bad president|Good president
+Bad wingman|Best wingman
+Loses every argument|Wins every argument
+Always early|Always late
+Say it when you first meet|Say it after ten years
+Slight crush|Head over heels
+Single people do it|Couples do it
+Small gesture|Grand declaration of love
+Sweet gesture|Total stalker move
+Harmless quirk|Drives me insane
+Bad apology|Sincere apology
+Minor betrayal|Ultimate betrayal
+Harmless prank|Goes too far
+Fine in front of parents|Never in front of parents
+Embarrassing near a crush|Impresses a crush
+Embarrassing parents|Cool parents
+Only when home alone|In front of an audience
+Fine at age 6|Wait until you're 60
+Me at 10|Me at 80
+Stone Age|Science fiction
+I miss it from childhood|Thank goodness it's over
+Cool and retro|Just outdated
+Won't survive a fall|Survives any fall
+Makes life easier|Makes life complicated
+Broken within a week|Passed on to grandkids
+Happy to buy it used|Only buy it new
+I'd save money on it|I'd spend it all on this
+Purchase I'd regret|Best purchase of my life
+Bad buy after a lottery win|Best buy after a lottery win
+Knickknack|Needs a moving truck
+I'd let it burn in a fire|I'd save it first in a fire
+Nobody notices|Everyone turns around
+Bad office outfit|Perfect office outfit
+Bad hairstyle|Best hairstyle
+Sunday activity|Saturday night
+Rainy day|Beach day
+Cozy|Uninviting
+Pleasant sound|Worst sound ever
+Tickles|Burns like fire
+Slight thrill|Pure adrenaline
+Helps you fall asleep|Nightmare material
+Funny movie death|Heartbreaking movie death
+Bad movie ending|Perfect movie ending
+Terrible sequel|Better than the original
+Bad video game|Best video game
+Side character|Main character
+Lovable villain|Hated villain
+Easy opponent|Final boss
+Fair|Totally unfair
+Small victory|Greatest triumph
+Just here for fun|Win at any cost
+There should be more of it|Should be abolished
+Should be free|Fine if it's expensive
+Should be a crime|Deserves a medal
+World's better without it|World's sadder without it
+Aliens would get it|Would confuse aliens
+A dog could do it|You'd need a genius
+First-world problem|Real problem
+Gentle criticism|Brutal review
+One star|Five stars
+Cliché|Totally original

@@ -106,7 +106,7 @@ class ContentTest {
             assertEquals(c.id, deck.id)
             assertEquals(c.name, deck.name)
             assertEquals(c.entries.map { it.first }, deck.words)
-            assertTrue("${c.id}: ${c.entries.size}", c.entries.size >= 25)
+            assertTrue("${c.id}: ${c.entries.size}", c.entries.size >= 160)
             assertEquals("Duplikate in ${c.id}", c.entries.size, c.entries.map { it.first.lowercase() }.toSet().size)
             c.entries.forEach { (w, h) ->
                 assertTrue("$lang/${c.id}: $w", w.none { it.isWhitespace() || it == '/' })
@@ -122,15 +122,15 @@ class ContentTest {
         val root = File(assets, lang)
         val full = File("src/full/assets", lang)
         val pan = WordParser.lines(File(root, "pantomime.txt").readText())
-        assertTrue("pantomime ${pan.size}", pan.size >= 150)
+        assertTrue("pantomime ${pan.size}", pan.size >= 600)
         assertEquals(pan.size, pan.map { it.lowercase() }.toSet().size)
         val wwe = WordParser.lines(File(root, "wwe.txt").readText())
         val spicy = WordParser.lines(File(full, "wwe_spicy.txt").readText())
-        assertTrue("wwe ${wwe.size}", wwe.size >= 120)
-        assertTrue("spicy ${spicy.size}", spicy.size >= 40)
+        assertTrue("wwe ${wwe.size}", wwe.size >= 800)
+        assertTrue("spicy ${spicy.size}", spicy.size >= 300)
         (wwe + spicy).forEach { assertTrue("Frage ohne ?: $it", it.endsWith("?")) }
         val bomb = listOf(File(root, "bombe.txt"), File(full, "bombe_spicy.txt")).flatMap { WordParser.lines(it.readText()) }
-        assertTrue("bombe ${bomb.size}", bomb.size >= 230)
+        assertTrue("bombe ${bomb.size}", bomb.size >= 800)
         assertEquals(bomb.size, bomb.map { it.lowercase() }.toSet().size)
         bomb.forEach { assertTrue("zu lang: $it", it.length <= 55) }
         assertEquals((wwe + spicy).size, (wwe + spicy).map { it.lowercase() }.toSet().size)
@@ -213,6 +213,36 @@ class DrawTest {
         Draw.load = { emptySet() }
         Draw.save = { _, _ -> }
         Draw.forget()
+    }
+}
+
+class DrawOrderTest {
+    @org.junit.Before fun clean() {
+        Draw.load = { emptySet() }
+        Draw.save = { _, _ -> }
+        Draw.forget()
+    }
+
+    @Test fun wholeListComesBeforeAnyRepeat() {
+        val pool = (1..200).toList()
+        repeat(3) { assertEquals(pool.toSet(), List(200) { Draw.pick("r", pool) }.toSet()) }
+    }
+
+    @Test fun newRoundDoesNotStartWithTheLastWords() {
+        val pool = (1..200).toList()
+        repeat(30) {
+            Draw.forget()
+            val end = List(200) { Draw.pick("e", pool) }.takeLast(20)
+            assertTrue(Draw.pick("e", pool) !in end)
+        }
+        repeat(20) { Draw.pick("one", listOf("a")) }
+    }
+
+    @Test fun smallLevelDoesNotRepeatWhileOthersAreFresh() {
+        val levels = listOf((1..90).toList(), (101..110).toList())
+        val drawn = List(20) { Draw.pick("p", levels, 5) }
+        assertTrue(drawn.all { it.toSet().size == 5 })
+        assertEquals(100, drawn.flatten().toSet().size)
     }
 }
 

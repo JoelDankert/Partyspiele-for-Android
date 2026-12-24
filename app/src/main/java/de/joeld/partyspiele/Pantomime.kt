@@ -56,13 +56,9 @@ private enum class PP { Ready, Word, Timer, Done }
 
 private fun drawWords(): List<String> {
     val easy = if (Prefs.panSpicy.value) Words.pantomime + Words.pantomimeSpicy else Words.pantomime
-    // Every included level is equally likely, so harder terms really show up.
+    // Every included level is equally likely until it is used up, so harder terms really show up.
     val levels = listOf(easy, Words.pantomimeMedium, Words.pantomimeHard).take(Prefs.panLevel.value.coerceIn(0, 2) + 1)
-    val n = Prefs.panWords.value.coerceIn(1, 5)
-    val out = linkedSetOf<String>()
-    var guard = 0
-    while (out.size < n && guard++ < 50) out += Draw.pick("pan", levels.random())
-    return out.toList()
+    return Draw.pick("pan", levels, Prefs.panWords.value.coerceIn(1, 5))
 }
 
 @Composable

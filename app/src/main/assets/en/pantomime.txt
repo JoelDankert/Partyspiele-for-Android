@@ -461,3 +461,162 @@ Shadow
 Slow motion
 Traffic jam
 Applause
+Putting on lotion
+Gargling
+Nail biting
+Nose picking
+Blowing your nose
+Thumb sucking
+Rubbing your eyes
+Winking
+Crossing your eyes
+Nodding
+Shaking your head
+Shrugging
+Eye rolling
+Stretching
+Pointing
+Saluting
+Bowing
+Shaking hands
+Knocking
+Ringing the doorbell
+Snapping your fingers
+Slap in the face
+Pinching
+Eavesdropping
+Smelling
+Tasting
+Licking
+Spitting
+Limping
+Marching
+Balancing
+Hiking
+Stomping
+Kicking
+Shaking
+Tearing up
+Folding
+Unwrapping
+Gluing
+Stamping
+Erasing
+Dusting
+Hanging up laundry
+Wringing out
+Slurping
+Petting
+Milking
+Feeding
+Walking the dog
+Changing a diaper
+Picking fruit
+Chopping wood
+Frisbee
+Hula hoop
+Wrestling
+Sack race
+Jumping jack
+Splits
+Headstand
+Cartwheel
+Pirouette
+Macarena
+Facepalm
+Zebra
+Polar bear
+Chick
+Seagull
+Raven
+Deer
+Bull
+Lizard
+Fly
+Grasshopper
+Flea
+Clam
+Tambourine
+Microphone
+Whistle
+Bell
+Gong
+Newspaper
+Pencil
+Lipstick
+Nail polish
+Perfume
+Deodorant
+Earrings
+Ring
+Necklace
+Crown
+Helmet
+Beanie
+Jacket
+Pants
+Sweater
+Rubber boots
+High heels
+Underpants
+Apron
+Coin
+Can opener
+Corkscrew
+Knife
+Fork
+Spoon
+Straw
+Rolling pin
+Frying pan
+Salt shaker
+Grater
+Refrigerator
+Teapot
+Toilet paper
+Towel
+Scale
+Thermometer
+Tape measure
+Tweezers
+Nail
+Rope
+Rocking chair
+Couch
+Light switch
+Curtain
+Faucet
+Laptop
+Sword
+Lasso
+Water gun
+Slingshot
+Car horn
+Seat belt
+Scooter
+Taxi
+Ambulance
+Filling up the car
+Egg
+Pineapple
+Cherry
+Carrot
+Pretzel
+Donut
+Hot dog
+French fries
+Chili pepper
+Garlic
+Sandwich
+Cookie
+Ketchup
+Rainbow
+Moon
+Star
+Cloud
+Mountain
+Bodybuilder
+Alien
+Dizzy
+Annoyed
+Full

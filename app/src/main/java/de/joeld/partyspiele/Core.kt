@@ -89,28 +89,53 @@ object Words {
 
 /** Draws without repetition per key until the pool is exhausted; remembered across app starts. */
 object Draw {
+    private const val RECENT = 40
     private val used = HashMap<String, MutableSet<String>>()
+    private val recent = HashMap<String, ArrayDeque<String>>()
     internal var language = GameLanguage.GERMAN
     internal var load: (String) -> Set<String> = { emptySet() }
     internal var save: (String, Set<String>) -> Unit = { _, _ -> }
 
-    fun <T> pick(name: String, pool: List<T>): T {
+    fun <T> pick(name: String, pool: List<T>): T = pick(name, listOf(pool), 1).first()
+
+    /**
+     * Draws [n] different entries. Pools that still have unused entries are equally likely;
+     * nothing repeats before every pool is used up, and the newest entries stay out of the new round.
+     */
+    fun <T> pick(name: String, pools: List<List<T>>, n: Int): List<T> {
         // Keep the original German preference keys for existing installs.
         val key = if (language == GameLanguage.GERMAN) name else "${language.tag}:$name"
         val u = used.getOrPut(key) { load(key).toMutableSet() }
-        var free = pool.filter { it.toString() !in u }
-        if (free.isEmpty()) {
-            // Only this pool starts over; other categories keep their history.
-            u.removeAll(pool.map { it.toString() }.toSet())
-            free = pool
+        val last = recent.getOrPut(key) { ArrayDeque() }
+        val all = pools.flatten().map { it.toString() }.toSet()
+        val out = LinkedHashMap<String, T>()
+        repeat(n.coerceAtMost(all.size)) {
+            fun free() = pools.map { p -> p.filter { it.toString() !in u && it.toString() !in out } }.filter { it.isNotEmpty() }
+            var free = free()
+            if (free.isEmpty()) {
+                // Only these pools start over; other categories keep their history.
+                u.removeAll(all)
+                val hold = last.filter { it in all }.takeLast(all.size / 4)
+                u += hold
+                free = free()
+                u.removeAll(hold.toSet())
+                if (free.isEmpty()) free = free()
+            }
+            val x = free.random().random()
+            out[x.toString()] = x
+            u += x.toString()
+            last.remove(x.toString())
+            last += x.toString()
+            if (last.size > RECENT) last.removeFirst()
         }
-        val x = free.random()
-        u += x.toString()
         save(key, u.toSet())
-        return x
+        return out.values.toList()
     }
 
-    internal fun forget() = used.clear()
+    internal fun forget() {
+        used.clear()
+        recent.clear()
+    }
 }
 
 /**

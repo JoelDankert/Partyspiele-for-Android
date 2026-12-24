@@ -9,7 +9,7 @@ class TeamGamesTest {
 
     @Test fun tabuCards() {
         val cards = WordParser.tabu(File(assets, "tabu.txt").readText())
-        assertTrue("${cards.size}", cards.size >= 200)
+        assertTrue("${cards.size}", cards.size >= 550)
         assertEquals(cards.size, cards.map { it.word.lowercase() }.toSet().size)
         cards.forEach { c ->
             assertEquals(c.word, 5, c.taboo.map { it.lowercase() }.toSet().size)
@@ -21,8 +21,8 @@ class TeamGamesTest {
     @Test fun spectra() {
         val s = WordParser.spectra(File(assets, "wellenlaenge.txt").readText())
         val spicy = WordParser.spectra(File("src/full/assets/de/wellenlaenge_spicy.txt").readText())
-        assertTrue("${s.size}", s.size >= 280)
-        assertTrue("${spicy.size}", spicy.size >= 60)
+        assertTrue("${s.size}", s.size >= 480)
+        assertTrue("${spicy.size}", spicy.size >= 120)
         // The same pair the other way round counts as a duplicate too.
         val twice = (s + spicy).groupBy { setOf(it.left.lowercase(), it.right.lowercase()) }.filter { it.value.size > 1 }
         assertTrue("$twice", twice.isEmpty())

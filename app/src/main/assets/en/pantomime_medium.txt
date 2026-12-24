@@ -265,3 +265,145 @@ Cocktail
 Wine tasting
 Teabag
 Wasabi
+Zumba
+Treadmill
+Punching bag
+Triathlon
+Rodeo
+Bullfight
+Changing a tire
+Stilts
+Target
+Paintball
+Go-karting
+Polo
+American football
+Cricket
+Free kick
+Own goal
+Slam dunk
+Food fight
+Water balloon
+Musical chairs
+Twister
+Tetris
+House of cards
+Poker
+Roulette
+Hand puppet
+Salsa
+Pan flute
+Flight attendant
+Butler
+Cashier
+Pizza delivery driver
+Mountaineer
+Carpenter
+Pottery
+Welder
+Miner
+Tour guide
+Influencer
+Street musician
+Mime
+Comedian
+Priest
+Buddha
+Geisha
+Prisoner
+Babysitter
+Beggar
+Twins
+Swordfish
+Stingray
+Poodle
+Dachshund
+Pug
+Cuckoo
+Wasp
+Tick
+Mammoth
+Voldemort
+Popeye
+Godzilla
+Rocky
+Elsa
+Dumbo
+Thor
+Thanos
+Minions
+Nemo
+The Grinch
+Barbie
+Cyclops
+Leprechaun
+Sphinx
+Minotaur
+Grim Reaper
+Elvis
+Constipation
+Diarrhea
+Splinter
+X-ray
+Stethoscope
+Fainting
+Dental floss
+Contact lenses
+Eye drops
+Bald head
+Piercing
+Wig
+Curls
+Clearance sale
+Waiting line
+Wrong-way driver
+Slamming on the brakes
+Turbulence
+Room service
+Picnic
+Campfire
+Car wash
+Crosswalk
+Speed camera
+ATM
+Shopping cart
+Fitting room
+Tree house
+Drawbridge
+Lighthouse
+Chandelier
+Bouquet
+Mailbox
+Mousetrap
+Spiderweb
+Fly swatter
+Nutcracker
+Piggy bank
+Stopwatch
+Typewriter
+Megaphone
+Globe
+Disco ball
+Confetti
+Sparkler
+Doner kebab
+Burrito
+Lasagna
+Croissant
+Ice cube
+Avocado
+Mashed potatoes
+Milkshake
+Iceberg
+Tsunami
+Desert
+Meteorite
+Jungle
+Waterfall
+Fog
+Anchor
+Forklift
+Limousine
+Cable car
+Ski lift
+Jet ski
