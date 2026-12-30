@@ -1,0 +1,357 @@
+# dinge|Oggetti|🧸|0
+Ombrello|Guardaroba
+Spazzolino da denti|Notte fuori
+Forbici|Mancino
+Chiave|Tasca dei pantaloni
+Occhiali|Appannarsi
+Telecomando|Fessura del divano
+Specchio|Vapore della doccia
+Cuscino|Macchia di bava
+Sveglia|Lunedì
+Cellulare|Sacchetto di riso
+Cuffie|Annuncio in stazione
+Portatile|Cosce
+Zaino|Macchia di sudore
+Accendino|Prestito
+Torcia|Coniglio d'ombra
+Scopa|Turno delle scale
+Aspirapolvere|Monetine
+Padella|Schizzi
+Frigorifero|Mezzanotte
+Lavatrice|Carico sbilanciato
+Tostapane|Sobbalzo
+Microonde|Scintille
+Occhiali da sole|Panda
+Orologio da polso|Segno dell'abbronzatura
+Portafoglio|Scontrino
+Rossetto|Bordo del bicchiere
+Palloncino|Soffitto
+Peluche|Nostalgia di casa
+Dado|Bordo del tavolo
+Carte da gioco|Angolo piegato
+Bicicletta|Gamba dei pantaloni
+Cacciavite|Vano batterie
+Nastro adesivo|Unghia
+Penna a sfera|Omaggio aziendale
+Gomma da cancellare|Briciole
+Righello|Catapulta
+Calendario|Mese nuovo
+Pattumiera|Moscerini della frutta
+Bagnoschiuma|Piscina
+Ferro da stiro|Bruciatura
+Molletta da bucato|Punta del naso
+Thermos|Gita sulla neve
+Annaffiatoio|Vicino in vacanza
+Amaca|Equilibrio
+Apribottiglie|Cassa di birra
+Power bank|Festival
+Caricabatterie|Falso contatto
+Tazza|Alone di caffè
+Forchetta|Spaghetti
+Pentola|Pellicina del latte
+Tagliere|Segni di coltello
+Cavatappi|Pop
+Bollitore|Pausa tè
+Macchinetta del caffè|Fila
+Frullatore|Paraschizzi
+Forno|Crosta di formaggio
+Lavastoviglie|Macchie d'acqua
+Spugna|Lavagna
+Portapranzo|Spicchi di mela
+Borraccia|Zaino di scuola
+Candela|Corrente d'aria
+Piumone|Tiro alla fune
+Materasso|Ospiti per la notte
+Tappeto|Inciampare
+Tenda|Nascondino
+Divano|Pisolino
+Cornice|Livella
+Vaso di fiori|Alone d'acqua
+Pianta da appartamento|Moscerini
+Lucine|Groviglio di cavi
+Borsa dell'acqua calda|Ustione
+Asciugamano|Sabbia
+Filo interdentale|Gengive sanguinanti
+Rasoio|Pezzetti di carta
+Spazzola per capelli|Tirare
+Asciugacapelli|Bagno dell'hotel
+Smalto|Segno del cuscino
+Profumo|Striscia di carta
+Carta igienica|Corsa alle scorte
+Cerotto|Bordi appiccicosi
+Fazzoletto|Ciclo di lavaggio
+Martello|Parete di quadri
+Trapano|Riposo domenicale
+Sega|Polvere di legno
+Avvitatore|Trasloco
+Chiodo|Cauzione dell'affitto
+Scala|Raccolta delle mele
+Carriola|Mucchio di letame
+Tagliaerba|Margherite
+Berretto|Pettinatura
+Cintura|Abbuffata
+Valigia|Nastro bagagli
+Calcolatrice|Compito in classe
+Busta|Finestrella
+Cucitrice|Ricerca scolastica
+Fotocamera|Occhi chiusi
+Piatto|Matrimonio greco
+Coltello|Crosta del pane
+Cucchiaio|Riflesso
+Cannuccia|Risucchio
+Calice|Segno di rossetto
+Boccale di birra|Braccio indolenzito
+Frusta da cucina|Avambraccio
+Mattarello|Nuvola di farina
+Apriscatole|Cibo per gatti
+Spremiaglio|Alito cattivo
+Grattugia|Noce moscata
+Bilancia da cucina|Azzeramento
+Saliera|Chicco di riso
+Teglia|Scottatura
+Carta stagnola|Merenda
+Tupperware|Coperchio sparito
+Friggitrice ad aria|Scrollata
+Piastra per waffle|Zucchero a velo
+Pinza da barbecue|Clic di prova
+Pelapatate|Spirale
+Presina|Festa della mamma
+Cesto della biancheria|Colpo d'anca
+Gruccia|Gobba sulla spalla
+Armadio|Cambio di stagione
+Scrivania|Groviglio di cavi
+Sedia|Feltrini
+Pouf|Tentativo di alzarsi
+Libreria|Piumino per la polvere
+Lampada|Falena
+Lampadina|Scala
+Televisore|Monoscopio
+Termosifone|Gorgoglio
+Ventilatore|Pila di fogli
+Rilevatore di fumo|Falso allarme
+Ciabatta elettrica|Gamba della scrivania
+Campanello|Corriere
+Zerbino|Chiave di scorta
+Cassetta delle lettere|Volantini elettorali
+Vasca da bagno|Dita raggrinzite
+Scopino del water|Vergogna
+Lavandino|Maniche
+Sapone|Tentativo di fuga
+Shampoo|Occhi che bruciano
+Deodorante|Nuvoletta
+Crema solare|Granelli di sabbia
+Cotton fioc|Trucco sbavato
+Pinzetta|Scheggia
+Arricciacapelli|Bruciatura
+Mascara|Lacrime
+Limetta per unghie|Borsetta
+Termometro|Niente scuola
+Assorbente interno|Piscina
+Pastiglia|Bugiardino
+Stampelle|Tromba delle scale
+Sedia a rotelle|Marciapiede
+Apparecchio per i denti|Foto di classe
+Lenti a contatto|Lavandino
+Carta d'identità|Firma
+Passaporto|Scadenza
+Carta di credito|Auto a noleggio
+Salvadanaio|Paghetta
+Fede nuziale|Segno dell'abbronzatura
+Collana|Capelli impigliati
+Guanti|Compagno smarrito
+Sciarpa|Pelucchi
+Sneakers|Spazzolino
+Infradito|Vescica
+Stivali di gomma|Salto nella pozzanghera
+Cravatta|Piatto di minestra
+Bikini|Segno sulla pelle
+Pantaloni della tuta|Videochiamata
+Jeans|Buco sul ginocchio
+Felpa col cappuccio|Canguro
+Reggiseno|Sacchetto per lavatrice
+Marsupio|Calca
+Borsa di tela|Campagna elettorale
+Sacco a pelo|Cerniera
+Materassino gonfiabile|Sassolino
+Tappetino da campeggio|Terreno freddo
+Coltellino svizzero|Spicchio di mela
+Binocolo|Nido
+Bussola|Metallo nelle vicinanze
+Cartina stradale|Passeggero
+Mappamondo|Equatore
+Fiammiferi|Zolfo
+Barbecue|Vicinato
+Sdraio|Asciugamano
+Nano da giardino|Carriola
+Pala|Castello di sabbia
+Ascia|Serata davanti al camino
+Metro pieghevole|Segno a matita
+Livella|Montaggio della cucina
+Vite|Pezzo avanzato
+Supercolla|Porcellana
+Estintore|Sigillo
+Triangolo d'emergenza|Guardrail
+Raschiaghiaccio|Fretta
+Seggiolino auto|Briciole di biscotti
+Pneumatico|Pit stop
+Volante|Sole cocente
+Monopattino elettrico|Fondo del fiume
+Passeggino|Sampietrini
+Ciuccio|Notte tranquilla
+Drone|Video del matrimonio
+Stampante|Scadenza
+Mouse|Polso
+Chiavetta USB|Mazzo di chiavi
+Smartwatch|Invito ad alzarsi
+Console|Litigio tra fratelli
+Vinile|Mercatino delle pulci
+Altoparlante|Pareti che vibrano
+Microfono|Fischio
+Evidenziatore|Sessione d'esami
+Stilografica|Carta assorbente
+Taccuino|Elastico
+Graffetta|Vano della SIM
+Perforatrice|Raccoglitore
+Post-it|Frigorifero
+Temperamatite|Trucioli
+Compasso|Buchino
+Lente d'ingrandimento|Raggio di sole
+Cubo di Rubik|Adesivi
+Lego|Aspirapolvere
+Bambola|Ora del tè
+Palla di vetro con la neve|Negozio di souvenir
+Stellina scintillante|Lunga esposizione
+Posacenere|Balcone
+Fischietto|Bagnino
+Ago|Pagliaio
+Gomitolo|Zampa di gatto
+Asse da stiro|Lezione di surf
+Stendino|Poco spazio
+Detersivo|Profumo di primavera
+Mocio|Pavimento scivoloso
+Secchio|Giornata al mare
+Paletta|Cocci
+Sacco della spazzatura|Scia di gocce
+Strofinaccio|Frustata
+Mestolo|Bis
+Spatola|Salto mortale
+Scolapasta|Nuvola di vapore
+Centrifuga per insalata|Giostra
+Caraffa graduata|Altezza occhi
+Ciotola per impasti|Leccarsi le dita
+Portauovo|Buffet dell'hotel
+Timer da cucina|Gioco da tavolo
+Macinapepe|Starnuti
+Cucchiaio di legno|Assaggio
+Bacchette cinesi|Crampo alle dita
+Stuzzicadenti|Cubetto di formaggio
+Tovagliolo|Cigno
+Tovaglia|Trucco di magia
+Sottobicchiere|Tavolo di legno
+Bicchierino da shot|Ricordo di viaggio
+Vaschetta del ghiaccio|Torsione
+Fiaschetta|Tasca interna
+Borsa frigo|Ghiaccio sciolto
+Coperta da picnic|Formiche
+Cartone della pizza|Macchia d'unto
+Rotella tagliapizza|Giustizia
+Cartone delle uova|Sala prove
+Sacchetto di plastica|Fondale marino
+Scatoletta|Fine del mondo
+Pellicola trasparente|Scherzo
+Calamita|Lista della spesa
+Ferro di cavallo|Stipite della porta
+Acchiappasogni|Specchietto retrovisore
+Incenso|Lezione di yoga
+Tappetino da yoga|Impronta di sudore
+Palla da ginnastica|Sedia da ufficio
+Racchetta da tennis|Chitarra immaginaria
+Maschera da sub|Segni sul viso
+Salvagente|Donut
+Messaggio in bottiglia|Amico di penna
+Canna da pesca|Pazienza
+Forziere|Mappa
+Sfera di cristallo|Nebbia
+Bacchetta magica|Coniglio
+Spada|Roccia
+Bersaglio per freccette|Parete del pub
+Plastilina|Moquette
+Matrioska|Cipolla
+Cavallo a dondolo|Soffitta
+Burattino|Calzino
+Casa delle bambole|Film horror
+Altalena|Copertone
+Vasino|Applauso
+Guinzaglio|Tiro alla fune
+Lettiera|Buca della sabbia
+Tiragraffi|Divano salvo
+Gabbia per uccelli|Carta di giornale
+Trappola per topi|Formaggio
+Scacciamosche|Colpo da maestro
+Spaventapasseri|Paglia
+Tubo da giardino|Piega
+Tagliasiepi|Lite tra vicini
+Soffiafoglie|Disturbo della quiete
+Motosega|Scultura di ghiaccio
+Pinza|Dente da togliere
+Chiave inglese|Tubo rotto
+Metro da sarta|Girovita
+Cassetta degli attrezzi|Festa del papà
+Rullo da pittura|Cappello di giornale
+Pennello|Staccionata
+Cavalletto|Basco
+Lucchetto|Ringhiera del ponte
+Cassaforte|Stetoscopio
+Lampadario|Dondolarsi
+Coriandoli|Capelli
+Carta da regalo|Nascondiglio
+Pallina di Natale|Gatto
+Fuochi d'artificio|Animali domestici
+Cartolina|Bel tempo
+Francobollo|Lingua
+Pluriball|Antistress
+Scatolone da trasloco|Ernia del disco
+Ricettario|Schizzi d'unto
+Diario segreto|Fratelli e sorelle
+Giornale|Pesce
+Album di foto|Imbarazzo
+Puntina da disegno|Pianta del piede
+Elastico|Tiro al bersaglio
+Orologio a cucù|Sobbalzo
+Sigaretta|Balcone
+Distributore di gomme da masticare|Monetine
+Cuscino da viaggio|Posto finestrino
+Sedia a dondolo|Veranda
+Trono|Gabinetto
+Letto a castello|Bernoccolo
+Tenda della doccia|Thriller
+Paperella di gomma|Programmatore
+Bilancia pesapersone|Gennaio
+Sturalavandini|Panico
+Bara|Vampiro
+Bambola voodoo|Vendetta
+Spremiagrumi|Taglietto
+Seggiolone|Schizzi di pappa
+Maschera antigas|Graffiti
+Fermaporta|Corrente d'aria
+Bastone da passeggio|Indovinello
+Vaso da fiori|Davanzale
+Casetta per uccelli|Scoiattolo
+Schiaccianoci|Balletto
+Candelabro|Arma del delitto
+Biglietto da visita|Stretta di mano
+Scala di corda|Casa sull'albero
+Fumetto|Superpotere
+Grattaschiena|Orso
+Calzascarpe|Nonno
+Tarocchi|Destino
+Portablocco|Sondaggio
+Portachiavi|Souvenir
+Lenzuolo|Fantasma
+Filtro del caffè|Soluzione di fortuna
+Distruggidocumenti|Segreto
+Bandiera|Allunaggio
+Rubinetto|Gocciolio
+Ciotola del cane|Tintinnio
+Timbro|Ufficio pubblico
+Lapide|Data di nascita

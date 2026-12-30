@@ -1,0 +1,189 @@
+# uni|Scuola e università|🎓|0
+Mensa|Rumore di posate
+Aula magna|Sedile ribaltabile
+Lezione universitaria|Fischio del microfono
+Biblioteca|Armadietto
+Tesi di laurea|Rilegatura
+Laurea magistrale|Lettera di ammissione
+Tesi di dottorato|Ringraziamenti
+Professore|Orario di ricevimento
+Matricola|Piantina
+Settimana di orientamento|Caccia al tesoro
+Pausa tra i semestri|Lavoretto
+Studentato|Etichette
+Esame scritto|Penna di riserva
+Bigliettino|Palmo della mano
+Esami degli anni scorsi|Ricostruzione a memoria
+Secondo appello|Ansia
+Fuori corso|Fine dei fondi
+Rinuncia agli studi|Restituzione
+Erasmus|Nostalgia di casa
+Gruppo di studio|Briciole di biscotti
+Esercitazione|Procedimento
+Foglio di esercizi|Nota a margine
+Seminario|Foglio firme
+Esposizione orale|Bicchiere d'acqua
+Lavoro di gruppo|Sondaggio
+Presentazione PowerPoint|Adattatore
+Plagio|Dimissioni
+Nota a piè di pagina|Asterisco
+Bibliografia|Rientro
+CFU|Riconoscimento
+Tirocinio|Badge visitatori
+Camice da laboratorio|Bottoni a pressione
+Associazione studentesca|Angolo divano
+Immatricolazione|Fototessera
+Cerimonia di laurea|Flash
+Procrastinare|Pulire i vetri
+Studiare all'ultimo|Nottata
+Flashcard|Elastico
+Evidenziatore|Macchia sul retro
+Blocco per appunti|Pezzetti di carta
+Scuola elementare|Dente da latte
+Liceo|Scelta dell'indirizzo
+Asilo|Pantofole
+Scuola guida|Frizione
+Pagella|Firma dei genitori
+Bocciatura|Compagni nuovi
+Punizione|Scuolabus
+Compiti a casa|Tavolo della cucina
+Dettato|Pausa alla virgola
+Verifica di vocaboli|Colonne
+Matematica|Quadretti
+Educazione fisica|Fischietto
+Educazione artistica|Bicchiere d'acqua sporca
+Educazione musicale|Triangolo
+Ora di religione|Sedie in cerchio
+Chimica|Occhiali protettivi
+Fisica|Pendolo
+Biologia|Buccia di cipolla
+Storia|Linea del tempo
+Geografia|Curve di livello
+Latino|Gallia
+Francese|Suono nasale
+Informatica|Punto e virgola
+Filosofia|Caverna
+Giurisprudenza|Post-it
+Scienze della formazione|Visita in classe
+Psicologia|Macchia d'inchiostro
+Ingegneria meccanica|Disegno in sezione
+Coordinatore di classe|Gita
+Supplenza|Fotocopie
+Ora buca|Panetteria
+Cortile della scuola|Saltare a campana
+Campanella|Sedie che strisciano
+Bidello|Sale antighiaccio
+Segreteria|Ghiaccio istantaneo
+Preside|Altoparlante
+Rappresentante di classe|Lamentela
+Pagliaccio della classe|Vietato ridere
+Secchione|Compito extra
+Lavagna|Manica impolverata
+Spugna|Acqua torbida
+Lavagna luminosa|Ventola
+Lavagna bianca|Pennarello indelebile
+Astuccio|Trucioli di matita
+Penna stilografica|Carta assorbente
+Gomma da cancellare|Buco nel foglio
+Compasso|Forellino
+Goniometro|Tacca
+Zaino|Catarifrangente
+Colloqui con i professori|Panca in corridoio
+Registro di classe|Assenze
+Orario delle lezioni|Codice colore
+Bar della scuola|Spiccioli
+Giornalino scolastico|Refuso
+Brevetto di nuoto|Ago e filo
+Analisi della poesia|Foglie d'autunno
+Studio di funzione|Flesso
+Tavola periodica|Poster
+Maturità|Gavettoni
+Annuario|Pettinature
+Foto di classe|Occhi chiusi
+Merenda|Baratto
+Borsa di studio|Lettera motivazionale
+Tasse universitarie|Rene
+Prestito universitario|Decenni
+Tesserino universitario|Cassa del cinema
+Coinquilino|Ripiano del frigo
+Premio Nobel|Dinamite
+Risposta multipla|Testa o croce
+Scadenza|Mezzanotte
+Media dei voti|Virgola
+Dieci e lode|Calamita sul frigo
+Penna rossa|Bagno di sangue
+Matita|Segni di morsi
+Matite colorate|Arcobaleno
+Gesso|Stridio
+Pastello a cera|Carta da parati
+Colla stick|Burrocacao
+Quaderno|Orecchie
+Libro di testo|Vecchio proprietario
+Dizionario|Parolacce
+Atlante|Titano
+Sacca da ginnastica|Oggetti smarriti
+Armadietto|Lettera d'amore
+Strada per la scuola|Sassolino
+Nonno vigile|Gilet catarifrangente
+Aula|Gomma da masticare
+Verifica a sorpresa|Sbuffi
+Test del QI|Sequenze
+Inglese|Regina
+Spagnolo|Punto interrogativo
+Astronomia|Notti in bianco
+Medicina|Calligrafia
+Economia aziendale|Mocassini
+Architettura|Modellino di cartone
+Archeologia|Pennello
+Scienze politiche|Talk show
+Sociologia|Questionario
+Etica|Binari
+Ingegneria elettrica|Filo di stagno
+Storia dell'arte|Tassista
+Geologia|Martello
+Statistica|Dadi
+Geometria|Piramide
+Frazioni|Pizza
+Tabelline|Ripetere in coro
+Algebra|Incognita
+Pi greco|Infinito
+Problema di matematica|Angurie
+Grammatica|Polizia
+Ortografia|Commenti sui social
+Tema|Vacanze estive
+Alfabeto|Filastrocca
+Citazione|Adesivo da parete
+Esperimento|Sopracciglia
+Microscopio|Capello
+Provetta|Bebè
+Becco Bunsen|Punte dei capelli
+Recita scolastica|Costume da albero
+Coro della scuola|Cambio di voce
+Giochi della gioventù|Attestato
+Vendita di torte|Cassa di classe
+Scuola chiusa per neve|Radio
+Marinare la scuola|Centro commerciale
+Copiare|Sbirciatina
+Scusa|Cane
+Giustificazione|Firma falsa
+Mentore|Yoda
+Nerd|Bretelle
+Cotta a scuola|Cuoricini
+Studente in scambio|Regalo per chi ospita
+Collegio|Posta via gufo
+Harvard|Felpa col cappuccio
+Campus|Frisbee
+Confraternita|Lenzuolo
+Mollare l'università|Garage
+Anno sabbatico|Australia
+Programma di studio|Autoinganno
+Mappa concettuale|Ragno
+Tesina|Margini
+Alzare la mano|Male al braccio
+Trucco mnemonico|Alpi
+Pennarello|Tappo
+Raccoglitore ad anelli|Dorso
+Curriculum|Bugia innocente
+Dondolarsi sulla sedia|Nuca
+Esaminatore|Faccia da poker
+Calligrafia|Richiesta di riscatto

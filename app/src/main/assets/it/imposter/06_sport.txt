@@ -1,0 +1,280 @@
+# sport|Sport e hobby|⚽|0
+Calcio|Segni dei tacchetti
+Basket|Stridio
+Tennis|Torcicollo
+Ping pong|Giro intorno al tavolo
+Pallavolo|Dita fasciate
+Pallamano|Tracce di colla
+Hockey su ghiaccio|Dente mancante
+Golf|Riva del laghetto
+Boxe|Sgabello
+Nuoto|Segno degli occhialini
+Sci|Abbronzatura a metà
+Snowboard|Sedere bagnato
+Surf|Cera
+Arrampicata|Polpastrelli
+Jogging|Semaforo rosso
+Yoga|Incenso
+Equitazione|Zolletta di zucchero
+Ciclismo|Molletta ai pantaloni
+Skateboard|Marciapiede
+Freccette|Calcoli a mente
+Biliardo|Panno macchiato
+Scacchi|Ticchettio
+Pesca|Sedia pieghevole
+Ballo|Punta delle scarpe
+Videogiochi|Barra di caricamento
+Chitarra|Calli
+Pianoforte|Coperchio
+Karaoke|Parole dimenticate
+Pittura|Bicchiere d'acqua
+Lavoro a maglia|Avanzi di lana
+Trekking|Cerotti per vesciche
+Puzzle|Tavolo occupato
+Lettura|Angolo piegato
+Maratona|Buccia di banana
+Paracadutismo|Orecchie tappate
+Bungee jumping|Caviglie
+Kayak|Paraspruzzi
+Immersioni|Gesti con le mani
+Karate|Inchino
+Beer pong|Tavolo bagnato
+Poker|Occhiali da sole
+Badminton|Corrente d'aria
+Salto in alto|Atterraggio di schiena
+Baseball|Noccioline
+Rugby|Orecchio a cavolfiore
+Hockey su prato|Livido sullo stinco
+Squash|Segni di gomma
+Padel|Porta in rete metallica
+Minigolf|Mozzicone di matita
+Bowling|Scarpe a noleggio
+Tiro con l'arco|Livido sull'avambraccio
+Scherma|Avvolgicavo
+Lotta libera|Orecchie protette
+Judo|Bavero stropicciato
+Kickboxing|Parastinchi
+Ginnastica artistica|Impronta della mano
+Tappeto elastico|Rete in giardino
+Salto in lungo|Rastrello
+Salto con l'asta|Tubo da trasporto
+Lancio del giavellotto|Buco nel prato
+Getto del peso|Segno sul collo
+Sprint|Fotofinish
+Staffetta|Alla cieca
+Triathlon|Sacca del cambio
+Sollevamento pesi|Fragore di dischi
+Palestra|Shaker proteico
+Pilates|Calzini antiscivolo
+Danza classica|Forcine
+Cheerleading|Fiocco nei capelli
+Pallanuoto|Unghie
+Tuffi|Mini asciugamano
+Canottaggio|Sedile scorrevole
+Vela|Scottatura solare
+SUP|Custodia del telefono
+Slittino|Risalita a piedi
+Pattinaggio artistico|Peluche
+Curling|Metro a nastro
+Biathlon|Nuvoletta di fiato
+Salto con gli sci|Vento alle spalle
+Motocross|Pellicola a strappo
+Go-kart|Sottocasco
+Bouldering|Brandelli di pelle
+Geocaching|Barattolino del rullino
+Paintball|Giro in lavatrice
+Laser tag|Luce nera
+Calcio balilla|Polso
+Batteria|Tappi per le orecchie
+Fotografia|Occhi chiusi
+Cucina|Cucchiaino d'assaggio
+Uncinetto|Presina
+Giardinaggio|Unghie nere
+Giochi di prestigio|Manica
+Sci di fondo|Ferro per sciolina
+Pattinaggio su ghiaccio|Balaustra
+Rollerblade|Sassolino
+Longboard|Discesa
+Windsurf|Partenza dall'acqua
+Kitesurf|Cavi aggrovigliati
+Wakeboard|Fila d'attesa
+Sci nautico|Onda di scia
+Snorkeling|Sapore di sale
+Rafting|Ordini urlati
+Nuoto sincronizzato|Cassa subacquea
+Parapendio|Rincorsa sul prato
+Aliante|Cavo di traino
+Mountain bike|Radici
+BMX|Corrimano
+Spinning|Pila di asciugamani
+CrossFit|Scritte sulla lavagna
+Zumba|Colpo d'anca
+Aerobica|Scaldamuscoli
+Salto della corda|Schiocco di frusta
+Flessioni|Pelucchi del tappeto
+Trazioni|Stipite della porta
+Plank|Lancetta dei secondi
+Panca piana|Fermi di sicurezza
+Hula hoop|Vaso in salotto
+Meditazione|Pensieri a raffica
+Passeggiata|Vetrine
+Corsa a ostacoli|Sbucciatura
+Lancio del disco|Rete di protezione
+Lancio del martello|Capogiro
+Decathlon|Tabella dei punteggi
+Taekwondo|Corpetto protettivo
+Kung fu|Foresta di bambù
+MMA|Porta della gabbia
+Wrestling|Musica d'ingresso
+Sumo|Sale
+Braccio di ferro|Dorso della mano
+Tiro alla fune|Mani spellate
+Corsa coi sacchi|Macchia d'erba
+Palla avvelenata|Scelta delle squadre
+Rubabandiera|Numero chiamato
+Lacrosse|Griglia sul viso
+Cricket|Pausa tè
+Polo|Cura del prato
+Quidditch|Sciarpa da tifoso
+Frisbee|Muso del cane
+Bocce|Ghiaia che scricchiola
+Birilli|Stanghette
+Croquet|Fenicottero
+Spikeball|Salvataggio in tuffo
+Gavettoni|Ferragosto
+Giocoleria|Mele
+Diabolo|Ronzio
+Monociclo|Aggrapparsi alla recinzione
+Slackline|Ginocchia tremanti
+Parkour|Suole delle scarpe
+Breakdance|Cartone
+Hip hop|Cappellino
+Salsa|Cambio di mano
+Valzer|Lampadario
+Tango|Rosa
+Pole dance|Incavo del ginocchio
+Corrida|Fazzoletto
+Corse dei cavalli|Binocolo
+Bob|Spinta iniziale
+Battaglia di palle di neve|Nuca
+Aquilone|Cavi elettrici
+Esport|Cuffie
+Monopoly|Lite in famiglia
+UNO|Esclamazione
+Scarabeo|Dizionario
+Briscola|Segnali segreti
+Pictionary|Clessidra
+Lupus in fabula|Occhi socchiusi
+Sudoku|Gomma da cancellare
+Cruciverba|Accento
+Air hockey|Forellini
+Flipper|Scossone
+Trenini elettrici|Erba finta
+Filatelia|Pinzetta
+Carte Pokémon|Bustina trasparente
+Origami|Linea centrale
+Ceramica|Grembiule schizzato
+Cucito|Pedale
+Ricamo|Rovescio
+Lavoretti|Residui di glitter
+Disegno|Bordo della mano
+Tenere un diario|Sotto il materasso
+Pasticceria|Bordo della ciotola
+Grigliata|Balcone dei vicini
+Shopping|Tenda del camerino
+Viaggiare|Adattatore
+Campeggio|Rugiada
+Canto|Schiarirsi la gola
+Violino|Segno sul mento
+Flauto dolce|Scovolino
+Sassofono|Tracolla
+Tromba|Olio per pistoni
+Ukulele|Falò
+Fare il DJ|Canzone su richiesta
+Recitazione|Ansia da palcoscenico
+Birdwatching|Alba
+Guardare le stelle|Torcicollo
+Andare per funghi|Controllo zecche
+Caccia|Direzione del vento
+Tiro al piattello|Cocci
+Tuning|Dosso
+Football americano|Spot di birra
+Rigore|Cuore a mille
+Autogol|Compassione
+Fuorigioco|Righello
+Calcio d'angolo|Bandierina
+Calcio di punizione|Bomboletta spray
+Portiere|Sputo
+Intervallo|Spicchi d'arancia
+Rovesciata|Figurine
+Tripletta|Pallone ricordo
+Espulsione|Box doccia
+VAR|Rallentatore
+Curva|Tamburo
+Ola|Alzarsi in piedi
+Mascotte|Caldo soffocante
+Olimpiadi|Fiaccola
+Wimbledon|Fragole
+Medaglia d'oro|Morso
+Podio|Inno
+Trofeo|Strato di polvere
+Doping|Esame delle urine
+Traguardo|Crollo
+Pistola dello starter|Sussulto
+Cronometro|Bustina di tè
+Schiacciata|Ferro che trema
+Fuoricampo|Parcheggio
+Touchdown|Balletto di gioia
+Servizio a tennis|Grugnito
+KO|Stelline
+Sacco da boxe|Trave del soffitto
+Tapis roulant|Restare fermi
+Manubri|Selfie allo specchio
+Burpees|Imprecazioni
+Squat|Fare le scale
+Addominali|Coccige
+Stacco da terra|Polvere di magnesite
+Spaccata|Cucitura dei pantaloni
+Verticale|Pioggia di monete
+Capriola|Giramento di testa
+Ruota|Prato
+Trave d'equilibrio|Marciapiede
+Stretching|Scrocchio
+Tuffo a bomba|Bagnino
+Trampolino|Prova di coraggio
+Braccioli|Soffiare
+Banana boat|Strilli
+Seggiovia|Gambe a penzoloni
+Slalom|Carrello della spesa
+Rally|Navigatore
+Drifting|Puzza di gomma bruciata
+Corsa di carretti|Balle di fieno
+Rodeo|Segatura
+Lancio dell'ascia|Camicia a quadri
+Alpinismo|Bombola d'ossigeno
+Bagno nel ghiaccio|Berretto col pompon
+Capoeira|Cerchio di tamburi
+Jiu-jitsu|Stretta al collo
+Tip tap|Parquet
+Danza del ventre|Cintura di monetine
+Flamenco|Ventaglio
+Limbo|Sgabuzzino delle scope
+Moonwalk|Retromarcia
+Macarena|Invitati al matrimonio
+Ventriloquia|Pupazzo di legno
+Mimo|Lastra di vetro
+Stand-up comedy|Muro di mattoni
+Cosplay|Colla a caldo
+Graffiti|Cappuccio
+Intagliare il legno|Pollice ferito
+Castelli di sabbia|Alta marea
+Rimbalzello|Contare
+Yo-yo|Laccetto al dito
+Boomerang|Abbassarsi
+Biglie|Palla di vetro
+Gioco delle sedie|Gomitate
+Corsa con l'uovo|Mano tremante
+Campana|Gessetti
+Caccia al tesoro|Frecce
+Battaglia di cuscini|Piume
+Escape room|Lucchetto a combinazione

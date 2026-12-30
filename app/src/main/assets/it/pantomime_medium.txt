@@ -1,0 +1,409 @@
+Sumo
+Bungee jumping
+Salto con gli sci
+Salto con l'asta
+Lancio del giavellotto
+Lancio del peso
+Lancio del disco
+Lancio del martello
+Corsa a ostacoli
+Staffetta
+Nuoto sincronizzato
+Tuffi dalla piattaforma
+Pallanuoto
+Sci nautico
+Kitesurf
+Rafting
+Andare in canoa
+Parapendio
+Bouldering
+Parkour
+Biathlon
+Curling
+Bob
+Sci di fondo
+Pattinaggio artistico
+Squash
+Badminton
+Minigolf
+Calcio balilla
+Beer pong
+Trenino
+Tip tap
+Flamenco
+Tango
+Danza del ventre
+Funambolo
+Ventriloquo
+Beatbox
+Headbanging
+Crowd surfing
+Pogo
+Ipnosi
+Acrobata
+Domatore di leoni
+Lanciatore di coltelli
+Mangiatore di spade
+Mangiafuoco
+Cornamusa
+Fisarmonica
+Sassofono
+Contrabbasso
+Xilofono
+Disco in vinile
+Organo
+Cantante lirico
+Rapper
+Apicoltore
+Buttafuori
+Controllore di volo
+Tatuatore
+Scultore
+Spazzacamino
+Lavavetri
+Macellaio
+Sarto
+Calzolaio
+Fabbro
+Conciatetti
+Elettricista
+Idraulico
+Ottico
+Ostetrica
+Archeologo
+Regista
+Cameraman
+Conduttore del TG
+Guardia del corpo
+Paparazzo
+Stuntman
+Barista
+Netturbino
+Gruista
+Chiromante
+Croupier
+Becchino
+Cercatore d'oro
+Borseggiatore
+Addestratore di cani
+Papa
+Frate
+Suora
+Samurai
+Vichingo
+Uomo delle caverne
+Gladiatore
+Faraone
+Gondoliere
+Camaleonte
+Mantide religiosa
+Talpa
+Suricato
+Puzzola
+Armadillo
+Formichiere
+Procione
+Castoro
+Lontra
+Tasso
+Tricheco
+Orca
+Pesce palla
+Cavalluccio marino
+Medusa
+Stella marina
+Anguilla
+Pellicano
+Avvoltoio
+Colibrì
+Tucano
+Tacchino
+Pappagallino
+Porcellino d'India
+Alpaca
+Lama
+Alce
+Renna
+Bisonte
+Iena
+Ghepardo
+Leopardo
+Facocero
+Libellula
+Bombo
+Coccinella
+Lucciola
+Piranha
+Gandalf
+Yoda
+Zorro
+Shrek
+Gollum
+Joker
+Catwoman
+Wolverine
+Terminator
+Garfield
+Pikachu
+Aladdin
+Gorgone
+Centauro
+Yeti
+Fenice
+Cupido
+Fatina dei denti
+Frankenstein
+Cenerentola
+Biancaneve
+La bella addormentata
+Il principe ranocchio
+Cleopatra
+Napoleone
+Einstein
+Beethoven
+Ansia da palcoscenico
+Vertigini
+Claustrofobia
+Allergia al polline
+Pelle d'oca
+Tormentone
+Jet lag
+Incubo
+Pene d'amore
+Nostalgia di casa
+Colpo della strega
+Crampo al polpaccio
+Sangue dal naso
+Gamba ingessata
+Apparecchio per i denti
+Prelievo del sangue
+Esame della vista
+Febbre
+Russatore
+Blackout
+Auto in panne
+Esame di guida
+Controlli di sicurezza
+Controllo dei biglietti
+Nastro bagagli
+Multa
+Trasloco
+Rilevatore di fumo
+Carta inceppata
+Videoconferenza
+Vincere alla lotteria
+Festa a sorpresa
+Premiazione
+Calcio di rigore
+Pit stop
+Tuffo in area
+Ola
+Bis
+Passerella
+Interrogatorio
+Rapina in banca
+Macchina della verità
+Cassaforte
+Impronta digitale
+Disinnescare una bomba
+Valanga
+Tornado
+Assenza di gravità
+Sabbie mobili
+Naufragio
+Messaggio in bottiglia
+Stella cadente
+Caccia al tesoro
+Cubo di Rubik
+Domino
+Jenga
+Shanghai
+Biglie
+Yo-yo
+Boomerang
+Aeroplanino di carta
+Far volare un aquilone
+Amaca
+Materassino gonfiabile
+Sacco a pelo
+Sedia pieghevole
+Bussola
+Microscopio
+Telescopio
+Clessidra
+Orologio a cucù
+Lampada lava
+Robot aspirapolvere
+Tergicristalli
+Mulino a vento
+Manichino
+Nano da giardino
+Fontana
+Irrigatore
+Tunnel dell'orrore
+Ruota panoramica
+Macchinetta dei peluche
+Tiro ai barattoli
+Flipper
+Mongolfiera
+Monociclo
+Tandem
+Risciò
+Carro armato
+Escavatore
+Fonduta di formaggio
+Sushi
+Aragosta
+Ostriche
+Carciofo
+Costine
+Marshmallow
+Pancake
+Uovo al tegamino
+Tappo di spumante
+Cocktail
+Degustazione di vini
+Bustina di tè
+Wasabi
+Zumba
+Tapis roulant
+Sacco da boxe
+Triathlon
+Rodeo
+Corrida
+Cambiare una gomma
+Trampoli
+Bersaglio
+Paintball
+Go-kart
+Polo
+Football americano
+Cricket
+Calcio di punizione
+Autogol
+Schiacciata
+Battaglia di cibo
+Gavettone
+Gioco delle sedie
+Twister
+Tetris
+Castello di carte
+Poker
+Roulette
+Burattino
+Ballare la salsa
+Flauto di Pan
+Assistente di volo
+Maggiordomo
+Cassiere
+Fattorino della pizza
+Alpinista
+Falegname
+Modellare un vaso
+Saldatore
+Minatore
+Guida turistica
+Influencer
+Musicista di strada
+Mimo
+Comico
+Prete
+Buddha
+Geisha
+Carcerato
+Babysitter
+Mendicante
+Gemelli
+Pesce spada
+Manta
+Barboncino
+Bassotto
+Carlino
+Cuculo
+Vespa
+Zecca
+Mammut
+Voldemort
+Popeye
+Godzilla
+Rocky
+Elsa
+Dumbo
+Thor
+Thanos
+Minions
+Nemo
+Il Grinch
+Barbie
+Ciclope
+Folletto
+Sfinge
+Minotauro
+La Morte con la falce
+Elvis
+Stitichezza
+Diarrea
+Scheggia
+Radiografia
+Stetoscopio
+Svenimento
+Filo interdentale
+Lenti a contatto
+Collirio
+Testa pelata
+Piercing
+Parrucca
+Ricci
+Saldi
+Fare la fila
+Guidare contromano
+Frenata brusca
+Turbolenza
+Servizio in camera
+Picnic
+Falò
+Autolavaggio
+Strisce pedonali
+Autovelox
+Bancomat
+Carrello della spesa
+Camerino
+Casa sull'albero
+Ponte levatoio
+Faro
+Lampadario
+Mazzo di fiori
+Cassetta della posta
+Trappola per topi
+Ragnatela
+Schiacciamosche
+Schiaccianoci
+Salvadanaio
+Cronometro
+Macchina da scrivere
+Megafono
+Mappamondo
+Palla da discoteca
+Coriandoli
+Stellina scintillante
+Kebab
+Burrito
+Lasagne
+Cornetto
+Cubetto di ghiaccio
+Avocado
+Purè di patate
+Frappè
+Iceberg
+Tsunami
+Deserto
+Meteorite
+Giungla
+Cascata
+Nebbia
+Gettare l'ancora
+Muletto
+Limousine
+Funivia
+Skilift
+Moto d'acqua

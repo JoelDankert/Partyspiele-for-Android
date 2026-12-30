@@ -1,0 +1,208 @@
+# natur|Natura e meteo|🌿|0
+Pioggia|Gamba dei pantaloni
+Temporale|Blackout
+Fulmine|Contare
+Tuono|Vetri che tremano
+Grandine|Ammaccature
+Neve|Silenzio
+Nebbia|Fanale posteriore
+Tempesta|Tegole
+Tornado|Finestra della cantina
+Uragano|Compensato
+Arcobaleno|Pentola d'oro
+Nuvola|Pecora
+Tramonto|Controluce
+Alba|Panificio
+Lastra di ghiaccio|Sacco di sale
+Brina|Staccionata
+Rugiada|Scarpe da ginnastica
+Ghiacciolo|Goccia
+Valanga|Cane da ricerca
+Ondata di caldo|Tapparelle
+Siccità|Crepe
+Alluvione|Sacchi di sabbia
+Aurora boreale|Lunga esposizione
+Luna piena|Insonnia
+Stella cadente|Segreto
+Eclissi solare|Uccelli muti
+Via Lattea|Inquinamento luminoso
+Previsioni del tempo|Bacchetta
+Terremoto|Lampadario
+Vulcano|Voli cancellati
+Lava|Cuscini del divano
+Tsunami|Ritirata
+Incendio boschivo|Canadair
+Cambiamento climatico|Cannone sparaneve
+Montagna|Orecchie tappate
+Valle|Campane
+Ghiacciaio|Cordata
+Grotta|Torcia
+Canyon|Ponte sospeso
+Scogliera|Gabbiani
+Cascata|Spruzzi
+Fiume|Messaggio in bottiglia
+Ruscello|Barchetta di carta
+Lago|Pontile
+Mare|Pelle salata
+Spiaggia|Crema solare
+Granello di sabbia|Ingranaggio
+Duna|Passerella di legno
+Isola|Orari
+Deserto|Aria tremolante
+Oasi|Ombra
+Giungla|Zanzariera
+Palude|Stivali di gomma
+Barriera corallina|Pesce pagliaccio
+Bosco|Pinzetta per zecche
+Radura|Picnic
+Abete|Aspirapolvere
+Quercia|Botte di vino
+Betulla|Allergia
+Castagna|Stuzzicadenti
+Salice piangente|Capelli davanti agli occhi
+Palma|Amaca
+Acero|Elicottero
+Melo|Vespe
+Fiori di ciliegio|Coriandoli
+Sequoia|Tunnel
+Ceppo|Pausa seduti
+Foglie secche|Grondaia
+Pigna|Barometro
+Muschio|Lapide
+Fungo|Cestino
+Amanita muscaria|Nano da giardino
+Edera|Intonaco
+Felce|Preistoria
+Ortica|Pantaloncini
+Margherita|Dubbi d'amore
+Soffione|Paracadute
+Rosa|Scuse
+Tulipano|Crollo in borsa
+Girasole|Mangime per uccelli
+Lavanda|Armadio
+Bucaneve|Disgelo
+Papavero|Bordo del campo
+Orchidea|Pezzetti di corteccia
+Cactus|Pinzetta
+Ninfea|Principe ranocchio
+Quadrifoglio|Vecchio diario
+Venere acchiappamosche|Prova del dito
+Bambù|Impalcatura
+Canneto|Famiglia di anatre
+Erbacce|Fessure del marciapiede
+Siepe|Vicino di casa
+Radice|Marciapiede
+Semi|Bustina
+Rovo|Maglione di lana
+Formicaio|Mucchio di aghi
+Ragnatela|Rugiada
+Nido|Grondaia
+Alveare|Velo
+Montagnola di talpa|Giardiniere
+Sassolino|Tasca
+Roccia|Moschettone
+Diamante|In ginocchio
+Ambra|Insetto intrappolato
+Conchiglia|Orecchio
+Legno portato dal mare|Falò
+Fossile|Cava
+Polo Nord|Bussola
+Equatore|Battesimo
+Primavera|Pulire i vetri
+Pozzanghera|Riflesso
+Pupazzo di neve|Sciarpa
+Fiocco di neve|Lingua
+Eco|Galleria di montagna
+Orizzonte|Livella
+Compost|Fondi di caffè
+Campo di mais|Labirinto
+Sole|Disegno di un bambino
+Cratere|Pallina da golf
+Meteorite|Dinosauri
+Saturno|Hula hoop
+Terra|Biglia
+Spazio|Silenzio
+Costellazione|Oroscopo
+Vento|Aquilone
+Bufera di neve|Igloo
+Tempesta di sabbia|Mummia
+Monsone|India
+Ombra|Peter Pan
+Autunno|Zucca
+Inverno|Camino
+Estate|Camioncino dei gelati
+Crepuscolo|Vampiro
+Sole di mezzanotte|Mascherina per dormire
+Umidità|Capelli ricci
+Buco dell'ozono|Lacca per capelli
+Bassa marea|Passeggiata in spiaggia
+Onda|Stadio
+Iceberg|Insalata
+Frana|Imbranato
+Sabbie mobili|Film d'avventura
+Geyser|Bollitore
+Sorgente termale|Scimmie
+Laguna|Luna di miele
+Fiordo|Crociera
+Baia|Pirati
+Stagno|Rana
+Diga|Castoro
+Pozzo|Moneta
+Savana|Leone
+Grand Canyon|Mulo
+Abissi|Lanterna
+Giglio|Funerale
+Nontiscordardimé|Addio
+Ibisco|Hawaii
+Camomilla|Bustina
+Cardo|Scozia
+Stella alpina|Corda da arrampicata
+Gelsomino|Aladdin
+Basilico|Davanzale
+Rosmarino|Patate al forno
+Menta|Dentifricio
+Prezzemolo|Sorriso imbarazzante
+Aloe vera|Scottatura
+Vischio|Bacio
+Bonsai|Karate
+Stella di Natale|Dicembre
+Ulivo|Colomba
+Albero di limoni|Tormentone radiofonico
+Erba|Mucca
+Balla di fieno|Ago
+Grano|Mulino
+Risaia|Scalinata
+Ghianda|Scoiattolo
+Nocciola|Nutella
+Corteccia|Innamorati
+Ramo|Altalena
+Foglia|Bruco
+Anelli del tronco|Compleanno
+Polline|Fazzoletto
+Favo|Esagono
+Liane|Tarzan
+Alghe|Sushi
+Plancton|Balena
+Bozzolo|Sacco a pelo
+Piuma|Cuscino
+Corna di cervo|Baita
+Impronte di animali|Detective
+Fango|Festival
+Cenere|Fenice
+Fuoco|Drago
+Fumo|Conclave
+Oro|Olimpiadi
+Rubino|Corona
+Cristallo|Indovina
+Carbone|Befana
+Petrolio|Barile
+Marmo|Statua
+Parco nazionale|Spray anti-orso
+Stormo di uccelli|Cavi della luce
+Banchisa|Orso polare
+Collina|Teletubbies
+Notte|Gufo
+Mezzaluna|Cornetto
+Banco di sabbia|Foca
+Polvere|Soffitta
+Mazzo di fiori|Festa della mamma

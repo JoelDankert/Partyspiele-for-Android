@@ -1,0 +1,314 @@
+# laender|Paesi e città|🌍|0
+Italia|Bancone
+Francia|Casello
+Spagna|Cena
+Grecia|Gatto randagio
+Turchia|Bicchierino di tè
+USA|Bibita illimitata
+Canada|Boscaiolo
+Messico|Cimitero
+Brasile|Calcio in spiaggia
+Argentina|Thermos
+Giappone|Pantofole
+Cina|Vassoio girevole
+India|Vagone letto
+Thailandia|Bancarella di cibo
+Australia|Crema solare
+Egitto|Crociera
+Svezia|Brugola
+Norvegia|Traghetto
+Islanda|Zolfo
+Paesi Bassi|Campanelli
+Svizzera|Orologio della stazione
+Austria|Panna montata
+Polonia|Ambra
+Inghilterra|Guida a sinistra
+Irlanda|Spillatore
+Cuba|Lime
+Giamaica|Velocista
+Hawaii|Ukulele
+Dubai|Aria condizionata
+Berlino|Vuoto a rendere
+Amburgo|Container
+Monaco di Baviera|Panca di legno
+Colonia|Profumo
+Parigi|Lucchetto
+Londra|Cambio della guardia
+Roma|Monetine
+Venezia|Stivali di gomma
+Barcellona|Mosaico
+Amsterdam|Catena della bici
+Tokyo|Calca
+Maiorca|Asciugamano
+Ibiza|Tappi per le orecchie
+Vienna|Bicchiere d'acqua
+Francoforte|Scalo
+Croazia|Scarpette da scoglio
+Portogallo|Sughero
+Danimarca|Mattoncino
+Finlandia|Puntura di zanzara
+Belgio|Fumetto
+Lussemburgo|Autobus gratis
+Repubblica Ceca|Gnocchi di pane
+Ungheria|Scacchiera
+Romania|Tornante
+Bulgaria|Olio di rose
+Russia|Treno notturno
+Ucraina|Girasoli
+Scozia|Cardo
+Malta|Balconi
+Cipro|Formaggio alla griglia
+Marocco|Conceria
+Tunisia|Scenografia
+Sudafrica|Pinguini
+Kenya|Piantagione di tè
+Madagascar|Bacca di vaniglia
+Israele|Giornale
+Arabia Saudita|Veste da pellegrino
+Qatar|Torneo invernale
+Corea del Sud|Forbici
+Vietnam|Sgabello
+Indonesia|Teatro delle ombre
+Bali|Cestino di offerte
+Singapore|Gomma da masticare
+Maldive|Idrovolante
+Nuova Zelanda|Porta rotonda
+Perù|Aria rarefatta
+Cile|Telescopio
+Colombia|Smeraldo
+Groenlandia|Cane da slitta
+Stoccarda|Cavallino
+Genova|Basilico
+Lipsia|Organo
+Dresda|Porcellana
+Brema|Asino
+Bologna|Portico
+Norimberga|Processo
+Trieste|Vento
+Praga|Orologio animato
+Budapest|Pub tra le rovine
+Copenaghen|Bici da carico
+Stoccolma|Arcipelago
+Lisbona|Sampietrino
+Atene|Civetta
+Istanbul|Gabbiani
+Miami|Pattini a rotelle
+Sydney|Fuochi di mezzanotte
+Albania|Cupola di cemento
+Serbia|Lamponi
+Slovenia|Trenino nella grotta
+Slovacchia|Hockey su ghiaccio
+Montenegro|Curve a gomito
+Macedonia del Nord|Collana di perle
+Kosovo|Arco di stelle
+Estonia|Urna elettorale
+Lettonia|Festival di cori
+Lituania|Pallacanestro
+Bielorussia|Frittelle di patate
+Liechtenstein|Francobollo
+Principato di Monaco|Guardrail
+Città del Vaticano|Segnale di fumo
+Andorra|Controllo doganale
+Georgia|Anfora
+Kazakistan|Rampa di lancio
+Iran|Zafferano
+Iraq|Scrittura cuneiforme
+Siria|Sapone all'olio d'oliva
+Libano|Piatto di antipasti
+Giordania|Assenza di gravità
+Afghanistan|Filo dell'aquilone
+Pakistan|Camion dipinto
+Nepal|Bandierina di preghiera
+Bangladesh|Risciò
+Mongolia|Latte di giumenta
+Corea del Nord|Passo dell'oca
+Taiwan|Palline di tapioca
+Filippine|Karaoke
+Malesia|Peltro
+Cambogia|Groviglio di radici
+Nigeria|Studio cinematografico
+Ghana|Stoffa a fantasia
+Etiopia|Tostatura del caffè
+Tanzania|Chiodi di garofano
+Namibia|Relitto
+Camerun|Bandierina del calcio d'angolo
+Senegal|Arachidi
+Congo|Rapide
+Algeria|Baguette
+Libia|Città in rovina
+Mauritius|Canna da zucchero
+Seychelles|Masso di granito
+Venezuela|Acqua nebulizzata
+Ecuador|Cappello di paglia
+Bolivia|Riflesso
+Uruguay|Cannuccia
+Panama|Chiusa
+Bahamas|Maialini che nuotano
+Baviera|Bretelle
+Texas|Affumicatore
+California|Skateboard
+Florida|Lancio di razzi
+Alaska|Notte polare
+Sicilia|Pistacchio
+Sardegna|Quercia da sughero
+Toscana|Casale
+Corsica|Farina di castagne
+Creta|Pane biscottato
+Santorini|Sentiero degli asini
+Mykonos|Pellicano
+Rodi|Farfalla
+Tenerife|Casco di banane
+Fuerteventura|Sabbia negli occhi
+Madeira|Slitta di vimini
+Azzorre|Ortensia
+Dortmund|Curva
+Palermo|Mercato
+Salisburgo|Teatro di marionette
+Innsbruck|Trampolino
+Graz|Olio di semi di zucca
+Zurigo|Cassaforte
+Ginevra|Getto d'acqua
+Basilea|Rullo di tamburi
+Berna|Ansa del fiume
+Milano|Vetrina
+Firenze|Gioielleria
+Napoli|Panni stesi
+Pisa|Foto con le mani alzate
+Verona|Lettera d'amore
+Torino|Crema al cioccolato
+Madrid|Chilometro zero
+Siviglia|Fiori d'arancio
+Valencia|Fuochi d'artificio
+Granada|Canaletto d'acqua
+Porto|Barca con le botti
+Nizza|Ciottoli
+Marsiglia|Saponetta
+Lione|Filo di seta
+Strasburgo|Casa a graticcio
+Bordeaux|Cavatappi
+Cannes|Flash
+Bruxelles|Cavoletti
+Bruges|Tombolo
+Anversa|Torchio da stampa
+Rotterdam|Casa a cubo
+Dublino|Arpa
+Edimburgo|Acciottolato
+Liverpool|Coro da stadio
+Manchester|Cotone
+Oxford|Toga
+Oslo|Trampolino per tuffi
+Bergen|Facciata di legno
+Helsinki|Parete di roccia
+Reykjavík|Tubo del vapore
+Varsavia|Sgabello del pianoforte
+Cracovia|Squillo di tromba
+Danzica|Cantiere navale
+Breslavia|Gnomi
+Bratislava|Tombino
+Bucarest|Arco di trionfo
+Sofia|Sorgente termale
+Belgrado|Casa galleggiante
+Sarajevo|Bricco del caffè
+Zagabria|Cravatta
+Dubrovnik|Set cinematografico
+Spalato|Cantina a volta
+Mosca|Lampadario
+Kiev|Castagni in fiore
+Gerusalemme|Bigliettino
+Il Cairo|Clacson
+Marrakech|Flauto per serpenti
+Città del Capo|Funivia
+Mumbai|Portapranzo
+Nuova Delhi|Quartiere governativo
+Bangkok|Ghirlanda di fiori
+Hong Kong|Impalcatura di bambù
+Shanghai|Treno a levitazione magnetica
+Pechino|Campanello della bici
+Seul|Mercato notturno
+Kyoto|Bambù
+Hiroshima|Gru di carta
+Melbourne|Tram
+L'Avana|Foglia di menta
+Chicago|Fagiolo di metallo
+Boston|Cassa di tè
+Seattle|Pesce al volo
+Dallas|Stetson
+Toronto|Foglia d'acero
+Vancouver|Ponte sospeso
+Casablanca|Pianista
+Torre Eiffel|Proposta di matrimonio
+Colosseo|Leoni
+Statua della Libertà|Fiaccola
+Stonehenge|Druido
+Acropoli|Colonne
+Louvre|Tetto di vetro
+Notre-Dame|Gobba
+Basilica di San Pietro|Cupola
+Buckingham Palace|Corgi
+Cremlino|Cupola a cipolla
+Sfinge|Naso
+Pentagono|Documento segreto
+Neuschwanstein|Fiaba
+Versailles|Specchi
+Hollywood|Impronte delle mani
+Manhattan|Grattacieli
+Brooklyn|Hipster
+Broadway|Insegne luminose
+Alcatraz|Cucchiaio
+Disneyland|Orecchie da topo
+Detroit|Catena di montaggio
+Everest|Maschera d'ossigeno
+Cervino|Cioccolato
+Kilimangiaro|Branco di elefanti
+Monte Fuji|Xilografia
+Etna|Cenere
+Vesuvio|Forno a legna
+Alpi|Campanaccio
+Himalaya|Yeti
+Ande|Flauto di Pan
+Pirenei|Gara di ciclismo
+Sahara|Carovana
+Rio delle Amazzoni|Piranha
+Nilo|Cesta di vimini
+Danubio|Valzer
+Reno|Castello in rovina
+Tamigi|Nebbia
+Mississippi|Battello a ruota
+Cascate del Niagara|Poncho impermeabile
+Antartide|Stazione di ricerca
+Siberia|Colbacco
+Lapponia|Renna
+Transilvania|Aglio
+Caraibi|Pirati
+Mediterraneo|Ulivo
+Mare del Nord|Peschereccio
+Atlantico|Iceberg
+Pacifico|Cambio di data
+Triangolo delle Bermuda|Silenzio radio
+Canale di Suez|Nave di traverso
+Lago di Garda|Limoni
+Foresta Nera|Cucù
+Atlantide|Tridente
+Pompei|Calco in gesso
+Isola di Pasqua|Testa di pietra
+Galapagos|Tartaruga gigante
+Zanzibar|Mercato delle spezie
+Phuket|Brevetto da sub
+Barbados|Botte di rum
+Botswana|Elefante
+Zimbabwe|Banconota
+Oman|Incenso
+Figi|Bottiglia d'acqua
+La Mecca|Pellegrino
+Betlemme|Stella
+Baghdad|Tappeto
+Osaka|Polpette di polpo
+Galles|Drago
+Irlanda del Nord|Murale
+Cornovaglia|Romanzo rosa
+Catalogna|Torre umana
+Andalusia|Ventaglio
+Normandia|Mezzo da sbarco
+Provenza|Lavanda
+Tirolo|Jodel
+Cambridge|Barca a fondo piatto

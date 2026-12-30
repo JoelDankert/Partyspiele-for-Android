@@ -1,0 +1,207 @@
+# filme|Film e serie|🎬|0
+Titanic|Impronta della mano
+Shrek|Cipolla
+Avatar|Treccia
+Barbie|Arco del piede
+Oppenheimer|Occhiali protettivi
+Matrix|Telefono fisso
+Inception|Corridoio d'albergo
+Interstellar|Libreria
+Batman|Collana di perle
+Spider-Man|Consegna a domicilio
+Avengers|Shawarma
+Minions|Salopette
+Friends|Trasporto del divano
+SpongeBob|Scuola guida
+Bridgerton|Giornale di gossip
+Mercoledì|Violoncello
+Twilight|Baseball
+Terminator|Stivali di pelle
+Rocky|Bicchiere di uova
+E.T.|Scia di caramelle
+Godzilla|Contatore Geiger
+Ghostbusters|Biblioteca
+Superman|Cabina telefonica
+Joker|Talk show
+Deadpool|Manina
+Il gladiatore|Campo di grano
+Grease|Luna park
+Una notte da leoni|Dente mancante
+Ratatouille|Ricordo improvviso
+Cars|Asfalto
+Up|Album di foto
+Madagascar|Pinguini
+Oceania|Gallo
+It|Barchetta di carta
+Scream|Popcorn
+Saw|Registratore
+Sherlock|Custodia del violino
+Pokémon|Bicicletta
+Zootropolis|Multa
+Aladdin|Pagnotta
+Mulan|Tazza da tè
+Biancaneve|Posti a tavola
+Cenerentola|Zucca
+La bella addormentata|Battesimo
+Pinocchio|Grillo
+Bambi|Lago ghiacciato
+Dumbo|Piuma
+Wall-E|Stivale
+Coco|Ponte di fiori
+Encanto|Maniglia
+Paddington|Etichetta del bagaglio
+Scooby-Doo|Biscotto per cani
+Sesame Street|Briciole di biscotti
+Vikings|Bussola
+Lost|Sequenza di numeri
+Dexter|Teli di plastica
+Riverdale|Giornalino scolastico
+Élite|Borsa di studio
+Euphoria|Specchio per il trucco
+Scrubs|Inserviente
+Baywatch|Rallentatore
+Naruto|Zuppa di noodles
+Shining|Triciclo
+Dune|Tubicino nel naso
+Transformers|Autoradio
+Jumanji|Tamburi
+Frozen|Bussare alla porta
+Alla ricerca di Nemo|Dentista
+La sirenetta|Forchetta
+Rapunzel|Padella
+Ribelle - The Brave|Orso
+Pocahontas|Procione
+Hercules|Vaso
+Tarzan|Liana
+Il libro della giungla|Formiche
+Gli Aristogatti|Jazz
+Rio|Carnevale
+Trolls|Acconciatura
+Megamind|Fronte
+Garfield|Lunedì
+I Puffi|Fungo
+Asterix|Cinghiale
+Peppa Pig|Pozzanghera
+Teletubbies|Aspirapolvere
+Pingu|Lastra di ghiaccio
+Braccio di Ferro|Pipa
+I Simpson|Ciambella
+Futurama|Congelatore
+Thor|Ferramenta
+Hulk|Pantaloni
+Loki|Corna
+Venom|Lingua
+Wolverine|Manicure
+X-Men|Sedia a rotelle
+Catwoman|Latte
+Aquaman|Pesce rosso
+Ant-Man|Lente d'ingrandimento
+Daredevil|Aula di tribunale
+Watchmen|Faccina sorridente
+Kick-Ass|Muta da sub
+Hellboy|Sigaro
+Blade|Crema solare
+Wicked|Scopa
+Chucky|Cameretta
+Annabelle|Sedia a dondolo
+L'esorcista|Zuppa di piselli
+Psycho|Motel
+Carrie|Ballo di fine anno
+M3GAN|Balletto
+The Conjuring|Battito di mani
+Poltergeist|Televisore
+Alien|Gabbia toracica
+Predator|Fango
+Gremlins|Mezzanotte
+Nosferatu|Ombra
+Dracula|Aglio
+Frankenstein|Bulloni
+Midsommar|Corona di fiori
+Smile|Denti
+Braveheart|Faccia dipinta
+Rambo|Fascia in testa
+Zorro|Lettera dell'alfabeto
+Troy|Tallone
+300|Addominali
+Tenet|Retromarcia
+Gravity|Tuta spaziale
+Armageddon|Trivella
+The Martian|Patata
+Dunkirk|Spiaggia
+Parasite|Seminterrato
+Whiplash|Vesciche
+Scarface|Scrivania
+Il padrino|Testa di cavallo
+Drive|Scorpione
+Seven|Pacco
+Borat|Costume da bagno
+Il favoloso mondo di Amélie|Nano da giardino
+Cats|Discarica
+Flashdance|Secchio d'acqua
+Saltburn|Scarico della vasca
+Ben-Hur|Cavalli
+Matilda|Torta al cioccolato
+Beetlejuice|Strisce
+Coraline|Bottoni
+Narnia|Armadio
+Lo Hobbit|Pedicure
+Maleficent|Fuso
+Crudelia|Pelliccia
+Lassie|Pozzo
+Hachiko|Binario
+Il Grinch|Furto
+Polar Express|Cioccolata calda
+Wonka|Biglietto
+Sharknado|Motosega
+Hancock|Panchina
+Tron|Luci al neon
+RoboCop|Pezzi di ricambio
+Stargate|Cerchio
+The Mandalorian|Casco
+Dark|Grotta
+Lupin|Museo
+Narcos|Ippopotamo
+I Soprano|Anatre
+Suits|Faldone
+Detective Monk|Salvietta umidificata
+Colombo|Impermeabile
+MacGyver|Graffetta
+A-Team|Furgone
+Alf|Gatto
+Seinfeld|Zuppa
+Glee|Granita
+Buffy|Cimitero
+Supernatural|Sale
+Lucifer|Pianoforte
+You|Cappellino da baseball
+Chernobyl|Vigili del fuoco
+Succession|Eredità
+Scissione|Ascensore
+Yellowstone|Cappello da cowboy
+Outlander|Cerchio di pietre
+Fallout|Pollice
+The Witcher|Vasca da bagno
+Heartstopper|Foglie d'autunno
+The Crown|Corgi
+Uomini e donne|Petali
+Shameless|Lattina di birra
+Hannibal|Vino rosso
+Dragon Ball|Gel per capelli
+Il mio vicino Totoro|Fermata dell'autobus
+Yu-Gi-Oh!|Piramide
+Akira|Motocicletta
+La città incantata|Maiali
+I Muppet|Balconata
+Casper|Lenzuolo
+Stitch|Camicia hawaiana
+Baymax|Nastro adesivo
+Luca|Scooter
+Trilli|Polvere
+Pippi Calzelunghe|Cavallo
+Passengers|Capsula del sonno
+Hunger Games|Pane
+The Truman Show|Barca a vela
+Léon|Pianta da appartamento
+Rocketman|Tuta di paillettes
+Skyfall|Smoking
+Goldfinger|Raggio laser

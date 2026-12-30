@@ -1,0 +1,163 @@
+# getraenke|Bevande|🍹|0
+Acqua del rubinetto|Calcare
+Acqua frizzante|Singhiozzo
+Chinotto|Bar sport
+Succo di mela|Raccolto
+Succo d'arancia|Dentifricio
+Succo ACE|Merenda
+Succo di pomodoro|Assistente di volo
+Succo di ciliegia|Tovaglia bianca
+Succo d'uva|Vendemmia
+Succo di ribes|Orto
+Succo di carota|Bavaglino
+Succo d'ananas|Litigio sulla pizza
+Limonata|Vespe
+Coca-Cola|Dente da latte
+Sprite|Fettina di limone
+Affogato al caffè|Gelateria
+Espresso|Bancone
+Cappuccino|Labbro superiore
+Americano|Soldati
+Caffè filtro|Thermos
+Caffè solubile|Fornelletto da campeggio
+Latte d'avena|Sovrapprezzo
+Latte di mucca|Biscotti
+Latte di soia|Tofu
+Latte e banana|Frullatore
+Latte e fragola|Baffi
+Latticello|Pancake
+Milkshake|Risucchio
+Siero di latte|Caseificio
+Ayran|Spiedo
+Tè alla menta|Gomma da masticare
+Camomilla|Borsa dell'acqua calda
+Infuso ai frutti|Ostello
+Matcha|Bambù
+Tisana allo zenzero|Pizzicore
+Rooibos|Serata tranquilla
+Kombucha|Barattolo
+Shake proteico|Spogliatoio
+Acqua di cocco|Machete
+Gatorade|Rettilineo finale
+Sciroppo di sambuco|Cesoie
+Pils|Sottobicchiere
+Birra Weiss|Colazione
+Radler|Tavolata all'aperto
+Birra Moretti|Cappello
+Guinness|Attesa
+Vino rosso|Tovaglia
+Vino bianco|Secchiello
+Rosé|Coperta da picnic
+Spritz|Piazza
+Prosecco|Ricevimento
+Champagne|Podio
+Sangria|Amore estivo
+Lambrusco|Scodella
+Sidro|Pub
+Idromele|Fiera medievale
+Bombardino|Guanti
+Punch alla fragola|Mestolo
+Aranciata|Festa di compleanno
+Hugo|Erbe sul balcone
+Whisky|Camino
+Vodka|Freezer
+Rum|Pasticceria
+Tequila|Dorso della mano
+Sambuca|Mosca
+Ouzo|Conto
+Grappa|Tazzina
+Assenzio|Zolletta di zucchero
+Baileys|Cioccolatini
+Liquore all'uovo|Cialda
+Malibu|Bar sulla spiaggia
+Limoncello|Congelatore
+Acquavite|Frutteto
+Vodka Red Bull|Serata in discoteca
+Jägerbomb|Reazione a catena
+Caipirinha|Pestello
+Margarita|Bordo del bicchiere
+Cosmopolitan|Serata serie TV
+Martini|Smoking
+Negroni|Scorza d'arancia
+Mimosa|Colazione della domenica
+Granita|Cervello congelato
+Succo in brick|Zaino di scuola
+Caffelatte|Cuoricino
+Caffè turco|Indovina
+Caffè macchiato|Camicia bianca
+Frappuccino|Nome sbagliato
+Cold brew|Pazienza
+Pumpkin spice latte|Foglie secche
+Energy drink|Ali
+Bubble tea|Andare di traverso
+Chai latte|Lezione di yoga
+Gin|Fettina di cetriolo
+Acqua tonica|Luce nera
+Daiquiri|Hemingway
+Zombie|Lapide
+Mai Tai|Hula
+Cocktail|Ombrellino
+Cocktail analcolico|Chiavi della macchina
+Cognac|Sigaro
+Liquore|Nonna
+Shottino|Smorfia
+Sakè|Fiori di ciliegio
+Soju|Karaoke
+Porto|Tagliere di formaggi
+Sherry|Zia
+Campari|Tramonto
+Amaretto|Marzapane
+Bourbon|Saloon
+Grog|Marinaio
+Birra artigianale|Barba folta
+Birra in lattina|Prato del festival
+Vino della casa|Caraffa
+Vino da messa|Chierichetto
+Ginger ale|Aereo
+Monster|Bordo del letto
+Latte di mandorla|California
+Latte di cocco|Curry
+Latte materno|Turno di notte
+Tè nero|Regina
+Tè verde|Tempio
+Tè al gelsomino|Vassoio girevole
+Infuso di rosa canina|Polverina pruriginosa
+Tisana al finocchio|Neonato
+Tisana alla salvia|Mal di gola
+Mate|Messi
+Dieta detox|Buoni propositi
+Succo di limone|Messaggio segreto
+Succo di mirtillo rosso|Cistite
+Succo di pompelmo|Bugiardino
+Succo di barbabietola|Vampiro
+Succo di sedano|Influencer
+Succo di prugna|Stitichezza
+Acqua dei cetriolini|Postumi della sbornia
+Mango lassi|Piccante
+Crodino|Gorilla
+Kefir|Flora intestinale
+Yogurt da bere|Strada per la scuola
+Granatina|Alba
+Burrobirra|Bacchetta magica
+Pozione magica|Galli
+Compressa effervescente|Provetta
+Shaker|Maracas
+Bustina di tè|Occhiaie
+Teiera|Genio
+Capsula del caffè|Clooney
+Chicco di caffè|Profumeria
+Cantina|Ragnatele
+Fusto di birra|Verticale
+Tappo di spumante|Oculista
+Tappo a corona|Molare
+Boccione dell'acqua|Pettegolezzi in ufficio
+Biberon|Polso
+Minibar|Conto dell'albergo
+Zolletta di zucchero|Cavallo
+Distributore automatico|Spallata
+Riesling|Pendio ripido
+Casco portabirra|Partita di baseball
+Happy hour|Guardare l'orologio
+Succo di maracuja|Foresta pluviale
+Schiuma di latte|Nuvola
+Acqua di sorgente|Mappa dei sentieri

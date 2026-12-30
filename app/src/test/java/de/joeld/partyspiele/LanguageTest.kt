@@ -7,6 +7,7 @@ class LanguageTest {
     @Test fun followsTheFirstSupportedSystemLanguage() {
         assertEquals(GameLanguage.ENGLISH, GameLanguage.resolve("", listOf("fr-FR", "en-GB", "de-AT")))
         assertEquals(GameLanguage.GERMAN, GameLanguage.resolve("", listOf("de-CH", "en-US")))
+        assertEquals(GameLanguage.ITALIAN, GameLanguage.resolve("", listOf("fr-FR", "it-CH", "en-US")))
     }
 
     @Test fun defaultsToGermanWithoutASupportedSystemLanguage() {
@@ -23,6 +24,7 @@ class LanguageTest {
     @Test fun assetsUseTheChosenLanguageFolder() {
         assertEquals("de/imposter", GameLanguage.GERMAN.asset("imposter"))
         assertEquals("en/pantomime.txt", GameLanguage.ENGLISH.asset("pantomime.txt"))
+        assertEquals("it/narrator/101.ogg", GameLanguage.ITALIAN.asset("narrator/101.ogg"))
         assertEquals("en/narrator/101.ogg", GameLanguage.ENGLISH.asset("narrator/101.ogg"))
     }
 

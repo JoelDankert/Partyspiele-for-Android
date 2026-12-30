@@ -1,0 +1,622 @@
+Lavarsi i denti
+Farsi la doccia
+Farsi il bagno
+Dormire
+Russare
+Sbadigliare
+Starnutire
+Tossire
+Svegliarsi
+Andare in bici
+Guidare la macchina
+Andare in moto
+Nuotare
+Ballare
+Cucinare
+Fare una torta
+Telefonare
+Selfie
+Passare l'aspirapolvere
+Stirare
+Lavare i piatti
+Pulire
+Spazzare
+Fare la spesa
+Leggere
+Scrivere
+Dipingere
+Fotografare
+Cantare
+Ridere
+Piangere
+Urlare
+Sussurrare
+Salutare con la mano
+Battere le mani
+Pregare
+Baciare
+Abbracciare
+Farsi le coccole
+Litigare
+Fare il solletico
+Grattarsi
+Inciampare
+Scivolare
+Cadere
+Camminare in punta di piedi
+Correre
+Saltellare
+Arrampicarsi
+Gattonare
+Lanciare
+Prendere al volo
+Spingere
+Tirare
+Trasportare
+Scavare
+Segare
+Martellare
+Trapanare
+Tagliare l'erba
+Annaffiare
+Lavarsi le mani
+Farsi la barba
+Truccarsi
+Asciugarsi i capelli
+Pettinarsi
+Lavarsi i capelli
+Vestirsi
+Andare in altalena
+Dondolo a bascula
+Andare sullo scivolo
+Fare il giocoliere
+Fare una magia
+Nascondersi
+Cercare
+Bere
+Brindare
+Masticare
+Soffiare
+Fischiare
+Singhiozzo
+Ruttare
+Scoreggiare
+Avere freddo
+Sudare
+Tremare
+Sognare
+Sonnambulo
+Meditare
+Fare una grigliata
+Campeggio
+Prendere il sole
+Fare immersioni
+Fare snorkeling
+Parcheggiare
+Fare l'autostop
+Cucire
+Lavorare a maglia
+Impastare
+Mescolare
+Tagliare
+Sbucciare
+Scrivere al computer
+Giocare ai videogiochi
+Frignare
+Boxe
+Calcio
+Tennis
+Basket
+Pallavolo
+Pallamano
+Ping pong
+Golf
+Bowling
+Biliardo
+Freccette
+Baseball
+Hockey su ghiaccio
+Rugby
+Sciare
+Snowboard
+Pattinare sul ghiaccio
+Andare in slitta
+Skateboard
+Andare sui rollerblade
+Surf
+Andare in barca a vela
+Remare
+Pescare
+Andare a cavallo
+Jogging
+Sollevamento pesi
+Flessioni
+Squat
+Trazioni
+Saltare la corda
+Yoga
+Ginnastica
+Danza classica
+Karate
+Judo
+Scherma
+Tiro con l'arco
+Salto in alto
+Salto in lungo
+Maratona
+Tiro alla fune
+Braccio di ferro
+Tappeto elastico
+Paracadutismo
+Verticale
+Capriola
+Portiere
+Arbitro
+Cheerleader
+Limbo
+Breakdance
+Moonwalk
+Valzer
+Cane
+Gatto
+Topo
+Coniglio
+Cavallo
+Mucca
+Maiale
+Pecora
+Capra
+Asino
+Gallina
+Gallo
+Anatra
+Oca
+Cigno
+Pavone
+Scimmia
+Gorilla
+Elefante
+Giraffa
+Leone
+Tigre
+Orso
+Panda
+Canguro
+Koala
+Pinguino
+Coccodrillo
+Serpente
+Rana
+Tartaruga
+Lumaca
+Ragno
+Ape
+Zanzara
+Formica
+Farfalla
+Bruco
+Lombrico
+Squalo
+Balena
+Delfino
+Pesce
+Polpo
+Granchio
+Foca
+Cammello
+Rinoceronte
+Ippopotamo
+Lupo
+Volpe
+Riccio
+Scoiattolo
+Criceto
+Pipistrello
+Gufo
+Aquila
+Picchio
+Pappagallo
+Fenicottero
+Cicogna
+Piccione
+Struzzo
+Bradipo
+Scorpione
+Dinosauro
+Unicorno
+Drago
+Chitarra
+Pianoforte
+Batteria
+Violino
+Flauto
+Tromba
+Arpa
+Armonica a bocca
+Triangolo
+Air guitar
+Karaoke
+Direttore d'orchestra
+DJ
+Parrucchiere
+Cuoco
+Cameriere
+Poliziotto
+Vigile del fuoco
+Dentista
+Medico
+Insegnante
+Pilota
+Autista di autobus
+Muratore
+Postino
+Giardiniere
+Imbianchino
+Panettiere
+Contadino
+Veterinario
+Chirurgo
+Astronauta
+Modella
+Fotografo
+Detective
+Giudice
+Soldato
+Marinaio
+Bagnino
+Pugile
+Ballerino
+Cantante
+Pagliaccio
+Mago
+Re
+Regina
+Principessa
+Cavaliere
+Pirata
+Cowboy
+Ninja
+Rapinatore
+Ladro
+Spia
+Robot
+Zombie
+Fantasma
+Vampiro
+Mummia
+Lupo mannaro
+Strega
+Angelo
+Diavolo
+Sirena
+Gigante
+Nano
+Supereroe
+Babbo Natale
+Coniglietto pasquale
+Neonato
+Nonno
+Nonna
+Batman
+Superman
+Spider-Man
+Hulk
+Tarzan
+Dracula
+Pinocchio
+Raperonzolo
+Cappuccetto Rosso
+Stanco
+Arrabbiato
+Triste
+Allegro
+Innamorato
+Spaventato
+Impaurito
+Nervoso
+Timido
+Orgoglioso
+Geloso
+Annoiato
+Offeso
+Confuso
+Ubriaco
+Affamato
+Assetato
+Malato
+Incinta
+Sorpreso
+Schifato
+Mal di mare
+Mal di testa
+Mal di pancia
+Mal di denti
+Muscoli indolenziti
+Scottatura
+Puntura di zanzara
+Siringa
+Cerotto
+Stampelle
+Sedia a rotelle
+Banana
+Pizza
+Spaghetti
+Hamburger
+Gelato
+Zuppa
+Popcorn
+Limone
+Cipolla
+Mela
+Noce di cocco
+Anguria
+Pannocchia
+Lecca-lecca
+Gomma da masticare
+Zucchero filato
+Caffè
+Tè
+Bacchette
+Spazzolino da denti
+Ombrello
+Occhiali
+Cappello
+Cravatta
+Sciarpa
+Guanti
+Calzini
+Scarpe
+Lacci delle scarpe
+Cerniera
+Cintura
+Zaino
+Valigia
+Chiave
+Cellulare
+Cuffie
+Telecomando
+Sveglia
+Orologio
+Specchio
+Forbici
+Martello
+Sega
+Cacciavite
+Scala
+Scopa
+Secchio
+Candela
+Accendino
+Palloncino
+Bolle di sapone
+Regalo
+Palla
+Puzzle
+Scacchi
+Dadi
+Macchina fotografica
+Binocolo
+Lente d'ingrandimento
+Torcia
+Semaforo
+Ascensore
+Scala mobile
+Porta girevole
+Porta
+Finestra
+Gabinetto
+Doccia
+Vasca da bagno
+Letto
+Sedia
+Lavatrice
+Microonde
+Tostapane
+Frullatore
+Ventilatore
+Passeggino
+Carriola
+Aereo
+Elicottero
+Treno
+Nave
+Autobus
+Trattore
+Razzo
+Montagne russe
+Giostra
+Autoscontro
+Pioggia
+Neve
+Temporale
+Fulmine
+Tempesta
+Vento
+Sole
+Terremoto
+Vulcano
+Pupazzo di neve
+Palla di neve
+Castello di sabbia
+Onda
+Albero
+Fiore
+Cactus
+Fuoco
+Matrimonio
+Proposta di matrimonio
+Compleanno
+Halloween
+Natale
+Capodanno
+Fuochi d'artificio
+Battaglia di cuscini
+Foto di gruppo
+Massaggio
+Marionetta
+Statua
+Spaventapasseri
+Immagine riflessa
+Ombra
+Rallentatore
+Ingorgo
+Applauso
+Mettersi la crema
+Fare i gargarismi
+Mangiarsi le unghie
+Mettersi le dita nel naso
+Soffiarsi il naso
+Succhiarsi il pollice
+Strofinarsi gli occhi
+Fare l'occhiolino
+Incrociare gli occhi
+Annuire
+Scuotere la testa
+Fare spallucce
+Alzare gli occhi al cielo
+Stiracchiarsi
+Indicare
+Fare il saluto militare
+Inchinarsi
+Stringere la mano
+Bussare
+Suonare il campanello
+Schioccare le dita
+Schiaffo
+Pizzicare
+Origliare
+Annusare
+Assaggiare
+Leccare
+Sputare
+Zoppicare
+Marciare
+Stare in equilibrio
+Fare trekking
+Pestare i piedi
+Dare un calcio
+Agitare
+Strappare
+Piegare
+Scartare un pacco
+Incollare
+Timbrare
+Cancellare
+Spolverare
+Stendere il bucato
+Strizzare
+Bere col risucchio
+Accarezzare
+Mungere
+Dare da mangiare
+Portare fuori il cane
+Cambiare il pannolino
+Raccogliere la frutta
+Spaccare la legna
+Frisbee
+Hula hoop
+Wrestling
+Corsa coi sacchi
+Test di Cooper
+Spaccata
+Verticale sulla testa
+Fare la ruota
+Piroetta
+Macarena
+Facepalm
+Zebra
+Orso polare
+Pulcino
+Gabbiano
+Corvo
+Cervo
+Toro
+Lucertola
+Mosca
+Cavalletta
+Pulce
+Conchiglia
+Tamburello
+Microfono
+Fischietto
+Campana
+Gong
+Giornale
+Matita
+Rossetto
+Smalto per unghie
+Profumo
+Deodorante
+Orecchini
+Anello
+Collana
+Corona
+Casco
+Berretto
+Giacca
+Pantaloni
+Maglione
+Stivali di gomma
+Tacchi alti
+Mutande
+Grembiule
+Moneta
+Apriscatole
+Cavatappi
+Coltello
+Forchetta
+Cucchiaio
+Cannuccia
+Mattarello
+Padella
+Saliera
+Grattugia
+Frigorifero
+Teiera
+Carta igienica
+Asciugamano
+Bilancia
+Termometro
+Metro
+Pinzetta
+Chiodo
+Corda
+Sedia a dondolo
+Divano
+Interruttore della luce
+Tenda
+Rubinetto
+Portatile
+Spada
+Lazo
+Pistola ad acqua
+Fionda
+Clacson
+Cintura di sicurezza
+Monopattino
+Taxi
+Ambulanza
+Fare benzina
+Uovo
+Ananas
+Ciliegia
+Carota
+Pretzel
+Ciambella
+Hot dog
+Patatine fritte
+Peperoncino
+Aglio
+Panino
+Biscotto
+Ketchup
+Arcobaleno
+Luna
+Stella
+Nuvola
+Montagna
+Bodybuilder
+Alieno
+Giramento di testa
+Scocciato
+Sazio

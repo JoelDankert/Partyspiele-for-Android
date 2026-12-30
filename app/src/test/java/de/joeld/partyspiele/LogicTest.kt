@@ -177,21 +177,38 @@ class ContentTest {
         }
     }
 
-    @Test fun onlyGermanAndEnglishGameListsWithMatchingRows() {
-        for (dir in listOf(assets, File("src/full/assets"))) {
-            assertEquals(setOf("de", "en"), dir.listFiles()!!.filter { it.isDirectory }.map { it.name }.toSet())
+    @Test fun translatedGameListsMatchTheGermanRows() {
+        fun texts(root: File) = root.walk().filter { it.extension == "txt" }.map { it.relativeTo(root).path }.toSet()
+        fun layout(file: File) = WordParser.lines(file.readText()).map { line -> line.count { it == '|' } }
+        // The 18+ lists exist in German and English only.
+        for ((dir, languages) in listOf(assets to setOf("de", "en", "it"), File("src/full/assets") to setOf("de", "en"))) {
+            assertEquals(languages, dir.listFiles()!!.filter { it.isDirectory }.map { it.name }.toSet())
             val de = File(dir, "de")
-            val en = File(dir, "en")
-            fun texts(root: File) = root.walk().filter { it.extension == "txt" }.map { it.relativeTo(root).path }.toSet()
-            assertEquals(texts(de), texts(en))
-            for (relative in texts(de)) {
-                fun layout(root: File) = WordParser.lines(File(root, relative).readText()).map { line -> line.count { it == '|' } }
-                assertEquals(relative, layout(de), layout(en))
+            for (other in languages - "de") {
+                assertEquals(texts(de), texts(File(dir, other)))
+                for (path in texts(de)) assertEquals("$other/$path", layout(File(de, path)), layout(File(dir, "$other/$path")))
             }
             assertFalse(dir.walk().any { "figuren" in it.name })
         }
-        val englishCues = File(assets, "en/narrator").list()!!.toSet()
-        assertEquals(File(assets, "de/narrator").list()!!.toSet(), englishCues)
+        val cues = File(assets, "de/narrator").list()!!.toSet()
+        for (other in listOf("en", "it")) assertEquals(cues, File(assets, "$other/narrator").list()!!.toSet())
+    }
+
+    @Test fun italianLists() {
+        val root = File(assets, "it")
+        val ids = File(assets, "de/imposter").listFiles()!!.map { WordParser.category(it.readText()).id }.toSet()
+        val cats = File(root, "imposter").listFiles()!!.map { WordParser.category(it.readText()) }
+        assertEquals(ids, cats.map { it.id }.toSet())
+        for (c in cats) {
+            assertEquals(c.id, c.entries.size, c.entries.map { it.first.lowercase() }.toSet().size)
+            for ((w, h) in c.entries) {
+                assertTrue("$w|$h", w.isNotBlank() && h.isNotBlank())
+                assertFalse("$w|$h", w.lowercase().contains(h.lowercase()) || h.lowercase().contains(w.lowercase()))
+            }
+        }
+        for (card in WordParser.tabu(File(root, "tabu.txt").readText())) assertEquals(card.word, 5, card.taboo.toSet().size)
+        for (q in WordParser.lines(File(root, "wwe.txt").readText())) assertTrue(q, q.endsWith("?"))
+        for (b in WordParser.lines(File(root, "bombe.txt").readText())) assertTrue(b, b.length <= 55)
     }
 }
 

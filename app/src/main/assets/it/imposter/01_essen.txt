@@ -1,0 +1,274 @@
+# essen|Cibo e bevande|🍕|0
+Pizza|Macchia d'unto
+Kebab|Carta stagnola
+Currywurst|Forchettina di legno
+Sushi|Nastro trasportatore
+Spaghetti|Bavaglino
+Patatine fritte|Piscina
+Hamburger|Mascella bloccata
+Lasagne|Tempo di riposo
+Cotoletta|Martellare
+Raclette|Finestra aperta
+Fonduta|Cubetti di pane
+Brezel|Birreria all'aperto
+Croissant|Briciole nel letto
+Pancake|Atterraggio sul soffitto
+Waffle|Zucchero a velo
+Popcorn|Fessura della poltrona
+Insalata russa|Vigilia di Natale
+Tiramisù|Insonnia
+Nutella|Segni di coltello
+Avocado|Momento giusto
+Ramen|Risucchio
+Tacos|Punto di rottura
+Caffè|Guarnizione nuova
+Birra|Tappo a corona
+Vino|Macchia sul tappeto
+Vin brulé|Cauzione della tazza
+Frullato|Cannuccia
+Gelato|Fitta alla fronte
+Orsetti gommosi|Dividere per colore
+Patatine in busta|Cuscino d'aria
+Cioccolato|Impronta digitale
+Muesli|Ammollo
+Uova strapazzate|Buffet dell'hotel
+Miele|Fili appiccicosi
+Banana|Intervallo della partita
+Anguria|Gara di sputi
+Fragola|Raccolta fai da te
+Limone|Taglietto sul dito
+Aglio|Gomma da masticare
+Senape|Smacchiatore
+Gulasch|Pentolone
+Pan di zenzero|Shrek
+Kaiserschmarrn|Rifugio
+Salsiccia|Stadio
+Cocco|Martello
+Cheesecake|Sprofondare
+Strudel di mele|Strofinaccio
+Krapfen|Carnevale
+Ciambella|Pattuglia di polizia
+Muffin|Pieghe di carta
+Brownie|Prova stecchino
+Riso al latte|Nuvola di cannella
+Semolino|Pellicina
+Pappa al pomodoro|Pane raffermo
+Vellutata di zucca|Filo d'olio
+Lenticchie|Capodanno
+Falafel|Sesamo
+Hummus|Laghetto d'olio
+Bruschetta|Colletto della camicia
+Risotto|Mestolo
+Gnocchi|Segni di forchetta
+Ravioli|Mattarello
+Polpette|Nonna
+Crocchette di pollo|Compleanno dei bambini
+Bastoncini di pesce|Capitano
+Involtini|Stuzzicadenti
+Crauti|Ginepro
+Cavolo rosso|Pezzetti di mela
+Asparagi|Odore
+Broccoli|Chioma dell'albero
+Carota|Pupazzo di neve
+Cetriolo|Palpebre
+Cipolla|Occhialini da piscina
+Pannocchia|Spazio tra i denti
+Ananas|Hawaii
+Mango|Filo interdentale
+Ketchup|Schizzo
+Maionese|Impazzire
+Burro di arachidi|Palato
+Marmellata|Tappo che fa clac
+Mozzarella|Spruzzo
+Yogurt|Coperchio di alluminio
+Cioccolata calda|Baffi
+Tè freddo|Gita scolastica
+Mojito|Pestello
+Spumante|Lampadario
+Carbonara|Grumi
+Curry|Macchia sulla camicia
+Involtini primavera|Lingua scottata
+Burrito|Pezzetto di stagnola
+Nachos|Formaggio filante
+Quesadilla|Fili di formaggio
+Paella|Riva del mare
+Tapas|Giro dei bar
+Gyros|Cipolla cruda
+Tzatziki|Appuntamento
+Panzerotto|Foglio di carta
+Sfogliatella|Scia di briciole
+Baklava|Dita appiccicose
+Bistecca|Prova del pollice
+Costine|Salvietta umidificata
+Hot dog|Negozio di mobili
+Bagel|Formaggio spalmabile
+Piadina|Ombrellone
+Frittata di cipolle|Fantozzi
+Arancini|Litigio
+Patate in padella|Giorno prima
+Canederli|A galla
+Stinco di maiale|Boccale
+Würstel|Pastiglia del cane
+Salame|Pranzo al sacco
+Uovo al tegamino|Domenica mattina
+Omelette|Cuoco d'albergo
+Porridge|Routine mattutina
+Cornflakes|Scricchiolio
+Salmone|Aneto
+Gamberi|Ciotolina lavadita
+Tonno|Sguardo del gatto
+Tofu|Carta da cucina
+Feta|Anguria
+Camembert|Mirtilli rossi
+Parmigiano|Nevicata
+Burro|Temperatura ambiente
+Riso|Matrimonio
+Funghi|Cestino di vimini
+Peperone|Torsolo
+Pomodoro|Serra
+Spinaci|Muscoli in mostra
+Cavolfiore|Pangrattato
+Melanzana|Spugna
+Zucchine|Troppo raccolto
+Zucca|Lanterna
+Ravanelli|Merenda
+Olive|Capsula dentale
+Cavoletti di Bruxelles|Gelo
+Patata dolce|Teglia
+Mela|Ricreazione
+Pera|Ammaccatura
+Ciliegia|Orecchino
+Uva|Mezzanotte
+Pesca|Mento
+Kiwi|Bordo del cucchiaino
+Lampone|Ditale
+Melagrana|Grembiule
+Datteri|Fine del digiuno
+Noce|Tavola di Natale
+Liquirizia|Spirale
+Zucchero filato|Folata di vento
+Lecca-lecca|Dentista
+Gomma da masticare|Banco di scuola
+Marshmallow|Punta del rametto
+Bacio Perugina|Bigliettino
+Speculoos|Stampo di legno
+Panettone|Gennaio
+Cantucci|Dente rotto
+Millefoglie|Forchettina
+Macaron|Vetrina
+Girella alla cannella|Scia di profumo
+Gelatina|Festa di bambini
+Coca-Cola|Dentino da latte
+Chinotto|Bar di paese
+Limonata|Bancarella
+Spremuta d'arancia|Buffet della colazione
+Matcha|Bambù
+Cappuccino|Giornale
+Espresso|In piedi
+Tè alla menta|Mal di pancia
+Radler|Giro in bici
+Birra weiss|Bicchiere inclinato
+Tequila|Dorso della mano
+Vodka|Congelatore
+Jägermeister|Radura nel bosco
+Whisky|Caminetto
+Tortellini|Ombelico
+Penne|Calamaio
+Maccheroni|Collanina dei bambini
+Pesto|Mortaio
+Ragù|Cucchiaio di legno
+Focaccia|Polpastrelli
+Ciabatta|Pantofola
+Carpaccio|Lametta
+Prosciutto|Melone
+Bacon|Rilevatore di fumo
+Crocchette di patate|Tappi di sughero
+Purè|Vulcano
+Patata al cartoccio|Falò
+Alette di pollo|Super Bowl
+Pollo arrosto|Domenica
+Caviale|Oligarca
+Calamari|Elastico
+Wasabi|Narice
+Salsa di soia|Pesciolino di plastica
+Peperoncino|Strofinarsi gli occhi
+Zenzero|Pastiglia per la gola
+Cannella|Attacco di tosse
+Vaniglia|Orchidea
+Sale|Strada ghiacciata
+Pepe|Raffica di starnuti
+Zucchero|Formiche
+Farina|Mulino a vento
+Lievito|Palloncino
+Uovo|Corsa col cucchiaio
+Pane|Anatre
+Toast|Bar della stazione
+Baguette|Ascella
+Fette biscottate|Burro duro
+Gallette di riso|Polistirolo
+Tramezzino|Triangolo
+Lattuga|Lumache
+Pasta fredda|Grigliata
+Macedonia|Riciclo degli avanzi
+Brodo di pollo|Raffreddore
+Minestra di letterine|Messaggio segreto
+Gazpacho|Piena estate
+Semi di girasole|Criceto
+Dim sum|Cestino di bambù
+Kimchi|Vaso di terracotta
+Biscotto della fortuna|Numeri del lotto
+Naan|Forno d'argilla
+Cous cous|Marocco
+Halloumi|Cigolio
+Gouda|Zoccoli
+Emmental|Topi
+Gorgonzola|Calzini
+Ghiacciolo|Bagnino
+Gelato soft|Macchina guasta
+Banana split|Ciliegina
+Crêpe|Torre Eiffel
+Churros|Luna park
+Éclair|Fulmine
+Cupcake|Candelina
+Torta nuziale|Statuine
+Torta di compleanno|Saliva
+Torta marmorizzata|Zebra
+Torta di mele|Davanzale
+Torta di carote|Coniglio pasquale
+Biscotto|Bicchiere di latte
+Ovetto Kinder|Scuotere
+Coniglietto di cioccolato|Orecchie
+Bastoncino di zucchero|Albero di Natale
+Marzapane|Maialino portafortuna
+Caramello|Otturazione
+Barretta ai cereali|Vetta
+Arachidi|Elefante
+Pistacchio|Unghie
+Uvetta|Delusione
+Grissini|Bacchette da batteria
+Arancia|Calza della Befana
+Pompelmo|Smorfia
+Lime|Collo di bottiglia
+Prugna|Vespa
+Fico|Adamo
+Mirtilli|Lingua
+Litchi|Bulbo oculare
+Frutto del drago|Squame
+Piselli|Principessa
+Fagioli|Gigante
+Sedano|Calorie
+Cetriolini sottaceto|Gravidanza
+Tartufo|Maiale
+Erba cipollina|Forbici
+Cosce di rana|Salto in lungo
+Fish and chips|Carta di giornale
+Anelli di cipolla|Proposta di matrimonio
+Guacamole|Cambio di colore
+Sciroppo d'acero|Hockey su ghiaccio
+Fontana di cioccolato|Buffet di nozze
+Omogeneizzato|Aeroplanino
+Noodles istantanei|Fine del mese
+Mandorle|Mercatino di Natale
+More|Spine
+Carciofo|Sfogliare
+Soufflé|Sgonfiarsi

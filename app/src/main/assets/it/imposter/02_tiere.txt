@@ -1,0 +1,276 @@
+# tiere|Animali|🦁|0
+Pinguino|Frac
+Giraffa|Tettuccio apribile
+Elefante|Cristalleria
+Leone|Titoli di testa
+Tigre|Circo
+Zebra|Pedone
+Scimmia|Spidocchiare
+Bradipo|Alghe
+Koala|Abbraccio
+Canguro|Ring
+Squalo|Divieto di balneazione
+Delfino|Onda di prua
+Balena|Binocolo
+Polpo|Barattolo a vite
+Medusa|Aceto
+Tartaruga|Lampada riscaldante
+Coccodrillo|Borsetta
+Serpente|Flauto
+Rana|Bacio
+Gufo|Sfortuna
+Pappagallo|Spalla
+Aquila|Guanto
+Fenicottero|Statuetta da giardino
+Pavone|Parco del castello
+Gallina|Bagno di polvere
+Mucca|Transumanza
+Maiale|Salvadanaio
+Cavallo|Zolletta di zucchero
+Pecora|Notte in bianco
+Cane|Campanello
+Gatto|Tastiera
+Criceto|Turno di notte
+Coniglio|Cavi rosicchiati
+Topo|Battiscopa
+Pipistrello|Travi del tetto
+Riccio|Mucchio di foglie
+Volpe|Rete metallica
+Lupo|Cappuccetto Rosso
+Orso|Borsa
+Scoiattolo|Nascondino
+Ape|Alberi in fiore
+Ragno|Cornice della porta
+Farfalla|Stomaco
+Coccinella|Afidi
+Formica|Picnic
+Dinosauro|Impronta
+Panda|Occhiaie
+Lama|Pausa in montagna
+Cammello|Cruna dell'ago
+Orso polare|Vertice sul clima
+Rinoceronte|Guardaparco
+Ippopotamo|Gita in barca
+Gorilla|Nebbia di montagna
+Scimpanzé|Attrezzo
+Orango|Amaca
+Ghepardo|Cronometro
+Iena|Avanzi
+Suricato|Vedetta
+Struzzo|Boa di piume
+Procione|Soffitta
+Puzzola|Molletta sul naso
+Lontra|Sasso preferito
+Castoro|Alluvione
+Foca|Banco di sabbia
+Tasso|Pennello da barba
+Cinghiale|Danni ai campi
+Capriolo|Fari
+Cervo|Decorazione da parete
+Alce|Cartello stradale
+Lepre|Traguardo
+Porcellino d'India|Porta del frigo
+Ratto|Laboratorio
+Talpa|Velluto
+Asino|Mulino
+Capra|Lattina
+Anatra|Vasca da bagno
+Oca|Cuscino di piume
+Cigno|Balletto
+Cicogna|Fiocco azzurro
+Piccione|Stazione
+Gabbiano|Panino rubato
+Corvo|Spaventapasseri
+Picchio|Medico degli alberi
+Colibrì|Retromarcia
+Tacchino|Giorno del Ringraziamento
+Pesce rosso|Sacchetto di plastica
+Pesce pagliaccio|Biglietto del cinema
+Salmone|Rapide
+Cavalluccio marino|Corso di nuoto
+Granchio|Fessura nella roccia
+Lumaca|Orto
+Lombrico|Amo
+Zanzara|Insonnia
+Vespa|Torta di prugne
+Camaleonte|Cambio di look
+Scorpione|Luce ultravioletta
+Bombo|Trifoglio
+Calabrone|Frutta caduta
+Libellula|Elicottero
+Cavalletta|Raccolto perduto
+Mosca|Vetro della finestra
+Pulce|Pista del circo
+Zecca|Pinzetta
+Scarafaggio|Interruttore della luce
+Millepiedi|Scarpiera
+Falena|Pacco di farina
+Lucciola|Notte d'estate
+Porcellino di terra|Vaso di fiori
+Cimice dei letti|Controllo delle valigie
+Pidocchio|Avviso della scuola
+Mantide religiosa|Banco di chiesa
+Scarabeo stercorario|Trasporto pesante
+Astice|Bavaglino
+Gamberetto|Cocktail
+Conchiglia|Ricordo delle vacanze
+Stella marina|Marea
+Riccio di mare|Scarpette da scoglio
+Anguilla|Affumicatoio
+Trota|Mandorle
+Carpa|Foto ricordo
+Piranha|Film horror
+Pesce palla|Prova di coraggio
+Manta|Aquilone
+Tonno|Grissino
+Aringa|Amsterdam
+Pesce spada|Lezione di scherma
+Orca|Spruzzi
+Tricheco|Baffi
+Lamantino|Elica
+Iguana|Posto al sole
+Geco|Ventosa
+Lucertola|Muretto a secco
+Rospo|Strada chiusa
+Salamandra|Fuoco
+Girino|Barattolo di vetro
+Cobra|Coperchio della cesta
+Anaconda|Palude
+Drago di Komodo|Escursione sull'isola
+Avvoltoio|Girare in tondo
+Falco|Guanto di pelle
+Pellicano|Retino da pesca
+Passero|Tavolini del bar
+Merlo|Alba
+Cinciarella|Bottiglia del latte
+Pettirosso|Cartolina di Natale
+Gazza|Refurtiva
+Cuculo|Genitori affidatari
+Cocorita|Specchio
+Tucano|Scatola di cereali
+Rondine|Cavi della luce
+Pulcino|Lampada termica
+Leopardo|Biforcazione del ramo
+Puma|Scarpe da ginnastica
+Lince|Tracce nella neve
+Armadillo|Armatura
+Formichiere|Termitaio
+Ornitorinco|Cestino delle uova
+Vombato|Dado
+Faina|Cofano dell'auto
+Furetto|Gamba dei pantaloni
+Cincillà|Bagno di sabbia
+Marmotta|Fischi
+Stambecco|Diga
+Antilope|Molla
+Gnu|Attraversare il fiume
+Bisonte|Carovana
+Alpaca|Gruppo di escursionisti
+Pony|Caschetto da equitazione
+Babbuino|Tetto dell'auto
+Mammut|Permafrost
+Coyote|Cartone animato
+Renna|Lucine
+Istrice|Penna d'oca
+Ghiro|Solaio
+Bassotto|Gradino
+Carlino|Fiatone
+Barboncino|Toelettatura
+Husky|Tiro della slitta
+Dalmata|Pompieri
+Pastore tedesco|Campo di addestramento
+Carpa koi|Ringhiera del ponte
+Pantera|Cielo notturno
+Seppia|Cartuccia della stampante
+Bufala|Fake news
+Toro|Rodeo
+Bue|Presepe
+Agnello|Innocenza
+Maialino|Portafortuna
+Gallo|Campanile
+Puledro|Gambe tremolanti
+Cucciolo|Pantofola
+Labrador|Premietto
+Chihuahua|Borsetta
+Bulldog|Bava
+Rottweiler|Recinto del giardino
+Dobermann|Villa
+Levriero|Schedina
+San Bernardo|Valanga
+Corgi|Corona
+Beagle|Fumetto
+Collie|Stella del cinema
+Alano|Caccia ai fantasmi
+Yorkshire|Fiocchetto
+Shiba Inu|Criptovaluta
+Gatto persiano|Cattivo del film
+Canarino|Miniera
+Cacatua|Cresta punk
+Ara|Nave pirata
+Cornacchia|Noce
+Usignolo|Poesia
+Fagiano|Piuma sul cappello
+Quaglia|Antipasto
+Emù|Dichiarazione di guerra
+Albatro|Campo da golf
+Airone|Laghetto in giardino
+Condor|Flauto di Pan
+Pulcinella di mare|Islanda
+Martin pescatore|Picchiata
+Sparviero|Pollaio
+Poiana|Palo della recinzione
+Allodola|Mattiniero
+Dodo|Navigatori
+T-Rex|Flessioni
+Triceratopo|Collare
+Velociraptor|Maniglia della porta
+Pterodattilo|Apertura alare
+Brachiosauro|Cima degli alberi
+Tigre dai denti a sciabola|Spazzolino
+Megalodonte|Abissi
+Alligatore|Fogna
+Serpente a sonagli|Cameretta del neonato
+Pitone|Codice sorgente
+Axolotl|Sorriso
+Tritone|Calderone della strega
+Sanguisuga|Medioevo
+Tarantola|Cassa di banane
+Bruco|Libro illustrato
+Larva|Bidone dell'umido
+Forbicina|Leggenda
+Termite|Gamba di legno
+Maggiolino|Auto d'epoca
+Cervo volante|Incontro di lotta
+Insetto stecco|Nascondiglio
+Pesciolino d'argento|Piastrelle del bagno
+Ostrica|Collana
+Paguro|Scambio di casa
+Merluzzo|Carta di giornale
+Sardina|Ora di punta
+Anguilla elettrica|Presa di corrente
+Squalo martello|Cassetta degli attrezzi
+Rana pescatrice|Lampada da lettura
+Sogliola|Asse da stiro
+Guppy|Prole
+Narvalo|Unicorno
+Beluga|Caviale
+Leone marino|Pallone da spiaggia
+Cetriolo di mare|Insalatiera
+Dingo|Tenda
+Sciacallo|Sicario
+Facocero|Colonna sonora
+Tapiro|Aspirapolvere
+Lemure|Musica da ballo
+Gibbone|Struttura per arrampicarsi
+Mulo|Canyon
+Gazzella|Eleganza
+Yak|Tè al burro
+Donnola|Scatto
+Visone|Serata all'opera
+Lemming|Scogliera
+Scoiattolo striato|Trio canoro
+Gerbillo|Rotolo di carta igienica
+Ratto talpa nudo|Rughe
+Capibara|Terme
+Quokka|Selfie
+Opossum|Doti da attore

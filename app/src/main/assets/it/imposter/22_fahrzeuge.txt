@@ -1,0 +1,215 @@
+# fahrzeuge|Auto e traffico|🚗|0
+Automobile|Raschietto per il ghiaccio
+Moto|Insetti
+Scooter|Vano sottosella
+Monopattino elettrico|Inciampare
+Bici elettrica|Vento contrario
+Bici da corsa|Depilazione
+Mountain bike|Schizzi di fango
+Cargo bike|Spesa settimanale
+Tandem|Comandi
+Monociclo|Lampione
+Bici senza pedali|Punte delle scarpe
+Triciclo|Maniglia per spingere
+Autobus|Prenotare la fermata
+Pullman|Cuscino da viaggio
+Bus a due piani|Scala a chiocciola
+Scuolabus|Campanella
+Tram|Scintille
+Metropolitana|Scala mobile
+Treno dei pendolari|Fine giornata
+Frecciarossa|Area silenzio
+Treno regionale|Gita del weekend
+Treno merci|Finestra della camera
+Locomotiva a vapore|Macchia di fuliggine
+Funicolare|Napoli
+Funivia|Orecchie tappate
+Taxi|Ricevuta
+Limousine|Tappeto
+Cabrio|Pettinatura
+SUV|Marciapiede
+Station wagon|Coperta del cane
+Utilitaria|Centro città
+Auto sportiva|Dosso
+Fuoristrada|Verricello
+Auto d'epoca|Gita della domenica
+Auto elettrica|Presa del garage
+Camper|Cunei
+Roulotte|Veranda
+Camion|Divieto di sorpasso
+Furgone|Corriere
+Pick-up|Sponda posteriore
+Rimorchio|Manovra
+Trattore|Coda
+Mietitrebbia|Nuvola di polvere
+Escavatore|Sabbiera
+Gru|Contrappeso
+Muletto|Pallet
+Betoniera|Fondamenta
+Bulldozer|Ghiaia
+Camion della spazzatura|Sonno interrotto
+Camion dei pompieri|Volontariato
+Auto della polizia|Numero sul tetto
+Ambulanza|Battito
+Carro attrezzi|Viaggio a vuoto
+Spazzaneve|Crosta di sale
+Spazzatrice|Coriandoli
+Carro funebre|Corona di fiori
+Carro armato|Esercitazione
+Quad|Cava di ghiaia
+Golf cart|Sacca delle mazze
+Go-kart|Pila di gomme
+Carrozza|Sampietrini
+Risciò|Giro turistico
+Slitta|Guanti di lana
+Motoslitta|Base polare
+Aereo|Tavolino pieghevole
+Elicottero|Vortice di polvere
+Mongolfiera|Calice di spumante
+Aliante|Cavo di traino
+Dirigibile|Spazio pubblicitario
+Razzo|Zona vietata
+Nave da crociera|Escursione a terra
+Traghetto|Orari
+Portacontainer|Merce in ritardo
+Barca a vela|Scottatura
+Gommone|Kit di riparazione
+Pedalò|Papere
+Sottomarino|Claustrofobia
+Gondola|Maglia a righe
+Moto d'acqua|Neoprene
+Yacht|Champagne
+Zattera|Barile
+Volante|Mani sudate
+Acceleratore|Numero di giri
+Freno|Macchia di caffè
+Cambio|Scuola guida
+Freno a mano|Cricchetto
+Freccia|Cambio di corsia
+Clacson|Corteo di auto
+Tergicristalli|Aloni
+Airbag|Borotalco
+Cintura di sicurezza|Colletto della camicia
+Specchietto retrovisore|Rossetto
+Bagagliaio|Triangolo
+Cofano|Gatto
+Marmitta|Fuliggine
+Catalizzatore|Blocco del traffico
+Gomme invernali|Novembre
+Ruota di scorta|Sotto il tappetino
+Arbre Magique|Cassa del benzinaio
+Seggiolino|Briciole di biscotti
+Targa|Provincia
+Patente|Esame della vista
+Istruttore di guida|Frenata d'emergenza
+Semaforo|Spegnere il motore
+Strisce pedonali|Pianoforte
+Rotatoria|Giostra
+Segnale di stop|Linea bianca
+Precedenza|Contatto visivo
+Autostrada|Autogrill
+Corsia d'emergenza|Furbetti
+Cantiere|Pensionati
+Autovelox|Cassetta della posta
+Multa|Tergicristallo
+Parchimetro|Spiccioli
+Parcheggio multipiano|Colonna
+Disco orario|Cruscotto
+Parcheggiare|Volume della radio
+Benzinaio|Guanti usa e getta
+Autolavaggio|Antenna
+Officina|Auto sostitutiva
+Passaggio a livello|Campanella
+Stazione|Deposito bagagli
+Aeroporto|Addio
+Pista di atterraggio|Segni di gomma
+Pista ciclabile|Cocci di vetro
+Posto di blocco|Gilet catarifrangente
+Alcoltest|Boccaglio
+Viaggiare senza biglietto|Batticuore
+BlaBlaCar|Soldi della benzina
+Autostop|Pezzo di cartone
+Guidare contromano|Avviso alla radio
+Tamponamento|Mal di collo
+Triangolo d'emergenza|Guardrail
+Limite di velocità|Cruise control
+Monster truck|Rottame
+Auto da corsa|Doccia di champagne
+Camioncino dei gelati|Musichetta
+Food truck|Festival
+Furgone portavalori|Passamontagna
+Camion dei traslochi|Divano
+Autocisterna|Esplosione
+Rullo compressore|Cartone animato
+Monovolume|Allenamento di calcio
+Auto a noleggio|Graffio
+Auto usata|Stretta di mano
+Auto della fuga|Calza in testa
+Batmobile|Caverna
+Monopattino|Stinco
+Soapbox|Balla di fieno
+Segway|Visita guidata
+Hoverboard|Futuro
+Carrello della spesa|Moneta
+Sidecar|Cane
+Tuk-tuk|Bangkok
+Slitta trainata da cani|Alaska
+Biga|Gladiatore
+Treno notturno|Spazzolino da denti
+Orient Express|Baffi
+Espresso per Hogwarts|Caramelle
+Shinkansen|Inchino
+Montagne russe|Urlo
+Ruota panoramica|Bacio
+Seggiovia|Racchette da sci
+Jet militare|Occhiali da sole
+Jet privato|Popstar
+Idrovolante|Maldive
+UFO|Mucca
+Astronave|Capitano
+Paracadute|Zaino
+Jetpack|Supereroe
+Scopa volante|Quidditch
+Portaerei|Marina
+Barca a remi|All'indietro
+Canoa|Natura selvaggia
+Motoscafo|Miami
+Casa galleggiante|Amsterdam
+Nave dei pirati|Teschio
+Nave vichinga|Testa di drago
+Scialuppa di salvataggio|Titanic
+Rompighiaccio|Gioco da festa
+Giubbotto di salvataggio|Fischietto
+Ancora|Tatuaggio
+Motore|Fusa
+Frizione|Neopatentato
+Parabrezza|Cacca di uccello
+Fari|Cervo
+Tettuccio apribile|Giraffa
+Vano portaoggetti|Tovagliolini
+Sedili riscaldati|Febbraio
+Aria condizionata|Raffreddore
+Chiavi della macchina|Cuscini del divano
+Dashcam|Russia
+Tachimetro|Lancetta
+Cruise control|Noia
+Dadi di peluche|Specchietto retrovisore
+Catena della bici|Gamba dei pantaloni
+Campanello della bici|Pedone
+Lucchetto della bici|Combinazione
+Rotelle|Papà
+Pompa della bici|Canotto
+Buca|Bicchiere di caffè
+Guardrail|Pallina da flipper
+Birillo stradale|Cono gelato
+Deviazione|Navigatore
+Strada senza uscita|Inversione a U
+Senso unico|Relazione
+Casello|Spiccioli
+Colonnina di ricarica|Pausa caffè
+Sfasciacarrozze|Cane da guardia
+Carta d'imbarco|Segnalibro
+Nastro bagagli|Sushi
+Scatola nera|Arancione
+Uscita d'emergenza|Spazio per le gambe
+Biglietto del treno|Buco

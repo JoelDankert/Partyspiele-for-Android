@@ -1,6 +1,6 @@
 # Partyspiele
 
-Eight party games for one phone, passed around the room. Native Android app, fully offline. Play in English or German, including the cards and Werewolf narrator.
+Eight party games for one phone, passed around the room. Native Android app, fully offline. Play in English, German or Italian, including the cards and Werewolf narrator.
 
 <p>
   <img src="docs/home.png" width="23%" alt="Home screen with one coloured card per game">

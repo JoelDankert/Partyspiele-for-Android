@@ -1,0 +1,199 @@
+# promis|Personaggi famosi|⭐|0
+Beyoncé|Macchina del vento
+Rihanna|Ombrello
+Adele|Telefono fisso
+Shakira|Fianchi
+Madonna|Guanti di pizzo
+Eminem|Spaghetti
+Drake|Hotline
+Sia|Frangia
+Cher|Autotune
+Sting|Polizia
+Prince|Pioggia
+Bono|Occhiali da sole
+Björk|Cigno
+Zendaya|Deserto
+DiCaprio|Porta
+Schwarzenegger|Ritorno
+Stallone|Scalinata
+Spielberg|Bicicletta
+Tarantino|Valigetta
+Hitchcock|Doccia
+Chaplin|Bastone da passeggio
+Marilyn Monroe|Folata d'aria
+Hepburn|Colazione
+Messi|Piede sinistro
+Ronaldo|Elevazione
+Neymar|Prato
+Pelé|Corona
+Maradona|Mano
+Beckham|Punizione
+Mbappé|Tartaruga
+Haaland|Meditazione
+Ronaldinho|Denti in fuori
+Usain Bolt|Flash
+Federer|Fascia per capelli
+Nadal|Terra rossa
+Djokovic|Stretching
+Michael Jordan|Lingua
+Tyson|Orecchio
+Hamilton|Corsia dei box
+Verstappen|Arancione
+Einstein|Lingua
+Elon Musk|Orbita
+Obama|Speranza
+Trump|Scala mobile
+Mandela|Prigione
+Banksy|Tritacarte
+Picasso|Profilo
+Dalí|Orologio
+Beethoven|Silenzio
+Mozart|Bambino prodigio
+Elvis Presley|Mossa di bacino
+Bob Marley|Pace
+Freddie Mercury|Corona
+Bowie|Fulmine
+Justin Bieber|Baby
+Ed Sheeran|Loop station
+Billie Eilish|Sussurro
+MrBeast|Montepremi
+Taylor Swift|Braccialetto dell'amicizia
+Ariana Grande|Coda di cavallo
+Lady Gaga|Bistecca
+Katy Perry|Fuochi d'artificio
+Harry Styles|Boa di piume
+Dua Lipa|Regole
+The Weeknd|Bende
+Miley Cyrus|Palla da demolizione
+Michael Jackson|Guanto
+John Lennon|Lenzuola
+McCartney|Strisce pedonali
+Mick Jagger|Labbra
+Whitney Houston|Servizio di sicurezza
+Amy Winehouse|Disintossicazione
+Kurt Cobain|Cardigan
+Jimi Hendrix|Accendino
+Bob Dylan|Armonica
+Sinatra|Papillon
+Neil Armstrong|Impronta
+Tupac|Bandana
+Jay-Z|Problemi
+Pitbull|Camera d'albergo
+Avicii|Sveglia
+David Guetta|Cuffie
+Michael Bublé|Abete
+Mariah Carey|Dicembre
+Pavarotti|Fazzoletto
+Céline Dion|Iceberg
+Justin Timberlake|Completo di jeans
+Britney Spears|Divisa scolastica
+Christina Aguilera|Genio della lampada
+Nicki Minaj|Parrucca
+Vivaldi|Musica d'attesa
+Čajkovskij|Scarpette da punta
+Brad Pitt|Sapone
+Angelina Jolie|Adozione
+George Clooney|Cialda del caffè
+Johnny Depp|Matita nera
+Tom Hanks|Cioccolatini
+Will Smith|Schiaffo
+Keanu Reeves|Panchina
+Morgan Freeman|Narratore
+Dwayne Johnson|Sopracciglio
+Jason Statham|Testa pelata
+Vin Diesel|Famiglia
+Ryan Reynolds|Gin
+Robert Downey Jr.|Armatura
+Chris Hemsworth|Martello
+Chalamet|Ping pong
+Jason Momoa|Tridente
+Jim Carrey|Smorfia
+Jack Nicholson|Ascia
+Al Pacino|Cicatrice
+Marlon Brando|Gatto
+Clint Eastwood|Sigaro toscano
+Sean Connery|Martini
+Daniel Craig|Costume da bagno
+Daniel Radcliffe|Scopa
+Emma Watson|Abito da ballo
+Scarlett Johansson|Ragno
+Julia Roberts|Risata
+Sandra Bullock|Autobus
+Meryl Streep|Discorso di ringraziamento
+Kate Winslet|Pezzo di legno
+Jennifer Lawrence|Inciampo
+Margot Robbie|Mazza da baseball
+Jennifer Aniston|Taglio di capelli
+Ryan Gosling|Pianoforte
+Robert Pattinson|Brillantini
+Selena Gomez|Programma di cucina
+Cumberbatch|Pinguino
+Rowan Atkinson|Orsacchiotto
+Nicolas Cage|Mappa del tesoro
+Bruce Willis|Canottiera
+John Travolta|Pista da ballo
+Jackie Chan|Scala
+Chuck Norris|Barba folta
+David Hasselhoff|Muro
+Macaulay Culkin|Dopobarba
+Kim Kardashian|Selfie allo specchio
+Kylie Jenner|Lucidalabbra
+Paris Hilton|Chihuahua
+Heidi Klum|Lombrico
+Gordon Ramsay|Sandwich
+J.K. Rowling|Binario
+Karl Lagerfeld|Ventaglio
+Schumacher|Pista di kart
+Vettel|Dito indice
+Serena Williams|Sorella
+Muhammad Ali|Farfalla
+Conor McGregor|Whiskey
+Tiger Woods|Polo
+Michael Phelps|Cloro
+Simone Biles|Salto mortale
+Zidane|Testata
+Ibrahimović|Leone
+Klopp|Denti
+Neuer|Linea di metà campo
+Salah|Faraone
+Lewandowski|Cinque
+John Cena|Invisibilità
+Napoleone|Statura
+Giulio Cesare|Insalata
+Cleopatra|Bagno nel latte
+Tutankhamon|Maledizione
+Cristoforo Colombo|Deviazione
+Lincoln|Cilindro
+George Washington|Ciliegio
+Kennedy|Decappottabile
+Churchill|Sigaro
+Gandhi|Sale
+Martin Luther King|Sogno
+Angela Merkel|Blazer
+Putin|Cavallo
+Biden|Cono gelato
+Zelensky|Verde oliva
+Che Guevara|Basco
+Karl Marx|Barba incolta
+Freud|Madre
+Darwin|Isola
+Newton|Mela
+Galileo|Cannocchiale
+Marie Curie|Bagliore
+Stephen Hawking|Voce sintetica
+Edison|Buio
+Pitagora|Triangolo
+Michelangelo|Soffitto
+Andy Warhol|Lattina di zuppa
+Frida Kahlo|Corona di fiori
+Shakespeare|Teschio
+Bill Gates|Finestra
+Steve Jobs|Dolcevita
+Jeff Bezos|Pacco
+Zuckerberg|Felpa col cappuccio
+Edward Snowden|Aeroporto
+Greta Thunberg|Venerdì
+Houdini|Catena
+Rasputin|Disco music
+PewDiePie|Sedia
+IShowSpeed|Abbaiare

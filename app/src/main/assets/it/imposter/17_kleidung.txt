@@ -1,0 +1,203 @@
+# kleidung|Abbigliamento e moda|👗|0
+Jeans|Taschino delle monete
+Pantaloni della tuta|Cordoncino
+Leggings|Tappetino da yoga
+Pantaloni cargo|Moschettone
+Lederhosen|Panca da birreria
+Pantaloncini|Segno dell'abbronzatura
+Pantaloni a zampa|Catena della bici
+Salopette|Sabbiera
+Costume da uomo|Trampolino
+Bikini|Segno del nodo
+Costume intero|Odore di cloro
+T-shirt|Gadget omaggio
+Polo|Campo da golf
+Camicia|Bottone di scorta
+Camicetta|Spazio tra i bottoni
+Top|Segno delle spalline
+Crop top|Spiffero
+Felpa col cappuccio|Filo delle cuffie
+Maglione di lana|Tarme
+Dolcevita|Pettinatura
+Cardigan|Poltrona da lettura
+Gilet|Orologio da taschino
+Blazer|Gomito macchiato
+Smoking|Opera
+Completo|Lavanderia
+Cravatta|Piatto di minestra
+Papillon|Direttore d'orchestra
+Pochette|Arte di piegare
+Gemelli da polso|Portagioie
+Bretelle|Schiocco
+Giacca a vento|Skipass
+Giacca di pelle|Scricchiolio
+Giacca di jeans|Spillette
+Impermeabile|Fruscio
+Piumino|Pallina da tennis
+Trench|Spia
+Pile|Scossa
+Bomber|Arancione acceso
+Gilet catarifrangente|Corsia d'emergenza
+Poncho|Concerto all'aperto
+Vestito estivo|Folata di vento
+Abito da sposa|Macchia di vino rosso
+Abito da sera|Gradino
+Minigonna|Sedersi
+Kilt|Cornamusa
+Tutù|Carillon
+Kimono|Cerimonia del tè
+Accappatoio|Camera d'albergo
+Pigiama|Battaglia di cuscini
+Jumpsuit|Pausa bagno
+Mutande|Filo del bucato
+Boxer|Dormire da amici
+Perizoma|Tintarella
+Reggiseno|Retina per lavatrice
+Calzini|Lavatrice
+Calzettoni|Parastinchi
+Collant|Smalto per unghie
+Sneakers|Spazzolino da denti
+Sandali|Segno dei cinturini
+Infradito|Alluce
+Stivali di gomma|Pozzanghera
+Scarponi da trekking|Cerotti per vesciche
+Stivali da cowboy|Saloon
+Pantofole|Parquet
+Ballerine|Paio di riserva
+Scarpe da calcio|Pavimento dello spogliatoio
+Scarponi da sci|Camminata a papera
+Lacci delle scarpe|Scala mobile
+Velcro|Pelucchi
+Cerniera|Mento
+Bottone|Filo
+Tasca dei pantaloni|Spiccioli
+Cappuccio|Paraocchi
+Sciarpa|Pupazzo di neve
+Guanti|Touchscreen
+Berretto col pompon|Stipite della porta
+Cappellino|Segno sulla fronte
+Cappello di paglia|Spaventapasseri
+Cilindro|Coniglio
+Basco|Cavalletto
+Fascia per capelli|Campo da tennis
+Cerchietto|Dolore dietro le orecchie
+Elastico per capelli|Polso
+Velo|Folata di vento
+Passamontagna|Visiera
+Orecchini|Lavandino
+Collana|Ciocca di capelli
+Braccialetto|Controllo all'ingresso
+Fede nuziale|Acqua e sapone
+Piercing|Metal detector
+Tatuaggio|Pellicola trasparente
+Borsetta|Mazzo di chiavi
+Marsupio|Calca
+Borsa di tela|Libreria
+Maglia da calcio|Scambio
+Pantaloncini da ciclista|Sellino
+Divisa scolastica|Foto di classe
+Maglione natalizio|Foto di famiglia
+Vestirsi uguali|Gemelli?
+Seconda mano|Mercatino delle pulci
+Camerino|Tenda
+Scontrino|Carta termica
+Gruccia|Fil di ferro
+Passerella|Flash
+Macchina da cucire|Pedale
+Leopardato|Safari
+Fantasia a quadri|Picnic
+Righe|Zebra
+Maglietta tie-dye|Elastici
+Seta|Cuscino
+Velluto|Contropelo
+Cintura|Abbuffata
+Dirndl|Fiocco
+Sari|Bollywood
+Fazzoletto in testa|Nonna
+Turbante|Asciugamano
+Sombrero|Mariachi
+Cappello da cowboy|Lazo
+Benda sull'occhio|Pappagallo
+Diadema|Concorso di bellezza
+Casco da bici|Pettinatura
+Casco da moto|Filiale di banca
+Armatura|Apriscatole
+Cappello da pescatore|Festival
+Cappellino da festa|Cono gelato
+Cappello da chef|Topo
+Corona d'alloro|Esultanza
+Cappello di Babbo Natale|Festa aziendale
+Pelliccia|Vernice
+Cappotto|Guardaroba
+Mantello|Vampiro
+Tuta da neve|Pausa bagno
+Maschera da sci|Procione
+Occhialini da nuoto|Cloro
+Muta|Foca
+Tuta spaziale|Assenza di gravità
+Pannolino|Borotalco
+Bavaglino|Aragosta
+Scarpine da neonato|Specchietto retrovisore
+Scarpe con la zeppa|Palla da discoteca
+Anfibi|Caserma
+Zoccoli|Mulino a vento
+Pattini da ghiaccio|Lame
+Pattini a rotelle|Anni Ottanta
+Pinne|Papera
+Scarpette da punta|Vesciche
+Suola|Gomma da masticare
+Scatola da scarpe|Ricordi
+Scaldamuscoli|Aerobica
+Muffole|Palla di neve
+Guantoni da boxe|Canguro
+Guanti di gomma|Piatti sporchi
+Paraorecchie|Cuffie
+Grembiule|Grigliata
+Camice|Penna a sfera
+Vestito alla marinara|Paperino
+Toga|Lenzuolo
+Karategi|Tavoletta di legno
+Costume di Carnevale|Coriandoli
+Costume da mascotte|Colpo di calore
+Naso da clown|Raffreddore
+Parrucca|Folata di vento
+Forcina|Serratura
+Spalline|Football americano
+Giacca da college|Quarterback
+Canottiera|Poltrona davanti alla TV
+Camicia da notte|Fantasma
+Mascherina per dormire|Volo intercontinentale
+Mascherina chirurgica|Occhiali
+Camicia hawaiana|Crociera
+Camicia di flanella|Boscaiolo
+Pantaloni alla turca|Aladdin
+Tuta da ginnastica|Rapper
+Spilla|Mercatino delle pulci
+Braccialetto dell'amicizia|Campo estivo
+Perle|Ostrica
+Anello al naso|Toro
+Medaglione|Fototessera
+Monocolo|Nobiltà
+Occhiali 3D|Popcorn
+Ventiquattrore|Panino
+Ventaglio|Flamenco
+Lana|Gatto
+Pelle|Sedile dell'auto
+Velluto a coste|Prof di geografia
+Cotone|Bastoncini per le orecchie
+Paillettes|Sirena
+Mimetica|Nascondino
+Pois|Coccinella
+Calza smagliata|Unghia
+Cartellino del prezzo|Regalo
+Spilla da balia|Punk
+Manichino|Film horror
+Ditale|Monopoly
+Dress code|Buttafuori
+Cuffia da piscina|Testa pelata
+Corona di fiori|Svezia
+Fascia a tracolla|Addio al nubilato
+Ali d'angelo|Recita di Natale
+Orecchie da coniglio|Carota
+Camicia di forza|Illusionista
+Cappottino per cani|Chihuahua
