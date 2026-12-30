@@ -1,0 +1,1 @@
+Sintonia: il bersaglio successivo non compare più per un attimo all'inizio di un nuovo round.

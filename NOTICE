@@ -15,3 +15,7 @@ Werewolf narrator clips
   Piper, voice en_US-joe-medium (CC0 dataset and CC0 base model).
   https://huggingface.co/rhasspy/piper-voices/tree/97f2183611472245675bc257b5849a85ad0e853e/en/en_US/joe/medium
   Dataset: https://github.com/OHF-Voice/voice-datasets
+- Italian narrator (both flavors, app/src/main/assets/it/narrator): generated with
+  Piper, voice it_IT-paola-medium (CC0 dataset).
+  https://huggingface.co/rhasspy/piper-voices/tree/main/it/it_IT/paola/medium
+  Dataset: https://github.com/OHF-Voice/voice-datasets

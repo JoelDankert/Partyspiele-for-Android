@@ -1,0 +1,485 @@
+# sinistra|destra
+Caldo|Freddo
+Sopravvalutato|Sottovalutato
+Cattiva abitudine|Buona abitudine
+Inutile|Vitale
+Noioso|Avvincente
+Economico|Costoso
+Silenzioso|Rumoroso
+Morbido|Duro
+Brutto|Bellissimo
+Imbarazzante|Figo
+Sano|Malsano
+Innocuo|Mortale
+Facile da imparare|Difficile da imparare
+Poco sexy|Sexy
+Quotidiano|Unico
+Brutto film|Capolavoro
+Brutto regalo|Regalo perfetto
+Lo odiano tutti|Lo amano tutti
+Effimero|Eterno
+Antiquato|Moderno
+Puzza|Profuma
+Fa schifo|È squisito
+Per bambini|Per adulti
+Permesso|Vietato
+Innocente|Malvagio
+Eroe|Cattivo
+Fantasia|Realtà
+Credibile|Teoria del complotto
+Troppo presto|Troppo tardi
+Mal pagato|Ben pagato
+Lavoro rilassante|Lavoro stressante
+Lento|Veloce
+Minuscolo|Gigantesco
+Leggero|Pesante
+Asciutto|Bagnato
+Liscio|Ruvido
+Rotondo|Spigoloso
+Buio|Luminoso
+Raro|Frequente
+Sconosciuto|Famosissimo
+Poco importante|Importante
+Fortuna|Abilità
+Testa|Istinto
+Triste|Divertente
+Poco romantico|Romantico
+Brutto primo appuntamento|Primo appuntamento perfetto
+Motivo per lasciarsi|Sciocchezza
+Amico|Nemico
+Introverso|Estroverso
+Ordinato|Caotico
+Pigro|Diligente
+Modesto|Sbruffone
+Avaro|Generoso
+Educato|Maleducato
+Normale|Strano
+Innocuo|Inquietante
+Spuntino|Pasto
+Dolce|Salato
+Delicato|Piccante
+Non è un panino|È chiaramente un panino
+Colazione|Cena
+Brutto condimento per la pizza|Miglior condimento per la pizza
+Si mangia con le posate|Si mangia con le mani
+Bevanda da bambini|Bevanda da festa
+Animale domestico|Animale selvatico
+Animale stupido|Animale intelligente
+Animale carino|Animale schifoso
+Pessimo animale domestico|Animale domestico perfetto
+Animale più debole|Animale più forte
+Estate|Inverno
+Di mattina|Di notte
+Città|Campagna
+Al chiuso|All'aperto
+Brutta meta di viaggio|Meta da sogno
+Vacanza low cost|Vacanza di lusso
+Tragitto breve|Viaggio lungo
+Meglio da soli|Meglio in gruppo
+Non è uno sport|Sport estremo
+Noioso da guardare|Avvincente da guardare
+Fortuna|Talento
+Perdita di tempo|Tempo speso bene
+Arte|Non è arte
+Brutta musica|Bella musica
+Musica di sottofondo|Musica da festa
+Per casa|Per il pubblico
+Privato|Pubblico
+Segreto|Lo sanno tutti
+Bugia a fin di bene|Bugia grave
+Perdonabile|Imperdonabile
+Reato minore|Reato grave
+Moralmente giusto|Moralmente sbagliato
+Superpotere debole|Superpotere potentissimo
+Invenzione inutile|Invenzione geniale
+Non sopravvive all'apocalisse|Sopravvive all'apocalisse
+Inutile su un'isola deserta|Utile su un'isola deserta
+Passato|Futuro
+Moda passeggera|Resta per sempre
+Out|In
+Scomodo|Comodo
+Fragile|Indistruttibile
+Hobby economico|Hobby costoso
+Nerd|Sportivo
+Infantile|Adulto
+Giovane|Vecchio
+Immaturo|Saggio
+Brutto consiglio|Buon consiglio
+Complimento|Insulto
+Brutta scusa|Buona scusa
+Piccolo problema|Problema enorme
+Facile da dimenticare|Indimenticabile
+Facile da trovare|Facile da perdere
+Facile da scrivere|Difficile da scrivere
+Ti sveglia|Ti fa venire sonno
+Rilassante|Fastidioso
+Non fa male|Fa un male cane
+Pulito|Sporco
+Naturale|Artificiale
+Fatto a mano|Fatto a macchina
+Teoria|Pratica
+Serio|Buffo
+Brutto titolo di giornale|Bel titolo di giornale
+Illogico|Logico
+Prevedibile|Sorprendente
+Fa ingrassare|Fa dimagrire
+Fa diventare poveri|Fa diventare ricchi
+Meglio vecchio|Meglio nuovo
+Sostituibile|Insostituibile
+Non serve a nessuno|Serve a tutti
+Discreto|Appariscente
+Non violento|Brutale
+Caffè leggero|Caffè forte
+Si sente di rado|Si sente di continuo
+Brutta serie|Serie che crea dipendenza
+Sussurrare|Urlare
+Pessimo capo|Capo da sogno
+Non serve talento|Serve tanto talento
+Libro per bambini|Film horror
+Lo capiscono tutti|Non lo capisce nessuno
+Red flag|Green flag
+Pessimo supereroe|Miglior supereroe
+Pizza scadente|Pizza perfetta
+Lo fanno tutti|Non lo fa nessuno
+Si dice spesso|Non si dice mai
+Si può dire ad alta voce|Meglio tenerselo per sé
+Buon argomento di conversazione|Pessimo argomento di conversazione
+Brutto nome per un bebè|Bel nome per un bebè
+Brutto nome per un cane|Bel nome per un cane
+Suona noioso|Suona emozionante
+Sembra economico|Sembra costoso
+È disgustoso al tatto|È fantastico al tatto
+Brutto gioco da festa|Bel gioco da festa
+Ammazzafeste|Anima della festa
+Serata tranquilla|Serata fuori controllo
+Analcolico|Ad alta gradazione
+Brutto drink|Drink preferito
+Aiuta contro i postumi|Peggiora i postumi
+Si mangia freddo|Si mangia caldo
+Cibo morbido|Cibo croccante
+Brutto snack al cinema|Miglior snack al cinema
+Fast food|Cucina stellata
+Facile da cucinare|Difficile da cucinare
+Brutta colazione|Colazione perfetta
+Non va in frigo|Va in frigo
+Piace solo ai bambini|Piace solo agli adulti
+Frutta|Verdura
+Dolce|Piatto principale
+Amaro|Dolce
+Gusto di gelato noioso|Miglior gusto di gelato
+Vive in acqua|Vive sulla terraferma
+Animale lento|Animale veloce
+Animale piccolo|Animale grande
+Animale innocuo|Animale letale
+Animale da coccolare|Animale da cui scappare
+Mi batterebbe in combattimento|Lo batterei in combattimento
+Animale silenzioso|Animale rumoroso
+Animale brutto|Animale bello
+Materia scolastica noiosa|Materia scolastica interessante
+Dopo la scuola non serve mai|Serve ogni giorno
+Esame facile|Esame impossibile
+Insegnante severo|Insegnante alla mano
+Lavoro poco ambito|Lavoro dei sogni
+Lavoro sicuro|Lavoro pericoloso
+Non serve una laurea|Serve una lunga laurea
+Lo sa fare un'IA|Lo sa fare solo un essere umano
+Brutto motivo per licenziarsi|Buon motivo per licenziarsi
+Brutto motivo per saltare la scuola|Buon motivo per saltare la scuola
+Tempo libero|Lavoro
+Fine giornata|Straordinari
+Vacanza per rilassarsi|Vacanza piena di avventure
+Paese freddo|Paese caldo
+Paese piccolo|Paese grande
+Trappola per turisti|Posto da intenditori
+Non si porta in vacanza|Si porta sempre in vacanza
+Sta in tasca|Non sta in nessun camion
+Veicolo lento|Veicolo veloce
+Ecologico|Dannoso per l'ambiente
+Attesa breve|Attesa eterna
+Dura pochi secondi|Dura anni
+Una volta nella vita|Ogni giorno
+Si fa da soli|Si fa insieme
+Brutto hobby|Bell'hobby
+Sport per principianti|Sport per professionisti
+Non è un vero sport|È un vero sport
+Sport tranquillo|Sport brutale
+Brutta canzone|Canzone tormentone
+Canzone triste|Canzone che mette di buon umore
+Brutta canzone da karaoke|Miglior canzone da karaoke
+Musica rilassante|Musica aggressiva
+Pessimo attore|Da Oscar
+Film per tutta la famiglia|Film vietato ai minori
+Meglio il libro|Meglio il film
+Solo per fan|Per tutti
+Star sottovalutata|Star sopravvalutata
+Vip antipatico|Vip simpatico
+Era famoso un tempo|È famoso oggi
+Cattivo debole|Cattivo terrificante
+Magico|Scientifico
+Abilità inutile nella vita quotidiana|Abilità utile nella vita quotidiana
+Invisibile|Impossibile da non notare
+Ricordo d'infanzia|Roba da adulti
+Alla nonna piacerebbe|La nonna resterebbe sconvolta
+Lo fanno i genitori|Lo fanno i ragazzi
+Linguaggio giovanile|Linguaggio da nonna
+Giocattolo vecchio|Giocattolo nuovo
+Di ieri|Di domani
+C'è sempre stato|Nuovissimo
+Sparirà presto|Ci sarà ancora tra 100 anni
+Brutta invenzione|Migliore invenzione
+Low-tech|High-tech
+Offline|Online
+Brutta app|App indispensabile
+Brutta suoneria|Suoneria perfetta
+Non si posta|Si posta subito
+Non diventa mai virale|Diventa subito virale
+Commento gentile|Commento cattivo
+Momento sbagliato|Momento perfetto
+Fuori luogo a un matrimonio|Adatto a un matrimonio
+Fuori luogo a un funerale|Adatto a un funerale
+Brutto costume|Miglior costume
+Vestiti comodi|Vestiti eleganti
+Errore di stile|Icona di stile
+Vestiti estivi|Vestiti invernali
+Si porta in casa|Si porta sul red carpet
+Brutto colore per un'auto|Miglior colore per un'auto
+Brutto colore per una parete|Miglior colore per una parete
+Colore freddo|Colore caldo
+Inutile in casa|Indispensabile in casa
+Si pulisce in un attimo|Non torna più pulito
+Pessimo coinquilino|Coinquilino perfetto
+Non dà fastidio ai vicini|Dà fastidio a tutti i vicini
+Brutto nascondiglio|Nascondiglio perfetto
+Brutta arma contro gli zombie|Miglior arma contro gli zombie
+Paura piccola|Paura più grande
+Superstizione|Fatto dimostrato
+Non ci credo|Ci credo subito
+Idea stupida|Idea brillante
+Facile da spiegare|Difficile da spiegare
+Facile da falsificare|Impossibile da falsificare
+Facile da rubare|Impossibile da rubare
+Facile smettere|Crea dipendenza
+Facile da perdonare|Difficile da perdonare
+Piccola bugia sul curriculum|Grossa bugia sul curriculum
+Peccato veniale|Pena detentiva
+Insospettabile|Sospetto
+Piccolo lusso|Puro lusso
+Affare|Fregatura
+Lo regalerei|Non lo darei mai via
+Per 10 euro|Per 10 milioni di euro
+Non ne vale la pena|Ne vale sempre la pena
+Brutto souvenir da portare|Souvenir perfetto da portare
+Maleducato a tavola|Educato a tavola
+Piccola gaffe|Gaffe enorme
+Buone maniere|Cattive maniere
+Insulto debole|Insulto pesante
+Timido|Sicuro di sé
+Ragionevole|Pazzo
+Sincero|Bugiardo
+Paziente|Impaziente
+Coraggioso|Pauroso
+Ottimista|Pessimista
+Ingenuo|Diffidente
+Figo a 15 anni|Figo a 50 anni
+Brutta qualità in un amico|Miglior qualità in un amico
+Conoscente|Migliore amico
+Piccolo litigio|Rottura totale
+Brutto nomignolo|Nomignolo dolce
+Troppo poco|Troppo
+Vuoto|Pieno
+Piatto|Profondo
+Corto|Lungo
+Vecchio e senza valore|Vecchio e prezioso
+Stabile|Traballante
+Inodore|Puzza tantissimo
+Opaco|Lucido
+Galleggia|Affonda
+Non brucia|Prende fuoco subito
+Utile in campeggio|Inutile in campeggio
+Brutto tempo|Tempo da sogno
+Tipicamente tedesco|Per niente tipicamente tedesco
+Umore del lunedì|Umore del venerdì
+Non mi sveglia|Mi sveglia subito
+Mette di cattivo umore|Mette di buon umore
+Mi lascia indifferente|Mi fa piangere
+Per niente divertente|Da morire dal ridere
+Scivoloso|Appiccicoso
+Liquido|Solido
+Smussato|Appuntito
+Sottile|Spesso
+Stretto|Largo
+Basso|Alto
+Tinta unita|Multicolore
+Rigido|Flessibile
+Minimalista|Pacchiano
+Fresco|Andato a male
+Crudo|Bruciato
+Magro|Che cola di grasso
+Poco zucchero|Shock da zucchero
+Non fa briciole|Fa briciole ovunque
+Pulito da mangiare|Disastro totale a tavola
+Sazia poco|Sazia tantissimo
+Non sta bene con il formaggio|Sta benissimo con il formaggio
+Non sta bene con il cioccolato|Sta benissimo con il cioccolato
+Schifoso con il ketchup|Buonissimo con il ketchup
+Meglio fatto in casa|Meglio comprato
+Lo condivido volentieri|Non lo condivido mai
+Lo mangio solo per educazione|Lo mangio di nascosto di notte
+Brutta colazione da postumi|Miglior colazione da postumi
+Brutto cibo per il primo appuntamento|Miglior cibo per il primo appuntamento
+Brutto contorno|Miglior contorno
+Brutta salsa|Miglior salsa
+Brutto condimento per l'hamburger|Miglior condimento per l'hamburger
+Brutto gusto di patatine|Miglior gusto di patatine
+Brutto dolciume|Miglior dolciume
+Si beve piano|Si beve tutto d'un fiato
+Cibo di tutti i giorni|Cibo per le occasioni speciali
+Brutta scorta da viaggio|Scorta da viaggio perfetta
+Mangiare in treno va bene|Mangiare in treno è un crimine
+Dura una vita|Da mangiare subito
+Animale pigro|Animale iperattivo
+Animale fedele|Animale subdolo
+Animale sottovalutato|Animale sopravvalutato
+Animale facile da tenere|Animale impegnativo
+Sarebbe un pessimo capo|Sarebbe un buon capo
+Non vorrei essere questo animale|Vorrei essere questo animale
+Coccoloso|Spinoso
+Animale elegante|Animale goffo
+Solitario|Animale da branco
+Brutto nome per un gatto|Bel nome per un gatto
+Brutto nome per una band|Nome geniale per una band
+Brutto nome per una barca|Bel nome per una barca
+Brutta password|Password sicura
+Brutto soggetto per un tatuaggio|Bel soggetto per un tatuaggio
+Brutta emoji|Miglior emoji
+Brutto tema per una festa|Tema geniale per una festa
+Brutto motto di vita|Motto di vita saggio
+Brutta prima frase|Prima frase perfetta
+Brutte ultime parole|Ultime parole leggendarie
+Brutto desiderio a una fata|Desiderio furbo a una fata
+Brutto record mondiale|Record mondiale impressionante
+Brutto gioco di prestigio|Gioco di prestigio incredibile
+Brutto alibi|Alibi a prova di bomba
+Brutta auto per la fuga|Auto perfetta per la fuga
+Brutto complice|Complice perfetto
+Pessimo agente segreto|Agente segreto perfetto
+Brutto posto per dormire|Miglior posto per dormire
+Brutto posto per piangere|Buon posto per piangere
+Brutto posto per una proposta|Miglior posto per una proposta
+Brutto posto per ballare|Miglior posto per ballare
+Brutto posto dove vivere|Posto da sogno dove vivere
+Brutto posto per i selfie|Miglior posto per i selfie
+Brutto posto per fare due chiacchiere|Buon posto per fare due chiacchiere
+Qui si può fare rumore|Qui bisogna stare zitti
+Deserto|Strapieno
+Un giorno lì basta|Lì potrei restare per sempre
+Riposante|Faticoso
+Pianificabile|Imprevedibile
+Vacanza tutto compreso|Giro del mondo con lo zaino
+All'ultimo minuto|Tre ore in anticipo
+Raggiungibile a piedi|In capo al mondo
+Facile da mettere in valigia|Non sta in nessuna valigia
+Volontario|Solo se costretto
+Lo faccio subito|Lo rimando all'infinito
+Lo faccio volentieri|Lo odio
+Lo so fare a occhi chiusi|Non ci riesco mai
+Lo sopporto cinque minuti|Lo sopporto tutto il giorno
+Dimenticato dopo un giorno|Rimpianto per tutta la vita
+Piccolo errore|Catastrofe totale
+Facile da riparare|Rotto senza speranza
+Serve pazienza|Servono muscoli
+Serve coraggio|Serve cervello
+Poca responsabilità|Enorme responsabilità
+Si impara da bambini|Non si impara mai
+Si impara dai libri|Si impara dagli errori
+Inutile come materia scolastica|Dovrebbe essere una materia scolastica
+Facile da disegnare|Impossibile da disegnare
+Facile da mimare|Difficile da mimare
+Facile da nascondere|Impossibile da nascondere
+Facile da regalare|Difficile da regalare
+Facile da pronunciare|Scioglilingua
+Facile da ignorare|Impossibile da ignorare
+Sapere inutile|Sapere vitale
+Superficiale|Profondo
+Chiacchiere|Conversazione alle tre di notte
+Allusione discreta|Palo in faccia
+Diretto|Per vie traverse
+Detto per ironia|Detto sul serio
+Battuta da papà|Umorismo nero
+Rido dentro di me|Rido fino alle lacrime
+Divertente la prima volta|Sempre divertente
+Affascinante|Invadente
+Riservato|Drama queen
+Con i piedi per terra|Con la puzza sotto il naso
+Spontaneo|Pianificato nei minimi dettagli
+Razionale|Emotivo
+Rancoroso|Dimentica subito
+Affidabile|Losco
+Testardo|Facile da convincere
+Goffo|Abile
+Curioso|Disinteressato
+Ospite da incubo|Ospite preferito
+Pessima compagnia di viaggio|Compagnia di viaggio perfetta
+Non lo farei entrare|Gli darei le chiavi di casa
+Pessima babysitter|Babysitter perfetta
+Pessimo presidente|Buon presidente
+Pessimo spalla|Miglior spalla
+Perde ogni discussione|Vince ogni discussione
+Arriva sempre troppo presto|Arriva sempre troppo tardi
+Si dice al primo incontro|Si dice dopo dieci anni
+Cotta leggera|Innamorato perso
+Lo fanno i single|Lo fanno le coppie
+Piccola attenzione|Grande dichiarazione d'amore
+Detto con dolcezza|Da stalker totale
+Mania innocua|Mi fa impazzire
+Brutte scuse|Scuse sincere
+Piccolo tradimento|Tradimento incredibile
+Scherzo innocuo|Va troppo oltre
+Si può fare davanti ai genitori|Mai davanti ai genitori
+Imbarazzante davanti alla cotta|Fa colpo sulla cotta
+Genitori imbarazzanti|Genitori fighi
+Lo faccio solo da solo a casa|Lo faccio davanti al pubblico
+Permesso a 6 anni|Solo dai 60
+Io a 10 anni|Io a 80 anni
+Età della pietra|Fantascienza
+Mi manca dell'infanzia|Per fortuna è finito
+Retrò e fico|Semplicemente superato
+Non sopravvive a una caduta|Sopravvive a ogni caduta
+Semplifica la vita|Complica tutto
+Rotto dopo una settimana|Si tramanda ai nipoti
+Lo compro usato|Lo compro solo nuovo
+Ci risparmio|Ci spendo tutto
+Acquisto sbagliato|Miglior acquisto della mia vita
+Brutto acquisto da vincita alla lotteria|Miglior acquisto da vincita alla lotteria
+Cianfrusaglia|Merce ingombrante
+Non lo salvo dall'incendio|Lo salvo per primo
+Non se ne accorge nessuno|Si girano tutti
+Brutto outfit da ufficio|Outfit da ufficio perfetto
+Brutta pettinatura|Miglior pettinatura
+Attività della domenica|Sabato sera
+Giorno di pioggia|Giorno di spiaggia
+Accogliente|Poco accogliente
+Suono piacevole|Suono peggiore
+Fa il solletico|Brucia come il fuoco
+Piccolo brivido|Pura adrenalina
+Aiuta a dormire|Roba da incubo
+Morte divertente in un film|Morte triste in un film
+Brutto finale di film|Finale di film perfetto
+Brutto sequel|Meglio dell'originale
+Brutto videogioco|Miglior videogioco
+Personaggio secondario|Protagonista
+Cattivo simpatico|Cattivo odiato
+Avversario debole|Boss finale
+Giusto|Totalmente ingiusto
+Piccola vittoria|Trionfo più grande
+Basta partecipare|Vincere a ogni costo
+Dovrebbe essercene di più|Andrebbe abolito
+Dovrebbe essere gratis|Può anche costare tanto
+Dovrebbe essere reato|Merita una medaglia
+Senza, il mondo sarebbe migliore|Senza, il mondo sarebbe triste
+Gli alieni lo capirebbero|Confonderebbe gli alieni
+Lo saprebbe fare un cane|Serve un genio
+Problema da primo mondo|Problema vero
+Critica lieve|Stroncatura totale
+Una stella|Cinque stelle
+Cliché|Del tutto originale
