@@ -177,21 +177,21 @@ class ContentTest {
         }
     }
 
-    @Test fun onlyGermanAndEnglishGameListsWithMatchingRows() {
+    @Test fun gameListsMatchAcrossLanguages() {
         for (dir in listOf(assets, File("src/full/assets"))) {
-            assertEquals(setOf("de", "en"), dir.listFiles()!!.filter { it.isDirectory }.map { it.name }.toSet())
+            assertEquals(setOf("de", "en", "it"), dir.listFiles()!!.filter { it.isDirectory }.map { it.name }.toSet())
             val de = File(dir, "de")
-            val en = File(dir, "en")
             fun texts(root: File) = root.walk().filter { it.extension == "txt" }.map { it.relativeTo(root).path }.toSet()
-            assertEquals(texts(de), texts(en))
-            for (relative in texts(de)) {
-                fun layout(root: File) = WordParser.lines(File(root, relative).readText()).map { line -> line.count { it == '|' } }
-                assertEquals(relative, layout(de), layout(en))
+            fun layout(root: File, relative: String) = WordParser.lines(File(root, relative).readText()).map { line -> line.count { it == '|' } }
+            for (lang in listOf("en", "it")) {
+                val other = File(dir, lang)
+                assertEquals(texts(de), texts(other))
+                for (relative in texts(de)) assertEquals("$lang/$relative", layout(de, relative), layout(other, relative))
             }
             assertFalse(dir.walk().any { "figuren" in it.name })
         }
-        val englishCues = File(assets, "en/narrator").list()!!.toSet()
-        assertEquals(File(assets, "de/narrator").list()!!.toSet(), englishCues)
+        val germanCues = File(assets, "de/narrator").list()!!.toSet()
+        for (lang in listOf("en", "it")) assertEquals(germanCues, File(assets, "$lang/narrator").list()!!.toSet())
     }
 }
 

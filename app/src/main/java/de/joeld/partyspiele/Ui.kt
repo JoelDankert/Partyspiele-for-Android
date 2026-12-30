@@ -495,10 +495,11 @@ fun ChoiceRow(label: String, options: List<String>, selected: Int, onChange: (In
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun ChoiceButtons(options: List<String>, selected: Int, onChange: (Int) -> Unit) {
     val cs = MaterialTheme.colorScheme
-    Row(Modifier.clip(ButtonShape).background(cs.surfaceContainerHigh).padding(4.dp)) {
+    FlowRow(Modifier.clip(ButtonShape).background(cs.surfaceContainerHigh).padding(4.dp)) {
         options.forEachIndexed { i, name ->
             val on = selected == i
             Box(

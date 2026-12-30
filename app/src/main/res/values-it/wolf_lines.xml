@@ -1,0 +1,38 @@
+<resources>
+    <string-array name="wolf_lines">
+        <item>Tutti chiudano gli occhi. Il villaggio si addormenta.</item>
+        <item>La Veggente si sveglia. Tocca la persona di cui vuoi vedere il ruolo. Conferma la scelta.</item>
+        <item>La Veggente si riaddormenta.</item>
+        <item>I lupi mannari si svegliano. Mettetevi d\'accordo in silenzio su una vittima. Toccate la persona e confermate la scelta.</item>
+        <item>I lupi mannari si riaddormentano.</item>
+        <item>La Strega si sveglia. Guarda lo schermo e decidi se usare le pozioni.</item>
+        <item>La Strega si riaddormenta.</item>
+        <item>È mattina. Tutti aprano gli occhi.</item>
+        <item>Discutete di chi è sospetto. Quando siete pronti, iniziate il voto.</item>
+        <item>Votate tutti insieme. Poi toccate chi viene eliminato, oppure saltate.</item>
+        <item>Il Cacciatore è eliminato. Scegli una persona da portare con te.</item>
+        <item>Il voto è finito. Quando siete pronti, iniziate la prossima notte.</item>
+        <item>La partita è finita. Guardate il risultato.</item>
+        <item>Voce narrante</item>
+        <item>Date il telefono al narratore. Leggi ogni indicazione ad alta voce e tocca Avanti.</item>
+        <item>Mettete il telefono al centro. Ricordate i vostri numeri.</item>
+        <item>Inizia la notte</item>
+        <item>Voce narrante non disponibile. Leggete ad alta voce.</item>
+        <item>Avanti</item>
+        <item>Passa alla lettura manuale</item>
+        <item>Cupido si sveglia. Scegli due persone che si innamorano e conferma.</item>
+        <item>Cupido si riaddormenta.</item>
+        <item>Chi è stato toccato si svegli. Guardatevi: siete innamorati.</item>
+        <item>Gli innamorati vincono insieme.</item>
+        <item>Cupido</item>
+        <item>Nella prima notte unisci due giocatori. Se uno muore, muore anche l\'altro.</item>
+        <item>Innamorato di</item>
+        <item>Non innamorato</item>
+        <item>Confermate entrambi</item>
+        <item>Leggi tu ad alta voce</item>
+        <item>Cupido, cammina in silenzio e tocca i due innamorati.</item>
+        <item>Gli innamorati si riaddormentano.</item>
+    </string-array>
+    <string name="wolf_role_cupid">Cupido</string>
+    <string name="wolf_desc_cupid">Nella prima notte unisci due giocatori. Se uno muore, muore anche l\'altro.</string>
+</resources>

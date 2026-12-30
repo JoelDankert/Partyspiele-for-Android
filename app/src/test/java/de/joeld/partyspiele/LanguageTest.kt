@@ -7,6 +7,7 @@ class LanguageTest {
     @Test fun followsTheFirstSupportedSystemLanguage() {
         assertEquals(GameLanguage.ENGLISH, GameLanguage.resolve("", listOf("fr-FR", "en-GB", "de-AT")))
         assertEquals(GameLanguage.GERMAN, GameLanguage.resolve("", listOf("de-CH", "en-US")))
+        assertEquals(GameLanguage.ITALIAN, GameLanguage.resolve("", listOf("fr-FR", "it-IT", "en-GB")))
     }
 
     @Test fun defaultsToGermanWithoutASupportedSystemLanguage() {
@@ -17,18 +18,21 @@ class LanguageTest {
     @Test fun explicitChoiceOverridesTheSystem() {
         assertEquals(GameLanguage.ENGLISH, GameLanguage.resolve("en", listOf("de-DE")))
         assertEquals(GameLanguage.GERMAN, GameLanguage.resolve("de", listOf("en-US")))
+        assertEquals(GameLanguage.ITALIAN, GameLanguage.resolve("it", listOf("en-US")))
         assertEquals(GameLanguage.ENGLISH, GameLanguage.resolve("fr", listOf("en-US")))
     }
 
     @Test fun assetsUseTheChosenLanguageFolder() {
         assertEquals("de/imposter", GameLanguage.GERMAN.asset("imposter"))
         assertEquals("en/pantomime.txt", GameLanguage.ENGLISH.asset("pantomime.txt"))
+        assertEquals("it/narrator/101.ogg", GameLanguage.ITALIAN.asset("narrator/101.ogg"))
         assertEquals("en/narrator/101.ogg", GameLanguage.ENGLISH.asset("narrator/101.ogg"))
     }
 
     @Test fun formattingUsesTheGameLanguage() {
         assertEquals("1,5", GameLanguage.GERMAN.format("%.1f", 1.5))
         assertEquals("1.5", GameLanguage.ENGLISH.format("%.1f", 1.5))
+        assertEquals("1,5", GameLanguage.ITALIAN.format("%.1f", 1.5))
     }
 
     @Test fun germanDrawResumesLegacyHistoryWithoutSharingItWithEnglish() {

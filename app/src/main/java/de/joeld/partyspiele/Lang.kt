@@ -13,7 +13,8 @@ import java.util.Locale
 
 internal enum class GameLanguage(val tag: String, val label: String, val locale: Locale) {
     GERMAN("de", "Deutsch", Locale.GERMAN),
-    ENGLISH("en", "English", Locale.ENGLISH);
+    ENGLISH("en", "English", Locale.ENGLISH),
+    ITALIAN("it", "Italiano", Locale.ITALIAN);
 
     fun asset(path: String = ""): String = if (path.isEmpty()) tag else "$tag/$path"
 
